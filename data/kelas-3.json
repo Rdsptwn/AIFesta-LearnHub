@@ -1,0 +1,18 @@
+{"id": "kelas-3", "title": "Kelas 3 SD: perkalian, pecahan, dan IPAS", "category": "sekolah", "level": "SD", "kelas": [3], "desc": "Perkalian, pecahan, daur hidup, dan Pancasila.", "minutes": 20, "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "7 × 8 = ...", "o": ["64", "54", "56"], "a": 2, "e": "7 × 8 = 56."},
+  {"q": "9 × 6 = ...", "o": ["54", "45", "56"], "a": 0, "e": "9 × 6 = 54."},
+  {"q": "72 : 8 = ...", "o": ["9", "8", "7"], "a": 0, "e": "8 × 9 = 72."},
+  {"q": "356 + 478 = ...", "o": ["834", "824", "734"], "a": 0, "e": "356 + 478 = 834."},
+  {"q": "900 − 265 = ...", "o": ["735", "645", "635"], "a": 2, "e": "900 − 265 = 635."},
+  {"q": "Sebuah kue dipotong 4 sama besar. Satu potong nilainya...", "o": ["4/1", "1/2", "1/4"], "a": 2, "e": "Satu dari empat bagian."},
+  {"q": "Pecahan yang paling besar adalah...", "o": ["1/2", "1/5", "1/3"], "a": 0, "e": "Makin sedikit bagiannya, makin besar tiap potong."},
+  {"q": "Keliling persegi panjang 8 cm × 5 cm adalah ... cm.", "o": ["13", "26", "40"], "a": 1, "e": "2 × (8 + 5) = 26."},
+  {"q": "Es yang dibiarkan di udara terbuka akan...", "o": ["menguap tanpa mencair", "membeku", "mencair"], "a": 2, "e": "Es berubah dari padat menjadi cair."},
+  {"q": "Urutan daur hidup kupu-kupu adalah...", "o": ["ulat, telur, kepompong, kupu-kupu", "telur, ulat, kepompong, kupu-kupu", "telur, kepompong, ulat, kupu-kupu"], "a": 1, "e": "Ulat berubah jadi kepompong sebelum jadi kupu-kupu."},
+  {"q": "Sumber energi terbesar bagi Bumi adalah...", "o": ["Bulan", "Matahari", "angin"], "a": 1, "e": "Panas dan cahaya Bumi berasal dari Matahari."},
+  {"q": "Persamaan kata \"pandai\" adalah...", "o": ["ramah", "malas", "pintar"], "a": 2, "e": "Pandai sama artinya dengan pintar."},
+  {"q": "Kata tanya untuk menanyakan tempat adalah...", "o": ["siapa", "kapan", "di mana"], "a": 2, "e": "\"Kapan\" untuk waktu, \"siapa\" untuk orang."},
+  {"q": "Sikap yang sesuai sila kedua Pancasila adalah...", "o": ["memilih-milih teman", "mengejek teman", "menolong teman yang kesusahan"], "a": 2, "e": "Sila kedua tentang kemanusiaan yang adil dan beradab."},
+  {"q": "Arah matahari terbit adalah...", "o": ["barat", "timur", "utara"], "a": 1, "e": "Matahari terbit di timur dan terbenam di barat."}
+ ]}

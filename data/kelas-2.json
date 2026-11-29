@@ -1,0 +1,18 @@
+{"id": "kelas-2", "title": "Kelas 2 SD: hitung sampai ratusan dan bahasa", "category": "sekolah", "level": "SD", "kelas": [2], "desc": "Tambah kurang, perkalian dasar, dan bahasa Indonesia.", "minutes": 20, "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "46 + 27 = ...", "o": ["63", "83", "73"], "a": 2, "e": "46 + 27 = 73."},
+  {"q": "82 − 35 = ...", "o": ["57", "53", "47"], "a": 2, "e": "82 − 35 = 47."},
+  {"q": "125 + 60 = ...", "o": ["195", "175", "185"], "a": 2, "e": "125 + 60 = 185."},
+  {"q": "4 × 3 = ...", "o": ["16", "12", "7"], "a": 1, "e": "4 × 3 artinya 3 + 3 + 3 + 3."},
+  {"q": "5 × 6 = ...", "o": ["30", "11", "35"], "a": 0, "e": "5 × 6 = 30."},
+  {"q": "20 : 4 = ...", "o": ["16", "4", "5"], "a": 2, "e": "20 dibagi 4 sama dengan 5."},
+  {"q": "Angka puluhan pada bilangan 347 adalah...", "o": ["3", "4", "7"], "a": 1, "e": "3 ratusan, 4 puluhan, 7 satuan."},
+  {"q": "1 jam sama dengan ... menit.", "o": ["30", "60", "100"], "a": 1, "e": "1 jam = 60 menit."},
+  {"q": "1 meter sama dengan ... sentimeter.", "o": ["10", "100", "1000"], "a": 1, "e": "1 m = 100 cm."},
+  {"q": "Lawan kata \"besar\" adalah...", "o": ["tinggi", "kecil", "lebar"], "a": 1, "e": "Besar lawannya kecil."},
+  {"q": "Kalimat tanya yang benar adalah...", "o": ["Siapa namamu?", "siapa namamu!", "Siapa namamu."], "a": 0, "e": "Diawali huruf besar dan diakhiri tanda tanya."},
+  {"q": "Tumbuhan membuat makanannya memakai bantuan cahaya...", "o": ["matahari", "lampu senter", "bulan"], "a": 0, "e": "Daun membutuhkan sinar matahari."},
+  {"q": "Hewan yang hidup di air dan bernapas dengan insang adalah...", "o": ["ikan", "kucing", "ayam"], "a": 0, "e": "Ikan bernapas dengan insang."},
+  {"q": "Lambang sila ketiga Pancasila adalah...", "o": ["bintang", "pohon beringin", "rantai"], "a": 1, "e": "Sila ketiga, Persatuan Indonesia, berlambang pohon beringin."},
+  {"q": "Saat teman sedang berbicara, sebaiknya kita...", "o": ["memotong pembicaraan", "mendengarkan", "berteriak"], "a": 1, "e": "Mendengarkan adalah sikap menghargai."}
+ ]}

@@ -1,0 +1,18 @@
+{"id": "kelas-12", "title": "Kelas 12 SMA/SMK: turunan, peluang, dan persiapan kerja", "category": "sekolah", "level": "SMA/SMK", "kelas": [12], "desc": "Kalkulus dasar, peluang, surat lamaran, dan literasi keuangan.", "minutes": 25, "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "Turunan f(x) = 4x³ − 5x adalah...", "o": ["x⁴ − 5x²", "12x² − 5x", "12x² − 5", "4x² − 5"], "a": 2, "e": "Turunkan tiap suku."},
+  {"q": "Hasil ∫ 6x² dx adalah...", "o": ["3x³ + C", "12x + C", "6x³ + C", "2x³ + C"], "a": 3, "e": "Pangkat naik satu lalu dibagi pangkat baru."},
+  {"q": "Nilai limit (x² − 9)/(x − 3) untuk x mendekati 3 adalah...", "o": ["3", "6", "9", "0"], "a": 1, "e": "Faktorkan menjadi x + 3."},
+  {"q": "Banyak cara memilih 2 orang dari 5 orang adalah...", "o": ["20", "25", "10", "7"], "a": 2, "e": "C(5,2) = 10."},
+  {"q": "Dua dadu dilempar. Peluang jumlah mata dadu 7 adalah...", "o": ["7/36", "1/36", "1/6", "1/12"], "a": 2, "e": "Ada 6 pasangan dari 36."},
+  {"q": "Modal Rp2.000.000 dengan bunga tunggal 6% per tahun selama 2 tahun menghasilkan bunga...", "o": ["Rp120.000", "Rp12.000", "Rp2.240.000", "Rp240.000"], "a": 3, "e": "Bunga = modal × persen × tahun."},
+  {"q": "Jarak titik (0, 0, 0) ke (2, 3, 6) adalah...", "o": ["7", "49", "5", "11"], "a": 0, "e": "√(4 + 9 + 36) = 7."},
+  {"q": "Pewarisan sifat dibawa oleh...", "o": ["air", "membran sel", "gen pada DNA", "dinding sel"], "a": 2, "e": "Gen adalah potongan DNA."},
+  {"q": "Surat lamaran pekerjaan sebaiknya memakai bahasa yang...", "o": ["baku, singkat, dan sopan", "penuh singkatan", "gaul dan panjang", "berbentuk pantun"], "a": 0, "e": "Surat resmi memakai bahasa baku."},
+  {"q": "Isi teks editorial yang menunjukkan sikap redaksi terhadap suatu isu disebut...", "o": ["opini", "susunan redaksi", "iklan", "prakiraan cuaca"], "a": 0, "e": "Editorial menyampaikan opini redaksi."},
+  {"q": "If I ___ you, I would apply for that job.", "o": ["will be", "had be", "were", "am"], "a": 2, "e": "Conditional tipe 2 memakai were."},
+  {"q": "Kalimat pembuka surat lamaran berbahasa Inggris yang tepat adalah...", "o": ["I am writing to apply for the position of staff.", "I want money.", "Give me the job now.", "Hey, what's up?"], "a": 0, "e": "Sopan dan langsung menyebut tujuan."},
+  {"q": "Dalam CV, pengalaman kerja biasanya diurutkan dari...", "o": ["yang paling lama", "gaji tertinggi", "yang paling baru", "abjad nama kantor"], "a": 2, "e": "Perekrut membaca pengalaman terbaru lebih dulu."},
+  {"q": "Dana darurat digunakan untuk...", "o": ["taruhan", "belanja diskon", "liburan rutin", "kebutuhan mendesak yang tak terduga"], "a": 3, "e": "Dana darurat menjadi cadangan saat ada musibah."},
+  {"q": "Sikap yang tepat saat menerima tawaran kerja yang meminta uang pendaftaran adalah...", "o": ["waspada dan cek ke kanal resmi perusahaan", "langsung transfer", "menyebarkan data KTP", "mengajak teman ikut membayar"], "a": 0, "e": "Rekrutmen resmi umumnya tidak memungut biaya."}
+ ]}

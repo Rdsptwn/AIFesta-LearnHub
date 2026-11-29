@@ -1,0 +1,18 @@
+{"id": "kelas-1", "title": "Kelas 1 SD: angka, kata, dan sekitar kita", "category": "sekolah", "level": "SD", "kelas": [1], "desc": "Berhitung sampai 20, huruf, dan kebiasaan baik.", "minutes": 20, "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "5 + 3 = ...", "o": ["8", "9", "7"], "a": 0, "e": "5 ditambah 3 sama dengan 8."},
+  {"q": "9 − 4 = ...", "o": ["5", "4", "6"], "a": 0, "e": "9 dikurangi 4 sama dengan 5."},
+  {"q": "7 + 6 = ...", "o": ["14", "12", "13"], "a": 2, "e": "7 + 3 = 10, lalu tambah 3 lagi jadi 13."},
+  {"q": "15 − 5 = ...", "o": ["11", "9", "10"], "a": 2, "e": "15 dikurangi 5 sama dengan 10."},
+  {"q": "Angka sesudah 19 adalah...", "o": ["20", "29", "18"], "a": 0, "e": "Sesudah 19 adalah 20."},
+  {"q": "Angka mana yang paling besar: 12, 21, atau 9?", "o": ["21", "12", "9"], "a": 0, "e": "21 punya 2 puluhan."},
+  {"q": "Benda yang bentuknya segitiga punya sisi sebanyak...", "o": ["4", "3", "2"], "a": 1, "e": "Segitiga punya 3 sisi."},
+  {"q": "Sesudah hari Senin adalah hari...", "o": ["Rabu", "Selasa", "Minggu"], "a": 1, "e": "Urutannya Senin, Selasa, Rabu."},
+  {"q": "Huruf vokal di bawah ini adalah...", "o": ["B", "A", "K"], "a": 1, "e": "Huruf vokal: a, i, u, e, o."},
+  {"q": "Kata \"bu-ku\" terdiri dari ... suku kata.", "o": ["2", "4", "1"], "a": 0, "e": "Bu dan ku."},
+  {"q": "Kita melihat dengan...", "o": ["hidung", "telinga", "mata"], "a": 2, "e": "Mata untuk melihat."},
+  {"q": "Kita mendengar dengan...", "o": ["lidah", "tangan", "telinga"], "a": 2, "e": "Telinga untuk mendengar."},
+  {"q": "Sebelum makan, kita mencuci...", "o": ["sepatu", "tangan", "tas"], "a": 1, "e": "Cuci tangan supaya kuman hilang."},
+  {"q": "Saat diberi sesuatu, kita mengucapkan...", "o": ["permisi", "selamat tidur", "terima kasih"], "a": 2, "e": "Ucapkan terima kasih saat diberi."},
+  {"q": "Warna bendera Indonesia adalah...", "o": ["merah dan putih", "biru dan putih", "merah dan kuning"], "a": 0, "e": "Merah di atas, putih di bawah."}
+ ]}

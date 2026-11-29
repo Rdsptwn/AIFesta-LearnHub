@@ -5,7 +5,7 @@
  "desc": "Pemanasan ujian sekolah dan seleksi masuk kuliah.",
  "minutes": 25,
  "source": "AIFesta LearnHub",
- "level": "SMA",
+ "level": "SMA", "kelas": [10, 11, 12], "kelas": [10, 11, 12], "kelas": [10, 11, 12],
  "questions": [
   {"q": "Akar-akar dari x² - 5x + 6 = 0 adalah...", "o": ["-2 dan -3", "2 dan 3", "-1 dan 6", "1 dan 6"], "a": 1, "e": "(x - 2)(x - 3) = 0."},
   {"q": "Nilai dari log 1000 (basis 10) adalah...", "o": ["2", "3", "10", "100"], "a": 1, "e": "10³ = 1000."},

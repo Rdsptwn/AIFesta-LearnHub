@@ -44,7 +44,10 @@ Buka `http://localhost:8000`. Membuka `index.html` langsung dari folder tidak ja
 | Kolom | Arti |
 |---|---|
 | `category` | `sekolah`, `psikotes`, `bumn`, `cpns`, `toefl`, atau `luar` |
-| `level` | wajib untuk `sekolah`: `TK`, `SD`, `SMP`, `SMA`, `SMK`, `Kuliah` |
+| `level` | wajib untuk `sekolah`: `TK`, `SD`, `SMP`, `SMA`, `SMK`, `SMA/SMK`, `Kuliah` |
+| `kelas` | wajib untuk SD sampai SMK: daftar kelas, misalnya `[4]` atau `[10, 11, 12]` |
+| `materi` | kartu "Pelajari dulu": daftar `{ "t": "judul", "ar": "teks Arab", "latin": "bacaan", "arti": "arti", "ref": "sumber" }`; `t` wajib, ditambah `ar` atau `arti` |
+| `baca` | per soal: kalimat yang dibacakan di mode anak, kalau teks soalnya tidak enak dibaca suara perangkat |
 | `q` | teks soal |
 | `o` | pilihan jawaban |
 | `a` | indeks jawaban mulai dari 0; daftar indeks untuk pilih beberapa; teks untuk isian |

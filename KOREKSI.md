@@ -158,3 +158,41 @@ Soal dari PDF sudah diperiksa ulang. Daftar ini mencatat soal yang dibuang, dipe
 | Psikotes 3.0 | Pasangan gambar sama atau beda, halaman 17–22 | Belum dipotong jadi soal. |
 | Psikotes 3.0 | Deret yang sama dengan berkas lain | Duplikat. |
 | Psikotes 1 | Soal yang gambarnya tidak ada di berkas | Tidak bisa dikerjakan tanpa gambar. |
+
+## Materi TK agama (`tk-angka-arab`, `tk-asmaul-husna-*`, `tk-bulan-hijriah`, `tk-doa-harian`, `tk-hadits-pendek`)
+
+Soalnya ditulis baru. Gambar dan tata letak lembar kerja sumber tidak disalin. Beberapa bagian berkas sumber diubah. Mohon dicek guru agama sebelum dipakai mengajar.
+
+| Bagian | Di berkas sumber | Di situs |
+|---|---|---|
+| Doa sebelum tidur | Teks Arab bertumpuk dan salah huruf | بِاسْمِكَ اللَّهُمَّ أَحْيَا وَبِاسْمِكَ أَمُوتُ |
+| Doa bangun tidur | Artinya "mengembalikan kehidupan, mematikan kami, dan hanya kepada-Nya kami kembali" | "menghidupkan kami setelah mematikan kami, dan kepada-Nya kami dibangkitkan" |
+| Doa sebelum dan sesudah belajar | Teks Arab terpotong dan salah susun | Ditulis ulang |
+| Doa untuk orang tua | Latin terpecah ("liwaa lidhayya") | Latin dirapikan |
+| Doa saat hujan | Memakai tambahan "haniyyan wa sayyiban" | Lafal pendek "shayyiban naafi'aa" |
+| Doa setelah iqamah | Ada | Tidak dimasukkan, riwayatnya dinilai lemah |
+| Hadits mahir membaca Al-Qur'an | "bersama Jibril" | "bersama para malaikat yang mulia lagi taat" |
+| Hadits surga dan ibu | Lafal "al-jannatu tahta aqdamil ummahat", yang dinilai lemah | Riwayat An-Nasa'i "fal zamha fa innal jannata tahta rijlaiha" |
+| Hadits akhlak terbaik | HR. Muslim | HR. Abu Dawud dan Tirmidzi |
+| Hadits berkata benar | HR. Abu Dawud | HR. Ibnu Hibban, ditandai derajatnya diperselisihkan |
+| Hadits paling bermanfaat | HR. Tirmidzi | HR. Thabrani |
+| Hadits "afdhalul iman ash-shabru was samahah" | HR. Bukhari | Tidak dimasukkan, sumbernya meragukan |
+| Hadits tentang kiamat | Ada | Tidak dimasukkan untuk anak TK |
+
+### Riwayat yang perlu diputuskan guru
+
+Doa berikut umum diajarkan dan tetap dimasukkan, tetapi pemeriksa menemukan penilaian bahwa riwayatnya lemah atau bukan hadits. Penilaian ini belum diperiksa ahli hadits.
+
+| Bacaan | Temuan | Rujukan |
+|---|---|---|
+| Setelah belajar | Bukan hadits Nabi | https://islamqa.info/ar/answers/140138 |
+| Keluar toilet | Ibnu Majah 301 lemah. Lafal yang lebih kuat: غُفْرَانَكَ | https://hadithunlocked.com/ibnmajah:301 |
+| Bercermin | Riwayat khusus bercermin lemah | https://islamqa.info/en/answers/239755 |
+| Sebelum makan | Riwayat Ibnu Sunni lemah. Yang sahih: membaca Bismillah | https://hadithanswers.com/the-dua-whilst-eating/ |
+| Sesudah makan | Sanad dinilai lemah | https://islamqa.info/ar/answers/25824 |
+| Masuk rumah | Abu Dawud 5096 dinilai lemah oleh sebagian ulama | https://en.tohed.com/hadith/abu-dawud/5096 |
+| Melepas dan memakai pakaian | Riwayatnya diperkirakan lemah, belum dipastikan | https://hadithanswers.com/?p=10799 |
+| Sebelum belajar | Gabungan beberapa bacaan, tidak ada riwayat sahih untuk rangkaiannya | belum dipastikan |
+
+Untuk hadits pendek, "man lam yasykuril qalil", "qulil haqqa", dan "khairunnas anfa'uhum linnas" derajatnya diperselisihkan.
+

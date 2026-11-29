@@ -1,5 +1,5 @@
 // Taman bermain TK dan SD: tombol besar, suara, bintang, dan maskot.
-import { esc, store } from './app.js';
+import { esc, teks, materiHtml, store } from './app.js';
 import { mascot } from './mascot.js';
 import { GENERATORS, memoryDeck } from './soal-anak.js';
 import { ucap, diam, bacaSoal, PUJIAN, SEMANGAT, SELESAI } from './suara.js';
@@ -35,6 +35,7 @@ function tone(notes) {
 }
 const say = text => { if (!muted()) ucap(String(text)); };
 const acak = list => list[Math.floor(Math.random() * list.length)];
+const namaPaket = b => b.kelas?.length === 1 ? `Kelas ${b.kelas[0]}` : b.title.replace(/^[^:]+: (.)/, (_, c) => c.toUpperCase());
 function confetti(host) {
   const box = document.createElement('div');
   box.className = 'confetti';
@@ -82,10 +83,10 @@ function rounds(stage, key, list, autoSpeak) {
       : r.blank ? `<p class="word"><span aria-hidden="true">${r.icon}</span> ${r.blank.split('').join(' ')}</p>` : '';
     stage.innerHTML = `<p class="meta">Soal ${k + 1} dari ${list.length} · ★ ${stars}</p>
       <div class="bar"><span style="width:${k / list.length * 100}%"></span></div>
-      <div class="card kid-q"><p class="kid-prompt">${esc(r.prompt)}</p>
+      <div class="card kid-q"><p class="kid-prompt">${teks(r.prompt)}</p>
         <button type="button" class="btn small" id="hear">Dengarkan soal</button>
         ${picture}
-        <div class="choices ${r.options.some(o => o.length > 4) ? 'long' : ''}">${r.options.map((o, i) => `<button type="button" class="choice c${i % 4}" data-i="${i}">${esc(o)}</button>`).join('')}</div></div>
+        <div class="choices ${r.options.some(o => o.length > 4) ? 'long' : ''}">${r.options.map((o, i) => `<button type="button" class="choice c${i % 4}" data-i="${i}">${teks(o)}</button>`).join('')}</div></div>
       <div id="fb">${buddy('hai', 'Pilih jawabanmu ya.')}</div>`;
     stage.querySelector('#hear').onclick = () => say(r.say);
     if (autoSpeak) say(r.say);
@@ -114,7 +115,7 @@ function rounds(stage, key, list, autoSpeak) {
       tone([523, 659, 784]);
       const line = acak(PUJIAN);
       say(line);
-      fb.innerHTML = `${buddy('senang', `${line} ${r.explain ? esc(r.explain) : ''}`)}<button type="button" class="btn primary big" id="next">${k < list.length - 1 ? 'Lanjut' : 'Lihat bintangku'}</button>`;
+      fb.innerHTML = `${buddy('senang', `${line} ${r.explain ? teks(r.explain) : ''}`)}<button type="button" class="btn primary big" id="next">${k < list.length - 1 ? 'Lanjut' : 'Lihat bintangku'}</button>`;
       const next = fb.querySelector('#next');
       next.onclick = () => ++k < list.length ? show() : finishScreen(stage, key, stars, list.length, `${stars} dari ${list.length} soal langsung benar.`, () => { k = 0; stars = 0; show(); });
       next.focus();
@@ -164,11 +165,13 @@ function memory(stage) {
 
 const shuffled = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
 
-export function anakPage(main, game, bank) {
+export function anakPage(main, game, bank, banks) {
   if (bank) {
     const list = shuffled(bank.questions.filter(q => Array.isArray(q.o) && Number.isInteger(q.a) && !q.img && !q.p))
-      .slice(0, ROUNDS).map(q => ({ prompt: q.q, say: bacaSoal(q), options: q.o, answer: q.a, explain: q.e }));
-    rounds(shell(main, bank.title, `#/paket/${bank.id}`), bank.id, list, bank.level === 'TK');
+      .slice(0, ROUNDS).map(q => ({ prompt: q.q, say: q.baca || bacaSoal(q), options: q.o, answer: q.a, explain: q.e }));
+    const stage = shell(main, bank.title, `#/paket/${bank.id}`);
+    stage.insertAdjacentHTML('beforebegin', materiHtml(bank));
+    rounds(stage, bank.id, list, bank.level === 'TK');
   } else {
     const g = GAMES.find(g => g.id === game);
     if (!g) {
@@ -177,8 +180,8 @@ export function anakPage(main, game, bank) {
       main.innerHTML = `<section class="wrap kids"><h1>Taman bermain</h1>
         ${buddy('hai', `Halo, aku Festi si Kancil! Mau main apa hari ini?${total ? ` Bintangmu: ★ ${total}.` : ''}`)}
         ${gameTiles()}
-        <h2>Soal sekolah mode anak</h2>
-        <div class="row"><a class="btn big" href="#/bermain/paket/tk-ceria">Soal TK</a><a class="btn big" href="#/bermain/paket/sd-dasar">Soal SD</a></div>
+        ${['TK', 'SD'].map(l => `<h2>Soal ${l} mode anak</h2>
+        <div class="row">${banks.filter(b => b.level === l).map(b => `<a class="btn big" href="#/bermain/paket/${b.id}">${esc(namaPaket(b))}</a>`).join('')}</div>`).join('')}
         <p class="meta">Untuk orang tua dan guru: <a href="#/rekam">ganti suara Festi dengan rekaman suara asli</a>.</p></section>`;
     } else {
       const stage = shell(main, g.title, '#/bermain');

@@ -1,0 +1,18 @@
+{"id": "kelas-10", "title": "Kelas 10 SMA/SMK: eksponen, trigonometri, dan literasi", "category": "sekolah", "level": "SMA/SMK", "kelas": [10], "desc": "Eksponen, barisan, trigonometri, ekonomi, dan Inggris.", "minutes": 25, "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "Nilai 8^(2/3) adalah...", "o": ["2", "16", "5", "4"], "a": 3, "e": "Akar pangkat tiga dari 8 adalah 2, lalu dikuadratkan."},
+  {"q": "Nilai ²log 32 adalah...", "o": ["4", "16", "6", "5"], "a": 3, "e": "2⁵ = 32."},
+  {"q": "Suku ke-15 barisan 3, 7, 11, ... adalah...", "o": ["59", "60", "55", "63"], "a": 0, "e": "a + 14b = 3 + 56."},
+  {"q": "Jumlah 10 suku pertama 2, 5, 8, ... adalah...", "o": ["155", "29", "310", "145"], "a": 0, "e": "S = n/2 (2a + (n − 1)b)."},
+  {"q": "Pada segitiga siku-siku, sisi depan sudut α = 3 dan sisi miring = 5. Nilai cos α adalah...", "o": ["4/5", "3/5", "3/4", "5/4"], "a": 0, "e": "Sisi samping 4, cos = samping / miring."},
+  {"q": "tan 45° = ...", "o": ["√3", "1", "1/2", "0"], "a": 1, "e": "Sisi depan dan samping sama panjang."},
+  {"q": "Himpunan penyelesaian |x − 2| = 5 adalah...", "o": ["{7}", "{3, 7}", "{−3, 7}", "{−7, 3}"], "a": 2, "e": "x − 2 = 5 atau x − 2 = −5."},
+  {"q": "Besaran berikut yang termasuk vektor adalah...", "o": ["suhu", "kecepatan", "waktu", "massa"], "a": 1, "e": "Vektor punya nilai dan arah."},
+  {"q": "Virus disebut parasit obligat karena...", "o": ["dapat membuat makanan sendiri", "hanya bisa berkembang biak di dalam sel hidup", "memiliki banyak sel", "hidup bebas di air"], "a": 1, "e": "Virus butuh sel inang untuk bereplikasi."},
+  {"q": "Kelangkaan dalam ilmu ekonomi muncul karena...", "o": ["harga selalu turun", "tidak ada uang kertas", "kebutuhan tidak terbatas sedangkan sumber daya terbatas", "barang terlalu banyak"], "a": 2, "e": "Itu masalah dasar ekonomi."},
+  {"q": "Teks laporan hasil observasi disusun berdasarkan...", "o": ["pendapat tanpa bukti", "dongeng turun-temurun", "hasil pengamatan", "khayalan penulis"], "a": 2, "e": "Isinya fakta dari pengamatan."},
+  {"q": "Pendapat dalam teks eksposisi diperkuat dengan...", "o": ["argumen dan fakta", "rima", "dialog tokoh", "alur cerita"], "a": 0, "e": "Eksposisi meyakinkan lewat argumen."},
+  {"q": "She ___ in Bandung since 2020.", "o": ["has lived", "is living last year", "lives", "live"], "a": 0, "e": "\"Since\" memakai present perfect."},
+  {"q": "The word \"improve\" is closest in meaning to...", "o": ["make better", "throw away", "make worse", "keep silent"], "a": 0, "e": "Improve berarti meningkatkan."},
+  {"q": "Kata sandi yang paling aman adalah...", "o": ["campuran huruf, angka, dan simbol yang panjang", "nama sendiri", "123456", "tanggal lahir"], "a": 0, "e": "Makin panjang dan acak, makin sulit ditebak."}
+ ]}

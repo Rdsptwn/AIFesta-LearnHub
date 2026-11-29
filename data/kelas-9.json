@@ -1,0 +1,18 @@
+{"id": "kelas-9", "title": "Kelas 9 SMP: pangkat, persamaan kuadrat, dan genetika", "category": "sekolah", "level": "SMP", "kelas": [9], "desc": "Pangkat, persamaan kuadrat, genetika, listrik, dan sejarah.", "minutes": 25, "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "2³ × 2⁴ = ...", "o": ["128", "4.096", "256", "64"], "a": 0, "e": "Pangkatnya dijumlahkan: 2⁷."},
+  {"q": "√72 bentuk sederhananya adalah...", "o": ["3√8", "36√2", "6√2", "2√6"], "a": 2, "e": "√72 = √36 × √2."},
+  {"q": "Akar-akar x² − 7x + 12 = 0 adalah...", "o": ["−3 dan −4", "1 dan 12", "2 dan 6", "3 dan 4"], "a": 3, "e": "(x − 3)(x − 4) = 0."},
+  {"q": "Sumbu simetri y = x² − 6x + 5 adalah x = ...", "o": ["3", "−3", "5", "6"], "a": 0, "e": "x = −b / 2a = 6/2."},
+  {"q": "Dua segitiga sebangun dengan perbandingan sisi 2 : 3. Jika sisi kecil 8 cm, sisi yang bersesuaian ... cm.", "o": ["16", "12", "24", "10"], "a": 1, "e": "8 × 3/2 = 12."},
+  {"q": "Volume tabung r = 7 cm, t = 10 cm (π = 22/7) adalah ... cm³.", "o": ["440", "3.080", "220", "1.540"], "a": 3, "e": "22/7 × 49 × 10."},
+  {"q": "Hasil translasi titik (2, −1) oleh (3, 4) adalah...", "o": ["(5, 3)", "(−1, −5)", "(6, −4)", "(1, 5)"], "a": 0, "e": "Tambahkan komponen yang bersesuaian."},
+  {"q": "Persilangan Bb × Bb (B dominan) menghasilkan perbandingan fenotipe dominan dan resesif...", "o": ["3 : 1", "1 : 3", "1 : 1", "1 : 2"], "a": 0, "e": "Genotipenya BB, Bb, Bb, bb."},
+  {"q": "Arus 2 A mengalir pada hambatan 6 Ω. Tegangannya ... V.", "o": ["8", "12", "3", "4"], "a": 1, "e": "V = I × R."},
+  {"q": "Benda bermuatan sejenis akan...", "o": ["tarik-menarik", "diam selamanya", "tolak-menolak", "menjadi netral"], "a": 2, "e": "Muatan sejenis saling menolak."},
+  {"q": "Teks yang berisi penilaian terhadap karya seperti buku atau film disebut teks...", "o": ["berita", "tanggapan atau ulasan", "prosedur", "laporan observasi"], "a": 1, "e": "Ulasan menilai kelebihan dan kekurangan."},
+  {"q": "I have ___ finished my homework.", "o": ["already", "yesterday", "tomorrow", "ago"], "a": 0, "e": "Already lazim dipakai pada present perfect."},
+  {"q": "If it rains, we ___ at home.", "o": ["stayed", "staying", "will stay", "would stayed"], "a": 2, "e": "Conditional tipe 1: if + present, will + kata kerja."},
+  {"q": "Proses menyatunya berbagai bangsa lewat perdagangan, teknologi, dan budaya disebut...", "o": ["urbanisasi", "proklamasi", "globalisasi", "reboisasi"], "a": 2, "e": "Globalisasi membuat antarnegara makin terhubung."},
+  {"q": "Konferensi Meja Bundar yang berujung pengakuan kedaulatan Indonesia digelar di...", "o": ["Jenewa", "Jakarta", "Linggarjati", "Den Haag"], "a": 3, "e": "KMB berlangsung di Den Haag pada 1949."}
+ ]}

@@ -1,0 +1,18 @@
+{"id": "kelas-6", "title": "Kelas 6 SD: bilangan bulat, lingkaran, dan data", "category": "sekolah", "level": "SD", "kelas": [6], "desc": "Bilangan bulat, lingkaran, data, tata surya, dan listrik.", "minutes": 25, "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "−7 + 12 = ...", "o": ["−5", "19", "−19", "5"], "a": 3, "e": "Dari −7 maju 12 langkah sampai 5."},
+  {"q": "8 − (−6) = ...", "o": ["2", "14", "−14", "−2"], "a": 1, "e": "Mengurangi bilangan negatif sama dengan menambah."},
+  {"q": "(−4) × 9 = ...", "o": ["5", "36", "−36", "−13"], "a": 2, "e": "Negatif kali positif hasilnya negatif."},
+  {"q": "Keliling lingkaran berdiameter 14 cm (π = 22/7) adalah ... cm.", "o": ["44", "88", "154", "22"], "a": 0, "e": "Keliling = π × d."},
+  {"q": "Luas lingkaran berjari-jari 7 cm (π = 22/7) adalah ... cm².", "o": ["44", "154", "49", "616"], "a": 1, "e": "Luas = π × r²."},
+  {"q": "Volume tabung dengan luas alas 154 cm² dan tinggi 10 cm adalah ... cm³.", "o": ["1.540", "15.400", "770", "164"], "a": 0, "e": "Volume = luas alas × tinggi."},
+  {"q": "Rata-rata nilai 70, 80, 90, 60 adalah...", "o": ["80", "300", "75", "70"], "a": 2, "e": "Jumlah 300 dibagi 4."},
+  {"q": "Modus dari 5, 7, 7, 8, 5, 7 adalah...", "o": ["6", "7", "5", "8"], "a": 1, "e": "Modus adalah nilai yang paling sering muncul."},
+  {"q": "Perbandingan uang Ani dan Budi 3 : 5. Jika uang Ani Rp15.000, uang Budi...", "o": ["Rp9.000", "Rp40.000", "Rp25.000", "Rp20.000"], "a": 2, "e": "Satu bagian Rp5.000, Budi 5 bagian."},
+  {"q": "Peristiwa Bumi mengelilingi Matahari disebut...", "o": ["pasang surut", "revolusi", "rotasi", "gerhana"], "a": 1, "e": "Rotasi adalah putaran pada porosnya."},
+  {"q": "Pergantian siang dan malam disebabkan oleh...", "o": ["revolusi Bulan", "rotasi Bumi", "revolusi Bumi", "gerak awan"], "a": 1, "e": "Bumi berputar pada porosnya sekitar 24 jam."},
+  {"q": "Negara berikut yang termasuk pendiri ASEAN adalah...", "o": ["Kamboja", "Vietnam", "Brunei Darussalam", "Thailand"], "a": 3, "e": "Pendirinya Indonesia, Malaysia, Filipina, Singapura, dan Thailand."},
+  {"q": "Rangkaian listrik yang lampu lainnya tetap menyala walau satu lampu dilepas adalah rangkaian...", "o": ["terbuka", "paralel", "seri", "tunggal"], "a": 1, "e": "Pada rangkaian paralel tiap lampu punya jalur sendiri."},
+  {"q": "Isi utama surat undangan yang wajib ada adalah...", "o": ["cerita pengalaman", "daftar harga", "riwayat hidup", "waktu dan tempat acara"], "a": 3, "e": "Penerima perlu tahu kapan dan di mana."},
+  {"q": "\"She is reading a book.\" Kegiatan itu sedang dilakukan...", "o": ["besok", "kemarin", "sekarang", "tahun lalu"], "a": 2, "e": "Pola is + kata kerja -ing menyatakan sedang berlangsung."}
+ ]}

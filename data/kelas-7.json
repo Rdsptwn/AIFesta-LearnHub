@@ -1,0 +1,18 @@
+{"id": "kelas-7", "title": "Kelas 7 SMP: aljabar, sains, dan bahasa", "category": "sekolah", "level": "SMP", "kelas": [7], "desc": "Aljabar, perbandingan, pengukuran, IPS, dan Inggris.", "minutes": 25, "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "−15 + 8 × 3 = ...", "o": ["−21", "39", "−39", "9"], "a": 3, "e": "Perkalian dikerjakan dulu: −15 + 24."},
+  {"q": "Bentuk sederhana 5a + 3b − 2a + b adalah...", "o": ["3a + 4b", "7ab", "7a + 4b", "3a + 2b"], "a": 0, "e": "Kelompokkan suku sejenis."},
+  {"q": "Jika 4x − 7 = 21, maka x = ...", "o": ["7", "28", "14", "3,5"], "a": 0, "e": "4x = 28."},
+  {"q": "Harga 3 buku Rp18.000. Harga 7 buku adalah...", "o": ["Rp36.000", "Rp126.000", "Rp42.000", "Rp48.000"], "a": 2, "e": "Satu buku Rp6.000."},
+  {"q": "Sebuah barang Rp80.000 didiskon 15%. Harga bayarnya...", "o": ["Rp92.000", "Rp65.000", "Rp68.000", "Rp12.000"], "a": 2, "e": "Diskon Rp12.000."},
+  {"q": "Banyak himpunan bagian dari {1, 2, 3} adalah...", "o": ["3", "8", "6", "9"], "a": 1, "e": "Rumusnya 2 pangkat banyak anggota."},
+  {"q": "Suhu 25 °C sama dengan ... °F.", "o": ["57", "77", "45", "93"], "a": 1, "e": "F = 9/5 × C + 32."},
+  {"q": "Satuan pokok panjang dalam SI adalah...", "o": ["meter", "liter", "newton", "kilogram"], "a": 0, "e": "Meter adalah satuan pokok panjang."},
+  {"q": "Ciri yang dimiliki semua makhluk hidup adalah...", "o": ["bisa terbang", "tumbuh dan berkembang", "membuat makanan sendiri", "memiliki tulang belakang"], "a": 1, "e": "Semua makhluk hidup tumbuh."},
+  {"q": "Campuran air dan pasir dapat dipisahkan dengan cara...", "o": ["elektrolisis", "distilasi", "sublimasi", "filtrasi"], "a": 3, "e": "Penyaringan menahan butiran pasir."},
+  {"q": "Teks yang menggambarkan objek sehingga pembaca seolah melihatnya disebut teks...", "o": ["prosedur", "deskripsi", "negosiasi", "eksposisi"], "a": 1, "e": "Deskripsi memberi gambaran rinci."},
+  {"q": "My brother ___ football every Sunday.", "o": ["plays", "is play", "play", "playing"], "a": 0, "e": "Subjek tunggal memakai kata kerja berakhiran -s."},
+  {"q": "\"There are two cats under the table.\" Di mana kucingnya?", "o": ["di atas meja", "di dalam lemari", "di bawah meja", "di samping meja"], "a": 2, "e": "Under artinya di bawah."},
+  {"q": "Interaksi sosial terjadi jika ada...", "o": ["jarak dan waktu", "uang dan barang", "kontak dan komunikasi", "peta dan kompas"], "a": 2, "e": "Dua syaratnya kontak sosial dan komunikasi."},
+  {"q": "Garis khayal yang membagi Bumi menjadi belahan utara dan selatan adalah...", "o": ["garis tanggal", "khatulistiwa", "garis bujur 0°", "garis balik utara"], "a": 1, "e": "Khatulistiwa berada di lintang 0°."}
+ ]}

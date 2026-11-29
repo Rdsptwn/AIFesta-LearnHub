@@ -1,0 +1,18 @@
+{"id": "kelas-11", "title": "Kelas 11 SMA/SMK: fungsi, matriks, dan nalar", "category": "sekolah", "level": "SMA/SMK", "kelas": [11], "desc": "Komposisi fungsi, matriks, sains, dan passive voice.", "minutes": 25, "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "f(x) = 2x + 1 dan g(x) = x². Nilai (g ∘ f)(2) = ...", "o": ["10", "9", "17", "25"], "a": 3, "e": "f(2) = 5, g(5) = 25."},
+  {"q": "Invers dari f(x) = 3x − 6 adalah...", "o": ["3x + 6", "(x + 6)/3", "(x − 6)/3", "x/3 − 6"], "a": 1, "e": "y = 3x − 6, maka x = (y + 6)/3."},
+  {"q": "Determinan matriks [[3, 2], [4, 5]] adalah...", "o": ["7", "23", "−7", "2"], "a": 0, "e": "ad − bc = 15 − 8."},
+  {"q": "Hasil [[1, 2]] × [[3], [4]] adalah...", "o": ["[11]", "[10]", "[7]", "[[3, 8]]"], "a": 0, "e": "1×3 + 2×4 = 11."},
+  {"q": "Jumlah deret geometri tak hingga 8 + 4 + 2 + ... adalah...", "o": ["15", "14", "32", "16"], "a": 3, "e": "S = a / (1 − r) = 8 / 0,5."},
+  {"q": "Persamaan lingkaran berpusat (0, 0) berjari-jari 5 adalah...", "o": ["x + y = 25", "x² + y² = 25", "x² − y² = 25", "x² + y² = 5"], "a": 1, "e": "x² + y² = r²."},
+  {"q": "Jangkauan data 4, 9, 6, 15, 8 adalah...", "o": ["11", "19", "8", "15"], "a": 0, "e": "Jangkauan = maksimum − minimum."},
+  {"q": "Energi kinetik benda 2 kg berkecepatan 3 m/s adalah ... J.", "o": ["9", "3", "6", "18"], "a": 0, "e": "Ek = 1/2 × m × v²."},
+  {"q": "Tempat sintesis protein di dalam sel adalah...", "o": ["ribosom", "lisosom", "sentriol", "vakuola"], "a": 0, "e": "Ribosom merangkai asam amino."},
+  {"q": "Jumlah mol dari 36 gram air (Mr = 18) adalah...", "o": ["0,5", "18", "54", "2"], "a": 3, "e": "mol = massa : Mr."},
+  {"q": "Inflasi adalah...", "o": ["kenaikan harga secara umum dan terus-menerus", "kenaikan nilai ekspor saja", "pajak atas barang mewah", "penurunan jumlah penduduk"], "a": 0, "e": "Inflasi menurunkan daya beli uang."},
+  {"q": "Struktur cerita pendek yang memuat puncak masalah disebut...", "o": ["koda", "orientasi", "klimaks", "resolusi"], "a": 2, "e": "Klimaks adalah titik konflik tertinggi."},
+  {"q": "The window ___ by the boy yesterday.", "o": ["was broken", "has break", "broke by", "is breaking"], "a": 0, "e": "Passive voice lampau: was + V3."},
+  {"q": "He said, \"I am tired.\" Kalimat tidak langsungnya: He said that he ___ tired.", "o": ["be", "am", "will", "was"], "a": 3, "e": "Pada reported speech, am menjadi was."},
+  {"q": "Kongres Pemuda II tahun 1928 melahirkan...", "o": ["Piagam Jakarta", "Budi Utomo", "Proklamasi", "Sumpah Pemuda"], "a": 3, "e": "Kongres itu menghasilkan ikrar Sumpah Pemuda."}
+ ]}

@@ -29,6 +29,7 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 "Plus Jakarta Sans", system-ui, sans-serif; }
+[lang="ar"] { font-family: "Noto Naskh Arabic", "Amiri", serif; font-size: 1.45em; line-height: 1.5; }
 img { max-width: 100%; height: auto; }
 a { color: var(--primary); }
 h1, h2, h3 { line-height: 1.2; letter-spacing: -.015em; text-wrap: balance; }
@@ -360,3 +361,21 @@ legend { font-weight: 800; margin-bottom: 8px; padding: 0; }
 .gaya { display: flex; flex-wrap: wrap; gap: 4px 20px; border: 1px solid var(--line); border-radius: var(--r); }
 .gaya label { display: flex; align-items: center; gap: 8px; min-height: 44px; }
 .studio-bar { position: sticky; bottom: 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 0; background: var(--bg); font-weight: 700; }
+
+/* pilihan kelas di beranda */
+.kelas { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 20px; }
+.kelas div { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.kelas b { margin-right: 4px; }
+@media (max-width: 759px) { .kelas b { width: 100%; } }
+.kelas a { display: grid; place-items: center; width: 44px; height: 44px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); text-decoration: none; font-weight: 800; }
+.kelas a:hover { border-color: var(--primary); }
+
+/* kartu materi */
+.materi { margin: 16px 0; }
+.materi summary { display: flex; align-items: center; min-height: 48px; padding: 0 16px; border: 2px solid var(--primary); border-radius: 12px; background: var(--card); cursor: pointer; font-weight: 800; }
+.materi ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); }
+.materi li { padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; text-align: center; overflow-wrap: anywhere; }
+.materi p { margin: 6px 0 0; }
+.materi .arab { font-size: 1.9rem; line-height: 2; }
+.materi small { display: block; margin-top: 6px; color: var(--muted); }
+.materi p [lang="ar"] { font-size: 1.3em; }

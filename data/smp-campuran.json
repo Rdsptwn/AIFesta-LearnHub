@@ -5,7 +5,7 @@
  "desc": "Materi inti kelas 7 sampai 9.",
  "minutes": 25,
  "source": "AIFesta LearnHub",
- "level": "SMP",
+ "level": "SMP", "kelas": [7, 8, 9], "kelas": [7, 8, 9], "kelas": [7, 8, 9],
  "questions": [
   {"q": "Hasil dari -8 + 15 adalah...", "o": ["-7", "-23", "7", "23"], "a": 2, "e": "15 - 8 = 7."},
   {"q": "Jika 3x + 5 = 20, maka x = ...", "o": ["3", "5", "15", "25"], "a": 1, "e": "3x = 15."},

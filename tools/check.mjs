@@ -6,18 +6,28 @@ import { toModel, buildDocx, crc32 } from '../js/docx.js';
 import { GENERATORS, memoryDeck } from '../js/soal-anak.js';
 import { naskah, namaFile, namaDasar, cariRekaman, bersih, bacaSoal } from '../js/suara.js';
 import { rapikan, ubahNada, wav } from '../js/olah-suara.js';
+import { arab } from '../js/arab.js';
 
 const root = new URL('../', import.meta.url);
 const json = p => JSON.parse(readFileSync(new URL(p, root), 'utf8'));
 const ids = json('data/index.json');
 const errors = [];
 let total = 0;
+const kelasTerisi = new Set();
+const TINGKAT_KELAS = { SD: [1, 6], SMP: [7, 9], SMA: [10, 12], SMK: [10, 12], 'SMA/SMK': [10, 12] };
 for (const id of ids) {
   const b = json(`data/${id}.json`);
   const bad = msg => errors.push(`${id}: ${msg}`);
   if (b.id !== id) bad('id tidak sama dengan nama file');
   for (const k of ['title', 'category', 'desc', 'minutes']) if (!b[k]) bad(`tanpa ${k}`);
   if (b.category === 'sekolah' && !b.level) bad('paket sekolah tanpa level');
+  if (TINGKAT_KELAS[b.level] && !b.kelas?.length) bad('paket sekolah tanpa kelas');
+  for (const k of b.kelas || []) {
+    const [min, max] = TINGKAT_KELAS[b.level] || [];
+    if (!(k >= min && k <= max)) bad(`kelas ${k} tidak cocok dengan level ${b.level}`);
+    kelasTerisi.add(k);
+  }
+  (b.materi || []).forEach((m, i) => { if (!m.t || !(m.ar || m.arti)) bad(`materi ${i + 1} tidak lengkap`); });
   for (const c of b.combine || []) if (!ids.includes(c.bank)) bad(`combine ke paket tak dikenal ${c.bank}`);
   if (!b.combine && !b.questions.length) bad('kosong');
   b.questions.forEach((q, i) => {
@@ -37,6 +47,20 @@ for (const id of ids) {
   });
 }
 assert.deepEqual(errors, [], errors.join('\n'));
+assert.deepEqual([...kelasTerisi].sort((a, b) => a - b), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 'ada kelas tanpa paket');
+
+// kunci hitungan angka Arab dihitung ulang dari teks soal
+const keLatin = s => Number(s.replace(/[٠-٩]/g, c => '٠١٢٣٤٥٦٧٨٩'.indexOf(c)));
+let dihitung = 0;
+for (const q of json('data/tk-angka-arab.json').questions) {
+  const m = q.q.match(/^([٠-٩]+) ([+−]) ([٠-٩]+) =/);
+  if (!m) continue;
+  assert.equal(keLatin(q.o[q.a]), m[2] === '+' ? keLatin(m[1]) + keLatin(m[3]) : keLatin(m[1]) - keLatin(m[3]), q.q);
+  dihitung++;
+}
+assert.equal(dihitung, 10);
+assert.equal(arab('٥ − ٢'), '<span lang="ar" dir="ltr">٥</span> − <span lang="ar" dir="ltr">٢</span>');
+assert.equal(arab('Ar-Rahman (الرَّحْمَنُ) &amp;'), 'Ar-Rahman (<span lang="ar" dir="rtl">الرَّحْمَنُ</span>) &amp;');
 
 assert.ok(isCorrect({ a: [0, 2], o: [] }, [2, 0]));
 assert.ok(!isCorrect({ a: [0, 2], o: [] }, [0]));
