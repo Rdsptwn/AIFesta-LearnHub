@@ -146,3 +146,15 @@ Soal dari PDF sudah diperiksa ulang. Daftar ini mencatat soal yang dibuang, dipe
 - **Aritmatika no. 3 dan 11.** No. 3 dibuang (angka soal rusak). Salah ketik no. 11 diperbaiki.
 - **Latihan 16.** No. 1 dan 6 dibuang (soal rusak); sisanya diubah menjadi isian satu angka.
 - **Psikotes 3.0 matematika no. 4 dan 5.** Dilewati: pecahan campurannya hanya berupa gambar.
+
+## Bagian yang belum jadi paket soal
+
+| Berkas | Bagian | Alasan |
+|---|---|---|
+| Psikotes 2.0 | Latihan 8 (kecepatan hafalan simbol) | Jawabannya digambar tangan, belum didukung kuis. |
+| Psikotes 2.0 | Latihan 15 (konsentrasi) | Butuh instruksi lisan dan lembar jawab kertas. |
+| Psikotes 2.0 | Latihan 19 (menjumlah angka) | Diganti simulator Kraepelin. |
+| Psikotes 2.0 | Latihan 20 (kreativitas dan menggambar) | Tidak punya kunci; masuk tutorial tes gambar secara umum. |
+| Psikotes 3.0 | Pasangan gambar sama atau beda, halaman 17–22 | Belum dipotong jadi soal. |
+| Psikotes 3.0 | Deret yang sama dengan berkas lain | Duplikat. |
+| Psikotes 1 | Soal yang gambarnya tidak ada di berkas | Tidak bisa dikerjakan tanpa gambar. |
