@@ -1,0 +1,20 @@
+{
+ "id": "english-interview",
+ "title": "Bahasa Inggris: wawancara kerja luar negeri",
+ "category": "luar",
+ "desc": "Memilih jawaban wawancara yang paling pas.",
+ "minutes": 10,
+ "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "\"Tell me about yourself.\" Jawaban terbaik...", "o": ["I have three years of experience in customer service, and I enjoy solving problems for guests.", "I was born in a small town and I have two siblings and a cat.", "You can read it in my CV.", "What do you want to know?"], "a": 0, "e": "Ringkas dan relevan dengan pekerjaan."},
+  {"q": "\"What is your greatest weakness?\" Jawaban terbaik...", "o": ["I do not like working with people.", "I have no weakness.", "I am often late, and that is just me.", "I used to avoid speaking up in meetings, so now I prepare two points beforehand."], "a": 3, "e": "Jujur, lalu tunjukkan perbaikannya."},
+  {"q": "\"Why do you want to work here?\"", "o": ["My friend told me to.", "I applied everywhere.", "Your focus on safety training matches how I like to work.", "Because the salary is high."], "a": 2, "e": "Kaitkan dengan perusahaannya."},
+  {"q": "Kalau tidak menangkap pertanyaan, kamu bilang...", "o": ["Sorry, could you repeat the question, please?", "Speak slower.", "What?", "I do not care."], "a": 0, "e": "Sopan dan jelas."},
+  {"q": "\"Are you willing to work shifts?\" Jika bersedia...", "o": ["Shift is what?", "Yes, I am comfortable working rotating shifts.", "I will think about it never.", "Maybe yes maybe no."], "a": 1, "e": "Tegas dan lengkap."},
+  {"q": "\"Describe a challenge you faced.\" Struktur yang disarankan...", "o": ["Complaint, excuse, blame, end", "Situation, task, action, result", "Salary, bonus, holiday, leave", "Greeting, hobby, family, goodbye"], "a": 1, "e": "Metode STAR."},
+  {"q": "Pertanyaan yang baik untuk diajukan di akhir wawancara...", "o": ["Is the work boring?", "What would success in this role look like after six months?", "Can I leave early every day?", "How many days can I skip?"], "a": 1, "e": "Menunjukkan minat pada peran."},
+  {"q": "Pilih kalimat yang benar.", "o": ["I have worked there since 2022.", "I am working there since 2022 years.", "I worked there since 2022 until now.", "I work there since 2022 ago."], "a": 0, "e": "Present perfect dengan since."},
+  {"q": "\"When can you start?\"", "o": ["I am start soon maybe.", "Start what?", "Yesterday I can.", "I can start two weeks after receiving the offer."], "a": 3, "e": "Beri waktu yang jelas."},
+  {"q": "Penutup wawancara yang sopan...", "o": ["Thank you for your time. I look forward to hearing from you.", "Okay, bye.", "Call me or not, up to you.", "Finally finished."], "a": 0, "e": "Ucapkan terima kasih."}
+ ]
+}

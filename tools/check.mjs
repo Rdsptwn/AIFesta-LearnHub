@@ -1,0 +1,57 @@
+// Cek cepat tanpa dependency: node tools/check.mjs
+import { readFileSync, existsSync, writeFileSync } from 'node:fs';
+import assert from 'node:assert/strict';
+import { isCorrect, points, maxPoints, scaledTarget } from '../js/score.js';
+import { toModel, buildDocx, crc32 } from '../js/docx.js';
+
+const root = new URL('../', import.meta.url);
+const json = p => JSON.parse(readFileSync(new URL(p, root), 'utf8'));
+const ids = json('data/index.json');
+const errors = [];
+let total = 0;
+for (const id of ids) {
+  const b = json(`data/${id}.json`);
+  const bad = msg => errors.push(`${id}: ${msg}`);
+  if (b.id !== id) bad('id tidak sama dengan nama file');
+  for (const k of ['title', 'category', 'desc', 'minutes']) if (!b[k]) bad(`tanpa ${k}`);
+  if (b.category === 'sekolah' && !b.level) bad('paket sekolah tanpa level');
+  for (const c of b.combine || []) if (!ids.includes(c.bank)) bad(`combine ke paket tak dikenal ${c.bank}`);
+  if (!b.combine && !b.questions.length) bad('kosong');
+  b.questions.forEach((q, i) => {
+    total++;
+    const at = `soal ${i + 1}`;
+    if (!q.q) bad(`${at} tanpa teks`);
+    if (q.img && !existsSync(new URL(q.img, root))) bad(`${at} gambar hilang ${q.img}`);
+    if (typeof q.a === 'string') { if (!q.a.trim()) bad(`${at} kunci kosong`); }
+    else {
+      const keys = [q.a].flat();
+      if (!q.o || q.o.length < 2) bad(`${at} opsi kurang`);
+      else if (!keys.every(k => Number.isInteger(k) && k >= 0 && k < q.o.length)) bad(`${at} kunci di luar opsi`);
+      else if (!q.img && new Set(q.o.map(String)).size !== q.o.length) bad(`${at} opsi kembar`);
+    }
+    if (q.s && (q.s.length !== q.o.length || q.s[q.a] !== Math.max(...q.s))) bad(`${at} bobot TKP tidak cocok`);
+    if (!errors.length && !isCorrect(q, q.a)) bad(`${at} kunci sendiri dinilai salah`);
+  });
+}
+assert.deepEqual(errors, [], errors.join('\n'));
+
+assert.ok(isCorrect({ a: [0, 2], o: [] }, [2, 0]));
+assert.ok(!isCorrect({ a: [0, 2], o: [] }, [0]));
+assert.ok(isCorrect({ a: '21,24' }, '21 dan 24'));
+assert.ok(isCorrect({ a: '10.30' }, ' 10:30 '));
+assert.ok(!isCorrect({ a: '12' }, '21'));
+assert.equal(points({ a: 0, s: [5, 3] }, 1), 3);
+assert.equal(maxPoints({ a: 0, s: [5, 3] }), 5);
+assert.equal(scaledTarget(65, 150, 30), 13);
+
+assert.equal(crc32(new TextEncoder().encode('123456789')), 0xcbf43926);
+const model = toModel({ lang: 'id', level: 'fresh', nama: 'A & <B>', keahlian: 'x, y', pendidikan: [{ a: 'S1', from: '2020', desc: '- satu\n\n- dua' }], pengalaman: [{ a: 'Staf' }], organisasi: [{}] });
+assert.deepEqual(model.groups.map(g => g.title), ['Pendidikan', 'Pengalaman Kerja']);
+assert.deepEqual(model.groups[0].entries[0].bullets, ['satu', 'dua']);
+assert.deepEqual(model.lists[0].values, ['x', 'y']);
+for (const template of ['ats', 'modern', 'kreatif']) {
+  const file = buildDocx(model, { template, color: '#1f4e79' });
+  assert.equal(String.fromCharCode(...file.slice(0, 2)), 'PK');
+  if (process.argv[2]) writeFileSync(`${process.argv[2]}/${template}.docx`, file);
+}
+console.log(`OK: ${ids.length} paket, ${total} soal, penilaian dan ekspor CV lolos.`);

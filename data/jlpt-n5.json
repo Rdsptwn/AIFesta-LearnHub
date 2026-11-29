@@ -1,0 +1,22 @@
+{
+ "id": "jlpt-n5",
+ "title": "Jepang: JLPT N5 dasar",
+ "category": "luar",
+ "desc": "Hiragana, kosakata, partikel, dan salam.",
+ "minutes": 12,
+ "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "Huruf hiragana \"あ\" dibaca...", "o": ["i", "o", "u", "a"], "a": 3, "e": "Huruf vokal pertama."},
+  {"q": "Huruf hiragana \"ぬ\" dibaca...", "o": ["ne", "me", "nu", "ru"], "a": 2, "e": "Mirip め (me), tapi ujungnya melingkar."},
+  {"q": "Huruf katakana \"カ\" dibaca...", "o": ["ta", "chi", "ga", "ka"], "a": 3, "e": "Katakana untuk bunyi ka."},
+  {"q": "\"みず\" (mizu) artinya...", "o": ["pohon", "air", "api", "ikan"], "a": 1, "e": "水."},
+  {"q": "\"ほん\" (hon) artinya...", "o": ["pensil", "meja", "rumah", "buku"], "a": 3, "e": "本."},
+  {"q": "Salam \"おはようございます\" dipakai pada...", "o": ["pagi hari", "malam hari", "sebelum makan", "saat berpisah"], "a": 0, "e": "Selamat pagi."},
+  {"q": "Ucapan sebelum makan adalah...", "o": ["いってきます", "いただきます", "ごちそうさまでした", "おやすみなさい"], "a": 1, "e": "Itadakimasu."},
+  {"q": "わたし ___ がくせいです。", "o": ["は", "に", "で", "を"], "a": 0, "e": "Partikel penanda topik."},
+  {"q": "パン ___ たべます。", "o": ["は", "が", "へ", "を"], "a": 3, "e": "Partikel objek."},
+  {"q": "がっこう ___ いきます。", "o": ["や", "も", "を", "へ"], "a": 3, "e": "Partikel arah (へ / に)."},
+  {"q": "\"三\" dibaca...", "o": ["さん", "ご", "に", "よん"], "a": 0, "e": "San = tiga."},
+  {"q": "\"たかい\" adalah lawan dari...", "o": ["とおい", "おおきい", "あたらしい", "やすい"], "a": 3, "e": "Takai (mahal) lawan yasui (murah)."}
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "psikotes-logika",
+ "title": "Logika penalaran",
+ "category": "psikotes",
+ "desc": "Menarik kesimpulan dari premis.",
+ "minutes": 12,
+ "source": "Psikotes 1, bagian 13",
+ "questions": [
+  {"q": "Semua pekerja harus mengenakan topi pengaman. Sementara pekerja mengenakan sarung tangan.", "o": ["Sementara pekerja tidak mengenakan topi pengaman", "Semua pekerja tidak mengenakan sarung tangan", "Sementara pekerja mengenakan topi pengaman dan sarung tangan", "Sementara pekerja tidak mengenakan topi pengaman dan mengenakan sarung tangan", "Sementara pekerja tidak mengenakan topi pengaman dan tidak mengenakan sarung tangan"], "a": 2, "e": "Yang bersarung tangan juga pekerja, jadi mereka pasti bertopi pengaman."},
+  {"q": "Semua anggota asosiasi profesi harus hadir dalam rapat. Sementara dokter adalah anggota asosiasi.", "o": ["Semua yang hadir dalam rapat adalah dokter", "Semua peserta rapat bukan anggota asosiasi", "Sementara peserta rapat adalah dokter", "Semua dokter hadir dalam rapat", "Semua yang hadir bukan dokter"], "a": 2},
+  {"q": "Semua seniman kreatif. Sementara ilmuwan tidak kreatif.", "o": ["Sementara ilmuwan bukan seniman", "Tidak ada seniman yang ilmuwan", "Sementara individu yang kreatif bukan seniman", "Sementara ilmuwan kreatif", "Semua ilmuwan kreatif"], "a": 0, "e": "Ilmuwan yang tidak kreatif pasti bukan seniman."},
+  {"q": "Sementara penyanyi ada pada kedudukan utama. Semua yang ada pada kedudukan utama mendatangkan uang.", "o": ["Sementara penyanyi tidak pada kedudukan utama", "Sementara yang mendatangkan uang adalah penyanyi", "Semua yang pada kedudukan utama adalah penyanyi", "Sementara penyanyi tidak mendatangkan uang", "Semua penyanyi ada pada kedudukan utama"], "a": 1, "e": "Penyanyi di kedudukan utama mendatangkan uang."},
+  {"q": "Semua jenis ikan bernapas dengan insang. Paus bernapas dengan paru-paru.", "o": ["Sementara jenis ikan bernapas dengan paru-paru", "Semua paus bernapas dengan insang", "Sementara paus bernapas dengan insang", "Semua paus termasuk ikan", "Semua paus bukan jenis ikan"], "a": 4},
+  {"q": "Semua manusia tidak bertanduk. Semua kucing tidak memamah biak.", "o": ["Manusia tidak memamah biak", "Kucing tidak bertanduk", "Manusia dan kucing tidak memamah biak dan tak bertanduk", "Manusia sama dengan kucing", "Tidak dapat ditarik kesimpulan"], "a": 4, "e": "Tidak ada term penghubung di antara dua premis."},
+  {"q": "Semua penyelam adalah perenang. Sementara penyelam adalah pelaut.", "o": ["Sementara pelaut adalah perenang", "Sementara perenang bukan penyelam", "Semua pelaut adalah perenang", "Sementara penyelam bukan pelaut", "Sementara penyelam bukan perenang"], "a": 0, "e": "Pelaut yang menyelam pasti perenang."},
+  {"q": "Nilai penalaran ini.\nPremis mayor: Di perusahaan A tidak ada sistem cuti tahunan.\nPremis minor: Si Manis anggota divisi utama perusahaan A.\nKesimpulan: Si Manis boleh mengambil cuti tahunan.", "o": ["Benar", "Salah pada premis mayor", "Salah pada premis minor", "Salah pada premis mayor dan premis minor", "Salah pada kesimpulan"], "a": 4},
+  {"q": "Nilai penalaran ini.\nPremis mayor: Semua makhluk Tuhan tidak abadi.\nPremis minor: Mbah Kromo dukun sakti lereng Gunung Seribu.\nKesimpulan: Mbah Kromo dapat hidup abadi.", "o": ["Benar", "Salah pada premis mayor", "Salah pada premis minor", "Salah pada premis mayor dan premis minor", "Salah pada kesimpulan"], "a": 4},
+  {"q": "Nilai penalaran ini.\nPremis mayor: Seseorang tidak dapat berada di Jakarta dan Bandung pada waktu bersamaan.\nPremis minor: Pada hari Senin Amir tidak ada di Jakarta.\nKesimpulan: Pada hari Senin Amir berada di Bandung.", "o": ["Benar", "Salah pada premis mayor", "Salah pada premis minor", "Salah pada premis mayor dan premis minor", "Salah pada kesimpulan"], "a": 4}
+ ]
+}

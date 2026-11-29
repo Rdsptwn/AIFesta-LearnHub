@@ -1,0 +1,26 @@
+{
+ "id": "sd-dasar",
+ "title": "SD: Matematika, IPA, Bahasa Indonesia",
+ "category": "sekolah",
+ "desc": "Latihan dasar kelas 3 sampai 6.",
+ "minutes": 20,
+ "source": "AIFesta LearnHub",
+ "level": "SD",
+ "questions": [
+  {"q": "48 + 37 = ...", "o": ["75", "84", "85", "95"], "a": 2, "e": "8 + 7 = 15, simpan 1."},
+  {"q": "7 x 8 = ...", "o": ["48", "54", "56", "64"], "a": 2, "e": "Tabel perkalian 7."},
+  {"q": "Setengah dari 90 adalah...", "o": ["30", "40", "45", "50"], "a": 2, "e": "90 : 2 = 45."},
+  {"q": "Keliling persegi dengan sisi 6 cm adalah ... cm.", "o": ["12", "18", "24", "36"], "a": 2, "e": "4 x 6."},
+  {"q": "Pecahan yang senilai dengan 1/2 adalah...", "o": ["3/4", "1/4", "2/4", "2/3"], "a": 2, "e": "2/4 disederhanakan menjadi 1/2."},
+  {"q": "Bagian tumbuhan yang menyerap air dari tanah adalah...", "o": ["Akar", "Daun", "Buah", "Bunga"], "a": 0, "e": "Akar menyerap air dan mineral."},
+  {"q": "Perubahan air menjadi uap disebut...", "o": ["Menguap", "Mengembun", "Membeku", "Mencair"], "a": 0, "e": "Air yang dipanaskan menguap."},
+  {"q": "Hewan yang berkembang biak dengan melahirkan adalah...", "o": ["Sapi", "Katak", "Ayam", "Ikan mas"], "a": 0, "e": "Sapi termasuk mamalia."},
+  {"q": "Planet terdekat dari Matahari adalah...", "o": ["Mars", "Bumi", "Venus", "Merkurius"], "a": 3, "e": "Urutan: Merkurius, Venus, Bumi, Mars."},
+  {"q": "Antonim kata \"rajin\" adalah...", "o": ["Giat", "Malas", "Pandai", "Tekun"], "a": 1, "e": "Lawan rajin adalah malas."},
+  {"q": "Kalimat yang diakhiri tanda tanya adalah kalimat...", "o": ["Berita", "Seru", "Tanya", "Perintah"], "a": 2, "e": "Kalimat tanya meminta jawaban."},
+  {"q": "Penulisan yang benar adalah...", "o": ["Ani tinggal di Bandung.", "ani Tinggal di Bandung.", "ani tinggal di bandung.", "Ani Tinggal Di Bandung."], "a": 0, "e": "Huruf kapital untuk awal kalimat, nama orang, dan nama kota."},
+  {"q": "Lambang sila pertama Pancasila adalah...", "o": ["Bintang", "Rantai", "Padi dan kapas", "Pohon beringin"], "a": 0, "e": "Bintang melambangkan Ketuhanan Yang Maha Esa."},
+  {"q": "1 jam 30 menit = ... menit.", "o": ["60", "75", "90", "130"], "a": 2, "e": "60 + 30."},
+  {"q": "Ibu membeli 3 kg jeruk seharga Rp15.000 per kg. Ia membayar...", "o": ["Rp35.000", "Rp18.000", "Rp50.000", "Rp45.000"], "a": 3, "e": "3 x 15.000."}
+ ]
+}

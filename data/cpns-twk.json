@@ -1,0 +1,25 @@
+{
+ "id": "cpns-twk",
+ "title": "CPNS: Tes Wawasan Kebangsaan",
+ "category": "cpns",
+ "desc": "Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika, dan bahasa Indonesia.",
+ "minutes": 15,
+ "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "Pancasila disahkan sebagai dasar negara pada tanggal...", "o": ["22 Juni 1945", "1 Juni 1945", "17 Agustus 1945", "18 Agustus 1945"], "a": 3, "e": "PPKI mengesahkan UUD 1945 yang pembukaannya memuat Pancasila."},
+  {"q": "Piagam Jakarta dirumuskan pada...", "o": ["22 Juni 1945", "29 Mei 1945", "18 Agustus 1945", "1 Juni 1945"], "a": 0, "e": "Disusun oleh Panitia Sembilan."},
+  {"q": "Warga berdiskusi mencari mufakat sebelum membangun pos ronda. Ini pengamalan sila ke-...", "o": ["2", "3", "4", "5"], "a": 2, "e": "Kerakyatan yang dipimpin hikmat kebijaksanaan."},
+  {"q": "Menurut UUD 1945 hasil amandemen, kedaulatan berada di tangan rakyat dan dilaksanakan...", "o": ["oleh Presiden", "oleh DPR", "sepenuhnya oleh MPR", "menurut Undang-Undang Dasar"], "a": 3, "e": "Pasal 1 ayat (2)."},
+  {"q": "Bentuk negara Indonesia menurut Pasal 1 ayat (1) UUD 1945 adalah...", "o": ["Negara Kesatuan yang berbentuk Republik", "Negara serikat", "Kerajaan konstitusional", "Negara federasi"], "a": 0, "e": "Dasar NKRI."},
+  {"q": "Lembaga yang berwenang menguji undang-undang terhadap UUD adalah...", "o": ["Mahkamah Konstitusi", "DPR", "Mahkamah Agung", "Komisi Yudisial"], "a": 0, "e": "Pasal 24C. Mahkamah Agung menguji peraturan di bawah UU terhadap UU."},
+  {"q": "Kewenangan mengubah dan menetapkan UUD ada pada...", "o": ["DPR", "MPR", "DPD", "Presiden"], "a": 1, "e": "Pasal 3 ayat (1)."},
+  {"q": "Semboyan Bhinneka Tunggal Ika diambil dari kitab...", "o": ["Sutasoma", "Pararaton", "Negarakertagama", "Arjunawiwaha"], "a": 0, "e": "Karya Mpu Tantular."},
+  {"q": "Budi Utomo berdiri pada 20 Mei 1908. Tanggal itu diperingati sebagai...", "o": ["Hari Sumpah Pemuda", "Hari Pahlawan", "Hari Pendidikan Nasional", "Hari Kebangkitan Nasional"], "a": 3, "e": "Awal pergerakan nasional modern."},
+  {"q": "Hak DPR untuk meminta keterangan pemerintah mengenai kebijakan penting dan strategis disebut hak...", "o": ["Interpelasi", "Angket", "Imunitas", "Menyatakan pendapat"], "a": 0, "e": "Angket untuk penyelidikan."},
+  {"q": "Pasal 27 ayat (3) UUD 1945 mengatur bahwa setiap warga negara berhak dan wajib...", "o": ["ikut serta dalam upaya pembelaan negara", "mendapat pekerjaan", "memeluk agama", "mendapat pendidikan"], "a": 0, "e": "Bela negara."},
+  {"q": "Sikap ASN yang mencerminkan integritas saat ditawari hadiah oleh pemohon izin adalah...", "o": ["Menolak dengan sopan dan melaporkannya sesuai ketentuan gratifikasi", "Menerima asal nilainya kecil", "Menerima lalu membaginya ke rekan", "Menerima setelah izin terbit"], "a": 0, "e": "Gratifikasi terkait jabatan wajib ditolak atau dilaporkan."},
+  {"q": "Kalimat yang efektif adalah...", "o": ["Bagi para peserta diharapkan untuk hadir tepat waktu.", "Para peserta-peserta diharapkan hadir tepat waktu.", "Kepada para peserta-peserta agar supaya hadir tepat waktu.", "Para peserta diharapkan hadir tepat waktu."], "a": 3, "e": "Hindari jamak ganda dan kata mubazir."},
+  {"q": "Penulisan baku yang benar adalah...", "o": ["apothik", "apotik", "apotex", "apotek"], "a": 3, "e": "KBBI: apotek."},
+  {"q": "Proklamasi Kemerdekaan dibacakan di...", "o": ["Jalan Pegangsaan Timur 56, Jakarta", "Rengasdengklok", "Gedung Joang 45", "Lapangan Ikada"], "a": 0, "e": "Rumah Soekarno."}
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "gambar-matriks",
+ "title": "Matriks gambar",
+ "category": "psikotes",
+ "desc": "Pola 3x3 dengan satu kotak kosong.",
+ "minutes": 10,
+ "source": "Psikotes 3.0, deret gambar 1",
+ "questions": [
+  {"q": "Pilih 1 dari 8 gambar untuk mengisi kotak kosong.", "o": ["1", "2", "3", "4", "5", "6", "7", "8"], "a": 7, "e": "Hanya pilihan 8 yang cocok: satu garis vertikal dari atas ke bawah dan tiga garis titik-titik horizontal.", "img": "img/soal/d1-1.webp"},
+  {"q": "Pilih 1 dari 8 gambar untuk mengisi kotak kosong.", "o": ["1", "2", "3", "4", "5", "6", "7", "8"], "a": 3, "e": "Kotak hitam di tengah berkurang satu baris dan satu lajur dari kiri ke kanan dan dari atas ke bawah.", "img": "img/soal/d1-2.webp"},
+  {"q": "Pilih 1 dari 8 gambar untuk mengisi kotak kosong.", "o": ["1", "2", "3", "4", "5", "6", "7", "8"], "a": 4, "e": "Garis horizontal dan vertikal membentuk sudut yang berubah teratur; hanya pilihan 5 yang pas.", "img": "img/soal/d1-3.webp"},
+  {"q": "Pilih 1 dari 8 gambar untuk mengisi kotak kosong.", "o": ["1", "2", "3", "4", "5", "6", "7", "8"], "a": 0, "e": "Jarak antarkotak makin lebar.", "img": "img/soal/d1-4.webp"},
+  {"q": "Pilih 1 dari 8 gambar untuk mengisi kotak kosong.", "o": ["1", "2", "3", "4", "5", "6", "7", "8"], "a": 1, "e": "Isi dari atas ke bawah: kosong, bergaris setengah, lalu bergaris penuh.", "img": "img/soal/d1-5.webp"},
+  {"q": "Pilih 1 dari 8 gambar untuk mengisi kotak kosong.", "o": ["1", "2", "3", "4", "5", "6", "7", "8"], "a": 4, "img": "img/soal/d1-6.webp"},
+  {"q": "Pilih 1 dari 8 gambar untuk mengisi kotak kosong.", "o": ["1", "2", "3", "4", "5", "6", "7", "8"], "a": 5, "img": "img/soal/d1-7.webp"},
+  {"q": "Pilih 1 dari 8 gambar untuk mengisi kotak kosong.", "o": ["1", "2", "3", "4", "5", "6", "7", "8"], "a": 2, "img": "img/soal/d1-8.webp"},
+  {"q": "Pilih 1 dari 8 gambar untuk mengisi kotak kosong.", "o": ["1", "2", "3", "4", "5", "6", "7", "8"], "a": 6, "img": "img/soal/d1-9.webp"},
+  {"q": "Pilih 1 dari 8 gambar untuk mengisi kotak kosong.", "o": ["1", "2", "3", "4", "5", "6", "7", "8"], "a": 7, "img": "img/soal/d1-10.webp"}
+ ]
+}

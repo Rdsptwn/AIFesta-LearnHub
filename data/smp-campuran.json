@@ -1,0 +1,26 @@
+{
+ "id": "smp-campuran",
+ "title": "SMP: Matematika, IPA, IPS, Inggris",
+ "category": "sekolah",
+ "desc": "Materi inti kelas 7 sampai 9.",
+ "minutes": 25,
+ "source": "AIFesta LearnHub",
+ "level": "SMP",
+ "questions": [
+  {"q": "Hasil dari -8 + 15 adalah...", "o": ["-7", "-23", "7", "23"], "a": 2, "e": "15 - 8 = 7."},
+  {"q": "Jika 3x + 5 = 20, maka x = ...", "o": ["3", "5", "15", "25"], "a": 1, "e": "3x = 15."},
+  {"q": "Luas segitiga alas 10 cm dan tinggi 8 cm adalah ... cm².", "o": ["18", "36", "40", "80"], "a": 2, "e": "1/2 x 10 x 8."},
+  {"q": "Segitiga siku-siku bersisi 6 cm dan 8 cm. Panjang sisi miringnya ... cm.", "o": ["9", "10", "12", "14"], "a": 1, "e": "√(36 + 64) = 10."},
+  {"q": "Organel tempat fotosintesis adalah...", "o": ["Inti sel", "Kloroplas", "Mitokondria", "Ribosom"], "a": 1, "e": "Kloroplas mengandung klorofil."},
+  {"q": "Satuan gaya dalam SI adalah...", "o": ["Newton", "Pascal", "Joule", "Watt"], "a": 0, "e": "1 N = 1 kg m/s²."},
+  {"q": "Zat tunggal yang tidak dapat diuraikan lagi dengan reaksi kimia biasa disebut...", "o": ["Unsur", "Senyawa", "Larutan", "Campuran"], "a": 0, "e": "Contohnya besi dan oksigen."},
+  {"q": "Benua terluas di dunia adalah...", "o": ["Amerika Selatan", "Afrika", "Eropa", "Asia"], "a": 3, "e": "Asia mencakup sekitar 30% daratan."},
+  {"q": "Sumpah Pemuda diikrarkan pada...", "o": ["28 Oktober 1928", "17 Agustus 1945", "20 Mei 1908", "1 Juni 1945"], "a": 0, "e": "Kongres Pemuda II."},
+  {"q": "Kegiatan menyalurkan barang dari produsen ke konsumen disebut...", "o": ["Konsumsi", "Distribusi", "Investasi", "Produksi"], "a": 1, "e": "Pelakunya disebut distributor."},
+  {"q": "She ___ to school every day.", "o": ["go", "goes", "gone", "going"], "a": 1, "e": "Simple present, subjek she."},
+  {"q": "The past tense of \"write\" is...", "o": ["wrote", "writed", "written", "writing"], "a": 0, "e": "Irregular verb: write, wrote, written."},
+  {"q": "Ide pokok paragraf deduktif terletak di...", "o": ["Akhir paragraf", "Tengah paragraf", "Awal paragraf", "Setiap kalimat"], "a": 2, "e": "Deduktif: umum dulu, lalu penjelas."},
+  {"q": "Peluang muncul angka genap pada pelemparan satu dadu adalah...", "o": ["2/3", "1/6", "1/3", "1/2"], "a": 3, "e": "Genap: 2, 4, 6."},
+  {"q": "Median dari data 7, 3, 9, 5, 6 adalah...", "o": ["5", "6", "7", "9"], "a": 1, "e": "Urutkan: 3, 5, 6, 7, 9."}
+ ]
+}

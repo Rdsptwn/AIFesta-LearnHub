@@ -1,0 +1,72 @@
+# AIFesta LearnHub
+
+Situs latihan soal interaktif dari TK sampai kuliah, psikotes, BUMN, CPNS, TOEFL, dan tes ke luar negeri, ditambah pembuat CV ATS (PDF dan Word), simulator Kraepelin, dan tutorial. Bagian dari CV AIFesta DigitalHub.
+
+HTML, CSS, dan JavaScript biasa. Tanpa build, tanpa server, tanpa akun. Riwayat latihan dan isian CV disimpan di browser pengguna.
+
+## Menyalakan GitHub Pages
+
+1. Buka repo di GitHub, lalu **Settings → Pages**.
+2. Di **Build and deployment**, pilih **Deploy from a branch**.
+3. Pilih branch **main**, folder **/ (root)**, lalu **Save**.
+4. Tunggu beberapa menit. Alamat situsnya muncul di halaman itu.
+
+## Menjalankan di komputer
+
+```sh
+python3 -m http.server 8000
+```
+
+Buka `http://localhost:8000`. Membuka `index.html` langsung dari folder tidak jalan karena browser memblokir pemuatan data.
+
+## Menambah soal
+
+1. Buat `data/<id-paket>.json`.
+2. Tambahkan `"<id-paket>"` ke `data/index.json`.
+3. Jalankan `node tools/check.mjs` untuk memeriksa kunci, gambar, dan format.
+
+```json
+{
+  "id": "contoh-paket",
+  "title": "Contoh paket",
+  "category": "psikotes",
+  "desc": "Satu kalimat tentang isi paket.",
+  "minutes": 10,
+  "source": "Asal soal",
+  "questions": [
+    { "q": "2 + 3 = ...", "o": ["4", "5", "6"], "a": 1, "e": "2 ditambah 3 sama dengan 5." },
+    { "q": "Pilih dua bilangan genap.", "o": ["2", "3", "4"], "a": [0, 2] },
+    { "q": "Lanjutkan: 3, 6, 9, ...", "a": "12" }
+  ]
+}
+```
+
+| Kolom | Arti |
+|---|---|
+| `category` | `sekolah`, `psikotes`, `bumn`, `cpns`, `toefl`, atau `luar` |
+| `level` | wajib untuk `sekolah`: `TK`, `SD`, `SMP`, `SMA`, `SMK`, `Kuliah` |
+| `q` | teks soal |
+| `o` | pilihan jawaban |
+| `a` | indeks jawaban mulai dari 0; daftar indeks untuk pilih beberapa; teks untuk isian |
+| `e` | pembahasan |
+| `n` | catatan editor |
+| `p` | teks bacaan |
+| `sec` | nama bagian, dipakai di tabel nilai |
+| `img` | path gambar, misalnya `img/soal/nama.webp` |
+| `s` | bobot poin tiap pilihan (gaya TKP) |
+
+## Isi folder
+
+| Path | Isi |
+|---|---|
+| `js/app.js` | beranda, katalog, kuis, hasil, riwayat |
+| `js/score.js` | penilaian jawaban |
+| `js/cv.js`, `js/docx.js` | pembuat CV dan ekspor Word |
+| `js/kraepelin.js` | simulator Kraepelin |
+| `js/tutorial.js` | isi tutorial |
+| `data/` | bank soal |
+| `KOREKSI.md` | soal sumber yang dibuang atau diperbaiki |
+
+## Catatan
+
+Soal di sini untuk latihan, bukan soal resmi. Sebagian disadur dari berkas latihan pihak lain; pastikan kamu punya hak memakainya sebelum situs disebarluaskan.

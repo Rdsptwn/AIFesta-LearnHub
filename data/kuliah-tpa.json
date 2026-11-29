@@ -1,0 +1,25 @@
+{
+ "id": "kuliah-tpa",
+ "title": "Kuliah: potensi akademik dan statistik",
+ "category": "sekolah",
+ "desc": "Penalaran, logika, dan statistik dasar untuk mahasiswa.",
+ "minutes": 25,
+ "source": "AIFesta LearnHub",
+ "level": "Kuliah",
+ "questions": [
+  {"q": "Semua A adalah B. Tidak ada B yang C. Maka...", "o": ["Semua B adalah A", "Sebagian A adalah C", "Semua C adalah A", "Tidak ada A yang C"], "a": 3, "e": "A berada di dalam B, sedangkan B terpisah dari C."},
+  {"q": "Jika hujan, jalan basah. Jalan tidak basah. Kesimpulannya...", "o": ["Hujan", "Jalan licin", "Tidak dapat disimpulkan", "Tidak hujan"], "a": 3, "e": "Modus tollens."},
+  {"q": "Jika lampu menyala, ada listrik. Ada listrik. Kesimpulannya...", "o": ["Lampu pasti mati", "Tidak ada listrik", "Lampu pasti menyala", "Tidak dapat disimpulkan lampu menyala"], "a": 3, "e": "Menegaskan konsekuen bukan penalaran yang sah."},
+  {"q": "Rata-rata 5, 8, 10, 12, 15 adalah...", "o": ["9", "10", "11", "12"], "a": 1, "e": "50 / 5."},
+  {"q": "Modus dari 2, 4, 4, 5, 7, 7, 7 adalah...", "o": ["2", "4", "5", "7"], "a": 3, "e": "7 muncul paling sering."},
+  {"q": "Simpangan baku mengukur...", "o": ["Nilai tersering", "Jumlah data", "Sebaran data dari rata-rata", "Nilai tengah"], "a": 2, "e": "Makin besar, makin menyebar."},
+  {"q": "Harga naik 20% lalu turun 20%. Dibanding awal, harga akhirnya...", "o": ["Sama", "Turun 4%", "Turun 2%", "Naik 4%"], "a": 1, "e": "1,2 x 0,8 = 0,96."},
+  {"q": "Dua pekerja menyelesaikan tugas masing-masing dalam 6 dan 3 jam. Bersama-sama perlu ... jam.", "o": ["1,5", "2", "3", "4,5"], "a": 1, "e": "1/6 + 1/3 = 1/2."},
+  {"q": "BUKU : PERPUSTAKAAN = LUKISAN : ...", "o": ["Galeri", "Kanvas", "Pelukis", "Kuas"], "a": 0, "e": "Tempat koleksi."},
+  {"q": "Sinonim \"ambigu\" adalah...", "o": ["Rinci", "Bermakna ganda", "Singkat", "Pasti"], "a": 1, "e": "Bisa ditafsirkan lebih dari satu."},
+  {"q": "Deret 2, 6, 12, 20, 30, ... berikutnya...", "o": ["36", "40", "42", "44"], "a": 2, "e": "Selisih 4, 6, 8, 10, 12."},
+  {"q": "Dalam penelitian, variabel yang dimanipulasi peneliti disebut variabel...", "o": ["Terikat", "Bebas", "Pengganggu", "Kontrol"], "a": 1, "e": "Dampaknya diukur pada variabel terikat."},
+  {"q": "Korelasi yang kuat antara dua variabel berarti...", "o": ["Tidak ada hubungan", "Datanya pasti salah", "Satu pasti menyebabkan yang lain", "Keduanya berhubungan, belum tentu sebab-akibat"], "a": 3, "e": "Korelasi bukan kausalitas."},
+  {"q": "Dari 40 mahasiswa, 25 suka kopi, 20 suka teh, 10 suka keduanya. Yang tidak suka keduanya...", "o": ["0", "5", "10", "15"], "a": 1, "e": "25 + 20 - 10 = 35, sisa 5."}
+ ]
+}

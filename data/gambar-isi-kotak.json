@@ -1,0 +1,20 @@
+{
+ "id": "gambar-isi-kotak",
+ "title": "Mengisi kotak kosong",
+ "category": "psikotes",
+ "desc": "Melengkapi susunan kotak sesuai polanya.",
+ "minutes": 8,
+ "source": "Psikotes 2.0, latihan 3",
+ "questions": [
+  {"q": "Gambar mana yang mengisi kotak kosong?", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "img": "img/soal/a3-1.webp"},
+  {"q": "Gambar mana yang mengisi kotak kosong?", "o": ["A", "B", "C", "D", "E", "F"], "a": 2, "img": "img/soal/a3-2.webp"},
+  {"q": "Gambar mana yang mengisi kotak kosong?", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "img": "img/soal/a3-3.webp"},
+  {"q": "Gambar mana yang mengisi kotak kosong?", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "img": "img/soal/a3-4.webp"},
+  {"q": "Gambar mana yang mengisi kotak kosong?", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "img": "img/soal/a3-5.webp"},
+  {"q": "Gambar mana yang mengisi kotak kosong?", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "img": "img/soal/a3-6.webp"},
+  {"q": "Gambar mana yang mengisi kotak kosong?", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "img": "img/soal/a3-7.webp"},
+  {"q": "Gambar mana yang mengisi kotak kosong?", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "img": "img/soal/a3-8.webp"},
+  {"q": "Gambar mana yang mengisi kotak kosong?", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "img": "img/soal/a3-9.webp"},
+  {"q": "Gambar mana yang mengisi kotak kosong?", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "img": "img/soal/a3-10.webp"}
+ ]
+}

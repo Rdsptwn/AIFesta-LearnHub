@@ -1,0 +1,26 @@
+{
+ "id": "sma-campuran",
+ "title": "SMA: Matematika, Sains, Sosial, Inggris",
+ "category": "sekolah",
+ "desc": "Pemanasan ujian sekolah dan seleksi masuk kuliah.",
+ "minutes": 25,
+ "source": "AIFesta LearnHub",
+ "level": "SMA",
+ "questions": [
+  {"q": "Akar-akar dari x² - 5x + 6 = 0 adalah...", "o": ["-2 dan -3", "2 dan 3", "-1 dan 6", "1 dan 6"], "a": 1, "e": "(x - 2)(x - 3) = 0."},
+  {"q": "Nilai dari log 1000 (basis 10) adalah...", "o": ["2", "3", "10", "100"], "a": 1, "e": "10³ = 1000."},
+  {"q": "Turunan dari f(x) = 3x² + 2x adalah...", "o": ["3x + 2", "6x", "5x", "6x + 2"], "a": 3, "e": "Turunkan tiap suku."},
+  {"q": "sin 30° = ...", "o": ["1/2", "1", "√3/2", "√2/2"], "a": 0, "e": "Nilai sudut istimewa."},
+  {"q": "Benda bermassa 2 kg dipercepat 3 m/s². Gaya totalnya ... N.", "o": ["1,5", "5", "6", "9"], "a": 2, "e": "F = m x a."},
+  {"q": "Jumlah proton dalam inti atom disebut...", "o": ["Elektron valensi", "Isotop", "Nomor atom", "Nomor massa"], "a": 2, "e": "Nomor atom menentukan jenis unsur."},
+  {"q": "pH larutan netral pada 25 °C adalah...", "o": ["0", "1", "7", "14"], "a": 2, "e": "Di bawah 7 asam, di atas 7 basa."},
+  {"q": "Pembelahan sel yang menghasilkan sel kelamin disebut...", "o": ["Sitokinesis", "Amitosis", "Meiosis", "Mitosis"], "a": 2, "e": "Meiosis membagi jumlah kromosom menjadi setengah."},
+  {"q": "Jika harga naik sementara faktor lain tetap, jumlah barang yang diminta cenderung...", "o": ["Naik", "Menjadi nol", "Turun", "Tetap"], "a": 2, "e": "Hukum permintaan."},
+  {"q": "Konferensi Asia-Afrika 1955 diadakan di...", "o": ["Bandung", "Surabaya", "Jakarta", "Bogor"], "a": 0, "e": "Berlangsung 18-24 April 1955."},
+  {"q": "If I ___ enough money, I would travel to Japan.", "o": ["have", "has", "had", "will have"], "a": 2, "e": "Conditional type 2."},
+  {"q": "The report ___ by the team yesterday.", "o": ["has write", "wrote", "is written", "was written"], "a": 3, "e": "Passive voice, past tense."},
+  {"q": "Teks yang berisi pendapat disertai argumen untuk meyakinkan pembaca disebut teks...", "o": ["Prosedur", "Persuasi/eksposisi argumentatif", "Narasi", "Deskripsi"], "a": 1, "e": "Tujuannya meyakinkan."},
+  {"q": "Suku ke-10 barisan aritmetika 4, 7, 10, ... adalah...", "o": ["28", "31", "34", "40"], "a": 1, "e": "4 + 9 x 3."},
+  {"q": "Banyak cara menyusun huruf pada kata \"BUKU\" adalah...", "o": ["4", "6", "12", "24"], "a": 2, "e": "4! / 2! karena U muncul dua kali."}
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "toefl-structure",
+ "title": "TOEFL ITP: Structure",
+ "category": "toefl",
+ "desc": "Melengkapi kalimat dengan struktur yang benar.",
+ "minutes": 12,
+ "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "___ in 1889, the tower quickly became a symbol of the city.", "o": ["It was completed", "Was completed", "Completed", "Completing it"], "a": 2, "e": "Participle phrase yang menerangkan the tower."},
+  {"q": "Not only ___ the cheapest option, but it is also the fastest.", "o": ["the train", "the train is", "being the train", "is the train"], "a": 3, "e": "Inversi setelah \"not only\" di awal kalimat."},
+  {"q": "The committee recommended that the budget ___ revised.", "o": ["was", "being", "be", "is"], "a": 2, "e": "Subjunctive setelah recommend that."},
+  {"q": "___ the heavy rain, the match continued.", "o": ["Even", "Although", "Despite", "However"], "a": 2, "e": "Despite diikuti noun phrase."},
+  {"q": "Water, ___ covers most of the Earth, regulates temperature.", "o": ["what", "that", "which", "it"], "a": 2, "e": "Non-defining relative clause memakai which."},
+  {"q": "The more you practice, ___ you become.", "o": ["more confident", "confident more", "the most confident", "the more confident"], "a": 3, "e": "Pola the more ..., the more ..."},
+  {"q": "Neither the manager nor the employees ___ aware of the change.", "o": ["has been", "was", "is", "were"], "a": 3, "e": "Verb mengikuti subjek terdekat (employees)."},
+  {"q": "By the time we arrived, the lecture ___.", "o": ["had started", "was starting soon", "has started", "starts"], "a": 0, "e": "Past perfect untuk kejadian yang lebih dulu."},
+  {"q": "Rarely ___ such a talented young pianist.", "o": ["heard I", "have I heard", "I heard", "I have heard"], "a": 1, "e": "Inversi setelah adverbia negatif."},
+  {"q": "The results of the survey ___ published next week.", "o": ["will", "being", "will be", "is"], "a": 2, "e": "Passive masa depan, subjek jamak."},
+  {"q": "Honey is valued ___ its taste but also for its long shelf life.", "o": ["neither for", "not only", "for not", "not only for"], "a": 3, "e": "Pasangan not only ... but also."},
+  {"q": "___ is known about the deep ocean is surprisingly limited.", "o": ["It", "Which", "That", "What"], "a": 3, "e": "Noun clause sebagai subjek."}
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "gambar-pencerminan",
+ "title": "Pencerminan dan perubahan gambar",
+ "category": "psikotes",
+ "desc": "Terapkan perubahan A ke B pada gambar C.",
+ "minutes": 8,
+ "source": "Psikotes 3.0, tes pencerminan",
+ "questions": [
+  {"q": "A berubah menjadi B. Maka C berubah menjadi?", "o": ["1", "2", "3", "4", "5"], "a": 1, "e": "Dicerminkan terhadap sumbu x.", "img": "img/soal/m-1.webp"},
+  {"q": "A berubah menjadi B. Maka C berubah menjadi?", "o": ["1", "2", "3", "4", "5"], "a": 4, "e": "Ditambah bentuk salib miring.", "img": "img/soal/m-2.webp"},
+  {"q": "A berubah menjadi B. Maka C berubah menjadi?", "o": ["1", "2", "3", "4", "5"], "a": 3, "e": "Diberi garis diagonal.", "img": "img/soal/m-3.webp"},
+  {"q": "A berubah menjadi B. Maka C berubah menjadi?", "o": ["1", "2", "3", "4", "5"], "a": 3, "e": "Sisi kiri pada C dihilangkan.", "img": "img/soal/m-4.webp"},
+  {"q": "A berubah menjadi B. Maka C berubah menjadi?", "o": ["1", "2", "3", "4", "5"], "a": 4, "e": "Diputar berlawanan arah jarum jam.", "img": "img/soal/m-5.webp"},
+  {"q": "A berubah menjadi B. Maka C berubah menjadi?", "o": ["1", "2", "3", "4", "5"], "a": 3, "e": "Bagian kiri dan atas dikurangi tiga perempat, garis tengah disisakan.", "img": "img/soal/m-6.webp"},
+  {"q": "A berubah menjadi B. Maka C berubah menjadi?", "o": ["1", "2", "3", "4", "5"], "a": 4, "e": "Diputar 90° ke kanan.", "img": "img/soal/m-7.webp"},
+  {"q": "A berubah menjadi B. Maka C berubah menjadi?", "o": ["1", "2", "3", "4", "5"], "a": 0, "e": "Ditarik ke kiri dan kanan, tingginya tetap.", "img": "img/soal/m-8.webp"},
+  {"q": "A berubah menjadi B. Maka C berubah menjadi?", "o": ["1", "2", "3", "4", "5"], "a": 4, "e": "Diputar 90° lalu ditambah satu elemen yang sama.", "img": "img/soal/m-9.webp"},
+  {"q": "A berubah menjadi B. Maka C berubah menjadi?", "o": ["1", "2", "3", "4", "5"], "a": 2, "e": "Dicerminkan terhadap sumbu x.", "img": "img/soal/m-10.webp"}
+ ]
+}

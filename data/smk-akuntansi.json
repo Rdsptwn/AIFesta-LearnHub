@@ -1,0 +1,21 @@
+{
+ "id": "smk-akuntansi",
+ "title": "SMK Akuntansi: dasar pembukuan",
+ "category": "sekolah",
+ "desc": "Persamaan akuntansi, jurnal, dan laporan keuangan.",
+ "minutes": 15,
+ "source": "AIFesta LearnHub",
+ "level": "SMK",
+ "questions": [
+  {"q": "Persamaan dasar akuntansi adalah...", "o": ["Ekuitas = Aset + Liabilitas", "Aset = Pendapatan - Beban", "Aset = Liabilitas + Ekuitas", "Liabilitas = Aset + Ekuitas"], "a": 2, "e": "Harta dibiayai utang dan modal."},
+  {"q": "Saldo normal akun kas adalah...", "o": ["Bergantung bulan", "Debit", "Nol", "Kredit"], "a": 1, "e": "Aset bertambah di debit."},
+  {"q": "Saldo normal akun pendapatan adalah...", "o": ["Nol", "Kredit", "Debit", "Debit dan kredit"], "a": 1, "e": "Pendapatan menambah ekuitas."},
+  {"q": "Membeli perlengkapan secara tunai dicatat...", "o": ["Beban (D), Modal (K)", "Perlengkapan (D), Utang (K)", "Perlengkapan (D), Kas (K)", "Kas (D), Perlengkapan (K)"], "a": 2, "e": "Perlengkapan bertambah, kas berkurang."},
+  {"q": "Laporan yang menunjukkan pendapatan dan beban suatu periode adalah...", "o": ["Neraca", "Laporan arus kas", "Jurnal umum", "Laporan laba rugi"], "a": 3, "e": "Selisihnya laba atau rugi."},
+  {"q": "Urutan siklus akuntansi yang benar adalah...", "o": ["Neraca saldo, jurnal, buku besar, bukti transaksi", "Jurnal, bukti transaksi, neraca saldo, buku besar", "Bukti transaksi, jurnal, buku besar, neraca saldo", "Buku besar, jurnal, bukti transaksi, laporan"], "a": 2, "e": "Semua berawal dari bukti transaksi."},
+  {"q": "Pendapatan Rp12.000.000 dan beban Rp7.500.000. Laba bersihnya...", "o": ["Rp19.500.000", "Rp5.500.000", "Rp4.500.000", "Rp7.500.000"], "a": 2, "e": "12.000.000 - 7.500.000."},
+  {"q": "Harga perolehan mesin Rp10.000.000, residu Rp1.000.000, umur 3 tahun. Penyusutan garis lurus per tahun...", "o": ["Rp3.333.333", "Rp9.000.000", "Rp1.000.000", "Rp3.000.000"], "a": 3, "e": "(10 - 1) juta / 3."},
+  {"q": "Utang usaha termasuk kelompok...", "o": ["Ekuitas", "Aset lancar", "Pendapatan", "Liabilitas jangka pendek"], "a": 3, "e": "Dibayar dalam waktu dekat."},
+  {"q": "Sistem pencatatan yang mengakui pendapatan saat terjadi, bukan saat kas diterima, disebut...", "o": ["Basis kas", "Basis pajak", "Basis tunai", "Basis akrual"], "a": 3, "e": "Dasar standar akuntansi keuangan."}
+ ]
+}

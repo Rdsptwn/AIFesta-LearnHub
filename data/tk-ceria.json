@@ -1,0 +1,23 @@
+{
+ "id": "tk-ceria",
+ "title": "TK: berhitung, bentuk, dan huruf",
+ "category": "sekolah",
+ "desc": "Soal bergambar sederhana untuk dikerjakan bersama orang tua.",
+ "minutes": 10,
+ "source": "AIFesta LearnHub",
+ "level": "TK",
+ "questions": [
+  {"q": "Ada berapa apel? 🍎🍎🍎", "o": ["2", "3", "4"], "a": 1, "e": "Hitung satu-satu: satu, dua, tiga."},
+  {"q": "Ada berapa bintang? ⭐⭐⭐⭐⭐", "o": ["4", "5", "6"], "a": 1, "e": "Ada lima bintang."},
+  {"q": "Mana yang bentuknya lingkaran?", "o": ["⚽ Bola", "🚪 Pintu", "📕 Buku"], "a": 0, "e": "Bola bentuknya bulat."},
+  {"q": "Huruf pertama dari kata \"BOLA\" adalah...", "o": ["B", "L", "O"], "a": 0, "e": "B untuk Bola."},
+  {"q": "🐱 Hewan ini berbunyi...", "o": ["Meong", "Mbee", "Guk guk"], "a": 0, "e": "Kucing berbunyi meong."},
+  {"q": "Warna daun biasanya...", "o": ["Ungu", "Merah muda", "Hijau"], "a": 2, "e": "Daun segar berwarna hijau."},
+  {"q": "2 🐟 ditambah 1 🐟 jadi berapa?", "o": ["2", "3", "4"], "a": 1, "e": "2 + 1 = 3."},
+  {"q": "Angka sesudah 7 adalah...", "o": ["6", "8", "9"], "a": 1, "e": "Urutannya 6, 7, 8."},
+  {"q": "Mana yang lebih besar?", "o": ["🐜 Semut", "🐭 Tikus", "🐘 Gajah"], "a": 2, "e": "Gajah paling besar."},
+  {"q": "Matahari muncul pada waktu...", "o": ["Saat gelap", "Tengah malam", "Pagi"], "a": 2, "e": "Matahari terbit di pagi hari."},
+  {"q": "Lanjutkan polanya: 🔴 🔵 🔴 🔵 ...", "o": ["🔴", "🟢", "🔵"], "a": 0, "e": "Merah dan biru bergantian."},
+  {"q": "Sebelum makan, kita sebaiknya...", "o": ["Tidur", "Main tanah", "Cuci tangan"], "a": 2, "e": "Tangan bersih membuat kita sehat."}
+ ]
+}

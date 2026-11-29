@@ -1,0 +1,21 @@
+{
+ "id": "eps-topik",
+ "title": "Korea: EPS-TOPIK dasar",
+ "category": "luar",
+ "desc": "Kosakata, angka, dan ungkapan di tempat kerja.",
+ "minutes": 10,
+ "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "\"안녕하세요\" artinya...", "o": ["halo", "terima kasih", "selamat tinggal", "maaf"], "a": 0, "e": "Salam umum."},
+  {"q": "\"감사합니다\" artinya...", "o": ["sampai jumpa", "terima kasih", "selamat makan", "permisi"], "a": 1, "e": "Ucapan terima kasih formal."},
+  {"q": "\"물\" artinya...", "o": ["obat", "sepatu", "air", "nasi"], "a": 2, "e": "Mul = air."},
+  {"q": "\"회사\" artinya...", "o": ["pasar", "rumah sakit", "sekolah", "perusahaan"], "a": 3, "e": "Hoesa."},
+  {"q": "\"병원\" artinya...", "o": ["rumah sakit", "stasiun", "kantor pos", "bank"], "a": 0, "e": "Byeongwon."},
+  {"q": "\"위험\" pada papan tanda berarti...", "o": ["keluar", "toilet", "dilarang parkir", "bahaya"], "a": 3, "e": "Wiheom."},
+  {"q": "\"금연\" berarti...", "o": ["dilarang masuk", "pintu darurat", "dilarang merokok", "istirahat"], "a": 2, "e": "Geumyeon."},
+  {"q": "\"안전모\" adalah...", "o": ["helm pengaman", "sarung tangan", "kacamata", "sepatu kerja"], "a": 0, "e": "Anjeonmo."},
+  {"q": "Angka \"셋\" sama dengan...", "o": ["2", "3", "4", "5"], "a": 1, "e": "Hana, dul, set."},
+  {"q": "\"월요일\" adalah hari...", "o": ["Minggu", "Jumat", "Selasa", "Senin"], "a": 3, "e": "Woryoil."},
+  {"q": "\"네\" artinya...", "o": ["tidak", "nanti", "mungkin", "ya"], "a": 3, "e": "Tidak = 아니요."}
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "cpns-tiu",
+ "title": "CPNS: Tes Intelegensia Umum",
+ "category": "cpns",
+ "desc": "Verbal, numerik, dan logika.",
+ "minutes": 18,
+ "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "DOKTER : STETOSKOP = PETANI : ...", "o": ["Padi", "Cangkul", "Pupuk", "Sawah"], "a": 1, "e": "Profesi dan alat kerjanya."},
+  {"q": "HAUS : MINUM = LELAH : ...", "o": ["Olahraga", "Keringat", "Bekerja", "Istirahat"], "a": 3, "e": "Kondisi dan cara mengatasinya."},
+  {"q": "Semua pegawai wajib apel. Sebagian pegawai berkacamata. Kesimpulan yang tepat...", "o": ["Sebagian yang berkacamata wajib apel", "Semua yang wajib apel berkacamata", "Yang berkacamata tidak apel", "Semua yang berkacamata pegawai"], "a": 0, "e": "Pegawai berkacamata tetap wajib apel."},
+  {"q": "Jika Rani lulus, ia mendapat hadiah. Rani tidak mendapat hadiah. Maka...", "o": ["Rani tidak lulus", "Rani lulus", "Rani mendapat hadiah lain", "Tidak dapat disimpulkan"], "a": 0, "e": "Modus tollens."},
+  {"q": "Urutan tinggi badan: Ali lebih tinggi dari Budi, Candra lebih pendek dari Budi, Dedi lebih tinggi dari Ali. Yang tertinggi...", "o": ["Budi", "Ali", "Candra", "Dedi"], "a": 3, "e": "Dedi > Ali > Budi > Candra."},
+  {"q": "3, 6, 11, 18, 27, ...", "o": ["36", "38", "39", "40"], "a": 1, "e": "Selisih 3, 5, 7, 9, 11."},
+  {"q": "81, 27, 9, 3, ...", "o": ["0", "1", "2", "6"], "a": 1, "e": "Dibagi 3."},
+  {"q": "2, 5, 4, 10, 6, 15, 8, ...", "o": ["10", "18", "20", "25"], "a": 2, "e": "Dua deret berselang."},
+  {"q": "25% dari 480 adalah...", "o": ["96", "120", "140", "160"], "a": 1, "e": "480 / 4."},
+  {"q": "0,125 x 640 = ...", "o": ["64", "75", "80", "125"], "a": 2, "e": "1/8 x 640."},
+  {"q": "Perbandingan uang Sari dan Tono 3 : 5, jumlahnya Rp160.000. Uang Tono...", "o": ["Rp80.000", "Rp60.000", "Rp100.000", "Rp96.000"], "a": 2, "e": "5/8 x 160.000."},
+  {"q": "Mobil menempuh 180 km dalam 3 jam. Untuk 300 km dengan kecepatan sama perlu ... jam.", "o": ["4", "4,5", "5", "6"], "a": 2, "e": "Kecepatan 60 km/jam."},
+  {"q": "Rata-rata 4 nilai adalah 75. Setelah ditambah satu nilai, rata-ratanya 78. Nilai tambahan itu...", "o": ["78", "81", "85", "90"], "a": 3, "e": "5 x 78 - 4 x 75."},
+  {"q": "x = 3/7 dan y = 4/9. Hubungan yang benar...", "o": ["tidak dapat ditentukan", "x > y", "x < y", "x = y"], "a": 2, "e": "3 x 9 = 27 lebih kecil dari 4 x 7 = 28."},
+  {"q": "Antonim \"STAGNAN\" adalah...", "o": ["Menetap", "Lesu", "Berkembang", "Berhenti"], "a": 2, "e": "Stagnan berarti tidak bergerak maju."}
+ ]
+}

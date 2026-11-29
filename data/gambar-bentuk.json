@@ -1,0 +1,30 @@
+{
+ "id": "gambar-bentuk",
+ "title": "Penalaran bentuk (TIU gambar)",
+ "category": "psikotes",
+ "desc": "Mencari pola dari deretan bentuk.",
+ "minutes": 15,
+ "source": "Psikotes 2.0, latihan 1",
+ "questions": [
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 0, "img": "img/soal/a1-1.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 2, "img": "img/soal/a1-2.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 3, "img": "img/soal/a1-3.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 1, "img": "img/soal/a1-4.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 3, "img": "img/soal/a1-5.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 1, "img": "img/soal/a1-6.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 4, "img": "img/soal/a1-7.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 2, "img": "img/soal/a1-8.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 4, "img": "img/soal/a1-9.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 3, "img": "img/soal/a1-10.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 3, "img": "img/soal/a1-11.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 1, "img": "img/soal/a1-12.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 3, "img": "img/soal/a1-13.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 0, "img": "img/soal/a1-14.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 1, "img": "img/soal/a1-15.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 4, "img": "img/soal/a1-16.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 1, "img": "img/soal/a1-17.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 0, "img": "img/soal/a1-18.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 1, "img": "img/soal/a1-19.webp"},
+  {"q": "Pilih jawaban yang tepat untuk soal pada gambar.", "o": ["A", "B", "C", "D", "E"], "a": 2, "img": "img/soal/a1-20.webp"}
+ ]
+}

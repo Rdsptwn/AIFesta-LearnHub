@@ -1,0 +1,20 @@
+{
+ "id": "gambar-paling-sesuai",
+ "title": "Gambar yang paling sesuai",
+ "category": "psikotes",
+ "desc": "Mencocokkan gambar berdasarkan aturan yang sama.",
+ "minutes": 8,
+ "source": "Psikotes 2.0, latihan 7",
+ "questions": [
+  {"q": "Pilih gambar yang paling sesuai dengan gambar di sebelah kiri.", "o": ["A", "B", "C", "D", "E"], "a": 2, "img": "img/soal/a7-1.webp"},
+  {"q": "Pilih gambar yang paling sesuai dengan gambar di sebelah kiri.", "o": ["A", "B", "C", "D", "E"], "a": 3, "img": "img/soal/a7-2.webp"},
+  {"q": "Pilih gambar yang paling sesuai dengan gambar di sebelah kiri.", "o": ["A", "B", "C", "D", "E"], "a": 2, "img": "img/soal/a7-3.webp"},
+  {"q": "Pilih gambar yang paling sesuai dengan gambar di sebelah kiri.", "o": ["A", "B", "C", "D", "E"], "a": 2, "img": "img/soal/a7-4.webp"},
+  {"q": "Pilih gambar yang paling sesuai dengan gambar di sebelah kiri.", "o": ["A", "B", "C", "D", "E"], "a": 1, "img": "img/soal/a7-5.webp"},
+  {"q": "Pilih gambar yang paling sesuai dengan gambar di sebelah kiri.", "o": ["A", "B", "C", "D", "E"], "a": 1, "img": "img/soal/a7-6.webp"},
+  {"q": "Pilih gambar yang paling sesuai dengan gambar di sebelah kiri.", "o": ["A", "B", "C", "D", "E"], "a": 1, "img": "img/soal/a7-7.webp"},
+  {"q": "Pilih gambar yang paling sesuai dengan gambar di sebelah kiri.", "o": ["A", "B", "C", "D", "E"], "a": 2, "img": "img/soal/a7-8.webp"},
+  {"q": "Pilih gambar yang paling sesuai dengan gambar di sebelah kiri.", "o": ["A", "B", "C", "D", "E"], "a": 4, "img": "img/soal/a7-9.webp"},
+  {"q": "Pilih gambar yang paling sesuai dengan gambar di sebelah kiri.", "o": ["A", "B", "C", "D", "E"], "a": 3, "img": "img/soal/a7-10.webp"}
+ ]
+}

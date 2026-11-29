@@ -1,0 +1,31 @@
+{
+ "id": "cpns-simulasi",
+ "title": "Simulasi SKD mini",
+ "category": "cpns",
+ "desc": "Gabungan TWK, TIU, dan TKP dengan ambang batas yang diskalakan.",
+ "minutes": 40,
+ "source": "AIFesta LearnHub",
+ "combine": [
+  {
+   "bank": "cpns-twk",
+   "sec": "TWK",
+   "pg": 65,
+   "max": 150
+  },
+  {
+   "bank": "cpns-tiu",
+   "sec": "TIU",
+   "pg": 80,
+   "max": 175
+  },
+  {
+   "bank": "cpns-tkp",
+   "sec": "TKP",
+   "pg": 166,
+   "max": 225
+  }
+ ],
+ "questions": [
+
+ ]
+}

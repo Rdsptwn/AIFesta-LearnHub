@@ -1,0 +1,20 @@
+{
+ "id": "toefl-written",
+ "title": "TOEFL ITP: Written Expression",
+ "category": "toefl",
+ "desc": "Menemukan bagian kalimat (dalam kurung siku) yang salah.",
+ "minutes": 10,
+ "source": "AIFesta LearnHub",
+ "questions": [
+  {"q": "Which part is incorrect?\n[Each of] the students [have] a library card that [expires] [in] June.", "o": ["Each of", "have", "expires", "in"], "a": 1, "e": "Each diikuti verb tunggal: has."},
+  {"q": "Which part is incorrect?\nThe museum is [famous] for [its] collection of [ancient] [potteries].", "o": ["famous", "its", "ancient", "potteries"], "a": 3, "e": "Pottery tidak dapat dihitung."},
+  {"q": "Which part is incorrect?\nShe [speaks] [English] [more fluent] than her [older] brother.", "o": ["speaks", "English", "more fluent", "older"], "a": 2, "e": "Perlu adverb: more fluently."},
+  {"q": "Which part is incorrect?\n[Because] the storm was strong, the ferry [service] [was] [suspending].", "o": ["Because", "service", "was", "suspending"], "a": 3, "e": "Perlu bentuk pasif: was suspended."},
+  {"q": "Which part is incorrect?\nThe scientist [which] discovered the compound [received] [a national] [award].", "o": ["which", "received", "a national", "award"], "a": 0, "e": "Untuk orang gunakan who."},
+  {"q": "Which part is incorrect?\nMount Bromo, [located] in East Java, [attract] [thousands of] visitors [every] year.", "o": ["located", "attract", "thousands of", "every"], "a": 1, "e": "Subjek tunggal: attracts."},
+  {"q": "Which part is incorrect?\nThe new policy will [effect] [all] employees [who] work [remotely].", "o": ["effect", "all", "who", "remotely"], "a": 0, "e": "Verb yang tepat: affect."},
+  {"q": "Which part is incorrect?\nHe is one of the [most tallest] [players] [on] the [team].", "o": ["most tallest", "players", "on", "team"], "a": 0, "e": "Superlatif ganda: cukup tallest."},
+  {"q": "Which part is incorrect?\nThe book [was so] [interested] that I [finished it] [in one] night.", "o": ["was so", "interested", "finished it", "in one"], "a": 1, "e": "Untuk benda: interesting."},
+  {"q": "Which part is incorrect?\n[Many] information about the exam [is] available [on] the official [website].", "o": ["Many", "is", "on", "website"], "a": 0, "e": "Information tidak dapat dihitung: gunakan much."}
+ ]
+}

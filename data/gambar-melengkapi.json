@@ -1,0 +1,20 @@
+{
+ "id": "gambar-melengkapi",
+ "title": "Melengkapi pola",
+ "category": "psikotes",
+ "desc": "Memilih potongan yang pas untuk pola besar.",
+ "minutes": 8,
+ "source": "Psikotes 2.0, latihan 6",
+ "questions": [
+  {"q": "Pilih potongan yang melengkapi pola.", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "img": "img/soal/a6-1.webp"},
+  {"q": "Pilih potongan yang melengkapi pola.", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "img": "img/soal/a6-2.webp"},
+  {"q": "Pilih potongan yang melengkapi pola.", "o": ["A", "B", "C", "D", "E", "F"], "a": 4, "img": "img/soal/a6-3.webp"},
+  {"q": "Pilih potongan yang melengkapi pola.", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "img": "img/soal/a6-4.webp"},
+  {"q": "Pilih potongan yang melengkapi pola.", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "img": "img/soal/a6-5.webp"},
+  {"q": "Pilih potongan yang melengkapi pola.", "o": ["A", "B", "C", "D", "E", "F"], "a": 3, "img": "img/soal/a6-6.webp"},
+  {"q": "Pilih potongan yang melengkapi pola.", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "img": "img/soal/a6-7.webp"},
+  {"q": "Pilih potongan yang melengkapi pola.", "o": ["A", "B", "C", "D", "E", "F"], "a": 0, "img": "img/soal/a6-8.webp"},
+  {"q": "Pilih potongan yang melengkapi pola.", "o": ["A", "B", "C", "D", "E", "F"], "a": 1, "img": "img/soal/a6-9.webp"},
+  {"q": "Pilih potongan yang melengkapi pola.", "o": ["A", "B", "C", "D", "E", "F"], "a": 5, "img": "img/soal/a6-10.webp"}
+ ]
+}

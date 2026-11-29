@@ -1,0 +1,30 @@
+{
+ "id": "gambar-urutan",
+ "title": "Urutan gambar",
+ "category": "psikotes",
+ "desc": "Menebak gambar berikutnya dalam satu urutan.",
+ "minutes": 12,
+ "source": "Psikotes 2.0, latihan 2",
+ "questions": [
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 2, "img": "img/soal/a2-1.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 0, "img": "img/soal/a2-2.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 0, "img": "img/soal/a2-3.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 0, "img": "img/soal/a2-4.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 3, "img": "img/soal/a2-5.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 3, "img": "img/soal/a2-6.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 0, "img": "img/soal/a2-7.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 1, "img": "img/soal/a2-8.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 0, "img": "img/soal/a2-9.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 2, "img": "img/soal/a2-10.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 0, "img": "img/soal/a2-11.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 1, "img": "img/soal/a2-12.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 0, "img": "img/soal/a2-13.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 2, "img": "img/soal/a2-14.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 1, "img": "img/soal/a2-15.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 0, "img": "img/soal/a2-16.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 1, "img": "img/soal/a2-17.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 0, "img": "img/soal/a2-18.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 1, "img": "img/soal/a2-19.webp"},
+  {"q": "Gambar mana yang melanjutkan urutan?", "o": ["A", "B", "C", "D"], "a": 2, "img": "img/soal/a2-20.webp"}
+ ]
+}

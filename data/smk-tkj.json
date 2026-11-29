@@ -1,0 +1,23 @@
+{
+ "id": "smk-tkj",
+ "title": "SMK TKJ / RPL: jaringan dan pemrograman",
+ "category": "sekolah",
+ "desc": "Dasar jaringan komputer dan logika pemrograman.",
+ "minutes": 20,
+ "source": "AIFesta LearnHub",
+ "level": "SMK",
+ "questions": [
+  {"q": "Jumlah host yang bisa dipakai pada subnet /24 adalah...", "o": ["128", "254", "255", "256"], "a": 1, "e": "256 alamat dikurangi alamat jaringan dan broadcast."},
+  {"q": "Protokol yang membagikan alamat IP secara otomatis adalah...", "o": ["DHCP", "DNS", "SMTP", "FTP"], "a": 0, "e": "Dynamic Host Configuration Protocol."},
+  {"q": "Layanan yang menerjemahkan nama domain menjadi alamat IP adalah...", "o": ["HTTP", "DNS", "DHCP", "SSH"], "a": 1, "e": "Domain Name System."},
+  {"q": "Port bawaan HTTPS adalah...", "o": ["21", "22", "80", "443"], "a": 3, "e": "HTTP memakai 80."},
+  {"q": "Perangkat yang meneruskan paket antar jaringan berbeda adalah...", "o": ["Router", "Repeater", "Switch", "Hub"], "a": 0, "e": "Router bekerja di lapisan 3."},
+  {"q": "Alamat IP privat di bawah ini adalah...", "o": ["1.1.1.1", "8.8.8.8", "192.168.1.10", "142.250.4.100"], "a": 2, "e": "192.168.0.0/16 dipakai untuk jaringan lokal."},
+  {"q": "Lapisan ke-4 pada model OSI adalah...", "o": ["Network", "Transport", "Session", "Data link"], "a": 1, "e": "TCP dan UDP ada di sini."},
+  {"q": "Bilangan biner 1010 sama dengan desimal...", "o": ["5", "8", "10", "12"], "a": 2, "e": "8 + 2."},
+  {"q": "HTML digunakan untuk...", "o": ["Menyusun struktur halaman web", "Mengompilasi program", "Mengatur basis data", "Mengelola jaringan"], "a": 0, "e": "CSS untuk tampilan, JavaScript untuk interaksi."},
+  {"q": "Hasil kode: let x = 0; for (let i = 1; i <= 4; i++) x += i;  nilai x adalah...", "o": ["4", "6", "10", "24"], "a": 2, "e": "1 + 2 + 3 + 4."},
+  {"q": "Perintah SQL untuk mengambil data adalah...", "o": ["UPDATE", "SELECT", "DELETE", "INSERT"], "a": 1, "e": "SELECT membaca baris dari tabel."},
+  {"q": "Struktur data dengan prinsip terakhir masuk, pertama keluar adalah...", "o": ["Queue", "Array", "Tree", "Stack"], "a": 3, "e": "LIFO."}
+ ]
+}

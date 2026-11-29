@@ -1,0 +1,24 @@
+{
+ "id": "gambar-spasial",
+ "title": "Spasial dan kubus",
+ "category": "psikotes",
+ "desc": "Membayangkan bentuk tiga dimensi.",
+ "minutes": 12,
+ "source": "Psikotes 2.0 latihan 5 dan Psikotes 3.0 tes spasial",
+ "questions": [
+  {"q": "Kerjakan soal kubus pada gambar.", "o": ["A", "B", "C", "D"], "a": 0, "img": "img/soal/a5-1.webp"},
+  {"q": "Kerjakan soal kubus pada gambar.", "o": ["A", "B", "C", "D"], "a": 2, "img": "img/soal/a5-2.webp"},
+  {"q": "Kerjakan soal kubus pada gambar.", "o": ["A", "B", "C", "D"], "a": 0, "img": "img/soal/a5-3.webp"},
+  {"q": "Kerjakan soal kubus pada gambar.", "o": ["A", "B", "C", "D"], "a": 0, "img": "img/soal/a5-4.webp"},
+  {"q": "Kerjakan soal kubus pada gambar.", "o": ["A", "B", "C", "D"], "a": 1, "img": "img/soal/a5-5.webp"},
+  {"q": "Kerjakan soal kubus pada gambar.", "o": ["A", "B", "C", "D"], "a": 3, "img": "img/soal/a5-6.webp"},
+  {"q": "Kerjakan soal kubus pada gambar.", "o": ["A", "B", "C", "D"], "a": 0, "img": "img/soal/a5-7.webp"},
+  {"q": "Kerjakan soal kubus pada gambar.", "o": ["A", "B", "C", "D"], "a": 1, "img": "img/soal/a5-8.webp"},
+  {"q": "Kerjakan soal kubus pada gambar.", "o": ["A", "B", "C", "D"], "a": 1, "img": "img/soal/a5-9.webp"},
+  {"q": "Kerjakan soal kubus pada gambar.", "o": ["A", "B", "C", "D"], "a": 2, "img": "img/soal/a5-10.webp"},
+  {"q": "Potongan mana yang jika dirangkai membentuk potongan kubus seperti pada gambar?", "o": ["A", "B", "C", "D", "E"], "a": 4, "img": "img/soal/sp-1.webp"},
+  {"q": "Bangun apa saja yang diperlukan untuk menutup rangka kawat pada gambar?", "o": ["A", "B", "C", "D", "E"], "a": 4, "img": "img/soal/sp-2.webp"},
+  {"q": "Bangun apa saja yang diperlukan untuk menutup rangka kawat pada gambar?", "o": ["A", "B", "C", "D", "E"], "a": 0, "img": "img/soal/sp-3.webp"},
+  {"q": "Bangun apa saja yang diperlukan untuk menutup rangka kawat pada gambar?", "o": ["A", "B", "C", "D", "E"], "a": 3, "img": "img/soal/sp-4.webp"}
+ ]
+}
