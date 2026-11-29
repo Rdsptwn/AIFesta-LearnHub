@@ -3,7 +3,7 @@ import { esc } from './app.js';
 import { mascot } from './mascot.js';
 import { zip } from './docx.js';
 import { RATE, rapikan, ubahNada, wav } from './olah-suara.js';
-import { naskah, namaFile, muatRekaman, diam } from './suara.js';
+import { naskah, namaFile, cariRekaman, muatRekaman, diam } from './suara.js';
 
 const GAYA = [['Asli', 1], ['Imut', 1.18], ['Kartun', 1.35]];
 // disimpan di luar halaman supaya tidak hilang saat pindah menu
@@ -41,7 +41,7 @@ export function rekamPage(main, bankTK) {
   const refresh = () => {
     main.querySelectorAll('.lines li').forEach(li => {
       const t = texts[li.dataset.i], baru = hasil.has(t);
-      li.querySelector('small').textContent = baru ? 'Sudah direkam' : terpasang.has(namaFile(t)) ? 'Sudah terpasang di situs' : '';
+      li.querySelector('small').textContent = baru ? 'Sudah direkam' : cariRekaman(terpasang, t) ? 'Sudah terpasang di situs' : '';
       li.classList.toggle('done', baru);
       li.querySelector('[data-act=putar]').disabled = !baru;
     });

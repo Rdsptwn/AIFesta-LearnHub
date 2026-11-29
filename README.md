@@ -65,6 +65,7 @@ Buka `http://localhost:8000`. Membuka `index.html` langsung dari folder tidak ja
 | `js/mascot.js` | maskot Festi si Kancil (SVG) |
 | `js/suara.js`, `js/rekam.js`, `js/olah-suara.js` | suara Festi dan studio rekaman |
 | `audio/` | rekaman suara asli dan `daftar.json` |
+| `tools/olah_audio.py` | membersihkan rekaman |
 | `js/cv.js`, `js/docx.js` | pembuat CV dan ekspor Word |
 | `js/kraepelin.js` | simulator Kraepelin |
 | `js/tutorial.js` | isi tutorial |
@@ -77,10 +78,14 @@ Soal di sini untuk latihan, bukan soal resmi. Sebagian disadur dari berkas latih
 
 ## Suara Festi
 
-Selama `audio/daftar.json` masih kosong, situs memakai suara bawaan perangkat. Untuk memakai suara asli:
+Rekaman suara asli ada di `audio/`. Kalimat yang belum punya rekaman (misalnya hitungan acak di Jago Hitung dan soal SD) memakai suara bawaan perangkat.
+
+Menambah atau mengganti rekaman:
 
 1. Buka `#/rekam` di situs (tautannya ada di bawah halaman Bermain).
-2. Pilih gaya Asli, Imut, atau Kartun, lalu rekam kalimatnya. Boleh dicicil.
-3. Unduh zip, ekstrak, dan unggah semua isinya ke folder `audio/`, termasuk `daftar.json`.
+2. Rekam di tempat sepi, tunggu sekitar satu detik setelah menekan Rekam, lalu bicara.
+3. Untuk hasil terbaik, pilih gaya **Asli**, unduh zip, ekstrak, lalu olah:
+   `python3 tools/olah_audio.py folder_hasil_ekstrak audio --nada 1.18` (butuh numpy, scipy, ffmpeg). Angka nada: 1 asli, 1.18 imut, 1.35 kartun.
+4. Tanpa diolah juga bisa: unggah isi zip ke folder `audio/`, termasuk `daftar.json`. File wav baru didahulukan daripada mp3 lama.
 
 Kalau teks soal TK atau permainan diubah, kalimat yang berubah perlu direkam ulang.

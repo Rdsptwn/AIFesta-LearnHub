@@ -25,7 +25,7 @@ function tone(notes) {
       const osc = audio.createOscillator(), gain = audio.createGain(), at = audio.currentTime + i * .11;
       osc.type = 'triangle';
       osc.frequency.value = freq;
-      gain.gain.setValueAtTime(.18, at);
+      gain.gain.setValueAtTime(.1, at);
       gain.gain.exponentialRampToValueAtTime(.001, at + .2);
       osc.connect(gain).connect(audio.destination);
       osc.start(at);

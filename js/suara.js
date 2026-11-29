@@ -8,7 +8,10 @@ export const bacaSoal = q => `${q.q}. ${q.o.join('. ')}`;
 
 export const bersih = t => String(t).replace(/[\p{Extended_Pictographic}️]/gu, ' ').replace(/\.{3}|_+/g, ' ')
   .replace(/\s+/g, ' ').replace(/ (?=[.,?!])/g, '').replace(/([.?!])(?: ?\.)+/g, '$1').trim();
-export const namaFile = t => bersih(t).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 150) + '.wav';
+export const namaDasar = t => bersih(t).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 150);
+export const namaFile = t => namaDasar(t) + '.wav';
+// wav (rekaman baru dari studio) didahulukan daripada mp3 (hasil olahan sebelumnya)
+export const cariRekaman = (daftar, t) => [namaFile(t), namaDasar(t) + '.mp3'].find(f => daftar.has(f));
 
 // semua kalimat yang bisa diganti rekaman; hitungan acak di Jago Hitung tetap suara perangkat
 export const naskah = bankTK => [
@@ -47,9 +50,11 @@ export function ucap(text) {
   diam();
   const mine = giliran;
   if (!rekaman) return siap?.then(() => { if (mine === giliran) ucap(text); });
-  const file = namaFile(text);
-  if (!rekaman.has(file)) return suaraPerangkat(text);
+  const file = cariRekaman(rekaman, text);
+  if (!file) return suaraPerangkat(text);
   pemutar ||= new Audio();
   pemutar.src = `audio/${file}`;
+  // file hilang atau rusak: tetap ada suara
+  pemutar.onerror = () => { if (mine === giliran) suaraPerangkat(text); };
   pemutar.play().catch(() => {});
 }
