@@ -81,7 +81,7 @@ function mainBody(m, color, width) {
   return s;
 }
 
-const IMAGE = size => `<w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:drawing><wp:inline><wp:extent cx="${size}" cy="${size}"/><wp:docPr id="1" name="Foto"/><a:graphic><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic><pic:nvPicPr><pic:cNvPr id="1" name="photo.jpeg"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="rIdPhoto"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${size}" cy="${size}"/></a:xfrm><a:prstGeom prst="ellipse"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
+const IMAGE = (size, align = 'center') => `<w:p><w:pPr><w:jc w:val="${align}"/></w:pPr><w:r><w:drawing><wp:inline><wp:extent cx="${size}" cy="${size}"/><wp:docPr id="1" name="Foto"/><a:graphic><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:pic><pic:nvPicPr><pic:cNvPr id="1" name="photo.jpeg"/><pic:cNvPicPr/></pic:nvPicPr><pic:blipFill><a:blip r:embed="rIdPhoto"/><a:stretch><a:fillRect/></a:stretch></pic:blipFill><pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${size}" cy="${size}"/></a:xfrm><a:prstGeom prst="ellipse"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r></w:p>`;
 
 function creativeBody(m, color, hasPhoto) {
   const white = 'FFFFFF';
@@ -107,7 +107,7 @@ export function buildDocx(m, { template = 'ats', color = '#17171c', photo = null
   const pro = template === 'ats', align = pro ? 'center' : undefined;
   const font = pro ? 'Times New Roman' : 'Arial';
   const body = creative ? creativeBody(m, acc, !!photo)
-    : para(run(m.name), { style: 'Title', align })
+    : (photo ? IMAGE(1005840, pro ? 'center' : 'left') : '') + para(run(m.name), { style: 'Title', align })
       + (m.role ? para(run(m.role, { b: true, size: 24 }), { after: 20, align }) : '')
       + (m.contacts.length ? para(run(m.contacts.join('  |  ')), { align }) : '')
       + mainBody(m, acc, 9906)
@@ -117,7 +117,7 @@ export function buildDocx(m, { template = 'ats', color = '#17171c', photo = null
   const style = (id, name, ppr, rpr) => `<w:style w:type="paragraph" w:styleId="${id}"><w:name w:val="${name}"/><w:basedOn w:val="Normal"/><w:next w:val="Normal"/><w:qFormat/><w:pPr>${ppr}</w:pPr><w:rPr>${rpr}</w:rPr></w:style>`;
   const styles = `${HEAD}<w:styles ${NS}><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="${font}" w:hAnsi="${font}" w:cs="${font}" w:eastAsia="${font}"/><w:sz w:val="${pro ? 21 : 20}"/></w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="60" w:line="252" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style>${style('Title', 'Title', '<w:spacing w:after="20"/>', `<w:b/>${pro ? '<w:caps/>' : ''}<w:color w:val="${acc}"/><w:sz w:val="40"/>`)}${style('Heading1', 'heading 1', '<w:keepNext/><w:spacing w:before="220" w:after="100"/><w:outlineLvl w:val="0"/>', `<w:b/><w:caps/><w:sz w:val="${pro ? 22 : 21}"/>`)}</w:styles>`;
   const numbering = `${HEAD}<w:numbering ${NS}><w:abstractNum w:abstractNumId="0"><w:lvl w:ilvl="0"><w:start w:val="1"/><w:numFmt w:val="bullet"/><w:lvlText w:val="•"/><w:pPr><w:ind w:left="360" w:hanging="240"/></w:pPr></w:lvl></w:abstractNum><w:num w:numId="1"><w:abstractNumId w:val="0"/></w:num></w:numbering>`;
-  const withPhoto = creative && photo;
+  const withPhoto = !!photo;
   const override = (part, type) => `<Override PartName="/word/${part}.xml" ContentType="${WML}.${type}+xml"/>`;
   return zip([
     ['[Content_Types].xml', `${HEAD}<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="jpeg" ContentType="image/jpeg"/>${override('document', 'document.main')}${override('styles', 'styles')}${override('numbering', 'numbering')}</Types>`],

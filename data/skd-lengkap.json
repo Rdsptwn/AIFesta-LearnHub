@@ -1,0 +1,31 @@
+{
+ "id": "skd-lengkap",
+ "title": "Simulasi SKD lengkap (110 soal)",
+ "category": "cpns",
+ "desc": "Susunan penuh seperti SKD: TWK 30, TIU 35, TKP 45 dalam 100 menit.",
+ "minutes": 100,
+ "source": "AIFesta LearnHub",
+ "combine": [
+  {
+   "bank": "skd-twk",
+   "sec": "TWK",
+   "pg": 65,
+   "max": 150
+  },
+  {
+   "bank": "skd-tiu",
+   "sec": "TIU",
+   "pg": 80,
+   "max": 175
+  },
+  {
+   "bank": "skd-tkp",
+   "sec": "TKP",
+   "pg": 166,
+   "max": 225
+  }
+ ],
+ "questions": [
+
+ ]
+}

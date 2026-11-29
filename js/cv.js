@@ -55,8 +55,10 @@ function formHtml(d, open) {
       <p><b>Warna</b> (tidak dipakai ATS Profesional)</p>${radios('color', COLORS, d.color)}
       <p><b>Bahasa judul bagian</b></p>${radios('lang', [['id', 'Indonesia'], ['en', 'English']], d.lang)}`)
     + box('diri', 'Data diri', `<div class="two">${field(d, 'nama', 'Nama lengkap', 'autocomplete="name"')}${field(d, 'posisi', 'Posisi yang dilamar')}${field(d, 'email', 'Email', 'type="email" autocomplete="email"')}${field(d, 'telp', 'Telepon', 'type="tel" autocomplete="tel"')}${field(d, 'kota', 'Kota domisili')}${field(d, 'link', 'LinkedIn atau portofolio')}</div>
-      <label>Foto (hanya tampil di desain Kreatif)<input type="file" id="cv-foto" accept="image/*"></label>
-      ${d.foto ? '<button type="button" class="btn small" data-act="nofoto">Hapus foto</button>' : ''}`)
+      <div class="photo">${d.foto ? `<img src="${esc(d.foto)}" alt="Foto terpasang">` : ''}
+        <div><label>${d.foto ? 'Ganti foto' : 'Foto (boleh dikosongkan)'}<input type="file" id="cv-foto" accept="image/*"></label>
+        <p class="meta" id="cv-foto-info" role="status">${d.foto ? 'Foto terpasang dan tampil di semua desain. Untuk portal lowongan, sering lebih aman tanpa foto.' : 'Pakai file JPG atau PNG.'}</p>
+        ${d.foto ? '<button type="button" class="btn small" data-act="nofoto">Hapus foto</button>' : ''}</div></div>`)
     + box('ringkasan', 'Ringkasan', area('ringkasan', 'Dua sampai tiga kalimat tentang kamu', d.ringkasan, 4, 'Lulusan SMK Akuntansi dengan pengalaman magang di bagian keuangan.'))
     + Object.entries(GROUPS).map(([k, [title]]) => box(k, title, groupHtml(d, k))).join('')
     + box('lain', 'Keahlian, bahasa, sertifikasi',
@@ -68,23 +70,33 @@ function formHtml(d, open) {
 function paperHtml(d) {
   const m = toModel(d), creative = d.template === 'kreatif';
   const ul = items => items.length ? `<ul>${items.map(v => `<li>${esc(v)}</li>`).join('')}</ul>` : '';
-  const head = `<header><h1>${esc(m.name || 'Nama Kamu')}</h1>${m.role ? `<p class="role">${esc(m.role)}</p>` : ''}${!creative && m.contacts.length ? `<p>${m.contacts.map(esc).join('  |  ')}</p>` : ''}</header>`;
+  const photo = d.foto ? `<img src="${esc(d.foto)}" alt="Foto">` : '';
+  const head = `<header>${creative ? '' : photo}<h1>${esc(m.name || 'Nama Kamu')}</h1>${m.role ? `<p class="role">${esc(m.role)}</p>` : ''}${!creative && m.contacts.length ? `<p>${m.contacts.map(esc).join('  |  ')}</p>` : ''}</header>`;
   const body = (m.summary ? `<section><h2>${m.titles.summary}</h2><p>${esc(m.summary)}</p></section>` : '')
     + m.groups.map(g => `<section><h2>${esc(g.title)}</h2>${g.entries.map(e => `<div class="item"><div class="item-head"><b>${esc(e.title || e.sub)}</b><span>${esc(e.date)}</span></div>${e.title && e.sub ? `<p><i>${esc(e.sub)}</i></p>` : ''}${ul(e.bullets)}</div>`).join('')}</section>`).join('');
   if (!creative) return head + body + m.lists.map(l => `<section><h2>${l.title}</h2>${l.inline ? `<p>${l.values.map(esc).join(', ')}</p>` : ul(l.values)}</section>`).join('');
-  return `<aside>${d.foto ? `<img src="${esc(d.foto)}" alt="Foto">` : ''}${m.contacts.length ? `<h2>${m.titles.contact}</h2>${ul(m.contacts)}` : ''}${m.lists.map(l => `<h2>${l.title}</h2>${ul(l.values)}`).join('')}</aside><div class="body">${head}${body}</div>`;
+  return `<aside>${photo}${m.contacts.length ? `<h2>${m.titles.contact}</h2>${ul(m.contacts)}` : ''}${m.lists.map(l => `<h2>${l.title}</h2>${ul(l.values)}`).join('')}</aside><div class="body">${head}${body}</div>`;
 }
 
-// potong tengah jadi persegi 400px supaya ringan disimpan
+// potong tengah jadi persegi 400px supaya ringan disimpan.
+// <img> dipakai karena membaca lebih banyak format daripada createImageBitmap.
 async function squarePhoto(file) {
-  const img = await createImageBitmap(file);
-  const side = Math.min(img.width, img.height);
-  const canvas = Object.assign(document.createElement('canvas'), { width: 400, height: 400 });
-  const ctx = canvas.getContext('2d');
-  ctx.fillStyle = '#fff';
-  ctx.fillRect(0, 0, 400, 400);
-  ctx.drawImage(img, (img.width - side) / 2, (img.height - side) / 2, side, side, 0, 0, 400, 400);
-  return canvas.toDataURL('image/jpeg', .85);
+  const url = URL.createObjectURL(file);
+  try {
+    const img = new Image();
+    img.src = url;
+    await img.decode();
+    const side = Math.min(img.naturalWidth, img.naturalHeight);
+    if (!side) throw new Error('ukuran gambar tidak terbaca');
+    const canvas = Object.assign(document.createElement('canvas'), { width: 400, height: 400 });
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#fff';
+    ctx.fillRect(0, 0, 400, 400);
+    ctx.drawImage(img, (img.naturalWidth - side) / 2, (img.naturalHeight - side) / 2, side, side, 0, 0, 400, 400);
+    return canvas.toDataURL('image/jpeg', .85);
+  } finally {
+    URL.revokeObjectURL(url);
+  }
 }
 
 export function cvPage(main) {
@@ -133,8 +145,13 @@ export function cvPage(main) {
   };
   form.onchange = async e => {
     if (e.target.id !== 'cv-foto' || !e.target.files[0]) return;
+    const info = form.querySelector('#cv-foto-info');
+    info.textContent = 'Memproses foto...';
     try { d.foto = await squarePhoto(e.target.files[0]); rebuild(); }
-    catch { alert('Foto tidak bisa dibaca. Coba file JPG atau PNG.'); }
+    catch {
+      info.textContent = 'Foto tidak bisa dibaca. Format HEIC dari iPhone belum didukung semua browser, jadi simpan dulu sebagai JPG atau PNG.';
+      e.target.value = '';
+    }
   };
 
   const fileName = () => `CV ${d.nama.trim() || 'AIFesta'}`.replace(/[\\/:*?"<>|]+/g, ' ');

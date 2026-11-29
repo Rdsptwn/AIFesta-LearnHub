@@ -3,6 +3,7 @@ import { readFileSync, existsSync, writeFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { isCorrect, points, maxPoints, scaledTarget } from '../js/score.js';
 import { toModel, buildDocx, crc32 } from '../js/docx.js';
+import { GENERATORS, memoryDeck } from '../js/soal-anak.js';
 
 const root = new URL('../', import.meta.url);
 const json = p => JSON.parse(readFileSync(new URL(p, root), 'utf8'));
@@ -54,4 +55,18 @@ for (const template of ['ats', 'modern', 'kreatif']) {
   assert.equal(String.fromCharCode(...file.slice(0, 2)), 'PK');
   if (process.argv[2]) writeFileSync(`${process.argv[2]}/${template}.docx`, file);
 }
+for (const [name, make] of Object.entries(GENERATORS)) for (let n = 0; n < 2000; n++) {
+  const r = make();
+  assert.equal(new Set(r.options).size, r.options.length, name);
+  assert.ok(r.answer >= 0 && r.answer < r.options.length, name);
+  if (name === 'hitung') assert.equal(+r.options[r.answer], r.count);
+  if (name === 'hitungcepat') {
+    const expected = r.op === '+' ? r.a + r.b : r.op === '−' ? r.a - r.b : r.a * r.b;
+    assert.ok(expected >= 0 && +r.options[r.answer] === expected);
+  }
+}
+const deck = memoryDeck();
+assert.equal(deck.length, 12);
+assert.equal(new Set(deck.map(c => c[0])).size, 6);
+
 console.log(`OK: ${ids.length} paket, ${total} soal, penilaian dan ekspor CV lolos.`);

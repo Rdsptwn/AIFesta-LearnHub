@@ -29,8 +29,69 @@ export const TUTORIALS = [
 <li>Jawab semua soal TKP. Pilihan apa pun masih memberi nilai.</li>
 <li>Sisakan beberapa menit untuk kembali ke soal bertanda. Tidak ada pengurangan nilai, jadi jangan biarkan kosong.</li>
 </ol>
-<p><a class="btn primary" href="#/paket/cpns-simulasi">Coba simulasi SKD mini</a></p>
+<p><a class="btn primary" href="#/paket/skd-lengkap">Simulasi SKD 110 soal</a> <a class="btn" href="#/paket/cpns-simulasi">Versi mini</a> <a class="btn" href="#/tutorial/materi-skd">Baca ringkasan materi</a></p>
 <p class="meta">Sumber: <a href="https://www.medcom.id/pendidikan/news-pendidikan/JKR2ZdpK-passing-grade-cpns-2026-ini-rincian-materi-jumlah-soal-dan-jadwalnya" target="_blank" rel="noopener">Medcom</a> dan <a href="https://www.detik.com/sumut/berita/d-8771883/menpan-rb-tetapkan-passing-grade-skd-cpns-2026-ini-rinciannya" target="_blank" rel="noopener">detikSumut</a>.</p>`
+  },
+  {
+    slug: 'materi-skd', group: 'CPNS', title: 'Ringkasan materi TWK, TIU, dan TKP',
+    desc: 'Fakta yang sering ditanyakan, rumus hitungan, dan cara membaca soal sikap.',
+    body: `
+<p class="note">Ringkasan ini untuk mengulang cepat. Untuk bunyi pasal yang persis, baca naskah resmi UUD 1945 dan undang-undangnya.</p>
+<h2>TWK: Pancasila dan sejarah</h2>
+<div class="table-scroll"><table><thead><tr><th>Sila</th><th>Isi</th><th>Lambang</th></tr></thead><tbody>
+<tr><td>1</td><td>Ketuhanan Yang Maha Esa</td><td>Bintang</td></tr>
+<tr><td>2</td><td>Kemanusiaan yang adil dan beradab</td><td>Rantai</td></tr>
+<tr><td>3</td><td>Persatuan Indonesia</td><td>Pohon beringin</td></tr>
+<tr><td>4</td><td>Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan</td><td>Kepala banteng</td></tr>
+<tr><td>5</td><td>Keadilan sosial bagi seluruh rakyat Indonesia</td><td>Padi dan kapas</td></tr>
+</tbody></table></div>
+<ul>
+<li>20 Mei 1908: Budi Utomo berdiri.</li>
+<li>28 Oktober 1928: Sumpah Pemuda.</li>
+<li>29 Mei – 1 Juni 1945: sidang pertama BPUPK. Pidato Soekarno 1 Juni menjadi Hari Lahir Pancasila.</li>
+<li>22 Juni 1945: Piagam Jakarta.</li>
+<li>17 Agustus 1945: Proklamasi. 18 Agustus 1945: PPKI mengesahkan UUD 1945.</li>
+<li>18–24 April 1955: Konferensi Asia-Afrika di Bandung, menghasilkan Dasasila Bandung.</li>
+</ul>
+<h2>TWK: UUD 1945</h2>
+<ul>
+<li>Diubah empat kali, 1999 sampai 2002.</li>
+<li>Tujuan negara (alinea keempat Pembukaan): melindungi segenap bangsa dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia.</li>
+<li>Pasal 1: negara kesatuan berbentuk republik, kedaulatan di tangan rakyat, Indonesia negara hukum.</li>
+<li>Pasal 7: Presiden menjabat lima tahun dan dapat dipilih kembali hanya untuk satu kali masa jabatan.</li>
+<li>Pasal 24C: Mahkamah Konstitusi menguji UU terhadap UUD, memutus sengketa kewenangan lembaga negara, pembubaran partai politik, dan perselisihan hasil pemilu.</li>
+<li>Pasal 30: bela pertahanan dan keamanan adalah hak dan kewajiban warga negara, lewat sistem pertahanan dan keamanan rakyat semesta.</li>
+<li>Pasal 37 ayat (5): bentuk Negara Kesatuan Republik Indonesia tidak dapat diubah.</li>
+<li>Urutan peraturan (UU 12/2011): UUD 1945, Tap MPR, UU atau Perppu, Peraturan Pemerintah, Peraturan Presiden, Perda Provinsi, Perda Kabupaten/Kota.</li>
+</ul>
+<h2>TWK: bela negara, integritas, bahasa</h2>
+<ul>
+<li>Nilai dasar bela negara (UU 23/2019): cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban, dan kemampuan awal bela negara.</li>
+<li>Hari Bela Negara, 19 Desember, mengenang Pemerintah Darurat Republik Indonesia (1948).</li>
+<li>Gratifikasi dilaporkan ke KPK paling lambat 30 hari kerja sejak diterima.</li>
+<li>Nasionalisme mencintai bangsa sambil menghormati bangsa lain. Chauvinisme merendahkan bangsa lain.</li>
+<li>Kata baku yang sering keliru: analisis, praktik, nasihat, izin, apotek, risiko.</li>
+<li><i>Di</i> sebagai kata depan dipisah (<i>di lemari</i>), sebagai awalan disambung (<i>disimpan</i>).</li>
+</ul>
+<h2>TIU: hitungan</h2>
+<div class="table-scroll"><table><thead><tr><th>Jenis</th><th>Cara</th><th>Contoh</th></tr></thead><tbody>
+<tr><td>Harga sebelum diskon</td><td>harga akhir ÷ (100% − diskon)</td><td>160.000 ÷ 80% = 200.000</td></tr>
+<tr><td>Bunga tunggal</td><td>modal × bunga setahun × bulan/12</td><td>2 juta × 6% × 6/12 = 60.000</td></tr>
+<tr><td>Pekerja dan hari</td><td>pekerja × hari tetap sama</td><td>6 orang × 10 hari = 5 orang × 12 hari</td></tr>
+<tr><td>Berpapasan</td><td>jarak ÷ jumlah kecepatan</td><td>150 ÷ (40 + 35) = 2 jam</td></tr>
+</tbody></table></div>
+<p>Untuk deret, cek berurutan: selisihnya, selisih dari selisih, perkaliannya, lalu kemungkinan dua deret yang berselang-seling.</p>
+<h2>TIU: logika dan gambar</h2>
+<ul>
+<li>Jika P maka Q. P terjadi, berarti Q. Q tidak terjadi, berarti P tidak terjadi.</li>
+<li>Jika P maka Q, jika Q maka R, berarti jika P maka R.</li>
+<li>"Semua A adalah B" tidak berarti semua B adalah A.</li>
+<li>Dua premis dengan "sebagian" hanya menghasilkan kesimpulan "sebagian", itu pun kalau kedua premis tersambung.</li>
+<li>Soal gambar: periksa putaran, pencerminan, jumlah unsur, dan arsiran satu per satu. Gambar yang dicerminkan tidak bisa didapat hanya dengan memutar.</li>
+</ul>
+<h2>TKP: soal sikap kerja</h2>
+<p>Aspek yang diuji: pelayanan publik, jejaring kerja, sosial budaya, teknologi informasi, profesionalisme, dan anti radikalisme. Pilihan bernilai tinggi biasanya bertindak sendiri sebatas wewenang, tetap sesuai aturan, memikirkan orang yang dilayani, dan melibatkan atasan atau rekan saat memang perlu. Pilihan yang diam, menyalahkan, atau melanggar aturan demi cepat selesai nilainya rendah.</p>
+<p><a class="btn primary" href="#/paket/skd-lengkap">Kerjakan simulasi SKD</a></p>`
   },
   {
     slug: 'bumn', group: 'BUMN', title: 'Persiapan tes BUMN',

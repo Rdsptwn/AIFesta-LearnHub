@@ -2,6 +2,8 @@ import { isAnswered, isCorrect, points, maxPoints, scaledTarget } from './score.
 import { TUTORIALS } from './tutorial.js';
 import { cvPage } from './cv.js';
 import { kraepelinPage } from './kraepelin.js';
+import { anakPage, gameTiles } from './anak.js';
+import { mascot } from './mascot.js';
 
 const CATS = {
   sekolah: 'Sekolah & kuliah', psikotes: 'Psikotes', bumn: 'BUMN', cpns: 'CPNS', toefl: 'TOEFL', luar: 'Luar negeri'
@@ -45,10 +47,15 @@ function home() {
         <a class="btn primary" href="#/latihan">Pilih paket latihan</a>
         <a class="btn" href="#/cv">Buat CV ATS</a>
       </div>
+      <div class="buddy">${mascot('hai', 'bob')}<p class="bubble">Halo, aku <b>Festi si Kancil</b>! Mau bermain dulu atau langsung latihan?</p></div>
     </div>
     <div class="try card" id="try" aria-live="polite"></div>
   </section>
   ${s ? `<section class="wrap resume card"><p>Kamu belum selesai di <b>${esc(s.title)}</b> (${s.v.filter(x => x !== null).length}/${s.items.length} terjawab).</p><a class="btn primary" href="#/kerjakan">Lanjutkan</a></section>` : ''}
+  <section class="wrap">
+    <h2>Taman bermain TK dan SD</h2>
+    ${gameTiles()}
+  </section>
   <section class="wrap">
     <h2>Mulai dari tingkatmu</h2>
     <ol class="ladder">${LADDER.map(([a, b, h], i) => `<li style="--i:${i}"><a href="#/${h}"><b>${a}</b><span>${b}</span></a></li>`).join('')}</ol>
@@ -124,7 +131,8 @@ function pack(id) {
     <h1>${esc(b.title)}</h1>
     <p class="lead">${esc(b.desc)}</p>
     <p class="meta">${n} soal · ${b.minutes} menit untuk semua soal · sumber: ${esc(b.source || '-')}</p>
-    ${b.combine ? `<p class="note">Target tiap bagian dihitung proporsional dari nilai ambang batas SKD 2026 formasi umum (TWK 65, TIU 80, TKP 166). Ini simulasi mini, jumlah soalnya jauh di bawah 110 soal asli.</p>` : ''}
+    ${b.combine ? `<p class="note">Target tiap bagian mengikuti nilai ambang batas SKD 2026 formasi umum (TWK 65, TIU 80, TKP 166)${n < 110 ? ', dihitung proporsional. Ini simulasi mini, jumlah soalnya jauh di bawah 110 soal asli' : ''}.</p>` : ''}
+    ${['TK', 'SD'].includes(b.level) ? `<div class="card kid-cta">${mascot('senang', 'bob')}<div><p><b>Mode anak</b><br>Tombol besar, soal bisa dibacakan, dan dapat bintang.</p><a class="btn primary big" href="#/bermain/paket/${b.id}">Main mode anak</a></div></div><h2>Mode biasa</h2>` : ''}
     <form id="start" class="card">
       <fieldset><legend>Cara mengerjakan</legend>
         <label class="pick"><input type="radio" name="mode" value="latihan" ${b.combine ? '' : 'checked'}><span><b>Latihan</b> Kunci dan pembahasan muncul setelah menjawab.</span></label>
@@ -220,7 +228,7 @@ function runner() {
     el('pos').textContent = `Soal ${k + 1} dari ${s.items.length}${q.sec ? ' · ' + q.sec : ''} · mode ${s.mode}`;
     el('bar').style.width = `${s.v.filter(x => x !== null).length / s.items.length * 100}%`;
     el('q').innerHTML = `${questionHtml(q, s.v[k], reveal)}
-      ${reveal && !q.s ? `<p class="verdict ${isCorrect(q, s.v[k]) ? 'ok' : 'bad'}">${isCorrect(q, s.v[k]) ? 'Jawabanmu benar.' : 'Jawabanmu belum tepat.'}</p>` : ''}
+      ${reveal && !q.s ? `<div class="verdict ${isCorrect(q, s.v[k]) ? 'ok' : 'bad'}">${mascot(isCorrect(q, s.v[k]) ? 'senang' : 'coba', 'mini')}<span>${isCorrect(q, s.v[k]) ? 'Jawabanmu benar.' : 'Jawabanmu belum tepat.'}</span></div>` : ''}
       <div class="qnav">
         <button type="button" class="btn" data-go="-1" ${k ? '' : 'disabled'}>Sebelumnya</button>
         <button type="button" class="btn flagbtn" aria-pressed="${s.flag[k]}">${s.flag[k] ? 'Hapus tanda ragu' : 'Tandai ragu'}</button>
@@ -320,6 +328,7 @@ function resultPage() {
   const wrongItems = r.items.filter((_, k) => wrong(k));
 
   view(`<section class="wrap narrow result">
+    ${mascot(r.pct >= 80 ? 'senang' : r.pct >= 55 ? 'hai' : 'coba', 'hero-mascot bob')}
     <p class="meta">${esc(r.title)} · mode ${r.mode}</p>
     <h1><span class="score">${r.pct}%</span> ${r.pct >= 80 ? 'Mantap, pertahankan.' : r.pct >= 55 ? 'Sudah lumayan. Cek yang meleset.' : 'Pelan-pelan, baca pembahasannya dulu.'}</h1>
     <p class="lead">${scored.length === qs.length ? `${right} benar dari ${qs.length} soal` : `${r.got} dari ${r.max} poin`}${empty ? ` · ${empty} kosong` : ''} · waktu ${clock(r.used)}</p>
@@ -349,7 +358,7 @@ function historyPage() {
   view(`<section class="wrap narrow"><h1>Riwayat latihan</h1>
     <p class="lead">Tersimpan hanya di perangkat dan browser ini.</p>
     ${h.length ? `<table><thead><tr><th>Paket</th><th>Tanggal</th><th>Soal</th><th>Nilai</th></tr></thead><tbody>${h.map(x => `<tr><td><a href="#/paket/${esc(x.id)}">${esc(x.title)}</a><small> ${esc(x.mode)}</small></td><td>${new Date(x.at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}</td><td>${x.n}</td><td>${x.pct}%</td></tr>`).join('')}</tbody></table><button type="button" class="link" id="wipe">Hapus riwayat</button>`
-    : '<p class="empty">Belum ada riwayat. <a href="#/latihan">Kerjakan satu paket</a> dan hasilnya muncul di sini.</p>'}
+    : mascot('mikir', 'hero-mascot') + '<p class="empty">Belum ada riwayat. <a href="#/latihan">Kerjakan satu paket</a> dan hasilnya muncul di sini.</p>'}
   </section>`, 'Riwayat');
   const w = document.getElementById('wipe');
   if (w) w.onclick = () => { if (confirm('Hapus semua riwayat?')) { store.del('ah-history'); historyPage(); } };
@@ -362,7 +371,7 @@ function tutorials(slug) {
   view(`<section class="wrap narrow"><h1>Tutorial</h1><ul class="packs one">${TUTORIALS.map(t => `<li><a href="#/tutorial/${t.slug}"><small>${t.group}</small><b>${t.title}</b><span>${t.desc}</span></a></li>`).join('')}</ul></section>`, 'Tutorial');
 }
 
-function notFound() { view('<section class="wrap narrow"><h1>Halaman tidak ditemukan</h1><p><a class="btn primary" href="#/">Kembali ke beranda</a></p></section>', 'Tidak ditemukan'); }
+function notFound() { view(`<section class="wrap narrow">${mascot('mikir', 'hero-mascot')}<h1>Halaman tidak ditemukan</h1><p><a class="btn primary" href="#/">Kembali ke beranda</a></p></section>`, 'Tidak ditemukan'); }
 
 function route() {
   cleanup(); cleanup = () => {};
@@ -373,6 +382,12 @@ function route() {
     '': home, latihan: () => catalog(CATS[a] ? a : '', b), paket: () => pack(a), kerjakan: runner, hasil: resultPage,
     riwayat: historyPage, tutorial: () => tutorials(a),
     cv: () => { document.title = 'Pembuat CV ATS · AIFesta LearnHub'; cleanup = cvPage(main) || cleanup; },
+    bermain: () => {
+      const bank = a === 'paket' ? banks.get(b) : null;
+      if (a === 'paket' && !['TK', 'SD'].includes(bank?.level)) return notFound();
+      document.title = 'Taman bermain · AIFesta LearnHub';
+      cleanup = anakPage(main, a, bank);
+    },
     kraepelin: () => { document.title = 'Simulator Kraepelin · AIFesta LearnHub'; cleanup = kraepelinPage(main) || cleanup; }
   };
   (pages[page] || notFound)();

@@ -61,6 +61,8 @@ Buka `http://localhost:8000`. Membuka `index.html` langsung dari folder tidak ja
 |---|---|
 | `js/app.js` | beranda, katalog, kuis, hasil, riwayat |
 | `js/score.js` | penilaian jawaban |
+| `js/anak.js`, `js/soal-anak.js` | taman bermain TK dan SD, pembuat soal permainan |
+| `js/mascot.js` | maskot Festi si Kancil (SVG) |
 | `js/cv.js`, `js/docx.js` | pembuat CV dan ekspor Word |
 | `js/kraepelin.js` | simulator Kraepelin |
 | `js/tutorial.js` | isi tutorial |
