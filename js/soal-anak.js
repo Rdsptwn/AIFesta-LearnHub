@@ -6,6 +6,9 @@ const pick = (rand, list) => list[Math.floor(rand() * list.length)];
 export const BENDA = [['🍎', 'apel'], ['🐟', 'ikan'], ['⭐', 'bintang'], ['🎈', 'balon'], ['🐥', 'anak ayam'], ['🍓', 'stroberi'], ['🚗', 'mobil'], ['🌸', 'bunga']];
 export const KATA = [['🍎', 'APEL'], ['⚽', 'BOLA'], ['🐑', 'DOMBA'], ['🐘', 'GAJAH'], ['🐟', 'IKAN'], ['🍊', 'JERUK'], ['🐱', 'KUCING'], ['🚗', 'MOBIL'], ['🍌', 'PISANG'], ['🏠', 'RUMAH'], ['🐄', 'SAPI'], ['🎩', 'TOPI'], ['🐍', 'ULAR'], ['🥕', 'WORTEL']];
 
+export const tanyaHitung = name => `Ada berapa ${name}? Sentuh satu-satu.`;
+export const tanyaHuruf = word => `${word.toLowerCase()}. Huruf pertamanya apa?`;
+
 // angka pilihan: jawaban benar ditambah tetangga terdekat, tidak ada yang negatif
 function numbers(rand, answer, count) {
   const set = new Set([answer]);
@@ -20,13 +23,13 @@ const round = (prompt, say, options, correct, extra = {}) => ({ prompt, say, opt
 export const GENERATORS = {
   hitung(rand = Math.random) {
     const [icon, name] = pick(rand, BENDA), n = int(rand, 1, 9);
-    const prompt = `Ada berapa ${name}? Sentuh satu-satu.`;
+    const prompt = tanyaHitung(name);
     return round(prompt, prompt, numbers(rand, n, 3), n, { icon, count: n });
   },
   huruf(rand = Math.random) {
     const [icon, word] = pick(rand, KATA), first = word[0];
     const others = mix(rand, 'ABDGIJKMPRSTUW'.split('').filter(c => c !== first)).slice(0, 2);
-    return round('Huruf apa yang hilang?', `${word.toLowerCase()}. Huruf pertamanya apa?`, mix(rand, [first, ...others]), first, { icon, blank: '_' + word.slice(1) });
+    return round('Huruf apa yang hilang?', tanyaHuruf(word), mix(rand, [first, ...others]), first, { icon, blank: '_' + word.slice(1) });
   },
   hitungcepat(rand = Math.random) {
     const op = pick(rand, ['+', '−', '×']);

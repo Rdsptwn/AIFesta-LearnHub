@@ -4,6 +4,8 @@ import assert from 'node:assert/strict';
 import { isCorrect, points, maxPoints, scaledTarget } from '../js/score.js';
 import { toModel, buildDocx, crc32 } from '../js/docx.js';
 import { GENERATORS, memoryDeck } from '../js/soal-anak.js';
+import { naskah, namaFile, bersih, bacaSoal } from '../js/suara.js';
+import { rapikan, ubahNada, wav } from '../js/olah-suara.js';
 
 const root = new URL('../', import.meta.url);
 const json = p => JSON.parse(readFileSync(new URL(p, root), 'utf8'));
@@ -68,5 +70,23 @@ for (const [name, make] of Object.entries(GENERATORS)) for (let n = 0; n < 2000;
 const deck = memoryDeck();
 assert.equal(deck.length, 12);
 assert.equal(new Set(deck.map(c => c[0])).size, 6);
+
+// suara: tiap kalimat punya nama file sendiri, dan teks yang diucapkan permainan ada di naskah
+const bankTK = JSON.parse(readFileSync(new URL('../data/tk-ceria.json', import.meta.url)));
+const kalimat = naskah(bankTK).flatMap(g => g[1]);
+const nama = new Set(kalimat.map(namaFile));
+assert.equal(nama.size, new Set(kalimat).size);
+for (const q of bankTK.questions) assert.ok(nama.has(namaFile(bacaSoal(q))), q.q);
+for (let n = 0; n < 500; n++) for (const g of ['hitung', 'huruf']) assert.ok(nama.has(namaFile(GENERATORS[g]().say)));
+assert.equal(bersih('Ada berapa apel? 🍎🍎. 2. 3'), 'Ada berapa apel? 2. 3');
+for (const file of JSON.parse(readFileSync(new URL('../audio/daftar.json', import.meta.url)))) assert.ok(readFileSync(new URL('../audio/' + file, import.meta.url)).length > 44, file);
+const nada = new Float32Array(2000).fill(0).map((_, i) => i > 500 && i < 1500 ? Math.sin(i / 5) * .3 : 0);
+const rapi = rapikan(nada, 1000);
+assert.ok(rapi.length > 998 && rapi.length < 1170 && Math.abs(Math.max(...rapi) - .9) < .01);
+assert.equal(rapikan(new Float32Array(100)), null);
+assert.equal(ubahNada(rapi, 1.25).length, Math.floor(rapi.length / 1.25));
+const w = wav(rapi);
+assert.equal(w.length, 44 + rapi.length * 2);
+assert.equal(String.fromCharCode(...w.slice(0, 4)), 'RIFF');
 
 console.log(`OK: ${ids.length} paket, ${total} soal, penilaian dan ekspor CV lolos.`);

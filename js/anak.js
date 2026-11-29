@@ -2,6 +2,7 @@
 import { esc, store } from './app.js';
 import { mascot } from './mascot.js';
 import { GENERATORS, memoryDeck } from './soal-anak.js';
+import { ucap, diam, bacaSoal, PUJIAN, SEMANGAT, SELESAI } from './suara.js';
 
 export const GAMES = [
   { id: 'hitung', title: 'Hitung Yuk', level: 'TK', icon: '🍎', desc: 'Sentuh dan hitung bendanya', speak: true },
@@ -13,7 +14,6 @@ export const gameTiles = () => `<ul class="games">${GAMES.map(g => `<li><a href=
 
 const ROUNDS = 8;
 const muted = () => store.get('ah-mute', false);
-const noEmoji = t => t.replace(/[\p{Extended_Pictographic}️]/gu, ' ').replace(/\.{3}|_+/g, ' ');
 let audio, memoryTimer;
 
 function tone(notes) {
@@ -33,14 +33,8 @@ function tone(notes) {
     });
   } catch { /* perangkat tanpa audio */ }
 }
-function say(text) {
-  if (muted() || !window.speechSynthesis) return;
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(noEmoji(String(text)));
-  u.lang = 'id-ID';
-  u.rate = .9;
-  speechSynthesis.speak(u);
-}
+const say = text => { if (!muted()) ucap(String(text)); };
+const acak = list => list[Math.floor(Math.random() * list.length)];
 function confetti(host) {
   const box = document.createElement('div');
   box.className = 'confetti';
@@ -58,7 +52,7 @@ function shell(main, title, back) {
     <div id="stage"></div></section>`;
   const mute = main.querySelector('#mute');
   const label = () => { mute.textContent = muted() ? 'Suara: mati' : 'Suara: nyala'; };
-  mute.onclick = () => { store.set('ah-mute', !muted()); if (muted()) window.speechSynthesis?.cancel(); label(); };
+  mute.onclick = () => { store.set('ah-mute', !muted()); if (muted()) diam(); label(); };
   label();
   return main.querySelector('#stage');
 }
@@ -67,12 +61,14 @@ const buddy = (mood, text) => `<div class="buddy">${mascot(mood, mood === 'senan
 function finishScreen(stage, key, stars, max, note, again) {
   const best = store.get('ah-stars', {});
   if (!(best[key] >= stars)) store.set('ah-stars', { ...best, [key]: stars });
-  stage.innerHTML = `<div class="card kid-done">${buddy(stars >= max / 2 ? 'senang' : 'hai', stars === max ? 'Hebat sekali! Semua bintang kamu dapat.' : 'Selesai! Kamu sudah berusaha dengan bagus.')}
+  const line = stars === max ? SELESAI.penuh : SELESAI.biasa;
+  stage.innerHTML = `<div class="card kid-done">${buddy(stars >= max / 2 ? 'senang' : 'hai', line)}
     <p class="stars" aria-label="${stars} dari ${max} bintang">${'<span class="on">★</span>'.repeat(stars)}${'<span>★</span>'.repeat(max - stars)}</p>
     <p class="lead">${note}</p>
     <div class="row"><button type="button" class="btn primary big" id="again">Main lagi</button><a class="btn big" href="#/bermain">Permainan lain</a></div></div>`;
   confetti(stage);
   tone([523, 659, 784, 1047]);
+  say(line);
   stage.querySelector('#again').onclick = again;
 }
 
@@ -87,12 +83,11 @@ function rounds(stage, key, list, autoSpeak) {
     stage.innerHTML = `<p class="meta">Soal ${k + 1} dari ${list.length} · ★ ${stars}</p>
       <div class="bar"><span style="width:${k / list.length * 100}%"></span></div>
       <div class="card kid-q"><p class="kid-prompt">${esc(r.prompt)}</p>
-        ${window.speechSynthesis ? '<button type="button" class="btn small" id="hear">Dengarkan soal</button>' : ''}
+        <button type="button" class="btn small" id="hear">Dengarkan soal</button>
         ${picture}
         <div class="choices ${r.options.some(o => o.length > 4) ? 'long' : ''}">${r.options.map((o, i) => `<button type="button" class="choice c${i % 4}" data-i="${i}">${esc(o)}</button>`).join('')}</div></div>
       <div id="fb">${buddy('hai', 'Pilih jawabanmu ya.')}</div>`;
-    const hear = stage.querySelector('#hear');
-    if (hear) hear.onclick = () => say(r.say);
+    stage.querySelector('#hear').onclick = () => say(r.say);
     if (autoSpeak) say(r.say);
     let counted = 0;
     stage.querySelectorAll('.thing').forEach(t => {
@@ -107,8 +102,9 @@ function rounds(stage, key, list, autoSpeak) {
         b.disabled = true;
         b.classList.add('no');
         tone([300, 240]);
-        fb.innerHTML = buddy('coba', 'Belum pas. Coba lagi, kamu pasti bisa!');
-        say('Coba lagi ya');
+        const line = acak(SEMANGAT);
+        fb.innerHTML = buddy('coba', line);
+        say(line);
         return;
       }
       if (!missed) stars++;
@@ -116,8 +112,9 @@ function rounds(stage, key, list, autoSpeak) {
       b.classList.add('yes');
       confetti(stage);
       tone([523, 659, 784]);
-      say('Benar');
-      fb.innerHTML = `${buddy('senang', `Benar! ${r.explain ? esc(r.explain) : ''}`)}<button type="button" class="btn primary big" id="next">${k < list.length - 1 ? 'Lanjut' : 'Lihat bintangku'}</button>`;
+      const line = acak(PUJIAN);
+      say(line);
+      fb.innerHTML = `${buddy('senang', `${line} ${r.explain ? esc(r.explain) : ''}`)}<button type="button" class="btn primary big" id="next">${k < list.length - 1 ? 'Lanjut' : 'Lihat bintangku'}</button>`;
       const next = fb.querySelector('#next');
       next.onclick = () => ++k < list.length ? show() : finishScreen(stage, key, stars, list.length, `${stars} dari ${list.length} soal langsung benar.`, () => { k = 0; stars = 0; show(); });
       next.focus();
@@ -170,7 +167,7 @@ const shuffled = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0])
 export function anakPage(main, game, bank) {
   if (bank) {
     const list = shuffled(bank.questions.filter(q => Array.isArray(q.o) && Number.isInteger(q.a) && !q.img && !q.p))
-      .slice(0, ROUNDS).map(q => ({ prompt: q.q, say: `${q.q}. ${q.o.join('. ')}`, options: q.o, answer: q.a, explain: q.e }));
+      .slice(0, ROUNDS).map(q => ({ prompt: q.q, say: bacaSoal(q), options: q.o, answer: q.a, explain: q.e }));
     rounds(shell(main, bank.title, `#/paket/${bank.id}`), bank.id, list, bank.level === 'TK');
   } else {
     const g = GAMES.find(g => g.id === game);
@@ -181,12 +178,13 @@ export function anakPage(main, game, bank) {
         ${buddy('hai', `Halo, aku Festi si Kancil! Mau main apa hari ini?${total ? ` Bintangmu: ★ ${total}.` : ''}`)}
         ${gameTiles()}
         <h2>Soal sekolah mode anak</h2>
-        <div class="row"><a class="btn big" href="#/bermain/paket/tk-ceria">Soal TK</a><a class="btn big" href="#/bermain/paket/sd-dasar">Soal SD</a></div></section>`;
+        <div class="row"><a class="btn big" href="#/bermain/paket/tk-ceria">Soal TK</a><a class="btn big" href="#/bermain/paket/sd-dasar">Soal SD</a></div>
+        <p class="meta">Untuk orang tua dan guru: <a href="#/rekam">ganti suara Festi dengan rekaman suara asli</a>.</p></section>`;
     } else {
       const stage = shell(main, g.title, '#/bermain');
       if (g.id === 'pasangan') memory(stage);
       else rounds(stage, g.id, Array.from({ length: ROUNDS }, () => GENERATORS[g.id]()), g.speak);
     }
   }
-  return () => { clearTimeout(memoryTimer); window.speechSynthesis?.cancel(); };
+  return () => { clearTimeout(memoryTimer); diam(); };
 }

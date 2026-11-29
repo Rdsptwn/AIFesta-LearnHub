@@ -32,7 +32,7 @@ export function toModel(d) {
 const CRC = Array.from({ length: 256 }, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xedb88320 ^ (n >>> 1) : n >>> 1; return n >>> 0; });
 export function crc32(bytes) { let c = ~0; for (const b of bytes) c = CRC[(c ^ b) & 255] ^ (c >>> 8); return ~c >>> 0; }
 
-function zip(files) {
+export function zip(files) {
   const enc = new TextEncoder(), out = [], dir = [];
   let offset = 0, dirSize = 0;
   const record = (size, fields) => {

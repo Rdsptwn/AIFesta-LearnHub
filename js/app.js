@@ -4,6 +4,7 @@ import { cvPage } from './cv.js';
 import { kraepelinPage } from './kraepelin.js';
 import { anakPage, gameTiles } from './anak.js';
 import { mascot } from './mascot.js';
+import { rekamPage } from './rekam.js';
 
 const CATS = {
   sekolah: 'Sekolah & kuliah', psikotes: 'Psikotes', bumn: 'BUMN', cpns: 'CPNS', toefl: 'TOEFL', luar: 'Luar negeri'
@@ -387,6 +388,10 @@ function route() {
       if (a === 'paket' && !['TK', 'SD'].includes(bank?.level)) return notFound();
       document.title = 'Taman bermain · AIFesta LearnHub';
       cleanup = anakPage(main, a, bank);
+    },
+    rekam: () => {
+      document.title = 'Studio suara · AIFesta LearnHub';
+      cleanup = rekamPage(main, banks.get('tk-ceria'));
     },
     kraepelin: () => { document.title = 'Simulator Kraepelin · AIFesta LearnHub'; cleanup = kraepelinPage(main) || cleanup; }
   };

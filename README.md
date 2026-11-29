@@ -63,6 +63,8 @@ Buka `http://localhost:8000`. Membuka `index.html` langsung dari folder tidak ja
 | `js/score.js` | penilaian jawaban |
 | `js/anak.js`, `js/soal-anak.js` | taman bermain TK dan SD, pembuat soal permainan |
 | `js/mascot.js` | maskot Festi si Kancil (SVG) |
+| `js/suara.js`, `js/rekam.js`, `js/olah-suara.js` | suara Festi dan studio rekaman |
+| `audio/` | rekaman suara asli dan `daftar.json` |
 | `js/cv.js`, `js/docx.js` | pembuat CV dan ekspor Word |
 | `js/kraepelin.js` | simulator Kraepelin |
 | `js/tutorial.js` | isi tutorial |
@@ -72,3 +74,13 @@ Buka `http://localhost:8000`. Membuka `index.html` langsung dari folder tidak ja
 ## Catatan
 
 Soal di sini untuk latihan, bukan soal resmi. Sebagian disadur dari berkas latihan pihak lain; pastikan kamu punya hak memakainya sebelum situs disebarluaskan.
+
+## Suara Festi
+
+Selama `audio/daftar.json` masih kosong, situs memakai suara bawaan perangkat. Untuk memakai suara asli:
+
+1. Buka `#/rekam` di situs (tautannya ada di bawah halaman Bermain).
+2. Pilih gaya Asli, Imut, atau Kartun, lalu rekam kalimatnya. Boleh dicicil.
+3. Unduh zip, ekstrak, dan unggah semua isinya ke folder `audio/`, termasuk `daftar.json`.
+
+Kalau teks soal TK atau permainan diubah, kalimat yang berubah perlu direkam ulang.
