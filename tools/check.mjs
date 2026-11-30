@@ -3,7 +3,7 @@ import { readFileSync, existsSync, writeFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { isCorrect, points, maxPoints, scaledTarget } from '../js/score.js';
 import { toModel, buildDocx, crc32 } from '../js/docx.js';
-import { GENERATORS, memoryDeck } from '../js/soal-anak.js';
+import { GENERATORS, memoryDeck, sapu, garisHuruf, bagiPapan } from '../js/soal-anak.js';
 import { naskah, namaFile, namaDasar, cariRekaman, bersih, bacaSoal } from '../js/suara.js';
 import { rapikan, ubahNada, wav } from '../js/olah-suara.js';
 import { arab } from '../js/arab.js';
@@ -27,7 +27,10 @@ for (const id of ids) {
     if (!(k >= min && k <= max)) bad(`kelas ${k} tidak cocok dengan level ${b.level}`);
     kelasTerisi.add(k);
   }
-  (b.materi || []).forEach((m, i) => { if (!m.t || !(m.ar || m.arti)) bad(`materi ${i + 1} tidak lengkap`); });
+  (b.materi || []).forEach((m, i) => {
+    if (!m.t || !(m.ar || m.arti)) bad(`materi ${i + 1} tidak lengkap`);
+    if (m.img && !existsSync(new URL(m.img, root))) bad(`materi ${i + 1} gambar hilang ${m.img}`);
+  });
   for (const c of b.combine || []) if (!ids.includes(c.bank)) bad(`combine ke paket tak dikenal ${c.bank}`);
   if (!b.combine && !b.questions.length) bad('kosong');
   b.questions.forEach((q, i) => {
@@ -119,4 +122,61 @@ const w = wav(rapi);
 assert.equal(w.length, 44 + rapi.length * 2);
 assert.equal(String.fromCharCode(...w.slice(0, 4)), 'RIFF');
 
-console.log(`OK: ${ids.length} paket, ${total} soal, penilaian dan ekspor CV lolos.`);
+// aktivitas bergambar
+const arabAngka = n => String(n).replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+const aktivitas = json('data/aktivitas.json').topik;
+let kegiatan = 0;
+const cekGambar = x => {
+  if (typeof x === 'string') { if (x.startsWith('img/')) assert.ok(existsSync(new URL(x, root)), `gambar hilang ${x}`); }
+  else if (x && typeof x === 'object') Object.values(x).forEach(cekGambar);
+};
+cekGambar(aktivitas);
+for (const t of aktivitas) {
+  for (const p of t.paket) assert.ok(ids.includes(p), `${t.id}: paket ${p} tidak ada`);
+  assert.equal(new Set(t.kegiatan.map(k => k.id)).size, t.kegiatan.length, `${t.id}: id kembar`);
+  for (const k of t.kegiatan) {
+    kegiatan++;
+    const at = `${t.id}/${k.id}`;
+    assert.ok(['pilih', 'cocok', 'susun', 'warna', 'lukis', 'cari'].includes(k.jenis), at);
+    if (k.jenis === 'cocok') {
+      const semua = k.set ? k.set.flat() : k.pasangan;
+      assert.ok(semua.length > 1 && semua.every(p => (p.a.t || p.a.img) && p.b.t), at);
+      for (let n = 0; n < 200; n++) for (const papan of k.set || bagiPapan(k.pasangan, k.pasang, k.ronde)) {
+        assert.ok(papan.length > 1, at);
+        assert.equal(new Set(papan.map(p => p.b.t)).size, papan.length, `${at}: jawaban kembar sepapan`);
+      }
+      continue;
+    }
+    assert.ok(k.soal.length, at);
+    for (const s of k.soal) {
+      if (k.jenis === 'pilih') {
+        assert.equal(new Set(s.o).size, s.o.length, `${at}: opsi kembar ${s.q}`);
+        assert.ok(s.q && s.say && s.o[s.a] !== undefined, `${at}: kunci ${s.q}`);
+        if (s.hitung) {
+          const [x, op, y] = s.hitung;
+          assert.equal(s.o[s.a], arabAngka(op === '+' ? x + y : x - y), `${at}: hitungan ${s.hitung.join(' ')}`);
+          if (s.tanda) assert.equal(s.tanda, `${op} ${arabAngka(y)}`);
+        }
+      }
+      if (k.jenis === 'susun') {
+        assert.ok(s.kosong.length && s.kosong.every(i => s.slot[i] !== undefined), at);
+        for (const i of s.kosong) assert.ok(s.chip.includes(s.slot[i]), `${at}: pilihan ${s.slot[i]} tidak ada`);
+        if (s.latin !== undefined) assert.equal(s.slot.join(''), arabAngka(s.latin));
+      }
+      if (k.jenis === 'warna') assert.ok(s.target >= 1 && s.target <= s.tokoh.length && s.q.includes(arabAngka(s.target)), at);
+      if (k.jenis === 'lukis') assert.ok(s.img && (k.mode === 'tebalkan' || s.topeng), at);
+      if (k.jenis === 'cari') for (const [kata] of s.kata) {
+        const kotak = s.grid.flatMap((r, i) => [...r].map((_, j) => [i, j]));
+        assert.ok(kotak.some(a => kotak.some(b => garisHuruf(s.grid, a, b).huruf === kata)), `${at}: ${kata} tidak ada di kotak`);
+      }
+    }
+  }
+}
+assert.equal(garisHuruf(['AB', 'CD'], [1, 1], [0, 0]).huruf, 'DA');
+assert.equal(garisHuruf(['ABC', 'DEF'], [0, 0], [1, 2]).huruf, '');
+const kena = new Uint8Array(2);
+assert.ok(sapu([[0, 0], [100, 0]], kena, [3, 4], 5));
+assert.ok(!sapu([[0, 0], [100, 0]], kena, [50, 0], 5));
+assert.deepEqual([...kena], [1, 0]);
+
+console.log(`OK: ${ids.length} paket, ${total} soal, ${kegiatan} aktivitas bergambar, penilaian dan ekspor CV lolos.`);

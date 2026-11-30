@@ -161,7 +161,7 @@ Soal dari PDF sudah diperiksa ulang. Daftar ini mencatat soal yang dibuang, dipe
 
 ## Materi TK agama (`tk-angka-arab`, `tk-asmaul-husna-*`, `tk-bulan-hijriah`, `tk-doa-harian`, `tk-hadits-pendek`)
 
-Soalnya ditulis baru. Gambar dan tata letak lembar kerja sumber tidak disalin. Beberapa bagian berkas sumber diubah. Mohon dicek guru agama sebelum dipakai mengajar.
+Soal pilihan ganda di paket TK ditulis baru. Gambar di `img/tk/` dipotong dari lima lembar kerja buatan pemilik situs (Kertas Anak Muslim Kreatif) dan dipakai di aktivitas bergambar serta kartu doa dan hadits. Beberapa bagian berkas sumber diubah. Mohon dicek guru agama sebelum dipakai mengajar.
 
 | Bagian | Di berkas sumber | Di situs |
 |---|---|---|
@@ -178,6 +178,19 @@ Soalnya ditulis baru. Gambar dan tata letak lembar kerja sumber tidak disalin. B
 | Hadits paling bermanfaat | HR. Tirmidzi | HR. Thabrani |
 | Hadits "afdhalul iman ash-shabru was samahah" | HR. Bukhari | Tidak dimasukkan, sumbernya meragukan |
 | Hadits tentang kiamat | Ada | Tidak dimasukkan untuk anak TK |
+
+### Aktivitas bergambar: yang berbeda dari lembar kerja
+
+| Lembar sumber | Di situs |
+|---|---|
+| Tulis angka atau hasil hitungan | Dijawab dengan memilih tombol angka Arab |
+| Menghitung jumlah, deret angka bawah gambar memuat ٧ dua kali dan tidak ada ٥ | Pilihan ١ sampai ٩ lengkap |
+| Gunting dan tempel nama bulan | Sentuh nama bulan untuk mengisi kotak |
+| Mewarnai gambar | Sentuh gambar untuk memberi satu warna; angka besar diwarnai dengan jari |
+| Tarik garis doa dan hadits bergambar | Kegiatan tambahan. Hanya gambar yang maksudnya bisa ditebak: 14 doa dan 8 hadits |
+| Benar atau salah, perang Khandaq | Jawabannya "salah" mengikuti lembar sumber. Pembahasan tidak menyebut bulan pengganti karena riwayatnya berbeda-beda |
+| Gambar judul hadits yang dobel dan hadits yang tidak dimasukkan | Tidak dipakai |
+| Soal uraian Asmaul Husna dan lembar centang doa harian | Tidak dibuat versi interaktifnya |
 
 ### Riwayat yang perlu diputuskan guru
 

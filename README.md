@@ -65,6 +65,8 @@ Buka `http://localhost:8000`. Membuka `index.html` langsung dari folder tidak ja
 | `js/app.js` | beranda, katalog, kuis, hasil, riwayat |
 | `js/score.js` | penilaian jawaban |
 | `js/anak.js`, `js/soal-anak.js` | taman bermain TK dan SD, pembuat soal permainan |
+| `js/lembar.js` | aktivitas bergambar TK dan kelas 1 (tarik garis, hitung, mewarnai, menebalkan, susun, cari kata) |
+| `data/aktivitas.json`, `img/tk/` | isi dan gambar aktivitas bergambar |
 | `js/mascot.js` | maskot Festi si Kancil (SVG) |
 | `js/suara.js`, `js/rekam.js`, `js/olah-suara.js` | suara Festi dan studio rekaman |
 | `audio/` | rekaman suara asli dan `daftar.json` |
@@ -78,6 +80,21 @@ Buka `http://localhost:8000`. Membuka `index.html` langsung dari folder tidak ja
 ## Catatan
 
 Soal di sini untuk latihan, bukan soal resmi. Sebagian disadur dari berkas latihan pihak lain; pastikan kamu punya hak memakainya sebelum situs disebarluaskan.
+
+## Aktivitas bergambar
+
+Semua isinya ada di `data/aktivitas.json`, dikelompokkan per topik. Tiap kegiatan punya `jenis`:
+
+| `jenis` | Isi yang dibutuhkan |
+|---|---|
+| `pilih` | `soal`: `q`, `say` (dibacakan), `o`, `a`, opsional `gambar`, `alt`, `tanda` (misalnya `+ ٢`) |
+| `cocok` | `pasangan` berisi `{ "a": {"img", "t"}, "b": {"t"} }`, ditambah `pasang` (per papan) dan `ronde` |
+| `susun` | `soal`: `slot` (jawaban lengkap), `kosong` (indeks yang harus diisi), `chip` (pilihan) |
+| `warna` | `soal`: `target` dan `tokoh` berisi gambar serta topeng PNG bagian yang diwarnai |
+| `lukis` | `mode` `warnai` atau `tebalkan`; `soal`: `angka`, `img`, dan `topeng` untuk mewarnai |
+| `cari` | `soal`: `grid` huruf dan `kata` |
+
+`ambil` membatasi jumlah soal yang diacak tiap main. Setelah mengubahnya, jalankan `node tools/check.mjs`.
 
 ## Suara Festi
 

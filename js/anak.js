@@ -16,7 +16,7 @@ const ROUNDS = 8;
 const muted = () => store.get('ah-mute', false);
 let audio, memoryTimer;
 
-function tone(notes) {
+export function tone(notes) {
   if (muted()) return;
   try {
     audio ||= new AudioContext();
@@ -33,10 +33,10 @@ function tone(notes) {
     });
   } catch { /* perangkat tanpa audio */ }
 }
-const say = text => { if (!muted()) ucap(String(text)); };
-const acak = list => list[Math.floor(Math.random() * list.length)];
+export const say = text => { if (!muted()) ucap(String(text)); };
+export const acak = list => list[Math.floor(Math.random() * list.length)];
 const namaPaket = b => b.kelas?.length === 1 ? `Kelas ${b.kelas[0]}` : b.title.replace(/^[^:]+: (.)/, (_, c) => c.toUpperCase());
-function confetti(host) {
+export function confetti(host) {
   const box = document.createElement('div');
   box.className = 'confetti';
   box.setAttribute('aria-hidden', 'true');
@@ -46,7 +46,7 @@ function confetti(host) {
   setTimeout(() => box.remove(), 1600);
 }
 
-function shell(main, title, back) {
+export function shell(main, title, back) {
   main.innerHTML = `<section class="wrap narrow kids">
     <div class="kid-bar"><a class="back" href="${back}">← Kembali</a><button type="button" class="btn small" id="mute"></button></div>
     <h1>${esc(title)}</h1>
@@ -57,9 +57,9 @@ function shell(main, title, back) {
   label();
   return main.querySelector('#stage');
 }
-const buddy = (mood, text) => `<div class="buddy">${mascot(mood, mood === 'senang' ? 'jump' : 'bob')}<p class="bubble" role="status">${text}</p></div>`;
+export const buddy = (mood, text) => `<div class="buddy">${mascot(mood, mood === 'senang' ? 'jump' : 'bob')}<p class="bubble" role="status">${text}</p></div>`;
 
-function finishScreen(stage, key, stars, max, note, again) {
+export function finishScreen(stage, key, stars, max, note, again) {
   const best = store.get('ah-stars', {});
   if (!(best[key] >= stars)) store.set('ah-stars', { ...best, [key]: stars });
   const line = stars === max ? SELESAI.penuh : SELESAI.biasa;
@@ -74,12 +74,12 @@ function finishScreen(stage, key, stars, max, note, again) {
 }
 
 // permainan pilih jawaban; salah boleh dicoba lagi, bintang hanya untuk tebakan pertama
-function rounds(stage, key, list, autoSpeak) {
+export function rounds(stage, key, list, autoSpeak) {
   let k = 0, stars = 0;
   const show = () => {
     const r = list[k];
     let missed = false;
-    const picture = r.count ? `<div class="things">${Array.from({ length: r.count }, () => `<button type="button" class="thing" aria-label="benda">${r.icon}</button>`).join('')}</div>`
+    const picture = r.art ? r.art : r.count ? `<div class="things">${Array.from({ length: r.count }, () => `<button type="button" class="thing" aria-label="benda">${r.icon}</button>`).join('')}</div>`
       : r.blank ? `<p class="word"><span aria-hidden="true">${r.icon}</span> ${r.blank.split('').join(' ')}</p>` : '';
     stage.innerHTML = `<p class="meta">Soal ${k + 1} dari ${list.length} · ★ ${stars}</p>
       <div class="bar"><span style="width:${k / list.length * 100}%"></span></div>
@@ -165,7 +165,7 @@ function memory(stage) {
 
 const shuffled = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
 
-export function anakPage(main, game, bank, banks) {
+export function anakPage(main, game, bank, banks, bergambar = '') {
   if (bank) {
     const list = shuffled(bank.questions.filter(q => Array.isArray(q.o) && Number.isInteger(q.a) && !q.img && !q.p))
       .slice(0, ROUNDS).map(q => ({ prompt: q.q, say: q.baca || bacaSoal(q), options: q.o, answer: q.a, explain: q.e }));
@@ -179,6 +179,8 @@ export function anakPage(main, game, bank, banks) {
       const total = Object.values(stars).reduce((a, b) => a + b, 0);
       main.innerHTML = `<section class="wrap kids"><h1>Taman bermain</h1>
         ${buddy('hai', `Halo, aku Festi si Kancil! Mau main apa hari ini?${total ? ` Bintangmu: ★ ${total}.` : ''}`)}
+        ${bergambar}
+        <h2>Permainan cepat</h2>
         ${gameTiles()}
         ${['TK', 'SD'].map(l => `<h2>Soal ${l} mode anak</h2>
         <div class="row">${banks.filter(b => b.level === l).map(b => `<a class="btn big" href="#/bermain/paket/${b.id}">${esc(namaPaket(b))}</a>`).join('')}</div>`).join('')}

@@ -6,6 +6,7 @@ import { anakPage, gameTiles } from './anak.js';
 import { mascot } from './mascot.js';
 import { rekamPage } from './rekam.js';
 import { arab } from './arab.js';
+import { lembarPage, lembarTiles } from './lembar.js';
 
 const CATS = {
   sekolah: 'Sekolah & kuliah', psikotes: 'Psikotes', bumn: 'BUMN', cpns: 'CPNS', toefl: 'TOEFL', luar: 'Luar negeri'
@@ -23,12 +24,13 @@ const LETTERS = 'ABCDEFGH';
 const main = document.getElementById('main');
 const banks = new Map();
 let cleanup = () => {};
+let aktivitas = null;
 
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 // teks soal: aman untuk HTML, teks Arab diberi huruf yang sesuai
 export const teks = s => arab(esc(s));
 export const materiHtml = b => b.materi ? `<details class="materi"><summary>Pelajari dulu (${b.materi.length} kartu)</summary><ul>${b.materi.map(m => `<li>
-  <b>${esc(m.t)}</b>${m.ar ? `<p class="arab" lang="ar" dir="rtl">${esc(m.ar)}</p>` : ''}${m.latin ? `<p><i>${teks(m.latin)}</i></p>` : ''}${m.arti ? `<p>${esc(m.arti)}</p>` : ''}${m.ref ? `<small>${esc(m.ref)}</small>` : ''}</li>`).join('')}</ul></details>` : '';
+  ${m.img ? `<img src="${esc(m.img)}" alt="" loading="lazy">` : ''}<b>${esc(m.t)}</b>${m.ar ? `<p class="arab" lang="ar" dir="rtl">${esc(m.ar)}</p>` : ''}${m.latin ? `<p><i>${teks(m.latin)}</i></p>` : ''}${m.arti ? `<p>${esc(m.arti)}</p>` : ''}${m.ref ? `<small>${esc(m.ref)}</small>` : ''}</li>`).join('')}</ul></details>` : '';
 export const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } },
@@ -64,6 +66,7 @@ function home() {
   ${s ? `<section class="wrap resume card"><p>Kamu belum selesai di <b>${esc(s.title)}</b> (${s.v.filter(x => x !== null).length}/${s.items.length} terjawab).</p><a class="btn primary" href="#/kerjakan">Lanjutkan</a></section>` : ''}
   <section class="wrap">
     <h2>Taman bermain TK dan SD</h2>
+    ${aktivitasLink()}
     ${gameTiles()}
   </section>
   <section class="wrap">
@@ -113,6 +116,7 @@ function catalog(cat, level, kelas) {
     <nav class="chips" aria-label="Kategori">${chips.map(([k, n]) => `<a href="#/latihan${k ? '/' + k : ''}" ${k === (cat || '') ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
     ${cat === 'sekolah' ? `<nav class="chips sub" aria-label="Tingkat">${['', 'TK', 'SD', 'SMP', 'SMA', 'Kuliah'].map(l => chip(l ? '/' + l : '', namaTingkat(l) || 'Semua tingkat', l === (level || ''))).join('')}</nav>` : ''}
     ${cat === 'sekolah' && KELAS[level] ? `<nav class="chips sub" aria-label="Kelas">${[0, ...KELAS[level]].map(k => chip(`/${level}${k ? '/' + k : ''}`, k ? `Kelas ${k}` : 'Semua kelas', k === (kelas || 0))).join('')}</nav>` : ''}
+    ${level === 'TK' || kelas === 1 ? aktivitasLink() : ''}
     <label class="search"><span class="sr">Cari paket</span><input type="search" id="find" placeholder="Cari paket, misalnya deret atau AKHLAK"></label>
     <ul class="packs" id="packs"></ul>
   </section>`, cat ? CATS[cat] : 'Latihan');
@@ -132,11 +136,16 @@ function catalog(cat, level, kelas) {
   draw();
 }
 
+// ajakan ke aktivitas bergambar TK dan kelas 1
+const aktivitasLink = t => aktivitas ? `<a class="card promo act-link" href="#/bermain/lembar${t ? '/' + t.id : ''}"><img src="${esc((t || aktivitas.topik[0]).kegiatan[0].ikon || aktivitas.topik[0].kegiatan[0].ikon)}" alt="">
+  <span><b>Aktivitas bergambar${t ? `: ${esc(t.judul)}` : ' TK dan kelas 1'}</b><span>Tarik garis, hitung gambar, mewarnai, dan susun kata.</span></span></a>` : '';
+
 const size = b => b.combine ? b.combine.reduce((n, c) => n + banks.get(c.bank).questions.length, 0) : b.questions.length;
 
 function pack(id) {
   const b = banks.get(id);
   if (!b) return notFound();
+  const topik = aktivitas?.topik.find(t => t.paket.includes(b.id));
   const n = size(b);
   const fixedOrder = b.combine || b.questions.some(q => q.p || q.sec);
   const counts = [10, 25, 50].filter(x => x < n && !b.combine);
@@ -146,6 +155,7 @@ function pack(id) {
     <p class="lead">${esc(b.desc)}</p>
     <p class="meta">${n} soal · ${b.minutes} menit untuk semua soal · sumber: ${esc(b.source || '-')}</p>
     ${materiHtml(b)}
+    ${topik ? aktivitasLink(topik) : ''}
     ${b.combine ? `<p class="note">Target tiap bagian mengikuti nilai ambang batas SKD 2026 formasi umum (TWK 65, TIU 80, TKP 166)${n < 110 ? ', dihitung proporsional. Ini simulasi mini, jumlah soalnya jauh di bawah 110 soal asli' : ''}.</p>` : ''}
     ${['TK', 'SD'].includes(b.level) ? `<div class="card kid-cta">${mascot('senang', 'bob')}<div><p><b>Mode anak</b><br>Tombol besar, soal bisa dibacakan, dan dapat bintang.</p><a class="btn primary big" href="#/bermain/paket/${b.id}">Main mode anak</a></div></div><h2>Mode biasa</h2>` : ''}
     <form id="start" class="card">
@@ -398,10 +408,15 @@ function route() {
     riwayat: historyPage, tutorial: () => tutorials(a),
     cv: () => { document.title = 'Pembuat CV ATS · AIFesta LearnHub'; cleanup = cvPage(main) || cleanup; },
     bermain: () => {
+      if (a === 'lembar') {
+        document.title = 'Aktivitas bergambar · AIFesta LearnHub';
+        const beres = lembarPage(main, aktivitas, b, c);
+        return beres ? void (cleanup = beres) : notFound();
+      }
       const bank = a === 'paket' ? banks.get(b) : null;
       if (a === 'paket' && !['TK', 'SD'].includes(bank?.level)) return notFound();
       document.title = 'Taman bermain · AIFesta LearnHub';
-      cleanup = anakPage(main, a, bank, list().filter(b => ['TK', 'SD'].includes(b.level)));
+      cleanup = anakPage(main, a, bank, list().filter(b => ['TK', 'SD'].includes(b.level)), aktivitas ? lembarTiles(aktivitas) : '');
     },
     rekam: () => {
       document.title = 'Studio suara · AIFesta LearnHub';
@@ -423,10 +438,12 @@ document.querySelector('.skip').onclick = e => { e.preventDefault(); main.focus(
 async function load() {
   const json = async url => { const r = await fetch(url); if (!r.ok) throw new Error(`${url}: ${r.status}`); return r.json(); };
   const ids = await json('data/index.json');
+  const lembar = json('data/aktivitas.json').catch(e => { console.error(e); return null; });
   const got = await Promise.allSettled(ids.map(id => json(`data/${id}.json`)));
   got.forEach((g, i) => g.status === 'fulfilled' ? banks.set(g.value.id, g.value) : console.error(ids[i], g.reason));
   // paket gabungan hanya dipakai kalau semua bahannya termuat
   for (const b of list()) if (b.combine?.some(c => !banks.has(c.bank))) banks.delete(b.id);
+  aktivitas = await lembar;
   addEventListener('hashchange', () => { route(); if (location.hash !== '#main') scrollTo(0, 0); });
   route();
 }

@@ -43,3 +43,31 @@ export const GENERATORS = {
 };
 
 export const memoryDeck = (rand = Math.random, pairs = 6) => mix(rand, mix(rand, BENDA).slice(0, pairs).flatMap(x => [x, x]));
+
+// mewarnai dan menebalkan: tandai titik sasaran di sekitar jari; hasilnya true kalau jari masih di jalur
+export function sapu(sasaran, kena, [x, y], r) {
+  let dekat = false;
+  sasaran.forEach(([sx, sy], i) => { if ((sx - x) ** 2 + (sy - y) ** 2 <= r * r) { kena[i] = 1; dekat = true; } });
+  return dekat;
+}
+
+// cari kata: huruf dari kotak a ke kotak b ([baris, kolom]) kalau segaris, kalau tidak string kosong
+export function garisHuruf(grid, a, b) {
+  const db = b[0] - a[0], dk = b[1] - a[1], n = Math.max(Math.abs(db), Math.abs(dk));
+  if (db && dk && Math.abs(db) !== Math.abs(dk)) return { huruf: '', kotak: [] };
+  const kotak = Array.from({ length: n + 1 }, (_, i) => [a[0] + Math.sign(db) * i, a[1] + Math.sign(dk) * i]);
+  return { huruf: kotak.map(([r, c]) => grid[r][c]).join(''), kotak };
+}
+
+// tarik garis: ambil beberapa pasangan per papan; teks atau makna yang mirip tidak boleh sepapan
+export function bagiPapan(pool, pasang, ronde, rand = Math.random) {
+  let sisa = mix(rand, pool);
+  const mirip = (x, y) => x.b.t === y.b.t || [...(x.mirip || '')].some(c => (y.mirip || '').includes(c));
+  return Array.from({ length: ronde }, () => {
+    const papan = [];
+    for (const p of sisa) if (papan.length < pasang && !papan.some(q => mirip(p, q))) papan.push(p);
+    sisa = sisa.filter(p => !papan.includes(p));
+    return papan;
+  }).filter(p => p.length > 1);
+}
+export const acakUrutan = (list, rand = Math.random) => mix(rand, list);

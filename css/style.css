@@ -379,3 +379,87 @@ legend { font-weight: 800; margin-bottom: 8px; padding: 0; }
 .materi .arab { font-size: 1.9rem; line-height: 2; }
 .materi small { display: block; margin-top: 6px; color: var(--muted); }
 .materi p [lang="ar"] { font-size: 1.3em; }
+
+/* aktivitas bergambar: gambar lembar kerja selalu di atas putih, juga di mode gelap */
+.acts { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(46%, 190px), 1fr)); }
+.acts a { display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; padding: 12px; border: 2px solid var(--line); border-bottom-width: 6px; border-radius: 20px; background: var(--card); color: var(--ink); text-align: center; text-decoration: none; transition: border-color .15s, transform .15s; }
+.acts a:hover { border-color: var(--accent); transform: translateY(-3px); }
+.acts img, .acts a > span { width: 100%; height: 104px; object-fit: contain; padding: 8px; border-radius: 12px; background: #fff; }
+.acts a > span { display: grid; place-items: center; color: #1b2140; font-size: 2.8rem; }
+.acts b { font-size: 1.05rem; font-weight: 800; line-height: 1.3; }
+.acts small { color: var(--muted); line-height: 1.4; }
+.act-link { display: flex; align-items: center; gap: 16px; margin: 16px 0; }
+.act-link img { flex: none; width: 88px; height: 72px; object-fit: contain; padding: 4px; border-radius: 12px; background: #fff; }
+.act-link > span { display: grid; }
+.materi li img { display: block; max-height: 150px; margin: 0 auto 10px; padding: 6px; border-radius: 12px; background: #fff; }
+
+.art, .art-sum img, .art-key img { border-radius: 14px; background: #fff; }
+.art { width: auto; max-width: 100%; max-height: 300px; padding: 10px; }
+.art.penuh { width: 100%; max-width: 620px; max-height: none; padding: 6px; }
+.art-key { display: flex; align-items: center; gap: 10px; margin: 0; font-weight: 700; }
+.art-key img { width: 72px; height: 72px; object-fit: contain; padding: 6px; }
+.art-sum { display: flex; align-items: center; justify-content: center; gap: 14px; width: 100%; }
+.art-sum img { min-width: 0; max-height: 150px; padding: 8px; }
+.art-sum b { flex: none; font-size: 2.4rem; white-space: nowrap; }
+
+.cocok { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 0 clamp(28px, 9vw, 120px); width: 100%; max-width: 560px; }
+.cocok > div { display: grid; grid-auto-rows: 1fr; gap: 12px; }
+.cocok button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-width: 0; min-height: 64px; padding: 8px 3px; border: 3px solid var(--line); border-radius: 16px; background: #fff; color: #1b2140; font: inherit; font-size: clamp(.92rem, 3.9vw, 1.15rem); font-weight: 800; line-height: 1.3; overflow-wrap: break-word; cursor: pointer; touch-action: none; }
+.cocok button img { max-height: 88px; width: auto; pointer-events: none; }
+.cocok button > span:only-child [lang="ar"] { font-size: 2.4rem; }
+.cocok button.pendek { font-size: 1.8rem; }
+.cocok button[aria-pressed="true"] { border-color: #2f55d4; background: #e4ebff; }
+.cocok button.yes { border-color: #0f6e3e; background: #dff5e9; cursor: default; }
+.cocok button.no { border-color: #b3291f; animation: shake .4s; }
+.cocok svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.cocok line { stroke: var(--ok); stroke-width: 5; stroke-linecap: round; }
+.cocok line.drag { stroke: var(--primary); stroke-dasharray: 8 8; }
+
+.slots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; width: 100%; max-width: 480px; }
+.slots.tegak { grid-template-rows: repeat(6, auto); grid-auto-flow: column; }
+.slots.angka { display: flex; direction: ltr; justify-content: center; }
+.slot { display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 4px 10px; border: 2px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); font: inherit; font-weight: 800; line-height: 1.25; text-align: left; }
+.slot i { flex: none; width: 26px; border-radius: 99px; background: var(--soft); font-style: normal; font-size: .8rem; line-height: 26px; text-align: center; }
+.slot.kosong { border: 3px dashed var(--muted); cursor: pointer; }
+.slot.kosong.on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 22%, var(--card)); }
+.slot.yes { border: 2px solid var(--ok); background: var(--ok-bg); color: var(--ink); opacity: 1; }
+.slots.angka .slot { justify-content: center; width: 84px; height: 104px; font-size: 2.2rem; }
+.chipset { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.chipset.angka { direction: ltr; max-width: 420px; }
+.chip { min-width: 56px; min-height: 52px; padding: 6px 14px; border: 0; border-bottom: 5px solid rgb(0 0 0 / .22); border-radius: 14px; background: #ffd24d; color: #1b2140; font: inherit; font-weight: 800; cursor: pointer; }
+.chip:disabled { opacity: .3; cursor: default; }
+.chip.no, .btn.no { animation: shake .4s; }
+
+.palet { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0; padding: 0; border: 0; }
+.palet legend { width: 100%; text-align: center; font-weight: 700; }
+.palet label { position: relative; width: 48px; height: 48px; }
+.palet input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; appearance: none; border: 3px solid var(--line); border-radius: 99px; background: var(--c); cursor: pointer; }
+.palet input:checked { border: 4px solid var(--ink); box-shadow: inset 0 0 0 3px #fff; }
+.tokoh { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; width: 100%; }
+.tokoh button { display: grid; place-items: center; width: clamp(64px, 21%, 112px); min-height: 96px; padding: 6px; border: 3px solid var(--line); border-radius: 14px; background: #fff; cursor: pointer; }
+.tokoh button[aria-pressed="true"] { border-color: #2f55d4; }
+.tokoh span { position: relative; display: block; isolation: isolate; }
+.tokoh img { display: block; }
+.tokoh i { position: absolute; inset: 0; background: var(--c); mix-blend-mode: multiply; visibility: hidden; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.tokoh [aria-pressed="true"] i { visibility: visible; }
+
+.pilih-angka { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; direction: ltr; margin-bottom: 12px; }
+.pilih-angka button { width: 48px; height: 48px; border: 2px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); font: inherit; font-weight: 800; cursor: pointer; }
+.pilih-angka button.yes { border-color: var(--ok); background: var(--ok-bg); }
+.pilih-angka button[aria-current] { border: 4px solid var(--accent); }
+.kanvas { position: relative; isolation: isolate; width: min(100%, var(--lebar, 320px)); overflow: hidden; border-radius: 16px; background: #fff; color: #1b2140; text-align: center; }
+.kanvas img, .kanvas canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.kanvas canvas { mix-blend-mode: multiply; touch-action: none; cursor: crosshair; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.bar.lebar { width: min(100%, 380px); }
+
+.kata { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.kata li { padding: 4px 12px; border: 2px solid var(--line); border-radius: 99px; font-weight: 800; }
+.kata li.yes { border-color: var(--ok); background: var(--ok-bg); text-decoration: line-through; }
+.cari { display: grid; grid-template-columns: repeat(var(--kolom), minmax(0, 1fr)); gap: 2px; width: 100%; max-width: 520px; }
+.cari button { aspect-ratio: 1; min-width: 0; padding: 0; border: 1px solid #c3cbe4; border-radius: 6px; background: #fff; color: #1b2140; font: inherit; font-size: clamp(.95rem, 4.4vw, 1.4rem); font-weight: 800; cursor: pointer; touch-action: none; }
+.cari button.yes { background: #8be8b4; border-color: #0f6e3e; }
+.cari button.on { background: #ffd24d; border: 3px solid #2f55d4; }
+.cari button.no { animation: shake .4s; }
+@media (max-width: 430px) { .kid-q { padding-inline: 12px; } }
+.card.act-link { flex-direction: row; text-align: left; }
+@media (min-width: 600px) { .cocok button img { max-height: 108px; } }
