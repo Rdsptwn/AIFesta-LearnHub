@@ -35,7 +35,7 @@ export function tone(notes) {
 }
 export const say = text => { if (!muted()) ucap(String(text)); };
 export const acak = list => list[Math.floor(Math.random() * list.length)];
-const namaPaket = b => b.kelas?.length === 1 ? `Kelas ${b.kelas[0]}` : b.title.replace(/^[^:]+: (.)/, (_, c) => c.toUpperCase());
+const namaPaket = b => b.level !== 'TK' && b.kelas?.length === 1 ? `Kelas ${b.kelas[0]}` : b.title.replace(/^[^:]+: (.)/, (_, c) => c.toUpperCase());
 export function confetti(host) {
   const box = document.createElement('div');
   box.className = 'confetti';

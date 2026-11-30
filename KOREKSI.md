@@ -209,3 +209,38 @@ Doa berikut umum diajarkan dan tetap dimasukkan, tetapi pemeriksa menemukan peni
 
 Untuk hadits pendek, "man lam yasykuril qalil", "qulil haqqa", dan "khairunnas anfa'uhum linnas" derajatnya diperselisihkan.
 
+## Lembar kerja TK dan kelas 1 (`tk-hijaiyah` sampai `tk-akhlak`)
+
+Diperbaiki saat disalin ke situs:
+
+| Di lembar sumber | Di situs |
+|---|---|
+| Huruf ز diberi nama "Zal" | "Zai"; ح ditulis "Ḥa", ه ditulis "Ha" |
+| Arab sifat Allah: بَقَاٌ, حَيَّةٌ, سَمَعٌ, كِلَامٌ, لبكم, kerusakan pada "Hayyan" | بَقَاءٌ, حَيَاةٌ, سَمْعٌ, كَلَامٌ, البكم, dan "Hayyan" diperbaiki |
+| Sifat mustahil "As Shummun" dan "Umyun" | "Shamamun" dan "'Ama" |
+| Pencocokan ayat An-Nas hanya sampai ayat 5; Al-Kafirun bernomor 1, 2, 3, 4, 6 | Mengikuti potongan yang ada di lembar |
+| Al-Qadr ayat 4: huruf "al-malaikatu" tampil terputus | Gambar ayat itu diketik ulang dengan font lain |
+| Cari kata rukun Islam menyebut 6 kata | 5 kata |
+| Nabi Daud mengalahkan Thalut | Mengalahkan Jalut |
+| Kisah Nuh, Luth, Ismail, Ilyasa, Saleh, Idris, serta usia Ibrahim dan Zakaria | Kalimat disesuaikan; angka usia dan klaim menghidupkan orang mati tidak dipakai |
+| Bacaan selawat yang keliru | Diganti Selawat Ibrahimiyah |
+| Soal tanggal hari raya tahun 2024 | "1 Syawal" |
+| Nama neraka "Havia" dobel | 7 nama neraka, pintu surga 8 dan neraka 7 (QS Al-Hijr: 44) |
+| Butir kiamat yang diperdebatkan (hewan bisa bicara, Imam Mahdi, dan satu butir lain) | Tidak dipakai |
+| Hewan yang hukumnya berbeda pendapat atau mudah keliru (burung, hiu, jerapah, landak, kepiting; dinosaurus di materi najis) | Tidak dipakai. Halal dan najis mengikuti mazhab Syafi'i |
+| Dua pasangan sunnah yang gambarnya meragukan, gambar kaki jenazah, mushaf dan rehal sebagai perlengkapan salat, masjid sebagai perlengkapan salat | Tidak dipakai |
+| "Siram air kencing sebanyak … kali" | Ditanyakan sebagai sunnahnya |
+| Makan dan minum saat puasa | Ditambah kata "sengaja" |
+
+Tidak dibuat versi interaktifnya: halaman uraian dan menulis cerita, jam waktu salat, garis menulis huruf hijaiyah dan halaman 141 sampai 142, menebalkan harakat halaman 149 sampai 235, dan 76 dari 100 halaman mewarnai.
+
+Potongan ayat mengikuti pembagian lembar kerja, jadi ada yang terpotong di tengah kata.
+
+### Perlu dicek guru
+
+Isi agama sudah diperiksa ulang oleh pemeriksa terpisah (AI), belum oleh guru atau ahli.
+
+- Urutan wudhu di lembar tidak memuat niat, dan daftar gerakan salat tidak memuat tasyahud.
+- Sifat wajib 14 sampai 20 ditulis "Qadiran", "Muridan", dan seterusnya, tanpa "Kaunuhu".
+- Air zamzam: versi sekolah menyebut hentakan kaki Ismail, riwayat Bukhari menyebut malaikat. Di situs ditulis netral.
+

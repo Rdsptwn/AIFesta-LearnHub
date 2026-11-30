@@ -1,0 +1,26 @@
+{"id": "tk-halal", "title": "TK dan kelas 1: Makanan Halal", "category": "sekolah", "desc": "Mengenal hewan yang halal dan haram dimakan.", "minutes": 12, "source": "Lembar kerja buatan sendiri", "level": "TK", "kelas": [1],
+"materi": [
+  {"t": "Halal", "arti": "Boleh dimakan. Contoh: ayam, sapi, kambing, ikan, udang, dan belalang.", "img": "img/anak/halal/ayam.webp"},
+  {"t": "Haram", "arti": "Tidak boleh dimakan. Contoh: babi, anjing, ular, katak, dan hewan buas bertaring.", "img": "img/anak/halal/babi.webp"},
+  {"t": "Catatan untuk orang tua", "arti": "Hukum beberapa hewan laut berbeda antarmazhab. Paket ini mengikuti pendapat mazhab Syafii yang umum dipakai di Indonesia."}
+],
+"questions": [
+  {"q": "Belalang halal atau haram dimakan?", "o": ["Haram", "Halal"], "a": 1},
+  {"q": "Semut halal atau haram dimakan?", "o": ["Haram", "Halal"], "a": 0},
+  {"q": "Buaya halal atau haram dimakan?", "o": ["Halal", "Haram"], "a": 1},
+  {"q": "Cumi-cumi halal atau haram dimakan?", "o": ["Halal", "Haram"], "a": 0},
+  {"q": "Ular halal atau haram dimakan?", "o": ["Halal", "Haram"], "a": 1},
+  {"q": "Kucing halal atau haram dimakan?", "o": ["Haram", "Halal"], "a": 0},
+  {"q": "Udang halal atau haram dimakan?", "o": ["Haram", "Halal"], "a": 1},
+  {"q": "Kambing halal atau haram dimakan?", "o": ["Halal", "Haram"], "a": 0},
+  {"q": "Katak halal atau haram dimakan?", "o": ["Halal", "Haram"], "a": 1},
+  {"q": "Kelinci halal atau haram dimakan?", "o": ["Haram", "Halal"], "a": 1},
+  {"q": "Kerbau halal atau haram dimakan?", "o": ["Haram", "Halal"], "a": 1},
+  {"q": "Anjing halal atau haram dimakan?", "o": ["Haram", "Halal"], "a": 0},
+  {"q": "Harimau halal atau haram dimakan?", "o": ["Haram", "Halal"], "a": 0},
+  {"q": "Ayam halal atau haram dimakan?", "o": ["Halal", "Haram"], "a": 0},
+  {"q": "Makanan yang boleh dimakan menurut Islam disebut…", "o": ["Haram", "Najis", "Halal"], "a": 2},
+  {"q": "Mana hewan yang halal dimakan?", "o": ["Ular", "Babi", "Domba", "Anjing"], "a": 2},
+  {"q": "Mana hewan yang haram dimakan?", "o": ["Ikan", "Ayam", "Sapi", "Babi"], "a": 3},
+  {"q": "Sebelum makan kita membaca…", "o": ["Basmalah", "Istirja", "Salam"], "a": 0}
+]}

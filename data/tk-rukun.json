@@ -1,0 +1,31 @@
+{"id": "tk-rukun", "title": "TK dan kelas 1: Rukun Iman dan Islam", "category": "sekolah", "desc": "Lima rukun Islam dan enam rukun iman.", "minutes": 10, "source": "Lembar kerja buatan sendiri", "level": "TK", "kelas": [1],
+"materi": [
+  {"t": "Rukun Islam 1", "arti": "Syahadat", "img": "img/anak/rukun/r-1.webp"},
+  {"t": "Rukun Islam 2", "arti": "Salat", "img": "img/anak/rukun/r-4.webp"},
+  {"t": "Rukun Islam 3", "arti": "Zakat", "img": "img/anak/rukun/r-0.webp"},
+  {"t": "Rukun Islam 4", "arti": "Puasa", "img": "img/anak/rukun/r-3.webp"},
+  {"t": "Rukun Islam 5", "arti": "Haji", "img": "img/anak/rukun/r-2.webp"},
+  {"t": "Rukun iman 1", "arti": "Iman kepada Allah"},
+  {"t": "Rukun iman 2", "arti": "Iman kepada malaikat"},
+  {"t": "Rukun iman 3", "arti": "Iman kepada kitab-kitab"},
+  {"t": "Rukun iman 4", "arti": "Iman kepada rasul"},
+  {"t": "Rukun iman 5", "arti": "Iman kepada hari akhir"},
+  {"t": "Rukun iman 6", "arti": "Iman kepada qada dan qadar"}
+],
+"questions": [
+  {"q": "Rukun Islam ada berapa?", "o": ["4", "5", "6", "3"], "a": 1},
+  {"q": "Rukun iman ada berapa?", "o": ["5", "4", "7", "6"], "a": 3},
+  {"q": "Rukun Islam yang ke-1 adalah…", "o": ["Haji", "Puasa", "Syahadat", "Zakat"], "a": 2},
+  {"q": "Rukun Islam yang ke-2 adalah…", "o": ["Puasa", "Salat", "Zakat", "Haji"], "a": 1},
+  {"q": "Rukun Islam yang ke-3 adalah…", "o": ["Zakat", "Syahadat", "Haji", "Puasa"], "a": 0},
+  {"q": "Rukun Islam yang ke-4 adalah…", "o": ["Zakat", "Puasa", "Syahadat", "Salat"], "a": 1},
+  {"q": "Rukun Islam yang ke-5 adalah…", "o": ["Syahadat", "Zakat", "Salat", "Haji"], "a": 3},
+  {"q": "Rukun iman yang ke-1 adalah…", "o": ["Iman kepada rasul", "Iman kepada qada dan qadar", "Iman kepada Allah"], "a": 2},
+  {"q": "Rukun iman yang ke-2 adalah…", "o": ["Iman kepada qada dan qadar", "Iman kepada kitab-kitab", "Iman kepada malaikat"], "a": 2},
+  {"q": "Rukun iman yang ke-3 adalah…", "o": ["Iman kepada rasul", "Iman kepada hari akhir", "Iman kepada kitab-kitab"], "a": 2},
+  {"q": "Rukun iman yang ke-4 adalah…", "o": ["Iman kepada rasul", "Iman kepada hari akhir", "Iman kepada kitab-kitab"], "a": 0},
+  {"q": "Rukun iman yang ke-5 adalah…", "o": ["Iman kepada hari akhir", "Iman kepada kitab-kitab", "Iman kepada Allah"], "a": 0},
+  {"q": "Rukun iman yang ke-6 adalah…", "o": ["Iman kepada qada dan qadar", "Iman kepada malaikat", "Iman kepada Allah"], "a": 0},
+  {"q": "Mengucapkan dua kalimat syahadat termasuk rukun…", "o": ["Islam", "Iman"], "a": 0},
+  {"q": "Percaya adanya malaikat termasuk rukun…", "o": ["Islam", "Iman"], "a": 1}
+]}

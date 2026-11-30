@@ -120,14 +120,17 @@ function catalog(cat, level, kelas) {
     <label class="search"><span class="sr">Cari paket</span><input type="search" id="find" placeholder="Cari paket, misalnya deret atau AKHLAK"></label>
     <ul class="packs" id="packs"></ul>
   </section>`, cat ? CATS[cat] : 'Latihan');
-  const rows = list().filter(b => (!cat || b.category === cat) && (!level || (GRUP[level] || [level]).includes(b.level)) && (!kelas || b.kelas?.includes(kelas)));
+  // paket TK yang ditandai kelas 1 ikut tampil di SD
+  const setingkat = b => (GRUP[level] || [level]).includes(b.level) || (level === 'SD' && b.level === 'TK' && b.kelas?.includes(1));
+  const rows = list().filter(b => (!cat || b.category === cat) && (!level || setingkat(b)) && (!kelas || b.kelas?.includes(kelas)));
+  if (level === 'SD') rows.sort((a, b) => (a.level === 'TK') - (b.level === 'TK')); // paket SD tetap paling atas
   const draw = (term = '') => {
     const t = term.toLowerCase();
     const found = rows.filter(b => `${b.title} ${b.desc}`.toLowerCase().includes(t));
     document.getElementById('packs').innerHTML = found.map(b => {
       const best = bestOf(b.id);
       return `<li><a href="#/paket/${b.id}" data-cat="${b.category}">
-        <small>${CATS[b.category]}${b.level ? ' · ' + b.level : ''}${b.kelas ? ' · kelas ' + rentang(b.kelas) : ''}</small>
+        <small>${CATS[b.category]}${b.level ? ' · ' + b.level : ''}${b.kelas ? `${b.level === 'TK' ? ' · SD' : ' ·'} kelas ${rentang(b.kelas)}` : ''}</small>
         <b>${esc(b.title)}</b><span>${esc(b.desc)}</span>
         <i>${size(b)} soal · ${b.minutes} menit${best >= 0 ? ` · <mark>terbaik ${best}%</mark>` : ''}</i></a></li>`;
     }).join('') || '<li class="empty">Tidak ada paket yang cocok. Coba kata lain atau pilih kategori Semua.</li>';
@@ -137,8 +140,12 @@ function catalog(cat, level, kelas) {
 }
 
 // ajakan ke aktivitas bergambar TK dan kelas 1
-const aktivitasLink = t => aktivitas ? `<a class="card promo act-link" href="#/bermain/lembar${t ? '/' + t.id : ''}"><img src="${esc((t || aktivitas.topik[0]).kegiatan[0].ikon || aktivitas.topik[0].kegiatan[0].ikon)}" alt="">
-  <span><b>Aktivitas bergambar${t ? `: ${esc(t.judul)}` : ' TK dan kelas 1'}</b><span>Tarik garis, hitung gambar, mewarnai, dan susun kata.</span></span></a>` : '';
+const aktivitasLink = t => {
+  if (!aktivitas) return '';
+  const ikon = (t || aktivitas.topik[0]).kegiatan.find(k => k.ikon)?.ikon;
+  return `<a class="card promo act-link" href="#/bermain/lembar${t ? '/' + t.id : ''}">${ikon ? `<img src="${esc(ikon)}" alt="">` : `<i lang="ar" dir="rtl" aria-hidden="true">${esc(t?.lambang || 'اللَّه')}</i>`}
+  <span><b>Aktivitas bergambar${t ? `: ${esc(t.judul)}` : ' TK dan kelas 1'}</b><span>Tarik garis, pilih gambar, mewarnai, menebalkan, dan menyusun.</span></span></a>`;
+};
 
 const size = b => b.combine ? b.combine.reduce((n, c) => n + banks.get(c.bank).questions.length, 0) : b.questions.length;
 
@@ -150,7 +157,7 @@ function pack(id) {
   const fixedOrder = b.combine || b.questions.some(q => q.p || q.sec);
   const counts = [10, 25, 50].filter(x => x < n && !b.combine);
   view(`<section class="wrap narrow">
-    <a class="back" href="#/latihan/${b.category}${b.level ? '/' + (GRUP.SMA.includes(b.level) ? 'SMA' : b.level) : ''}${b.kelas?.length === 1 ? '/' + b.kelas[0] : ''}">← ${CATS[b.category]}</a>
+    <a class="back" href="#/latihan/${b.category}${b.level ? '/' + (GRUP.SMA.includes(b.level) ? 'SMA' : b.level) : ''}${b.level !== 'TK' && b.kelas?.length === 1 ? '/' + b.kelas[0] : ''}">← ${CATS[b.category]}</a>
     <h1>${esc(b.title)}</h1>
     <p class="lead">${esc(b.desc)}</p>
     <p class="meta">${n} soal · ${b.minutes} menit untuk semua soal · sumber: ${esc(b.source || '-')}</p>
@@ -416,7 +423,7 @@ function route() {
       const bank = a === 'paket' ? banks.get(b) : null;
       if (a === 'paket' && !['TK', 'SD'].includes(bank?.level)) return notFound();
       document.title = 'Taman bermain · AIFesta LearnHub';
-      cleanup = anakPage(main, a, bank, list().filter(b => ['TK', 'SD'].includes(b.level)), aktivitas ? lembarTiles(aktivitas) : '');
+      cleanup = anakPage(main, a, bank, list().filter(b => ['TK', 'SD'].includes(b.level)), aktivitas ? `<h2>Aktivitas bergambar</h2>${lembarTiles(aktivitas)}` : '');
     },
     rekam: () => {
       document.title = 'Studio suara · AIFesta LearnHub';

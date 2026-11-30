@@ -14,14 +14,14 @@ const ids = json('data/index.json');
 const errors = [];
 let total = 0;
 const kelasTerisi = new Set();
-const TINGKAT_KELAS = { SD: [1, 6], SMP: [7, 9], SMA: [10, 12], SMK: [10, 12], 'SMA/SMK': [10, 12] };
+const TINGKAT_KELAS = { TK: [1, 1], SD: [1, 6], SMP: [7, 9], SMA: [10, 12], SMK: [10, 12], 'SMA/SMK': [10, 12] };
 for (const id of ids) {
   const b = json(`data/${id}.json`);
   const bad = msg => errors.push(`${id}: ${msg}`);
   if (b.id !== id) bad('id tidak sama dengan nama file');
   for (const k of ['title', 'category', 'desc', 'minutes']) if (!b[k]) bad(`tanpa ${k}`);
   if (b.category === 'sekolah' && !b.level) bad('paket sekolah tanpa level');
-  if (TINGKAT_KELAS[b.level] && !b.kelas?.length) bad('paket sekolah tanpa kelas');
+  if (b.level !== 'TK' && TINGKAT_KELAS[b.level] && !b.kelas?.length) bad('paket sekolah tanpa kelas');
   for (const k of b.kelas || []) {
     const [min, max] = TINGKAT_KELAS[b.level] || [];
     if (!(k >= min && k <= max)) bad(`kelas ${k} tidak cocok dengan level ${b.level}`);
@@ -137,13 +137,14 @@ for (const t of aktivitas) {
   for (const k of t.kegiatan) {
     kegiatan++;
     const at = `${t.id}/${k.id}`;
-    assert.ok(['pilih', 'cocok', 'susun', 'warna', 'lukis', 'cari'].includes(k.jenis), at);
+    assert.ok(['pilih', 'cocok', 'susun', 'warna', 'tandai', 'lukis', 'cari'].includes(k.jenis), at);
     if (k.jenis === 'cocok') {
       const semua = k.set ? k.set.flat() : k.pasangan;
-      assert.ok(semua.length > 1 && semua.every(p => (p.a.t || p.a.img) && p.b.t), at);
+      const isi = x => x.t || x.img || x.ar;
+      assert.ok(semua.length > 1 && semua.every(p => isi(p.a) && isi(p.b) && [p.a, p.b].every(x => !x.img || x.t || x.alt)), at);
       for (let n = 0; n < 200; n++) for (const papan of k.set || bagiPapan(k.pasangan, k.pasang, k.ronde)) {
         assert.ok(papan.length > 1, at);
-        assert.equal(new Set(papan.map(p => p.b.t)).size, papan.length, `${at}: jawaban kembar sepapan`);
+        for (const s of ['a', 'b']) assert.equal(new Set(papan.map(p => isi(p[s]))).size, papan.length, `${at}: isi kembar sepapan`);
       }
       continue;
     }
@@ -162,9 +163,14 @@ for (const t of aktivitas) {
         assert.ok(s.kosong.length && s.kosong.every(i => s.slot[i] !== undefined), at);
         for (const i of s.kosong) assert.ok(s.chip.includes(s.slot[i]), `${at}: pilihan ${s.slot[i]} tidak ada`);
         if (s.latin !== undefined) assert.equal(s.slot.join(''), arabAngka(s.latin));
+        if (s.nama) for (const v of s.chip) assert.ok(s.nama[v], `${at}: nama ${v}`);
       }
       if (k.jenis === 'warna') assert.ok(s.target >= 1 && s.target <= s.tokoh.length && s.q.includes(arabAngka(s.target)), at);
-      if (k.jenis === 'lukis') assert.ok(s.img && (k.mode === 'tebalkan' || s.topeng), at);
+      if (k.jenis === 'lukis') assert.ok(s.img && (s.nama ?? s.angka) !== undefined && (k.mode === 'tebalkan' || s.topeng), at);
+      if (k.jenis === 'tandai') {
+        assert.ok(s.q && s.say && s.benda.some(b => b.ya) && s.benda.some(b => !b.ya) && s.benda.every(b => b.t), `${at}: ${s.q}`);
+        assert.equal(new Set(s.benda.map(b => b.t)).size, s.benda.length, `${at}: label kembar ${s.q}`);
+      }
       if (k.jenis === 'cari') for (const [kata] of s.kata) {
         const kotak = s.grid.flatMap((r, i) => [...r].map((_, j) => [i, j]));
         assert.ok(kotak.some(a => kotak.some(b => garisHuruf(s.grid, a, b).huruf === kata)), `${at}: ${kata} tidak ada di kotak`);

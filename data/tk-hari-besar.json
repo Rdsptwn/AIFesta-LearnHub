@@ -1,0 +1,22 @@
+{"id": "tk-hari-besar", "title": "TK dan kelas 1: Hari Besar Islam", "category": "sekolah", "desc": "Idul Fitri, Idul Adha, Isra Mi'raj, Maulid, dan Tahun Baru Islam.", "minutes": 12, "source": "Lembar kerja buatan sendiri", "level": "TK", "kelas": [1],
+"materi": [
+  {"t": "Idul Adha", "arti": "10 Zulhijah. Umat Islam salat Id lalu menyembelih kurban, meneladani Nabi Ibrahim.", "img": "img/anak/haribesar/qurban.webp"},
+  {"t": "Idul Fitri", "arti": "1 Syawal, setelah puasa Ramadan. Salat Id 2 rakaat, lalu saling memaafkan.", "img": "img/anak/haribesar/idulfitri.webp"},
+  {"t": "Isra Mi'raj", "arti": "Perjalanan malam Nabi Muhammad. Saat itu diterima perintah salat lima waktu.", "img": "img/anak/haribesar/isra.webp"},
+  {"t": "Mudik", "arti": "Kebiasaan pulang ke kampung halaman menjelang hari raya.", "img": "img/anak/haribesar/mudik-k.webp"},
+  {"t": "Tahun Baru Islam", "arti": "1 Muharram.", "img": "img/anak/haribesar/tahunbaru.webp"},
+  {"t": "Maulid Nabi", "arti": "Memperingati kelahiran Nabi Muhammad pada 12 Rabiul Awal.", "img": "img/anak/haribesar/maulid.webp"}
+],
+"questions": [
+  {"q": "Idul Fitri jatuh pada tanggal…", "o": ["1 Syawal", "10 Zulhijah", "1 Muharram"], "a": 0},
+  {"q": "Idul Adha jatuh pada tanggal…", "o": ["12 Rabiul Awal", "1 Syawal", "10 Zulhijah"], "a": 2},
+  {"q": "Tahun Baru Islam jatuh pada tanggal…", "o": ["1 Ramadan", "1 Syawal", "1 Muharram"], "a": 2},
+  {"q": "Maulid Nabi diperingati pada bulan…", "o": ["Syawal", "Ramadan", "Rabiul Awal"], "a": 2},
+  {"q": "Salat Idul Fitri berjumlah… rakaat.", "o": ["4", "3", "2"], "a": 2},
+  {"q": "Salat Idul Adha berjumlah… rakaat.", "o": ["2", "3", "4"], "a": 0},
+  {"q": "Pulang kampung saat hari raya disebut…", "o": ["Wukuf", "Sahur", "Mudik"], "a": 2},
+  {"q": "Kisah kurban meneladani Nabi…", "o": ["Ibrahim", "Nuh", "Yunus"], "a": 0},
+  {"q": "Hewan yang bisa dijadikan kurban adalah…", "o": ["Kambing", "Kelinci", "Kucing", "Ayam"], "a": 0},
+  {"q": "Puasa Ramadan ditutup dengan hari raya…", "o": ["Idul Adha", "Maulid", "Idul Fitri"], "a": 2},
+  {"q": "Perintah salat lima waktu diterima saat…", "o": ["Isra Mi'raj", "Idul Adha", "Tahun Baru Islam"], "a": 0}
+]}

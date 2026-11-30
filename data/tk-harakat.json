@@ -1,0 +1,26 @@
+{"id": "tk-harakat", "title": "TK dan kelas 1: Mengenal Harakat", "category": "sekolah", "desc": "Fathah, dhammah, dan kasrah beserta bunyinya.", "minutes": 10, "source": "Lembar kerja buatan sendiri", "level": "TK", "kelas": [1],
+"materi": [
+  {"t": "Fathah", "ar": "ـَ", "arti": "Garis miring kecil di atas huruf. Bunyinya \"a\". Contoh: fa, za, a, ma."},
+  {"t": "Dhammah", "ar": "ـُ", "arti": "Seperti huruf wau kecil di atas huruf. Bunyinya \"u\". Contoh: nu, dzu, shu, tu."},
+  {"t": "Kasrah", "ar": "ـِ", "arti": "Garis miring kecil di bawah huruf. Bunyinya \"i\". Contoh: dzi, shi, i, mi."}
+],
+"questions": [
+  {"q": "فَ dibaca apa?", "o": ["fa", "fi", "fu"], "a": 0, "e": "Fathah berbunyi a.", "baca": "Huruf berharakat ini dibaca apa?"},
+  {"q": "زَ dibaca apa?", "o": ["za", "zi", "zu"], "a": 0, "e": "Fathah berbunyi a.", "baca": "Huruf berharakat ini dibaca apa?"},
+  {"q": "أَ dibaca apa?", "o": ["a", "u", "i"], "a": 0, "e": "Fathah berbunyi a.", "baca": "Huruf berharakat ini dibaca apa?"},
+  {"q": "مَ dibaca apa?", "o": ["mu", "ma", "mi"], "a": 1, "e": "Fathah berbunyi a.", "baca": "Huruf berharakat ini dibaca apa?"},
+  {"q": "Tanda yang berbunyi \"a\" namanya apa?", "o": ["Fathah", "Dhammah", "Kasrah"], "a": 0, "e": "Fathah: garis miring kecil di atas huruf."},
+  {"q": "Tanda pada فَ namanya apa?", "o": ["Kasrah", "Dhammah", "Fathah"], "a": 2, "baca": "Tanda pada huruf ini namanya apa?"},
+  {"q": "نُ dibaca apa?", "o": ["nu", "na", "ni"], "a": 0, "e": "Dhammah berbunyi u.", "baca": "Huruf berharakat ini dibaca apa?"},
+  {"q": "ذُ dibaca apa?", "o": ["dzi", "dzu", "dza"], "a": 1, "e": "Dhammah berbunyi u.", "baca": "Huruf berharakat ini dibaca apa?"},
+  {"q": "صُ dibaca apa?", "o": ["shu", "shi", "sha"], "a": 0, "e": "Dhammah berbunyi u.", "baca": "Huruf berharakat ini dibaca apa?"},
+  {"q": "تُ dibaca apa?", "o": ["ti", "tu", "ta"], "a": 1, "e": "Dhammah berbunyi u.", "baca": "Huruf berharakat ini dibaca apa?"},
+  {"q": "Tanda yang berbunyi \"u\" namanya apa?", "o": ["Dhammah", "Fathah", "Kasrah"], "a": 0, "e": "Dhammah: seperti huruf wau kecil di atas huruf."},
+  {"q": "Tanda pada نُ namanya apa?", "o": ["Fathah", "Kasrah", "Dhammah"], "a": 2, "baca": "Tanda pada huruf ini namanya apa?"},
+  {"q": "ذِ dibaca apa?", "o": ["dza", "dzi", "dzu"], "a": 1, "e": "Kasrah berbunyi i.", "baca": "Huruf berharakat ini dibaca apa?"},
+  {"q": "صِ dibaca apa?", "o": ["sha", "shu", "shi"], "a": 2, "e": "Kasrah berbunyi i.", "baca": "Huruf berharakat ini dibaca apa?"},
+  {"q": "إِ dibaca apa?", "o": ["a", "u", "i"], "a": 2, "e": "Kasrah berbunyi i.", "baca": "Huruf berharakat ini dibaca apa?"},
+  {"q": "مِ dibaca apa?", "o": ["mu", "ma", "mi"], "a": 2, "e": "Kasrah berbunyi i.", "baca": "Huruf berharakat ini dibaca apa?"},
+  {"q": "Tanda yang berbunyi \"i\" namanya apa?", "o": ["Kasrah", "Fathah", "Dhammah"], "a": 0, "e": "Kasrah: garis miring kecil di bawah huruf."},
+  {"q": "Tanda pada ذِ namanya apa?", "o": ["Dhammah", "Fathah", "Kasrah"], "a": 2, "baca": "Tanda pada huruf ini namanya apa?"}
+]}

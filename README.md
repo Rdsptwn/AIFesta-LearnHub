@@ -45,8 +45,8 @@ Buka `http://localhost:8000`. Membuka `index.html` langsung dari folder tidak ja
 |---|---|
 | `category` | `sekolah`, `psikotes`, `bumn`, `cpns`, `toefl`, atau `luar` |
 | `level` | wajib untuk `sekolah`: `TK`, `SD`, `SMP`, `SMA`, `SMK`, `SMA/SMK`, `Kuliah` |
-| `kelas` | wajib untuk SD sampai SMK: daftar kelas, misalnya `[4]` atau `[10, 11, 12]` |
-| `materi` | kartu "Pelajari dulu": daftar `{ "t": "judul", "ar": "teks Arab", "latin": "bacaan", "arti": "arti", "ref": "sumber" }`; `t` wajib, ditambah `ar` atau `arti` |
+| `kelas` | wajib untuk SD sampai SMK: daftar kelas, misalnya `[4]` atau `[10, 11, 12]`; paket TK boleh `[1]` supaya ikut tampil di SD kelas 1 |
+| `materi` | kartu "Pelajari dulu": daftar `{ "t": "judul", "ar": "teks Arab", "latin": "bacaan", "arti": "arti", "ref": "sumber" }`; `t` wajib, ditambah `ar`, `arti`, atau `img` |
 | `baca` | per soal: kalimat yang dibacakan di mode anak, kalau teks soalnya tidak enak dibaca suara perangkat |
 | `q` | teks soal |
 | `o` | pilihan jawaban |
@@ -65,8 +65,8 @@ Buka `http://localhost:8000`. Membuka `index.html` langsung dari folder tidak ja
 | `js/app.js` | beranda, katalog, kuis, hasil, riwayat |
 | `js/score.js` | penilaian jawaban |
 | `js/anak.js`, `js/soal-anak.js` | taman bermain TK dan SD, pembuat soal permainan |
-| `js/lembar.js` | aktivitas bergambar TK dan kelas 1 (tarik garis, hitung, mewarnai, menebalkan, susun, cari kata) |
-| `data/aktivitas.json`, `img/tk/` | isi dan gambar aktivitas bergambar |
+| `js/lembar.js` | aktivitas bergambar TK dan kelas 1 (tarik garis, pilih, tandai, mewarnai, menebalkan, susun, cari kata) |
+| `data/aktivitas.json`, `img/tk/`, `img/anak/` | isi dan gambar aktivitas bergambar |
 | `js/mascot.js` | maskot Festi si Kancil (SVG) |
 | `js/suara.js`, `js/rekam.js`, `js/olah-suara.js` | suara Festi dan studio rekaman |
 | `audio/` | rekaman suara asli dan `daftar.json` |
@@ -83,16 +83,17 @@ Soal di sini untuk latihan, bukan soal resmi. Sebagian disadur dari berkas latih
 
 ## Aktivitas bergambar
 
-Semua isinya ada di `data/aktivitas.json`, dikelompokkan per topik. Tiap kegiatan punya `jenis`:
+Semua isinya ada di `data/aktivitas.json`, dikelompokkan per topik. Topik punya `id`, `judul`, `paket` (id paket soal yang menautkan ke topik ini), `kegiatan`, dan opsional `lambang` (teks Arab untuk ubin topik yang tidak punya gambar). Tiap kegiatan punya `jenis`:
 
 | `jenis` | Isi yang dibutuhkan |
 |---|---|
 | `pilih` | `soal`: `q`, `say` (dibacakan), `o`, `a`, opsional `gambar`, `alt`, `tanda` (misalnya `+ ٢`) |
-| `cocok` | `pasangan` berisi `{ "a": {"img", "t"}, "b": {"t"} }`, ditambah `pasang` (per papan) dan `ronde` |
-| `susun` | `soal`: `slot` (jawaban lengkap), `kosong` (indeks yang harus diisi), `chip` (pilihan) |
+| `cocok` | `pasangan` (diacak per papan, ditambah `pasang` dan `ronde`) atau `set` (papan tetap). Tiap sisi `a` dan `b` punya `t`, `img`, atau `ar`; gambar wajib punya `t` atau `alt` |
+| `tandai` | `soal`: `q`, `say`, `benda` berisi `{ "t", "img", "ya" }`; anak menyentuh semua yang `ya` |
+| `susun` | `soal`: `slot` (jawaban lengkap), `kosong` (indeks yang harus diisi), `chip` (pilihan). Isi boleh path gambar (beri `nama`), `rtl` untuk huruf Arab, `baris` untuk susunan ke bawah |
 | `warna` | `soal`: `target` dan `tokoh` berisi gambar serta topeng PNG bagian yang diwarnai |
-| `lukis` | `mode` `warnai` atau `tebalkan`; `soal`: `angka`, `img`, dan `topeng` untuk mewarnai |
-| `cari` | `soal`: `grid` huruf dan `kata` |
+| `lukis` | `mode` `warnai` atau `tebalkan`; `soal`: `angka` atau `nama`, `img`, dan `topeng` untuk mewarnai. `apa` mengganti sebutan "angka"; `bebas` untuk mewarnai gambar tanpa harus penuh |
+| `cari` | `soal`: `grid` huruf, `kata`, dan opsional `apa` |
 
 `ambil` membatasi jumlah soal yang diacak tiap main. Setelah mengubahnya, jalankan `node tools/check.mjs`.
 

@@ -389,7 +389,8 @@ legend { font-weight: 800; margin-bottom: 8px; padding: 0; }
 .acts b { font-size: 1.05rem; font-weight: 800; line-height: 1.3; }
 .acts small { color: var(--muted); line-height: 1.4; }
 .act-link { display: flex; align-items: center; gap: 16px; margin: 16px 0; }
-.act-link img { flex: none; width: 88px; height: 72px; object-fit: contain; padding: 4px; border-radius: 12px; background: #fff; }
+.act-link img, .act-link i { flex: none; width: 88px; height: 72px; object-fit: contain; padding: 4px; border-radius: 12px; background: #fff; }
+.act-link i { display: grid; place-items: center; color: #1b2141; font-style: normal; font-size: 1.6rem; }
 .act-link > span { display: grid; }
 .materi li img { display: block; max-height: 150px; margin: 0 auto 10px; padding: 6px; border-radius: 12px; background: #fff; }
 
@@ -460,6 +461,28 @@ legend { font-weight: 800; margin-bottom: 8px; padding: 0; }
 .cari button.yes { background: #8be8b4; border-color: #0f6e3e; }
 .cari button.on { background: #ffd24d; border: 3px solid #2f55d4; }
 .cari button.no { animation: shake .4s; }
+.cocok button > img[src*="/surat/"] { width: 100%; max-height: 96px; object-fit: contain; }
+.cocok button > [lang="ar"] { font-size: 1.5rem; line-height: 1.8; }
+.cocok button.pendek > [lang="ar"] { font-size: 2.4rem; }
+
+.slots.baris { grid-template-columns: minmax(0, 1fr); }
+.slot img { display: block; max-width: 100%; max-height: 72px; padding: 4px 8px; border-radius: 8px; background: #fff; }
+.slot > span { min-width: 0; }
+.slots.huruf { display: flex; flex-wrap: wrap; justify-content: center; max-width: 560px; }
+.slots.huruf .slot { justify-content: center; width: 62px; height: 78px; padding: 2px; font-size: 2rem; }
+.slots.huruf .slot.kosong, .slots.huruf .slot.yes { color: var(--ink); }
+.chipset.huruf .chip { font-size: 1.7rem; }
+.chip img { display: block; max-width: min(100%, 260px); max-height: 64px; border-radius: 8px; background: #fff; }
+
+.tandai { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(42%, 140px), 1fr)); gap: 10px; width: 100%; }
+.tandai button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-width: 0; min-height: 64px; padding: 8px; border: 3px solid var(--line); border-radius: 16px; background: #fff; color: #1b2140; font: inherit; font-weight: 800; line-height: 1.3; cursor: pointer; }
+.tandai img { width: auto; max-width: 100%; height: 100px; object-fit: contain; }
+.tandai [aria-pressed="true"] { border-color: #2f55d4; background: #e4ebff; }
+.tandai [aria-pressed="true"]::after { content: '✓ dipilih'; color: #2f55d4; font-size: .8rem; }
+.tandai button:disabled { cursor: default; }
+.tandai [aria-pressed="true"]:disabled { border-color: #0f6e3e; background: #dff5e9; }
+.pilih-angka button > span[lang="ar"] { font-size: 1.4rem; }
+.pilih-angka button > img { width: 100%; height: 100%; object-fit: contain; border-radius: 8px; background: #fff; }
 @media (max-width: 430px) { .kid-q { padding-inline: 12px; } }
 .card.act-link { flex-direction: row; text-align: left; }
 @media (min-width: 600px) { .cocok button img { max-height: 108px; } }

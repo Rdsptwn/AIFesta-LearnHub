@@ -1,0 +1,18 @@
+{"id": "tk-haji", "title": "TK dan kelas 1: Haji dan Umrah", "category": "sekolah", "desc": "Mengenal haji, Ka'bah, ihram, dan tawaf.", "minutes": 10, "source": "Lembar kerja buatan sendiri", "level": "TK", "kelas": [1],
+"materi": [
+  {"t": "Haji", "arti": "Rukun Islam kelima: beribadah ke Baitullah di Makkah pada bulan Zulhijah bagi yang mampu.", "img": "img/anak/haji/kabah.webp"},
+  {"t": "Ihram", "arti": "Pakaian dan niat khusus saat memulai haji atau umrah.", "img": "img/anak/haji/ihram.webp"},
+  {"t": "Tawaf", "arti": "Mengelilingi Ka'bah tujuh putaran."},
+  {"t": "Tahalul", "arti": "Memotong atau mencukur rambut.", "img": "img/anak/haji/cukur.webp"}
+],
+"questions": [
+  {"q": "Ibadah haji dilakukan di kota…", "o": ["Bogor", "Surabaya", "Jakarta", "Makkah"], "a": 3},
+  {"q": "Ka'bah berada di kota…", "o": ["Makkah", "Kairo", "Madinah"], "a": 0},
+  {"q": "Mengelilingi Ka'bah disebut…", "o": ["Tawaf", "Sa'i", "Wukuf"], "a": 0},
+  {"q": "Tawaf dilakukan sebanyak… putaran.", "o": ["7", "10", "3", "5"], "a": 0},
+  {"q": "Dua kota suci umat Islam adalah…", "o": ["Makkah dan Madinah", "Kairo dan Baghdad", "Jakarta dan Bandung"], "a": 0},
+  {"q": "Haji adalah rukun Islam yang ke…", "o": ["1", "4", "5", "3"], "a": 2},
+  {"q": "Pakaian putih khusus saat haji disebut…", "o": ["Mukena", "Ihram", "Sarung"], "a": 1},
+  {"q": "Haji wajib bagi orang yang…", "o": ["Masih bayi", "Sedang tidur", "Mampu"], "a": 2},
+  {"q": "Memotong rambut saat haji disebut…", "o": ["Tahalul", "Tawaf", "Wukuf"], "a": 0}
+]}

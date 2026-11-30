@@ -1,0 +1,27 @@
+{"id": "tk-hari-akhir", "title": "TK dan kelas 1: Hari Akhir, Surga, dan Neraka", "category": "sekolah", "desc": "Kiamat kecil dan besar, serta nama surga dan neraka.", "minutes": 10, "source": "Lembar kerja buatan sendiri", "level": "TK", "kelas": [1],
+"materi": [
+  {"t": "Kiamat sugra (kecil)", "arti": "Contohnya kematian dan bencana alam. Tandanya antara lain ilmu agama dicabut dan manusia berlomba mengejar dunia.", "img": "img/anak/kiamat/gempa.webp"},
+  {"t": "Kiamat kubra (besar)", "arti": "Tandanya antara lain matahari terbit dari barat, munculnya Dajjal, serta keluarnya Ya'juj dan Ma'juj."},
+  {"t": "Nama-nama surga", "arti": "Firdaus, 'Adn, Na'im, Ma'wa, Darussalam, Darul Muqamah, Maqamul Amin, Khuldi."},
+  {"t": "Nama-nama neraka", "arti": "Jahannam, Saqar, Huthamah, Jahim, Lazha, Sa'ir, Hawiyah."}
+],
+"questions": [
+  {"q": "Hari Kiamat disebut juga hari…", "o": ["Lahir", "Libur", "Akhir"], "a": 2},
+  {"q": "Percaya kepada hari akhir termasuk rukun…", "o": ["Iman", "Islam"], "a": 0},
+  {"q": "Kiamat kecil disebut kiamat…", "o": ["Kubra", "Sugra"], "a": 1},
+  {"q": "Kiamat besar disebut kiamat…", "o": ["Kubra", "Sugra"], "a": 0},
+  {"q": "Malaikat yang meniup sangkakala adalah…", "o": ["Jibril", "Israfil", "Mikail"], "a": 1},
+  {"q": "Pintu surga ada…", "o": ["8", "3", "5"], "a": 0},
+  {"q": "Pintu neraka ada…", "o": ["7", "10", "2"], "a": 0, "e": "Disebut dalam QS Al-Hijr: 44."},
+  {"q": "Surga dijaga oleh Malaikat…", "o": ["Malik", "Ridwan", "Atid"], "a": 1},
+  {"q": "Neraka dijaga oleh Malaikat…", "o": ["Malik", "Ridwan", "Rakib"], "a": 0},
+  {"q": "Surga yang paling tinggi adalah surga…", "o": ["Na'im", "Firdaus", "'Adn"], "a": 1},
+  {"q": "\"Darul Muqamah\" adalah nama…", "o": ["Neraka", "Surga"], "a": 1},
+  {"q": "\"Darussalam\" adalah nama…", "o": ["Surga", "Neraka"], "a": 0},
+  {"q": "\"Na'im\" adalah nama…", "o": ["Surga", "Neraka"], "a": 0},
+  {"q": "\"Ma'wa\" adalah nama…", "o": ["Surga", "Neraka"], "a": 0},
+  {"q": "\"Hawiyah\" adalah nama…", "o": ["Surga", "Neraka"], "a": 1},
+  {"q": "\"Jahim\" adalah nama…", "o": ["Neraka", "Surga"], "a": 0},
+  {"q": "\"Lazha\" adalah nama…", "o": ["Neraka", "Surga"], "a": 0},
+  {"q": "\"Saqar\" adalah nama…", "o": ["Neraka", "Surga"], "a": 0}
+]}

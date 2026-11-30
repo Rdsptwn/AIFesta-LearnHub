@@ -1,0 +1,22 @@
+{"id": "tk-puasa", "title": "TK dan kelas 1: Puasa", "category": "sekolah", "desc": "Sahur, berbuka, dan hal yang membatalkan puasa.", "minutes": 10, "source": "Lembar kerja buatan sendiri", "level": "TK", "kelas": [1],
+"materi": [
+  {"t": "Puasa Ramadan", "arti": "Puasa di bulan Ramadan hukumnya wajib. Menahan lapar dan haus dari subuh sampai magrib."},
+  {"t": "Sahur dan berbuka", "arti": "Sahur dilakukan sebelum subuh. Berbuka saat magrib, disunnahkan dengan kurma.", "img": "img/anak/puasa/mangkuk.webp"},
+  {"t": "Yang membatalkan", "arti": "Makan dan minum dengan sengaja, merokok, dan datang haid.", "img": "img/anak/puasa/minum.webp"},
+  {"t": "Jaga pahala", "arti": "Berbohong, bergosip, dan bertengkar bisa mengurangi pahala puasa.", "img": "img/anak/puasa/bohong.webp"}
+],
+"questions": [
+  {"q": "Puasa Ramadan hukumnya…", "o": ["Sunnah", "Wajib", "Boleh ditinggal"], "a": 1},
+  {"q": "Makan sebelum subuh untuk puasa disebut…", "o": ["Imsak", "Sahur", "Berbuka"], "a": 1},
+  {"q": "Waktu berbuka puasa adalah saat…", "o": ["Asar", "Subuh", "Zuhur", "Magrib"], "a": 3},
+  {"q": "Berbuka disunnahkan dengan…", "o": ["Kurma", "Kerupuk", "Permen"], "a": 0},
+  {"q": "Apakah tidur membatalkan puasa?", "o": ["Ya", "Tidak"], "a": 1},
+  {"q": "Waktu bersiap berhenti makan sebelum subuh disebut…", "o": ["Tarawih", "Iftar", "Imsak"], "a": 2},
+  {"q": "Makan dengan sengaja saat puasa. Batal atau tidak?", "o": ["Tidak batal", "Batal"], "a": 1},
+  {"q": "Minum dengan sengaja saat puasa. Batal atau tidak?", "o": ["Batal", "Tidak batal"], "a": 0},
+  {"q": "Merokok saat puasa. Batal atau tidak?", "o": ["Tidak batal", "Batal"], "a": 1},
+  {"q": "Datang haid saat puasa. Batal atau tidak?", "o": ["Tidak batal", "Batal"], "a": 1},
+  {"q": "Berzikir saat puasa. Batal atau tidak?", "o": ["Batal", "Tidak batal"], "a": 1},
+  {"q": "Mengerjakan salat saat puasa. Batal atau tidak?", "o": ["Batal", "Tidak batal"], "a": 1},
+  {"q": "Tidur saat puasa. Batal atau tidak?", "o": ["Tidak batal", "Batal"], "a": 0}
+]}

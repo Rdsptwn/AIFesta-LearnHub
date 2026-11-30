@@ -1,0 +1,23 @@
+{"id": "tk-najis", "title": "TK dan kelas 1: Najis dalam Islam", "category": "sekolah", "desc": "Najis ringan, sedang, dan berat serta cara membersihkannya.", "minutes": 10, "source": "Lembar kerja buatan sendiri", "level": "TK", "kelas": [1],
+"materi": [
+  {"t": "Mukhaffafah (ringan)", "arti": "Contoh: kencing bayi laki-laki di bawah 2 tahun yang hanya minum ASI. Cukup diperciki air.", "img": "img/anak/najis/bayilk.webp"},
+  {"t": "Mutawassithah (sedang)", "arti": "Contoh: muntah, darah, bangkai, dan kotoran hewan. Dicuci sampai hilang warna, bau, dan rasanya.", "img": "img/anak/najis/muntah.webp"},
+  {"t": "Mughallazhah (berat)", "arti": "Anjing dan babi. Dicuci 7 kali, salah satunya dengan tanah. Penjelasan mengikuti mazhab Syafii.", "img": "img/anak/najis/anjing.webp"}
+],
+"questions": [
+  {"q": "Air liur anjing termasuk najis…", "o": ["Mutawassithah", "Mukhaffafah", "Mughallazhah"], "a": 2},
+  {"q": "Muntah termasuk najis…", "o": ["Mutawassithah", "Mukhaffafah", "Mughallazhah"], "a": 0},
+  {"q": "Kencing bayi laki-laki yang hanya minum ASI termasuk najis…", "o": ["Mughallazhah", "Mukhaffafah", "Mutawassithah"], "a": 1},
+  {"q": "Kotoran kucing termasuk najis…", "o": ["Mughallazhah", "Mutawassithah", "Mukhaffafah"], "a": 1},
+  {"q": "Babi termasuk najis…", "o": ["Mutawassithah", "Mughallazhah", "Mukhaffafah"], "a": 1},
+  {"q": "Kotoran ayam termasuk najis…", "o": ["Mukhaffafah", "Mutawassithah", "Mughallazhah"], "a": 1},
+  {"q": "Dompet dari kulit babi termasuk najis…", "o": ["Mukhaffafah", "Mutawassithah", "Mughallazhah"], "a": 2},
+  {"q": "Kencing kucing termasuk najis…", "o": ["Mughallazhah", "Mukhaffafah", "Mutawassithah"], "a": 2},
+  {"q": "Darah termasuk najis…", "o": ["Mughallazhah", "Mukhaffafah", "Mutawassithah"], "a": 2},
+  {"q": "Bangkai tikus termasuk najis…", "o": ["Mutawassithah", "Mukhaffafah", "Mughallazhah"], "a": 0},
+  {"q": "Kencing bayi perempuan termasuk najis…", "o": ["Mukhaffafah", "Mutawassithah", "Mughallazhah"], "a": 1},
+  {"q": "Najis ringan disebut najis…", "o": ["Mughallazhah", "Mukhaffafah", "Mutawassithah"], "a": 1},
+  {"q": "Najis berat disebut najis…", "o": ["Mughallazhah", "Mutawassithah", "Mukhaffafah"], "a": 0},
+  {"q": "Najis mughallazhah dicuci sebanyak… kali, salah satunya dengan tanah.", "o": ["1", "3", "7"], "a": 2},
+  {"q": "Najis mukhaffafah cukup dibersihkan dengan…", "o": ["Diusap tisu kering", "Dibiarkan", "Memercikkan air"], "a": 2}
+]}

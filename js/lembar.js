@@ -1,4 +1,4 @@
-// Aktivitas bergambar TK dan kelas 1: tarik garis, hitung, mewarnai, menebalkan, susun, cari kata.
+// Aktivitas bergambar TK dan kelas 1: tarik garis, hitung, tandai, mewarnai, menebalkan, susun, cari kata.
 // Isinya ada di data/aktivitas.json.
 import { esc, teks, store } from './app.js';
 import { shell, buddy, rounds, finishScreen, say, tone, confetti, acak } from './anak.js';
@@ -7,13 +7,19 @@ import { diam, PUJIAN, SEMANGAT } from './suara.js';
 
 const kunci = (t, k) => `lembar-${t.id}-${k.id}`;
 const gambar = (src, alt = '', kelas = '') => `<img src="${esc(src)}" alt="${esc(alt)}"${kelas ? ` class="${kelas}"` : ''}>`;
+const angkaArab = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
 
 export function lembarTiles(data, topik) {
   const stars = store.get('ah-stars', {});
-  return (topik ? data.topik.filter(t => t.id === topik) : data.topik).map(t => `<h2>${esc(t.judul)}</h2>
-    <ul class="acts">${t.kegiatan.map(k => `<li><a href="#/bermain/lembar/${t.id}/${k.id}">
-      ${k.ikon ? `<img src="${esc(k.ikon)}" alt="" loading="lazy">` : '<span lang="ar" dir="rtl" aria-hidden="true">اللَّه</span>'}
-      <b>${esc(k.judul)}</b><small>${esc(k.desc)}${stars[kunci(t, k)] ? ` · ★ ${stars[kunci(t, k)]}` : ''}</small></a></li>`).join('')}</ul>`).join('');
+  const ubin = (href, ikon, judul, ket, lambang = 'اللَّه') => `<li><a href="#/bermain/lembar/${href}">
+      ${ikon ? `<img src="${esc(ikon)}" alt="" loading="lazy">` : `<span lang="ar" dir="rtl" aria-hidden="true">${esc(lambang)}</span>`}
+      <b>${esc(judul)}</b><small>${esc(ket)}</small></a></li>`;
+  const bintang = n => n ? ` · ★ ${n}` : '';
+  // tanpa topik: daftar topik saja, supaya halaman tidak berisi ratusan gambar
+  if (!topik) return `<ul class="acts">${data.topik.map(t => ubin(t.id, t.kegiatan.find(k => k.ikon)?.ikon, t.judul,
+    `${t.kegiatan.length} permainan${bintang(t.kegiatan.reduce((n, k) => n + (stars[kunci(t, k)] || 0), 0))}`, t.lambang)).join('')}</ul>`;
+  return data.topik.filter(t => t.id === topik).map(t => `<h2>${esc(t.judul)}</h2>
+    <ul class="acts">${t.kegiatan.map(k => ubin(`${t.id}/${k.id}`, k.ikon, k.judul, `${k.desc}${bintang(stars[kunci(t, k)])}`)).join('')}</ul>`).join('');
 }
 
 const art = s => s.tanda ? `<div class="art-sum">${gambar(s.gambar, s.alt)}<b>${teks(s.tanda)}</b></div>`
@@ -64,7 +70,7 @@ function cocok(stage, key, k, on) {
   const max = papan.reduce((n, p) => n + p.length, 0);
   let r = 0, stars = 0;
   const isi = x => `${x.img ? gambar(x.img, x.alt || x.t) : ''}${x.t ? `<span>${teks(x.t)}</span>` : ''}${x.ar ? `<span lang="ar" dir="rtl">${esc(x.ar)}</span>` : ''}`;
-  const tbl = (s, i, x) => `<button type="button" class="${x.t?.length <= 2 ? 'pendek' : ''}" data-s="${s}" data-i="${i}" data-ucap="${esc(x.t || '')}" aria-pressed="false">${isi(x)}</button>`;
+  const tbl = (s, i, x) => `<button type="button" class="${(x.t || x.ar)?.length <= 2 ? 'pendek' : ''}" data-s="${s}" data-i="${i}" data-ucap="${esc(x.t || '')}" aria-pressed="false">${isi(x)}</button>`;
   const show = () => {
     const list = papan[r], kanan = acakUrutan(list.map((_, i) => i));
     const meleset = new Set();
@@ -110,7 +116,8 @@ function cocok(stage, key, k, on) {
   show();
 }
 
-/* ---------- isi yang kosong: urutan bulan dan angka dua digit ---------- */
+/* ---------- isi yang kosong: urutan, huruf, kalimat, dan potongan ayat ---------- */
+const keping = (v, alt) => v.startsWith('img/') ? gambar(v, alt) : teks(v);
 function susun(stage, key, soal) {
   let r = 0, stars = 0;
   const show = () => {
@@ -118,10 +125,10 @@ function susun(stage, key, soal) {
     let aktif = s.kosong[0], missed = false;
     stage.innerHTML = `${kepala(stage, r, soal.length, stars, 'Soal')}
       <div class="card kid-q"><p class="kid-prompt">${teks(s.q)}</p><button type="button" class="btn small" id="hear">Dengarkan soal</button>
-        <div class="slots ${s.ltr ? 'angka' : s.bebas ? 'tegak' : ''}">${s.slot.map((v, i) => kosong.has(i)
+        <div class="slots ${s.ltr ? 'angka' : s.rtl ? 'huruf' : s.baris ? 'baris' : s.bebas ? 'tegak' : ''}" ${s.rtl ? 'dir="rtl"' : ''}>${s.slot.map((v, i) => kosong.has(i)
           ? `<button type="button" class="slot kosong" data-i="${i}" aria-label="Kotak kosong${s.nomor ? ` nomor ${i + 1}` : ''}">${s.nomor ? `<i>${i + 1}</i>` : ''}<span>?</span></button>`
-          : `<div class="slot">${s.nomor ? `<i>${i + 1}</i>` : ''}<span>${teks(v)}</span></div>`).join('')}</div>
-        <div class="chipset ${s.ltr ? 'angka' : ''}">${(s.ulang ? s.chip : acakUrutan(s.chip)).map(v => `<button type="button" class="chip" data-v="${esc(v)}">${teks(v)}</button>`).join('')}</div></div>
+          : `<div class="slot">${s.nomor ? `<i>${i + 1}</i>` : ''}<span>${keping(v, `Potongan ke-${i + 1}`)}</span></div>`).join('')}</div>
+        <div class="chipset ${s.ltr ? 'angka' : s.rtl ? 'huruf' : ''}" ${s.rtl ? 'dir="rtl"' : ''}>${(s.ulang ? s.chip : acakUrutan(s.chip)).map((v, i) => `<button type="button" class="chip" data-v="${esc(v)}"${s.nama ? ` aria-label="${esc(s.nama[v])}"` : ''}>${keping(v, `Pilihan ${i + 1}`)}</button>`).join('')}</div></div>
       <div id="fb">${buddy('hai', 'Sentuh jawaban untuk mengisi kotak.')}</div>`;
     stage.querySelector('#hear').onclick = () => say(s.say);
     say(s.say);
@@ -137,15 +144,16 @@ function susun(stage, key, soal) {
       const cocokSlot = s.bebas ? [...kosong].find(i => s.slot[i] === v) : s.slot[aktif] === v ? aktif : undefined;
       if (cocokSlot === undefined) { missed = true; return salah(stage, [c]); }
       const isi = slot(cocokSlot);
-      isi.querySelector('span').innerHTML = teks(v);
+      isi.querySelector('span').innerHTML = keping(v, `Potongan ke-${cocokSlot + 1}`);
       isi.classList.remove('kosong', 'on');
       isi.classList.add('yes');
       isi.disabled = true;
-      isi.setAttribute('aria-label', v);
+      const ucapan = v.startsWith('img/') ? `Potongan ke-${cocokSlot + 1}` : s.nama?.[v] || v;
+      isi.setAttribute('aria-label', ucapan);
       kosong.delete(cocokSlot);
       if (!s.ulang) c.disabled = true;
       tone([523, 784]);
-      if (kosong.size) { aktif = [...kosong][0]; sorot(); say(s.latin ? 'Benar' : v); return umpan(stage, 'senang', 'Benar, lanjutkan.'); }
+      if (kosong.size) { aktif = [...kosong][0]; sorot(); say(s.latin || v.startsWith('img/') ? 'Benar' : ucapan); return umpan(stage, 'senang', 'Benar, lanjutkan.'); }
       if (!missed) stars++;
       beres(stage, r < soal.length - 1 ? 'Lanjut' : 'Lihat bintangku', () => ++r < soal.length ? show() : finishScreen(stage, key, stars, soal.length, `${stars} dari ${soal.length} soal tanpa salah.`, () => { r = 0; stars = 0; show(); }));
     };
@@ -189,7 +197,44 @@ function warna(stage, key, soal) {
   show();
 }
 
-/* ---------- warnai dan tebalkan angka ---------- */
+/* ---------- tandai semua yang benar ---------- */
+function tandai(stage, key, soal) {
+  let r = 0, stars = 0;
+  const show = () => {
+    const s = soal[r], banyak = s.benda.filter(b => b.ya).length;
+    let missed = false;
+    stage.innerHTML = `${kepala(stage, r, soal.length, stars, 'Soal')}
+      <div class="card kid-q"><p class="kid-prompt">${teks(s.q)}</p><button type="button" class="btn small" id="hear">Dengarkan soal</button>
+        <p class="meta">Ada ${banyak} yang harus dipilih.</p>
+        <div class="tandai">${acakUrutan(s.benda).map(b => `<button type="button" aria-pressed="false" data-ya="${!!b.ya}" data-ucap="${esc(b.t)}">${b.img ? gambar(b.img) : ''}<span>${teks(b.t)}</span></button>`).join('')}</div>
+        <button type="button" class="btn primary big" id="cek">Sudah selesai</button></div>
+      <div id="fb">${buddy('hai', 'Sentuh yang benar. Sentuh lagi untuk membatalkan.')}</div>`;
+    stage.querySelector('#hear').onclick = () => say(s.say);
+    say(s.say);
+    const grid = stage.querySelector('.tandai'), cek = stage.querySelector('#cek');
+    grid.onclick = e => {
+      const b = e.target.closest('button');
+      if (!b) return;
+      const on = b.getAttribute('aria-pressed') !== 'true';
+      b.setAttribute('aria-pressed', on);
+      tone([on ? 600 : 360]);
+      if (on) say(b.dataset.ucap);
+    };
+    cek.onclick = () => {
+      const salahPilih = [...grid.children].filter(b => b.getAttribute('aria-pressed') !== b.dataset.ya);
+      if (salahPilih.length) {
+        missed = true;
+        return salah(stage, [cek], salahPilih.some(b => b.dataset.ya === 'false') ? 'Ada yang belum tepat. Coba cek lagi.' : 'Masih ada yang belum dipilih.');
+      }
+      if (!missed) stars++;
+      stage.querySelectorAll('.tandai button, #cek').forEach(b => { b.disabled = true; });
+      beres(stage, r < soal.length - 1 ? 'Lanjut' : 'Lihat bintangku', () => ++r < soal.length ? show() : finishScreen(stage, key, stars, soal.length, `${stars} dari ${soal.length} soal langsung pas.`, () => { r = 0; stars = 0; show(); }));
+    };
+  };
+  show();
+}
+
+/* ---------- warnai dan tebalkan angka, huruf, atau gambar ---------- */
 const muat = src => new Promise((ok, gagal) => { const i = new Image(); i.onload = () => ok(i); i.onerror = gagal; i.src = src; });
 // titik yang harus dilewati: bagian dalam topeng (warnai) atau titik hitam garis putus-putus (tebalkan)
 async function titikSasaran(src, pakaiAlpha) {
@@ -207,18 +252,21 @@ async function titikSasaran(src, pakaiAlpha) {
 
 function lukis(stage, key, k, on) {
   const warnai = k.mode === 'warnai', selesai = new Set();
+  const apa = k.apa || 'angka', Apa = apa[0].toUpperCase() + apa.slice(1);
+  const nama = x => x.nama ?? x.angka;
+  const wajah = x => x.huruf ? `<span lang="ar">${esc(x.huruf)}</span>` : x.angka != null ? `<span lang="ar">${angkaArab(x.angka)}</span>` : gambar(x.img);
   let r = 0;
   const show = async () => {
     const s = k.soal[r], nomor = r;
-    const prompt = warnai ? `Warnai angka ${s.angka}.` : `Tebalkan angka ${s.angka}. Ikuti garisnya.`;
+    const prompt = warnai ? `Warnai ${apa} ${nama(s)}.` : `Tebalkan ${apa} ${nama(s)}. Ikuti garisnya.`;
     stage.innerHTML = `<p class="meta">Sudah selesai ${selesai.size} dari ${k.soal.length}</p>
-      <div class="pilih-angka" role="group" aria-label="Pilih angka">${k.soal.map((x, i) => `<button type="button" data-i="${i}" class="${selesai.has(i) ? 'yes' : ''}" aria-label="Angka ${x.angka}${selesai.has(i) ? ', selesai' : ''}" ${i === r ? 'aria-current="true"' : ''}><span lang="ar">${String(x.angka).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d])}</span></button>`).join('')}</div>
+      <div class="pilih-angka" role="group" aria-label="Pilih ${apa}">${k.soal.map((x, i) => `<button type="button" data-i="${i}" class="${selesai.has(i) ? 'yes' : ''}" aria-label="${Apa} ${esc(nama(x))}${selesai.has(i) ? ', selesai' : ''}" ${i === r ? 'aria-current="true"' : ''}>${wajah(x)}</button>`).join('')}</div>
       <div class="card kid-q"><p class="kid-prompt">${prompt}</p><button type="button" class="btn small" id="hear">Dengarkan soal</button>
         ${warnai ? palet() : ''}
         <div class="kanvas ${k.mode}"></div>
         <div class="bar lebar" role="progressbar" aria-label="Kemajuan" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span style="width:0"></span></div>
-        <div class="row"><button type="button" class="btn big" id="hapus">Hapus</button><button type="button" class="btn big" id="lain">Angka lain</button></div></div>
-      <div id="fb">${buddy('hai', warnai ? 'Gosok angkanya pakai jarimu.' : 'Telusuri garis putus-putus pelan-pelan.')}</div>`;
+        <div class="row"><button type="button" class="btn big" id="hapus">Hapus</button><button type="button" class="btn big" id="lain">${Apa} lain</button>${k.bebas ? '<button type="button" class="btn primary big" id="usai">Selesai mewarnai</button>' : ''}</div></div>
+      <div id="fb">${buddy('hai', k.bebas ? 'Warnai sesukamu, ganti warna kapan saja.' : warnai ? `Gosok ${apa}nya pakai jarimu.` : 'Telusuri garis putus-putus pelan-pelan.')}</div>`;
     stage.querySelector('#hear').onclick = () => say(prompt);
     say(prompt);
     const pindah = i => { r = i; show(); };
@@ -227,11 +275,11 @@ function lukis(stage, key, k, on) {
     const host = stage.querySelector('.kanvas');
     let data;
     try { data = await titikSasaran(warnai ? s.topeng : s.img, warnai); }
-    catch { host.textContent = 'Gambar gagal dimuat. Cek koneksi lalu coba angka lain.'; return; }
+    catch { host.textContent = `Gambar gagal dimuat. Cek koneksi lalu coba ${apa} lain.`; return; }
     if (!on.hidup() || r !== nomor || !host.isConnected) return;
     host.style.aspectRatio = `${data.w} / ${data.h}`;
     host.style.setProperty('--lebar', `${Math.round(380 * data.w / data.h)}px`);
-    host.innerHTML = `${gambar(s.img, `Angka Arab ${s.angka}`)}<canvas width="${data.w}" height="${data.h}" aria-label="Bidang gambar angka ${s.angka}"${warnai ? ` style="-webkit-mask-image:url(${esc(s.topeng)});mask-image:url(${esc(s.topeng)})"` : ''}></canvas>`;
+    host.innerHTML = `${gambar(s.img, apa === 'angka' ? `Angka Arab ${s.angka}` : `${Apa} ${nama(s)}`)}<canvas width="${data.w}" height="${data.h}" aria-label="Bidang gambar ${apa} ${esc(nama(s))}"${warnai ? ` style="-webkit-mask-image:url(${esc(s.topeng)});mask-image:url(${esc(s.topeng)})"` : ''}></canvas>`;
     const canvas = host.querySelector('canvas'), ctx = canvas.getContext('2d');
     const jari = warnai ? 24 : 26, bar = stage.querySelector('.bar.lebar');
     let kena = new Uint8Array(data.titik.length), lalu = null, langkah = 0, dijalur = 0, tamat = false;
@@ -241,7 +289,7 @@ function lukis(stage, key, k, on) {
     const posisi = e => { const q = canvas.getBoundingClientRect(); return [(e.clientX - q.left) * data.w / q.width, (e.clientY - q.top) * data.h / q.height]; };
     const coret = p => {
       ctx.strokeStyle = warnai ? stage.querySelector('[name="cat"]:checked').value : '#2f6fe4';
-      ctx.lineWidth = warnai ? 44 : 20;
+      ctx.lineWidth = k.bebas ? 34 : warnai ? 44 : 20;
       ctx.lineCap = ctx.lineJoin = 'round';
       const dari = lalu || p;
       ctx.beginPath(); ctx.moveTo(...dari); ctx.lineTo(p[0] + .1, p[1]); ctx.stroke();
@@ -255,18 +303,14 @@ function lukis(stage, key, k, on) {
     canvas.onpointerdown = e => { if (tamat) return; canvas.setPointerCapture(e.pointerId); lalu = null; coret(posisi(e)); };
     canvas.onpointermove = e => { if (!tamat && lalu) coret(posisi(e)); };
     canvas.onpointercancel = () => { lalu = null; };
-    canvas.onpointerup = () => {
-      lalu = null;
-      if (tamat || maju() < .85) return;
-      // coretan asal menutupi seluruh kertas tidak dihitung menebalkan
-      if (!warnai && dijalur / langkah < .6) { reset(); return salah(stage, [stage.querySelector('#hapus')], 'Ikuti garisnya pelan-pelan, coba sekali lagi.'); }
+    const tuntas = () => {
       tamat = true;
       selesai.add(r);
       stage.querySelector(`.pilih-angka [data-i="${r}"]`).classList.add('yes');
       stage.querySelector('.meta').textContent = `Sudah selesai ${selesai.size} dari ${k.soal.length}`;
       const semua = selesai.size === k.soal.length;
-      beres(stage, semua ? 'Lihat bintangku' : 'Angka berikutnya', () => {
-        if (semua) return finishScreen(stage, key, selesai.size, k.soal.length, 'Semua angka selesai.', () => { selesai.clear(); pindah(0); });
+      beres(stage, semua ? 'Lihat bintangku' : `${Apa} berikutnya`, () => {
+        if (semua) return finishScreen(stage, key, selesai.size, k.soal.length, `Semua ${apa} selesai.`, () => { selesai.clear(); pindah(0); });
         let i = (r + 1) % k.soal.length;
         while (selesai.has(i)) i = (i + 1) % k.soal.length;
         pindah(i);
@@ -274,6 +318,19 @@ function lukis(stage, key, k, on) {
       // bintang tersimpan walau anak berhenti sebelum angka terakhir
       const best = store.get('ah-stars', {});
       if (!(best[key] >= selesai.size)) store.set('ah-stars', { ...best, [key]: selesai.size });
+    };
+    canvas.onpointerup = () => {
+      lalu = null;
+      if (tamat || k.bebas || maju() < .85) return;
+      // coretan asal menutupi seluruh kertas tidak dihitung menebalkan
+      if (!warnai && dijalur / langkah < .6) { reset(); return salah(stage, [stage.querySelector('#hapus')], 'Ikuti garisnya pelan-pelan, coba sekali lagi.'); }
+      tuntas();
+    };
+    const usai = stage.querySelector('#usai');
+    if (usai) usai.onclick = () => {
+      if (tamat) return;
+      if (maju() < .2) return salah(stage, [usai], 'Warnai lebih banyak dulu ya.');
+      tuntas();
     };
   };
   show();
@@ -283,11 +340,12 @@ function lukis(stage, key, k, on) {
 function cari(stage, key, s) {
   const ketemu = new Set();
   let awal = null, meleset = 0;
-  const prompt = `Cari ${s.kata.length} nama bulan.`;
+  const apa = s.apa || 'nama bulan';
+  const prompt = `Cari ${s.kata.length} ${apa}.`;
   stage.innerHTML = `<div class="card kid-q"><p class="kid-prompt">${prompt}</p><p class="meta">Sentuh huruf pertama lalu huruf terakhir, atau geser jarimu.</p>
       <ul class="kata">${s.kata.map(([k, n]) => `<li data-k="${k}">${esc(n)}</li>`).join('')}</ul>
       <div class="cari" style="--kolom:${s.grid[0].length}">${s.grid.flatMap((row, r) => [...row].map((h, c) => `<button type="button" data-r="${r}" data-c="${c}" aria-label="${h}, baris ${r + 1} kolom ${c + 1}">${h}</button>`)).join('')}</div></div>
-    <div id="fb">${buddy('mikir', 'Namanya ada yang mendatar dan ada yang menurun.')}</div>`;
+    <div id="fb">${buddy('mikir', 'Ada yang mendatar dan ada yang menurun.')}</div>`;
   say(prompt);
   const board = stage.querySelector('.cari');
   const letak = b => [+b.dataset.r, +b.dataset.c];
@@ -304,7 +362,7 @@ function cari(stage, key, s) {
     say(hit[1]);
     if (ketemu.size < s.kata.length) return umpan(stage, 'senang', `Ketemu: ${hit[1]}!`);
     const stars = Math.max(1, s.kata.length - Math.floor(meleset / 2));
-    beres(stage, 'Lihat bintangku', () => finishScreen(stage, key, stars, s.kata.length, 'Semua nama bulan ketemu.', () => cari(stage, key, s)));
+    beres(stage, 'Lihat bintangku', () => finishScreen(stage, key, stars, s.kata.length, `Semua ${apa} ketemu.`, () => cari(stage, key, s)));
   };
   seret(board, 'button', b => {
     if (awal && awal !== b) return periksa(awal, b);
@@ -319,7 +377,7 @@ export function lembarPage(main, data, topikId, kegId) {
   const t = data?.topik.find(t => t.id === topikId);
   if (!kegId) {
     if (topikId && !t) return null;
-    main.innerHTML = `<section class="wrap kids"><a class="back" href="#/bermain">← Taman bermain</a><h1>Aktivitas bergambar</h1>
+    main.innerHTML = `<section class="wrap kids"><a class="back" href="#/bermain${t ? '/lembar' : ''}">← ${t ? 'Semua topik' : 'Taman bermain'}</a><h1>Aktivitas bergambar</h1>
       ${data ? lembarTiles(data, topikId) : '<p class="note">Daftar aktivitas gagal dimuat. Muat ulang halaman.</p>'}</section>`;
     return () => {};
   }
@@ -338,6 +396,7 @@ export function lembarPage(main, data, topikId, kegId) {
     cocok: () => cocok(stage, key, k, on),
     susun: () => susun(stage, key, ambil(k.soal)),
     warna: () => warna(stage, key, ambil(k.soal)),
+    tandai: () => tandai(stage, key, ambil(k.soal)),
     lukis: () => lukis(stage, key, k, on),
     cari: () => cari(stage, key, k.soal[0])
   };

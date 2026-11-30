@@ -1,0 +1,33 @@
+{"id": "tk-malaikat", "title": "TK dan kelas 1: Nama Malaikat", "category": "sekolah", "desc": "Sepuluh malaikat dan tugasnya.", "minutes": 10, "source": "Lembar kerja buatan sendiri", "level": "TK", "kelas": [1],
+"materi": [
+  {"t": "Malaikat Jibril", "arti": "Menyampaikan wahyu"},
+  {"t": "Malaikat Mikail", "arti": "Membagikan rezeki"},
+  {"t": "Malaikat Israfil", "arti": "Meniup sangkakala"},
+  {"t": "Malaikat Izrail", "arti": "Mencabut nyawa"},
+  {"t": "Malaikat Munkar", "arti": "Bertanya di alam kubur"},
+  {"t": "Malaikat Nakir", "arti": "Bertanya di alam kubur"},
+  {"t": "Malaikat Rakib", "arti": "Mencatat amal baik"},
+  {"t": "Malaikat Atid", "arti": "Mencatat amal buruk"},
+  {"t": "Malaikat Malik", "arti": "Menjaga neraka"},
+  {"t": "Malaikat Ridwan", "arti": "Menjaga surga"}
+],
+"questions": [
+  {"q": "Malaikat yang bertugas menyampaikan wahyu adalah…", "o": ["Jibril", "Izrail", "Malik", "Rakib"], "a": 0},
+  {"q": "Apa tugas Malaikat Jibril?", "o": ["Menyampaikan wahyu", "Mencatat amal baik", "Mencatat amal buruk"], "a": 0},
+  {"q": "Malaikat yang bertugas membagikan rezeki adalah…", "o": ["Israfil", "Malik", "Jibril", "Mikail"], "a": 3},
+  {"q": "Apa tugas Malaikat Mikail?", "o": ["Menjaga surga", "Membagikan rezeki", "Meniup sangkakala"], "a": 1},
+  {"q": "Malaikat yang bertugas meniup sangkakala adalah…", "o": ["Nakir", "Israfil", "Rakib", "Malik"], "a": 1},
+  {"q": "Apa tugas Malaikat Israfil?", "o": ["Menjaga surga", "Meniup sangkakala", "Bertanya di alam kubur"], "a": 1},
+  {"q": "Malaikat yang bertugas mencabut nyawa adalah…", "o": ["Munkar", "Ridwan", "Nakir", "Izrail"], "a": 3},
+  {"q": "Apa tugas Malaikat Izrail?", "o": ["Mencabut nyawa", "Menyampaikan wahyu", "Mencatat amal baik"], "a": 0},
+  {"q": "Malaikat yang bertugas mencatat amal baik adalah…", "o": ["Rakib", "Israfil", "Jibril", "Nakir"], "a": 0},
+  {"q": "Apa tugas Malaikat Rakib?", "o": ["Membagikan rezeki", "Meniup sangkakala", "Mencatat amal baik"], "a": 2},
+  {"q": "Malaikat yang bertugas mencatat amal buruk adalah…", "o": ["Malik", "Atid", "Izrail", "Mikail"], "a": 1},
+  {"q": "Apa tugas Malaikat Atid?", "o": ["Mencatat amal buruk", "Menjaga surga", "Mencatat amal baik"], "a": 0},
+  {"q": "Malaikat yang bertugas menjaga neraka adalah…", "o": ["Israfil", "Malik", "Nakir", "Ridwan"], "a": 1},
+  {"q": "Apa tugas Malaikat Malik?", "o": ["Mencabut nyawa", "Menjaga neraka", "Mencatat amal buruk"], "a": 1},
+  {"q": "Malaikat yang bertugas menjaga surga adalah…", "o": ["Israfil", "Rakib", "Malik", "Ridwan"], "a": 3},
+  {"q": "Apa tugas Malaikat Ridwan?", "o": ["Menjaga neraka", "Menjaga surga", "Mencatat amal buruk"], "a": 1},
+  {"q": "Dua malaikat yang bertanya di alam kubur adalah…", "o": ["Malik dan Ridwan", "Rakib dan Atid", "Munkar dan Nakir"], "a": 2},
+  {"q": "Malaikat yang wajib kita ketahui ada…", "o": ["7", "5", "10", "25"], "a": 2}
+]}
