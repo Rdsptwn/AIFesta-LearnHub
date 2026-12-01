@@ -5,6 +5,7 @@
  "desc": "Latihan TKP mengikuti materi SKD 2019. Bobot pilihan adalah penilaian penyusun.",
  "minutes": 75,
  "source": "AIFesta LearnHub",
+ "topik": [["Pelayanan publik", 0], ["Jejaring kerja", 17], ["Sosial budaya", 34], ["Adaptasi TIK", 51], ["Profesionalisme", 68], ["Anti radikalisme", 85]],
  "questions": [
   {"q": "Di kantor kecamatan, warga datang saat listrik padam sehingga perekaman data tidak bisa dilakukan. Kamu...", "o": ["Pulang lebih awal", "Menjelaskan keadaannya, mencatat kontak dan berkas awal, lalu mengatur jadwal perekaman yang pasti", "Meminta mereka menunggu sambil memberi perkiraan waktu", "Menyalahkan perusahaan listrik tanpa solusi", "Meminta mereka datang lagi kapan saja"], "a": 1, "e": "Aspek pelayanan publik. Warga mendapat kepastian dan sebagian proses tetap berjalan.\nUrutan bobot: B 5, C 4, E 3, D 2, A 1.", "s": [1, 5, 4, 2, 3]},
   {"q": "Petani datang dengan pakaian kerja berlumpur dan beberapa rekan tampak enggan melayani. Kamu...", "o": ["Melayaninya sendiri", "Memintanya menunggu sampai sepi", "Membiarkan rekan yang memutuskan", "Menyarankannya berganti pakaian", "Melayaninya dengan hormat seperti pemohon lain dan mengingatkan rekan secara pribadi"], "a": 4, "e": "Aspek pelayanan publik. Martabat warga sama; teguran mencegah terulang.\nUrutan bobot: E 5, A 4, B 3, D 2, C 1.", "s": [4, 3, 1, 2, 5]},

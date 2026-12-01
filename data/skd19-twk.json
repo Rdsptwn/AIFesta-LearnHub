@@ -5,6 +5,7 @@
  "desc": "Latihan TWK mengikuti materi SKD 2019: nasionalisme, integritas, bela negara, pilar negara, dan bahasa negara.",
  "minutes": 90,
  "source": "AIFesta LearnHub",
+ "topik": [["Nasionalisme", 0], ["Integritas", 18], ["Bela negara", 36], ["Pilar negara", 54], ["Bahasa Indonesia", 84]],
  "questions": [
   {"q": "Organisasi pemuda Tri Koro Dharmo yang berdiri pada 1915 kemudian berganti nama menjadi...", "o": ["Pemuda Pancasila", "Jong Java", "Jong Ambon", "Perhimpunan Indonesia", "Jong Celebes"], "a": 1, "e": "Tri Koro Dharmo berubah menjadi Jong Java pada 1918 agar jangkauannya lebih luas."},
   {"q": "Partai Nasional Indonesia yang berdiri pada 1927 di Bandung dipimpin oleh...", "o": ["Mohammad Hatta", "Sutan Sjahrir", "M.H. Thamrin", "Dr. Soetomo", "Soekarno"], "a": 4, "e": "Soekarno memimpin PNI yang bertujuan mencapai Indonesia merdeka dengan sikap nonkooperasi. Soetomo kemudian memimpin Parindra."},

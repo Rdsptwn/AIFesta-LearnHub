@@ -5,6 +5,7 @@
  "desc": "Latihan TIU mengikuti materi SKD 2023: verbal, numerik, dan figural, dengan langkah penyelesaian.",
  "minutes": 110,
  "source": "AIFesta LearnHub",
+ "topik": [["Analogi verbal", 0], ["Silogisme", 12], ["Penalaran analitis", 25], ["Berhitung", 35], ["Deret angka", 47], ["Perbandingan kuantitatif", 59], ["Soal cerita", 67], ["Figural", 80]],
  "questions": [
   {"q": "PENULIS : PENA = PELUKIS : ...", "o": ["cat", "kanvas", "gambar", "kuas", "warna"], "a": 3, "e": "Hubungannya: Orang dan alat goresnya.\nPenulis dengan pena sepadan dengan pelukis dan kuas. Pilihan lain masih berkaitan dengan pelukis, tetapi hubungannya berbeda."},
   {"q": "ULAT : KUPU-KUPU = BERUDU : ...", "o": ["telur", "ikan", "insang", "kolam", "katak"], "a": 4, "e": "Hubungannya: Bentuk muda dan bentuk dewasanya.\nUlat dengan kupu-kupu sepadan dengan berudu dan katak. Pilihan lain masih berkaitan dengan berudu, tetapi hubungannya berbeda."},

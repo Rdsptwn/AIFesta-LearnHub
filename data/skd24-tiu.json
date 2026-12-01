@@ -5,6 +5,7 @@
  "desc": "Latihan TIU mengikuti materi SKD 2024: verbal, numerik, dan figural, dengan langkah penyelesaian.",
  "minutes": 110,
  "source": "AIFesta LearnHub",
+ "topik": [["Analogi verbal", 0], ["Silogisme", 12], ["Penalaran analitis", 25], ["Berhitung", 35], ["Deret angka", 47], ["Perbandingan kuantitatif", 59], ["Soal cerita", 67], ["Figural", 80]],
  "questions": [
   {"q": "KAMUS : KOSAKATA = ATLAS : ...", "o": ["negara", "perjalanan", "globe", "peta", "benua"], "a": 3, "e": "Hubungannya: Buku rujukan dan isinya.\nKamus dengan kosakata sepadan dengan atlas dan peta. Pilihan lain masih berkaitan dengan atlas, tetapi hubungannya berbeda."},
   {"q": "SIANG : MALAM = PASANG : ...", "o": ["bulan", "surut", "laut", "pantai", "ombak"], "a": 1, "e": "Hubungannya: Dua keadaan berlawanan yang bergantian.\nSiang dengan malam sepadan dengan pasang dan surut. Pilihan lain masih berkaitan dengan pasang, tetapi hubungannya berbeda."},

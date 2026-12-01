@@ -5,6 +5,7 @@
  "desc": "Verbal, numerik, dan figural sesuai kisi-kisi SKD 2026, dengan langkah penyelesaian.",
  "minutes": 110,
  "source": "AIFesta LearnHub",
+ "topik": [["Silogisme", 0], ["Penalaran induktif", 14], ["Penalaran analitis", 20], ["Berhitung", 35], ["Deret angka", 47], ["Perbandingan kuantitatif", 59], ["Soal cerita", 67], ["Figural", 80]],
  "questions": [
   {"q": "Semua peserta pelatihan menerima modul. Sebagian peserta pelatihan adalah bidan. Simpulan yang tepat adalah...", "o": ["Sebagian bidan menerima modul.", "Semua bidan menerima modul.", "Sebagian peserta tidak menerima modul.", "Tidak ada bidan yang menerima modul.", "Semua penerima modul adalah bidan."], "a": 0, "e": "Premis 1: semua peserta menerima modul. Premis 2: sebagian peserta adalah bidan.\nBidan yang menjadi peserta pasti menerima modul, jadi sebagian bidan menerima modul. \"Semua bidan\" terlalu luas karena ada kemungkinan bidan yang tidak ikut pelatihan."},
   {"q": "Semua kendaraan dinas berpelat merah. Mobil Pak Arif tidak berpelat merah. Simpulan yang tepat adalah...", "o": ["Mobil Pak Arif adalah kendaraan dinas.", "Pak Arif bukan pegawai.", "Mobil Pak Arif bukan kendaraan dinas.", "Semua yang berpelat merah milik Pak Arif.", "Mobil Pak Arif berpelat kuning."], "a": 2, "e": "Modus tollens: jika kendaraan dinas maka pelat merah; ternyata bukan pelat merah; maka bukan kendaraan dinas.\nPremis tidak menyebut warna pelat lain atau status pekerjaan Pak Arif."},

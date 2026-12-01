@@ -1,0 +1,32 @@
+{
+ "id": "skd23-lengkap",
+ "title": "SKD 2023 lengkap (110 soal)",
+ "category": "cpns",
+ "desc": "Paket penuh model SKD 2023: TWK 30, TIU 35, TKP 45, berurutan, waktu 100 menit. Soalnya dipilih merata dari tiap topik dan selalu sama, jadi skor bisa dibandingkan di peringkat.",
+ "minutes": 100,
+ "source": "AIFesta LearnHub",
+ "combine": [
+  {
+   "bank": "skd23-twk",
+   "sec": "TWK",
+   "pg": 65,
+   "max": 150,
+   "n": 30
+  },
+  {
+   "bank": "skd23-tiu",
+   "sec": "TIU",
+   "pg": 80,
+   "max": 175,
+   "n": 35
+  },
+  {
+   "bank": "skd23-tkp",
+   "sec": "TKP",
+   "pg": 166,
+   "max": 225,
+   "n": 45
+  }
+ ],
+ "questions": []
+}

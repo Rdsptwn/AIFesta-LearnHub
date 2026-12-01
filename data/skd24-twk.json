@@ -5,6 +5,7 @@
  "desc": "Latihan TWK mengikuti materi SKD 2024: nasionalisme, integritas, bela negara, pilar negara, dan bahasa negara.",
  "minutes": 90,
  "source": "AIFesta LearnHub",
+ "topik": [["Nasionalisme", 0], ["Integritas", 18], ["Bela negara", 36], ["Pilar negara", 54], ["Bahasa Indonesia", 84]],
  "questions": [
   {"q": "Organisasi Boedi Utomo yang berdiri pada 1908 digagas oleh pelajar STOVIA. Tokoh yang menjadi ketua pertamanya adalah...", "o": ["Wahidin Soedirohoesodo", "Soewardi Soerjaningrat", "H.O.S. Tjokroaminoto", "Soetomo", "Tjipto Mangoenkoesoemo"], "a": 3, "e": "Soetomo, mahasiswa STOVIA, memimpin Boedi Utomo saat berdiri 20 Mei 1908. Wahidin Soedirohoesodo sering menjebak karena ia penggagas dana pelajar yang mengilhami berdirinya organisasi itu, tetapi bukan ketuanya."},
   {"q": "Perguruan Taman Siswa yang didirikan Ki Hadjar Dewantara pada 1922 menjadi bagian pergerakan nasional karena...", "o": ["menyiapkan pasukan bersenjata melawan Belanda", "menyediakan pendidikan bagi bumiputra yang menanamkan rasa kebangsaan dan kemandirian", "melatih pegawai untuk mengisi kantor pemerintah kolonial", "mengajarkan seluruh pelajaran dalam bahasa Belanda", "hanya menerima murid dari keluarga bangsawan"], "a": 1, "e": "Taman Siswa memberi akses belajar di luar sistem kolonial dan menumbuhkan jiwa merdeka. Perlawanannya lewat pendidikan, bukan senjata, dan tidak ditujukan untuk mencetak pegawai pemerintah kolonial."},

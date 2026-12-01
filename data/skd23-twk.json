@@ -5,6 +5,7 @@
  "desc": "Latihan TWK mengikuti materi SKD 2023: nasionalisme, integritas, bela negara, pilar negara, dan bahasa negara.",
  "minutes": 90,
  "source": "AIFesta LearnHub",
+ "topik": [["Nasionalisme", 0], ["Integritas", 18], ["Bela negara", 36], ["Pilar negara", 54], ["Bahasa Indonesia", 84]],
  "questions": [
   {"q": "Sarekat Dagang Islam yang berkembang menjadi Sarekat Islam pada mulanya didirikan di Surakarta oleh...", "o": ["Douwes Dekker", "Soetomo", "Semaun", "Samanhudi", "Agus Salim"], "a": 3, "e": "Haji Samanhudi menghimpun pedagang batik Surakarta. H.O.S. Tjokroaminoto kemudian memimpin Sarekat Islam, sedangkan Agus Salim tokoh yang bergabung setelahnya."},
   {"q": "Organisasi pergerakan yang pada 1908 didirikan mahasiswa Indonesia di Belanda dengan nama awal Indische Vereeniging kelak dikenal sebagai...", "o": ["Gabungan Politik Indonesia", "Parindra", "Muhammadiyah", "Indische Partij", "Perhimpunan Indonesia"], "a": 4, "e": "Indische Vereeniging berubah menjadi Indonesische Vereeniging lalu Perhimpunan Indonesia, yang tegas menuntut kemerdekaan."},

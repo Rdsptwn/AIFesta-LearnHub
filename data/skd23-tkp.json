@@ -5,6 +5,7 @@
  "desc": "Latihan TKP mengikuti materi SKD 2023. Bobot pilihan adalah penilaian penyusun.",
  "minutes": 75,
  "source": "AIFesta LearnHub",
+ "topik": [["Pelayanan publik", 0], ["Jejaring kerja", 17], ["Sosial budaya", 34], ["Adaptasi TIK", 51], ["Profesionalisme", 68], ["Anti radikalisme", 85]],
  "questions": [
   {"q": "Kamu bertugas di pusat panggilan. Penelepon menangis karena bantuannya belum cair. Kamu...", "o": ["Memintanya menelepon lagi setelah tenang", "Mencatat keluhannya dan menjanjikan akan ditelepon kembali sesuai jadwal", "Menutup telepon karena tidak jelas", "Menenangkannya, memeriksa data, menjelaskan status sebenarnya, dan memberi nomor tiket serta waktu tindak lanjut", "Menyuruhnya datang ke kantor"], "a": 3, "e": "Aspek pelayanan publik. Empati harus disertai pengecekan data dan kepastian tindak lanjut.\nUrutan bobot: D 5, B 4, A 3, E 2, C 1.", "s": [3, 4, 1, 5, 2]},
   {"q": "Pemohon memerlukan surat segera untuk pendaftaran sekolah anaknya, tetapi pejabat penanda tangan sedang rapat. Kamu...", "o": ["Menandatangani atas nama pejabat", "Memintanya kembali besok", "Menyuruhnya menunggu di depan ruang rapat", "Menunggu rapat selesai sambil memberi tahu perkiraan waktunya", "Memastikan berkas lengkap, mencari mekanisme pejabat pengganti atau jeda rapat, dan mengabari pemohon"], "a": 4, "e": "Aspek pelayanan publik. Cari jalan sah yang paling cepat. Meniru tanda tangan adalah pemalsuan.\nUrutan bobot: E 5, D 4, B 3, C 2, A 1.", "s": [1, 3, 2, 4, 5]},

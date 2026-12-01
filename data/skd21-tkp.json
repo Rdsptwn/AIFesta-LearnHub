@@ -5,6 +5,7 @@
  "desc": "Latihan TKP mengikuti materi SKD 2021. Bobot pilihan adalah penilaian penyusun.",
  "minutes": 75,
  "source": "AIFesta LearnHub",
+ "topik": [["Pelayanan publik", 0], ["Jejaring kerja", 17], ["Sosial budaya", 34], ["Adaptasi TIK", 51], ["Profesionalisme", 68], ["Anti radikalisme", 85]],
  "questions": [
   {"q": "Pada masa pandemi, seorang warga datang tanpa masker ke loket yang mewajibkan masker. Kamu...", "o": ["Melayaninya tanpa mengingatkan", "Memintanya memakai masker terlebih dahulu sebelum dilayani", "Menyuruhnya pulang", "Menjelaskan aturannya dengan ramah, menawarkan masker cadangan bila ada, lalu melayaninya", "Menegurnya keras di depan antrean"], "a": 3, "e": "Aspek pelayanan publik. Aturan kesehatan ditegakkan dengan solusi, bukan dengan mengusir.\nUrutan bobot: D 5, B 4, C 3, A 2, E 1.", "s": [2, 4, 3, 5, 1]},
   {"q": "Layanan dibatasi kuotanya demi jarak aman. Warga yang tidak kebagian nomor kecewa. Kamu...", "o": ["Memberikan jadwal kuota esok hari", "Menutup pintu", "Menjelaskan alasannya, membantu mendaftar jadwal berikutnya, dan memberi tahu kanal daring", "Menambah kuota diam-diam untuk yang mendesak", "Menyuruh datang lebih pagi tanpa penjelasan"], "a": 2, "e": "Aspek pelayanan publik. Warga mendapat kepastian dan pilihan tanpa melanggar protokol.\nUrutan bobot: C 5, A 4, D 3, E 2, B 1.", "s": [4, 1, 5, 3, 2]},

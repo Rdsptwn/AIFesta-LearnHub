@@ -5,6 +5,7 @@
  "desc": "Latihan TIU mengikuti materi SKD 2019: verbal, numerik, dan figural, dengan langkah penyelesaian.",
  "minutes": 110,
  "source": "AIFesta LearnHub",
+ "topik": [["Analogi verbal", 0], ["Silogisme", 12], ["Penalaran analitis", 25], ["Berhitung", 35], ["Deret angka", 47], ["Perbandingan kuantitatif", 59], ["Soal cerita", 67], ["Figural", 80]],
  "questions": [
   {"q": "DOKTER : STETOSKOP = PENJAHIT : ...", "o": ["butik", "jarum", "gorden", "busana", "kain"], "a": 1, "e": "Hubungannya: Orang dan alat kerja utamanya.\nDokter dengan stetoskop sepadan dengan penjahit dan jarum. Pilihan lain masih berkaitan dengan penjahit, tetapi hubungannya berbeda."},
   {"q": "PETANI : CANGKUL = NELAYAN : ...", "o": ["ikan", "laut", "dermaga", "ombak", "jala"], "a": 4, "e": "Hubungannya: Pekerja dan alat untuk memperoleh hasil.\nPetani dengan cangkul sepadan dengan nelayan dan jala. Pilihan lain masih berkaitan dengan nelayan, tetapi hubungannya berbeda."},

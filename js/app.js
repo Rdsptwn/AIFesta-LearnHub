@@ -1,4 +1,6 @@
-import { isAnswered, isCorrect, points, maxPoints, scaledTarget } from './score.js';
+import { isAnswered, isCorrect, points, maxPoints, scaledTarget, comboIdx } from './score.js';
+import { aktif as skorAktif, ambil, kirim, tabel } from './skor.js';
+import { analisis } from './analisis.js';
 import { TUTORIALS } from './tutorial.js';
 import { cvPage } from './cv.js';
 import { kraepelinPage } from './kraepelin.js';
@@ -147,7 +149,7 @@ const aktivitasLink = t => {
   <span><b>Aktivitas bergambar${t ? `: ${esc(t.judul)}` : ' TK dan kelas 1'}</b><span>Tarik garis, pilih gambar, mewarnai, menebalkan, dan menyusun.</span></span></a>`;
 };
 
-const size = b => b.combine ? b.combine.reduce((n, c) => n + banks.get(c.bank).questions.length, 0) : b.questions.length;
+const size = b => b.combine ? b.combine.reduce((n, c) => n + comboIdx(c, banks.get(c.bank).questions.length).length, 0) : b.questions.length;
 
 function pack(id) {
   const b = banks.get(id);
@@ -156,6 +158,7 @@ function pack(id) {
   const n = size(b);
   const fixedOrder = b.combine || b.questions.some(q => q.p || q.sec);
   const counts = [10, 25, 50].filter(x => x < n && !b.combine);
+  const profil = store.get('ah-profil', {});
   view(`<section class="wrap narrow">
     <a class="back" href="#/latihan/${b.category}${b.level ? '/' + (GRUP.SMA.includes(b.level) ? 'SMA' : b.level) : ''}${b.level !== 'TK' && b.kelas?.length === 1 ? '/' + b.kelas[0] : ''}">← ${CATS[b.category]}</a>
     <h1>${esc(b.title)}</h1>
@@ -163,12 +166,17 @@ function pack(id) {
     <p class="meta">${n} soal · ${b.minutes} menit untuk semua soal · sumber: ${esc(b.source || '-')}</p>
     ${materiHtml(b)}
     ${topik ? aktivitasLink(topik) : ''}
-    ${b.combine ? `<p class="note">Target tiap bagian mengikuti nilai ambang batas SKD 2026 formasi umum (TWK 65, TIU 80, TKP 166)${n < 110 ? ', dihitung proporsional. Ini simulasi mini, jumlah soalnya jauh di bawah 110 soal asli' : ''}.</p>` : ''}
+    ${b.combine ? `<p class="note">Target tiap bagian mengikuti nilai ambang batas SKD formasi umum (TWK 65, TIU 80, TKP 166)${n < 110 ? ', dihitung proporsional. Ini simulasi mini, jumlah soalnya jauh di bawah 110 soal asli' : ''}.${b.combine.some(c => c.n) ? ' Susunan soal tetap dan berurutan TWK, TIU, TKP, jadi nilaimu adil dibandingkan di peringkat.' : ''}</p>` : ''}
     ${['TK', 'SD'].includes(b.level) ? `<div class="card kid-cta">${mascot('senang', 'bob')}<div><p><b>Mode anak</b><br>Tombol besar, soal bisa dibacakan, dan dapat bintang.</p><a class="btn primary big" href="#/bermain/paket/${b.id}">Main mode anak</a></div></div><h2>Mode biasa</h2>` : ''}
     <form id="start" class="card">
       <fieldset><legend>Cara mengerjakan</legend>
         <label class="pick"><input type="radio" name="mode" value="latihan" ${b.combine ? '' : 'checked'}><span><b>Latihan</b> Kunci dan pembahasan muncul setelah menjawab.</span></label>
         <label class="pick"><input type="radio" name="mode" value="ujian" ${b.combine ? 'checked' : ''}><span><b>Ujian</b> Pakai waktu mundur, nilai keluar di akhir.</span></label>
+      </fieldset>
+      <fieldset ${b.category === 'sekolah' ? 'hidden' : ''}><legend>Identitas peserta</legend>
+        <label class="field"><span>Nama</span><input name="nama" maxlength="40" autocomplete="name" value="${esc(profil.nama || '')}" placeholder="Nama lengkap atau panggilan"></label>
+        <label class="field"><span>Asal (kota atau instansi)</span><input name="asal" maxlength="40" autocomplete="address-level2" value="${esc(profil.asal || '')}" placeholder="Contoh: Bandung"></label>
+        <p class="meta">${skorAktif ? 'Mode ujian dengan semua soal masuk peringkat publik: nama, asal, nilai, dan waktumu tampil untuk semua pengunjung.' : 'Nama dan asal tampil di lembar hasilmu.'}</p>
       </fieldset>
       <fieldset ${counts.length ? '' : 'hidden'}><legend>Jumlah soal</legend><div class="seg">
         ${[...counts, n].map(c => `<label><input type="radio" name="n" value="${c}" ${c === n ? 'checked' : ''}><span>${c === n ? `Semua (${n})` : c}</span></label>`).join('')}
@@ -181,21 +189,28 @@ function pack(id) {
     e.preventDefault();
     const f = new FormData(e.target);
     let items = b.combine
-      ? b.combine.flatMap(c => banks.get(c.bank).questions.map((_, i) => [c.bank, i]))
+      ? b.combine.flatMap(c => comboIdx(c, banks.get(c.bank).questions.length).map(i => [c.bank, i]))
       : b.questions.map((_, i) => [b.id, i]);
+    const nama = String(f.get('nama') || '').trim(), asal = String(f.get('asal') || '').trim();
+    if (b.category !== 'sekolah' && f.get('mode') === 'ujian' && (nama.length < 2 || asal.length < 2)) {
+      const bad = e.target.elements[nama.length < 2 ? 'nama' : 'asal'];
+      bad.setCustomValidity('Isi minimal 2 huruf untuk mode ujian.'); bad.reportValidity(); bad.oninput = () => bad.setCustomValidity('');
+      return;
+    }
+    store.set('ah-profil', { nama, asal });
     const take = +f.get('n') || n;
     if (take < items.length) items = shuffle([...items]).slice(0, take).sort((a, c) => a[1] - c[1]);
     if (f.get('acak')) shuffle(items);
-    begin(b, items, f.get('mode'));
+    begin(b, items, f.get('mode'), { nama, asal, rank: skorAktif && f.get('mode') === 'ujian' && b.category !== 'sekolah' && items.length === n });
   };
 }
 
 /* ---------- sesi ---------- */
-function begin(b, items, mode) {
+function begin(b, items, mode, extra = {}) {
   const old = loadSession();
   if (old && old.v.some(x => x !== null) && !confirm(`Latihan "${old.title}" belum selesai. Ganti dengan yang baru?`)) return;
   const secs = Math.max(60, Math.round(b.minutes * 60 * items.length / size(b)));
-  save({ id: b.id, title: b.title, mode, items, v: items.map(() => null), lock: items.map(() => false), flag: items.map(() => false), cur: 0, start: Date.now(), end: mode === 'ujian' ? Date.now() + secs * 1000 : 0 });
+  save({ id: b.id, title: b.title, mode, items, v: items.map(() => null), lock: items.map(() => false), flag: items.map(() => false), cur: 0, ...extra, start: Date.now(), end: mode === 'ujian' ? Date.now() + secs * 1000 : 0 });
   location.hash = '#/kerjakan';
 }
 const save = s => store.set('ah-session', s);
@@ -332,9 +347,13 @@ function finish(s) {
   const got = qs.reduce((n, q, k) => n + points(q, s.v[k]), 0);
   const max = qs.reduce((n, q) => n + maxPoints(q), 0);
   const result = { ...s, got, max, pct: Math.round(got / max * 100), used: Math.round(((s.end ? Math.min(Date.now(), s.end) : Date.now()) - s.start) / 1000), at: Date.now() };
+  const root = banks.get(s.id), secs = {};
+  qs.forEach((q, k) => { if (q.sec) secs[q.sec] = (secs[q.sec] || 0) + points(q, s.v[k]); });
+  const ok = !!root?.combine && root.combine.every(c => secs[c.sec] >= scaledTarget(c.pg, c.max, qs.filter(q => q.sec === c.sec).reduce((n, q) => n + maxPoints(q), 0)));
+  if (s.rank) result.rec = { id: (crypto.randomUUID?.() || String(Date.now()) + Math.random().toString(36).slice(2)), n: s.nama, a: s.asal, s: secs, g: got, m: max, p: result.pct, u: result.used, ok };
   store.set('ah-result', result);
   const h = store.get('ah-history', []);
-  h.unshift({ id: s.id, title: s.title, mode: s.mode, n: qs.length, pct: result.pct, at: result.at });
+  h.unshift({ id: s.id, title: s.title, mode: s.mode, n: qs.length, pct: result.pct, at: result.at, ...(Object.keys(secs).length ? { s: secs } : {}) });
   store.set('ah-history', h.slice(0, 50));
   store.del('ah-session');
   if (location.hash === '#/hasil') route(); else location.hash = '#/hasil';
@@ -356,6 +375,8 @@ function resultPage() {
     const t = c && scaledTarget(c.pg, c.max, m);
     return `<tr><td>${esc(sec)}</td><td>${g} / ${m}</td>${c ? `<td>${t}</td><td class="${g >= t ? 'ok' : 'bad'}">${g >= t ? 'Lolos' : 'Belum lolos'}</td>` : ''}</tr>`;
   }).join('')}</tbody></table>` : '';
+  const rsec = {};
+  qs.forEach((q, k) => { if (q.sec) rsec[q.sec] = (rsec[q.sec] || 0) + points(q, r.v[k]); });
   const wrong = k => qs[k].s ? points(qs[k], r.v[k]) < maxPoints(qs[k]) : !isCorrect(qs[k], r.v[k]);
   const wrongItems = r.items.filter((_, k) => wrong(k));
 
@@ -364,7 +385,10 @@ function resultPage() {
     <p class="meta">${esc(r.title)} · mode ${r.mode}</p>
     <h1><span class="score">${r.pct}%</span> ${r.pct >= 80 ? 'Mantap, pertahankan.' : r.pct >= 55 ? 'Sudah lumayan. Cek yang meleset.' : 'Pelan-pelan, baca pembahasannya dulu.'}</h1>
     <p class="lead">${scored.length === qs.length ? `${right} benar dari ${qs.length} soal` : `${r.got} dari ${r.max} poin`}${empty ? ` · ${empty} kosong` : ''} · waktu ${clock(r.used)}</p>
+    ${r.nama ? `<table class="rank me-only"><thead><tr><th>Nama</th><th>Asal</th>${Object.keys(rsec).map(k => `<th class="num">${esc(k)}</th>`).join('')}<th class="num">${Object.keys(rsec).length ? 'Total' : 'Nilai'}</th><th class="num">Waktu</th></tr></thead><tbody><tr class="me"><td><b>${esc(r.nama)}</b></td><td>${esc(r.asal)}</td>${Object.values(rsec).map(v => `<td class="num">${v}</td>`).join('')}<td class="num tot">${Object.keys(rsec).length ? r.got : r.pct + '%'}</td><td class="num">${clock(r.used)}</td></tr></tbody></table>` : ''}
     ${table}
+    <div id="rank">${r.rec ? '<p class="meta">Mengirim skor ke peringkat...</p>' : ''}</div>
+    ${analisis(r, qs, banks)}
     <div class="row">
       ${wrongItems.length ? `<button type="button" class="btn primary" id="retry">Ulangi ${wrongItems.length} soal yang meleset</button>` : ''}
       <a class="btn" href="#/paket/${r.id}">Coba lagi</a><a class="btn" href="#/latihan">Paket lain</a>
@@ -379,10 +403,43 @@ function resultPage() {
     // bacaan panjang ditutup supaya daftar pembahasan tetap ringkas
     document.querySelectorAll('#review .passage').forEach(d => { d.open = false; });
   };
+  if (r.rec) peringkat(r);
   document.getElementById('filter').onchange = e => draw(e.target.value);
   const retry = document.getElementById('retry');
   if (retry) retry.onclick = () => begin(banks.get(r.id), wrongItems, 'latihan');
   draw(wrongItems.length ? 'salah' : 'semua');
+}
+
+async function peringkat(r) {
+  const box = document.getElementById('rank');
+  let list;
+  try {
+    if (r.sent) list = await ambil(r.id);
+    else { list = (await kirim(r.id, r.rec)).list; store.set('ah-result', { ...r, sent: true }); }
+  } catch (e) {
+    if (box?.isConnected) box.innerHTML = `<p class="note">Skor belum terkirim ke peringkat (${esc(e.message)}). Muat ulang halaman ini untuk mencoba lagi.</p>`;
+    return;
+  }
+  if (!list.some(x => x.id === r.rec.id)) list.push(r.rec);
+  const no = [...list].sort((a, b) => b.g - a.g || a.u - b.u).findIndex(x => x.id === r.rec.id) + 1;
+  if (box?.isConnected) box.innerHTML = `<h2>Peringkat</h2><p class="lead">Kamu urutan <b>${no}</b> dari ${list.length} peserta. <a href="#/peringkat/${esc(r.id)}">Lihat semua</a></p>${tabel(list, r.rec.id, 10)}`;
+}
+
+async function rankPage(id) {
+  const paket = [...banks.values()].filter(b => b.category !== 'sekolah');
+  if (!id) {
+    view(`<section class="wrap narrow"><h1>Peringkat</h1><p class="lead">Pilih paket untuk melihat siapa yang tertinggi dan waktu penyelesaiannya.</p>
+      ${skorAktif ? '' : '<p class="note">Papan peringkat belum dinyalakan. Lihat worker/README.md.</p>'}
+      <ul class="plain">${paket.filter(b => !b.combine || b.combine.some(c => c.n)).map(b => `<li><a href="#/peringkat/${esc(b.id)}">${esc(b.title)}</a></li>`).join('')}</ul></section>`, 'Peringkat');
+    return;
+  }
+  const b = banks.get(id);
+  if (!b) return notFound();
+  view(`<section class="wrap rank-wrap"><a class="back" href="#/peringkat">← Semua peringkat</a><h1>${esc(b.title)}</h1><p class="lead">Peringkat peserta mode ujian.</p><div id="rank"><p class="meta">Memuat...</p></div><a class="btn primary" href="#/paket/${esc(id)}">Ikut mengerjakan</a></section>`, 'Peringkat');
+  const me = store.get('ah-result', null)?.rec?.id;
+  const list = await ambil(id);
+  const box = document.getElementById('rank');
+  if (box?.isConnected) box.innerHTML = tabel(list, me, 50);
 }
 
 function historyPage() {
@@ -412,7 +469,7 @@ function route() {
   document.querySelectorAll('[data-nav]').forEach(n => n.toggleAttribute('data-on', n.dataset.nav === page));
   const pages = {
     '': home, latihan: () => catalog(CATS[a] ? a : '', b, +c || 0), paket: () => pack(a), kerjakan: runner, hasil: resultPage,
-    riwayat: historyPage, tutorial: () => tutorials(a),
+    riwayat: historyPage, peringkat: () => rankPage(a), tutorial: () => tutorials(a),
     cv: () => { document.title = 'Pembuat CV ATS · AIFesta LearnHub'; cleanup = cvPage(main) || cleanup; },
     bermain: () => {
       if (a === 'lembar') {

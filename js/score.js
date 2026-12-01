@@ -23,3 +23,7 @@ export const maxPoints = q => q.s ? Math.max(...q.s) : (q.per || 1);
 
 // Ambang batas SKD diskalakan ke jumlah soal simulasi.
 export const scaledTarget = (pg, officialMax, simMax) => Math.ceil(pg / officialMax * simMax);
+
+// Soal paket gabungan: kalau bagian punya `n`, ambil n soal berjarak rata (tetap sama untuk semua orang, urutan bank tetap).
+export const pick = (n, len) => Array.from({ length: n }, (_, i) => Math.floor(i * len / n));
+export const comboIdx = (c, len) => c.n ? pick(Math.min(c.n, len), len) : pick(len, len);

@@ -5,6 +5,7 @@
  "desc": "Nasionalisme, integritas, bela negara, pilar negara, dan bahasa Indonesia sesuai kisi-kisi SKD 2026.",
  "minutes": 90,
  "source": "AIFesta LearnHub",
+ "topik": [["Nasionalisme", 0], ["Integritas", 18], ["Bela negara", 36], ["Pilar negara", 54], ["Bahasa Indonesia", 84]],
  "questions": [
   {"q": "Butir ketiga ikrar Sumpah Pemuda 28 Oktober 1928 berisi pernyataan bahwa putra dan putri Indonesia...", "o": ["menjunjung bahasa persatuan, bahasa Indonesia", "mengaku berbahasa satu, bahasa Indonesia", "mewajibkan bahasa Melayu di sekolah", "menghapus bahasa daerah demi persatuan", "menjadikan bahasa Indonesia bahasa negara"], "a": 0, "e": "Rumusan asli butir ketiga adalah \"menjunjung bahasa persatuan, bahasa Indonesia\". Butir 1 dan 2 memakai kata \"mengaku\" (bertumpah darah satu, berbangsa satu), sehingga pilihan \"mengaku berbahasa satu\" sering menjebak. Status bahasa negara baru ditetapkan dalam Pasal 36 UUD 1945."},
   {"q": "Deklarasi Djuanda 13 Desember 1957 penting bagi keutuhan Indonesia karena...", "o": ["menetapkan Jakarta sebagai ibu kota negara", "mengakhiri bentuk negara serikat", "menegaskan laut di antara pulau-pulau sebagai bagian wilayah Indonesia", "menyatakan Irian Barat resmi kembali", "membentuk angkatan laut Indonesia"], "a": 2, "e": "Sebelum deklarasi, aturan kolonial hanya mengakui laut selebar 3 mil dari tiap pulau, sehingga ada laut bebas di antara pulau. Djuanda menegaskan konsep negara kepulauan, yang kemudian diakui dalam UNCLOS 1982. Negara serikat berakhir pada 1950, bukan lewat deklarasi ini."},

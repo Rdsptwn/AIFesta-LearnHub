@@ -5,6 +5,7 @@
  "desc": "Latihan TIU mengikuti materi SKD 2021: verbal, numerik, dan figural, dengan langkah penyelesaian.",
  "minutes": 110,
  "source": "AIFesta LearnHub",
+ "topik": [["Analogi verbal", 0], ["Silogisme", 12], ["Penalaran analitis", 25], ["Berhitung", 35], ["Deret angka", 47], ["Perbandingan kuantitatif", 59], ["Soal cerita", 67], ["Figural", 80]],
  "questions": [
   {"q": "HEMAT : BOROS = RAJIN : ...", "o": ["giat", "tekun", "pintar", "malas", "lelah"], "a": 3, "e": "Hubungannya: Pasangan lawan kata.\nHemat dengan boros sepadan dengan rajin dan malas. Pilihan lain masih berkaitan dengan rajin, tetapi hubungannya berbeda."},
   {"q": "KARYAWAN : GAJI = INVESTOR : ...", "o": ["saham", "rugi", "dividen", "modal", "bursa"], "a": 2, "e": "Hubungannya: Pelaku dan imbalan yang diterimanya.\nKaryawan dengan gaji sepadan dengan investor dan dividen. Pilihan lain masih berkaitan dengan investor, tetapi hubungannya berbeda."},

@@ -5,6 +5,7 @@
  "desc": "Latihan TWK mengikuti materi SKD 2021: nasionalisme, integritas, bela negara, pilar negara, dan bahasa negara.",
  "minutes": 90,
  "source": "AIFesta LearnHub",
+ "topik": [["Nasionalisme", 0], ["Integritas", 18], ["Bela negara", 36], ["Pilar negara", 54], ["Bahasa Indonesia", 84]],
  "questions": [
   {"q": "Kebijakan Politik Etis pada awal abad ke-20 dikenal dengan tiga program, yaitu...", "o": ["pendidikan, militer, dan agama", "tanam paksa, pajak, dan kerja rodi", "industri, perbankan, dan perdagangan", "irigasi, edukasi, dan emigrasi", "transportasi, tambang, dan perkebunan"], "a": 3, "e": "Trias Van Deventer: irigasi, edukasi, emigrasi (perpindahan penduduk). Pendidikan dari program ini melahirkan kaum terpelajar penggerak nasionalisme."},
   {"q": "Novel Max Havelaar yang membuka mata publik Belanda tentang penderitaan rakyat akibat tanam paksa ditulis dengan nama pena...", "o": ["Van Deventer", "Baron van Hoevell", "Multatuli", "Snouck Hurgronje", "Van den Bosch"], "a": 2, "e": "Multatuli adalah nama pena Eduard Douwes Dekker. Van den Bosch justru penggagas tanam paksa."},
