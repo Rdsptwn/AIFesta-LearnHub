@@ -5,11 +5,20 @@ const MAKS = 1000; // catatan per paket; yang terendah dibuang
 export default {
   async fetch(req, env) {
     const origin = env.ORIGIN || 'https://rdsptwn.github.io';
-    const cors = { 'Access-Control-Allow-Origin': origin, 'Access-Control-Allow-Headers': 'Content-Type', 'Vary': 'Origin' };
+    const dari = req.headers.get('Origin') || '';
+    const boleh = dari === origin || /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(dari);
+    const cors = { 'Access-Control-Allow-Origin': boleh ? dari : origin, 'Access-Control-Allow-Headers': 'Content-Type', 'Vary': 'Origin' };
     const out = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { ...cors, 'Content-Type': 'application/json' } });
     if (req.method === 'OPTIONS') return new Response(null, { headers: cors });
+    if (req.method === 'GET') return out({ ok: true, token: !!env.GITHUB_TOKEN });
     if (req.method !== 'POST') return out({ error: 'POST saja' }, 405);
-    if (req.headers.get('Origin') !== origin) return out({ error: 'asal tidak diizinkan' }, 403);
+    if (!boleh) return out({ error: 'asal tidak diizinkan' }, 403);
+    try { return await simpan(req, env, out); } catch (e) { return out({ error: 'galat: ' + e.message }, 500); }
+  }
+};
+
+async function simpan(req, env, out) {
+  {
 
     let d;
     try { d = await req.json(); } catch { return out({ error: 'JSON rusak' }, 400); }
@@ -42,4 +51,4 @@ export default {
     }
     return out({ error: 'sibuk, coba lagi' }, 503);
   }
-};
+}
