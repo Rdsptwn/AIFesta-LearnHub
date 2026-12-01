@@ -44,12 +44,12 @@
   {"q": "Huruf ق dibaca apa?", "o": ["Kha", "Lam Alif", "Qaf", "Ra"], "a": 2, "baca": "Huruf ini dibaca apa?"},
   {"q": "Huruf غ dibaca apa?", "o": ["Ghain", "Jim", "Kaf", "Ya"], "a": 0, "baca": "Huruf ini dibaca apa?"},
   {"q": "Huruf ي dibaca apa?", "o": ["Ya", "Kha", "Sin", "Dzal"], "a": 0, "baca": "Huruf ini dibaca apa?"},
-  {"q": "Mana huruf Wau?", "o": ["ض", "و", "ه", "ث"], "a": 1},
-  {"q": "Mana huruf Shad?", "o": ["لا", "ض", "ص", "ن"], "a": 2},
-  {"q": "Mana huruf 'Ain?", "o": ["ط", "ي", "س", "ع"], "a": 3},
-  {"q": "Mana huruf Kaf?", "o": ["ض", "ج", "ا", "ك"], "a": 3},
-  {"q": "Mana huruf Ba?", "o": ["ف", "لا", "غ", "ب"], "a": 3},
-  {"q": "Mana huruf Ra?", "o": ["ق", "د", "ث", "ر"], "a": 3},
-  {"q": "Mana huruf Zai?", "o": ["ل", "ك", "ز", "و"], "a": 2},
-  {"q": "Mana huruf Dhad?", "o": ["ز", "ض", "ل", "ف"], "a": 1}
+  {"q": "Mana huruf Wau?", "o": ["ض", "و", "ه", "ث"], "a": 1, "baca": "Mana huruf Wau?"},
+  {"q": "Mana huruf Shad?", "o": ["لا", "ض", "ص", "ن"], "a": 2, "baca": "Mana huruf Shad?"},
+  {"q": "Mana huruf 'Ain?", "o": ["ط", "ي", "س", "ع"], "a": 3, "baca": "Mana huruf 'Ain?"},
+  {"q": "Mana huruf Kaf?", "o": ["ض", "ج", "ا", "ك"], "a": 3, "baca": "Mana huruf Kaf?"},
+  {"q": "Mana huruf Ba?", "o": ["ف", "لا", "غ", "ب"], "a": 3, "baca": "Mana huruf Ba?"},
+  {"q": "Mana huruf Ra?", "o": ["ق", "د", "ث", "ر"], "a": 3, "baca": "Mana huruf Ra?"},
+  {"q": "Mana huruf Zai?", "o": ["ل", "ك", "ز", "و"], "a": 2, "baca": "Mana huruf Zai?"},
+  {"q": "Mana huruf Dhad?", "o": ["ز", "ض", "ل", "ف"], "a": 1, "baca": "Mana huruf Dhad?"}
 ]}

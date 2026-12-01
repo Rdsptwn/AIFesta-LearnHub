@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { isCorrect, points, maxPoints, scaledTarget } from '../js/score.js';
 import { toModel, buildDocx, crc32 } from '../js/docx.js';
 import { GENERATORS, memoryDeck, sapu, garisHuruf, bagiPapan } from '../js/soal-anak.js';
-import { naskah, namaFile, namaDasar, cariRekaman, bersih, bacaSoal } from '../js/suara.js';
+import { naskah, semuaKalimat, namaFile, namaDasar, cariRekaman, bersih } from '../js/suara.js';
 import { rapikan, ubahNada, wav } from '../js/olah-suara.js';
 import { arab } from '../js/arab.js';
 
@@ -99,18 +99,25 @@ assert.equal(deck.length, 12);
 assert.equal(new Set(deck.map(c => c[0])).size, 6);
 
 // suara: tiap kalimat punya nama file sendiri, dan teks yang diucapkan permainan ada di naskah
-const bankTK = JSON.parse(readFileSync(new URL('../data/tk-ceria.json', import.meta.url)));
-const kalimat = naskah(bankTK).flatMap(g => g[1]);
+const bankSemua = ids.map(id => json(`data/${id}.json`)), topikSemua = json('data/aktivitas.json').topik;
+const kalimat = naskah(bankSemua, topikSemua).flatMap(g => g[1]);
 const nama = new Set(kalimat.map(namaFile));
-assert.equal(nama.size, new Set(kalimat).size);
-for (const q of bankTK.questions) assert.ok(nama.has(namaFile(bacaSoal(q))), q.q);
+assert.equal(nama.size, kalimat.length);
+// dua kalimat berbeda tidak boleh berebut satu file (nama dipotong di 150 huruf, tulisan Arab tidak ikut)
+const isi = new Map();
+for (const t of semuaKalimat(bankSemua, topikSemua).flatMap(g => g[1])) {
+  const n = namaDasar(t), utuh = bersih(t).toLowerCase().replace(/[^\p{L}\p{M}\p{N}\p{Sm}]+/gu, '-').replace(/^-|-$/g, '');
+  if (!n) continue;
+  assert.equal(isi.get(n) ?? utuh, utuh, `nama file suara bentrok: ${t}`);
+  isi.set(n, utuh);
+}
 for (let n = 0; n < 500; n++) for (const g of ['hitung', 'huruf']) assert.ok(nama.has(namaFile(GENERATORS[g]().say)));
 assert.equal(cariRekaman(new Set(['1.mp3']), '1'), '1.mp3');
 assert.equal(cariRekaman(new Set(['1.mp3', '1.wav']), '1'), '1.wav');
 assert.equal(cariRekaman(new Set(), '1'), undefined);
 const terpasang = new Set(JSON.parse(readFileSync(new URL('../audio/daftar.json', import.meta.url))));
 const belum = kalimat.filter(t => !cariRekaman(terpasang, t));
-if (belum.length) console.log(`Catatan: ${belum.length} kalimat belum ada rekamannya: ${belum.map(namaDasar).join(', ')}`);
+if (belum.length) console.log(`Catatan: ${belum.length} dari ${kalimat.length} kalimat belum ada rekamannya (suara perangkat).`);
 assert.equal(bersih('Ada berapa apel? 🍎🍎. 2. 3'), 'Ada berapa apel? 2. 3');
 for (const file of JSON.parse(readFileSync(new URL('../audio/daftar.json', import.meta.url)))) assert.ok(readFileSync(new URL('../audio/' + file, import.meta.url)).length > 44, file);
 const nada = new Float32Array(2000).fill(0).map((_, i) => i > 500 && i < 1500 ? Math.sin(i / 5) * .3 : 0);

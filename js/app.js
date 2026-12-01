@@ -427,7 +427,7 @@ function route() {
     },
     rekam: () => {
       document.title = 'Studio suara · AIFesta LearnHub';
-      cleanup = rekamPage(main, banks.get('tk-ceria'));
+      cleanup = rekamPage(main, list(), aktivitas?.topik);
     },
     kraepelin: () => { document.title = 'Simulator Kraepelin · AIFesta LearnHub'; cleanup = kraepelinPage(main) || cleanup; }
   };

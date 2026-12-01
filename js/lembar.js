@@ -3,7 +3,7 @@
 import { esc, teks, store } from './app.js';
 import { shell, buddy, rounds, finishScreen, say, tone, confetti, acak } from './anak.js';
 import { sapu, garisHuruf, bagiPapan, acakUrutan } from './soal-anak.js';
-import { diam, PUJIAN, SEMANGAT } from './suara.js';
+import { diam, tanyaLukis, tanyaCari, PUJIAN, SEMANGAT, TARIK, TEGUR } from './suara.js';
 
 const kunci = (t, k) => `lembar-${t.id}-${k.id}`;
 const gambar = (src, alt = '', kelas = '') => `<img src="${esc(src)}" alt="${esc(alt)}"${kelas ? ` class="${kelas}"` : ''}>`;
@@ -75,7 +75,7 @@ function cocok(stage, key, k, on) {
     const list = papan[r], kanan = acakUrutan(list.map((_, i) => i));
     const meleset = new Set();
     let pilihan = null, sisa = list.length;
-    const prompt = 'Tarik garis ke pasangannya.';
+    const prompt = TARIK;
     stage.innerHTML = `${kepala(stage, r, papan.length, stars, 'Papan')}
       <div class="card kid-q"><p class="kid-prompt">${prompt}</p><p class="meta">Sentuh kiri lalu kanan, atau geser jarimu.</p>
         <div class="cocok"><svg aria-hidden="true"></svg>
@@ -188,7 +188,7 @@ function warna(stage, key, soal) {
     };
     stage.querySelector('#cek').onclick = () => {
       const n = stage.querySelectorAll('.tokoh [aria-pressed="true"]').length;
-      if (n !== s.target) { missed = true; return salah(stage, [stage.querySelector('#cek')], n < s.target ? 'Masih kurang. Yuk hitung lagi.' : 'Kebanyakan. Yuk hitung lagi.'); }
+      if (n !== s.target) { missed = true; return salah(stage, [stage.querySelector('#cek')], n < s.target ? TEGUR.kurang : TEGUR.lebih); }
       if (!missed) stars++;
       stage.querySelectorAll('.tokoh button, #cek').forEach(b => { b.disabled = true; });
       beres(stage, r < soal.length - 1 ? 'Lanjut' : 'Lihat bintangku', () => ++r < soal.length ? show() : finishScreen(stage, key, stars, soal.length, `${stars} dari ${soal.length} soal langsung pas.`, () => { r = 0; stars = 0; show(); }));
@@ -224,7 +224,7 @@ function tandai(stage, key, soal) {
       const salahPilih = [...grid.children].filter(b => b.getAttribute('aria-pressed') !== b.dataset.ya);
       if (salahPilih.length) {
         missed = true;
-        return salah(stage, [cek], salahPilih.some(b => b.dataset.ya === 'false') ? 'Ada yang belum tepat. Coba cek lagi.' : 'Masih ada yang belum dipilih.');
+        return salah(stage, [cek], salahPilih.some(b => b.dataset.ya === 'false') ? TEGUR.salah : TEGUR.sisa);
       }
       if (!missed) stars++;
       stage.querySelectorAll('.tandai button, #cek').forEach(b => { b.disabled = true; });
@@ -258,7 +258,7 @@ function lukis(stage, key, k, on) {
   let r = 0;
   const show = async () => {
     const s = k.soal[r], nomor = r;
-    const prompt = warnai ? `Warnai ${apa} ${nama(s)}.` : `Tebalkan ${apa} ${nama(s)}. Ikuti garisnya.`;
+    const prompt = tanyaLukis(k, s);
     stage.innerHTML = `<p class="meta">Sudah selesai ${selesai.size} dari ${k.soal.length}</p>
       <div class="pilih-angka" role="group" aria-label="Pilih ${apa}">${k.soal.map((x, i) => `<button type="button" data-i="${i}" class="${selesai.has(i) ? 'yes' : ''}" aria-label="${Apa} ${esc(nama(x))}${selesai.has(i) ? ', selesai' : ''}" ${i === r ? 'aria-current="true"' : ''}>${wajah(x)}</button>`).join('')}</div>
       <div class="card kid-q"><p class="kid-prompt">${prompt}</p><button type="button" class="btn small" id="hear">Dengarkan soal</button>
@@ -323,13 +323,13 @@ function lukis(stage, key, k, on) {
       lalu = null;
       if (tamat || k.bebas || maju() < .85) return;
       // coretan asal menutupi seluruh kertas tidak dihitung menebalkan
-      if (!warnai && dijalur / langkah < .6) { reset(); return salah(stage, [stage.querySelector('#hapus')], 'Ikuti garisnya pelan-pelan, coba sekali lagi.'); }
+      if (!warnai && dijalur / langkah < .6) { reset(); return salah(stage, [stage.querySelector('#hapus')], TEGUR.garis); }
       tuntas();
     };
     const usai = stage.querySelector('#usai');
     if (usai) usai.onclick = () => {
       if (tamat) return;
-      if (maju() < .2) return salah(stage, [usai], 'Warnai lebih banyak dulu ya.');
+      if (maju() < .2) return salah(stage, [usai], TEGUR.warna);
       tuntas();
     };
   };
@@ -340,8 +340,7 @@ function lukis(stage, key, k, on) {
 function cari(stage, key, s) {
   const ketemu = new Set();
   let awal = null, meleset = 0;
-  const apa = s.apa || 'nama bulan';
-  const prompt = `Cari ${s.kata.length} ${apa}.`;
+  const prompt = tanyaCari(s);
   stage.innerHTML = `<div class="card kid-q"><p class="kid-prompt">${prompt}</p><p class="meta">Sentuh huruf pertama lalu huruf terakhir, atau geser jarimu.</p>
       <ul class="kata">${s.kata.map(([k, n]) => `<li data-k="${k}">${esc(n)}</li>`).join('')}</ul>
       <div class="cari" style="--kolom:${s.grid[0].length}">${s.grid.flatMap((row, r) => [...row].map((h, c) => `<button type="button" data-r="${r}" data-c="${c}" aria-label="${h}, baris ${r + 1} kolom ${c + 1}">${h}</button>`)).join('')}</div></div>
@@ -362,7 +361,7 @@ function cari(stage, key, s) {
     say(hit[1]);
     if (ketemu.size < s.kata.length) return umpan(stage, 'senang', `Ketemu: ${hit[1]}!`);
     const stars = Math.max(1, s.kata.length - Math.floor(meleset / 2));
-    beres(stage, 'Lihat bintangku', () => finishScreen(stage, key, stars, s.kata.length, `Semua ${apa} ketemu.`, () => cari(stage, key, s)));
+    beres(stage, 'Lihat bintangku', () => finishScreen(stage, key, stars, s.kata.length, `Semua ${s.apa || 'nama bulan'} ketemu.`, () => cari(stage, key, s)));
   };
   seret(board, 'button', b => {
     if (awal && awal !== b) return periksa(awal, b);

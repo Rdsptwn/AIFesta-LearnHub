@@ -71,6 +71,7 @@ Buka `http://localhost:8000`. Membuka `index.html` langsung dari folder tidak ja
 | `js/suara.js`, `js/rekam.js`, `js/olah-suara.js` | suara Festi dan studio rekaman |
 | `audio/` | rekaman suara asli dan `daftar.json` |
 | `tools/olah_audio.py` | membersihkan rekaman |
+| `tools/dubbing.mjs` | daftar naskah suara dan dubbing lewat VoiceStudio |
 | `js/cv.js`, `js/docx.js` | pembuat CV dan ekspor Word |
 | `js/kraepelin.js` | simulator Kraepelin |
 | `js/tutorial.js` | isi tutorial |
@@ -99,7 +100,7 @@ Semua isinya ada di `data/aktivitas.json`, dikelompokkan per topik. Topik punya 
 
 ## Suara Festi
 
-Rekaman suara asli ada di `audio/`. Kalimat yang belum punya rekaman (misalnya hitungan acak di Jago Hitung dan soal SD) memakai suara bawaan perangkat.
+Rekaman suara ada di `audio/`. Kalimat taman bermain yang belum punya rekaman, juga hitungan acak di Jago Hitung, memakai suara bawaan perangkat. `node tools/check.mjs` menampilkan berapa yang belum.
 
 Menambah atau mengganti rekaman:
 
@@ -109,4 +110,20 @@ Menambah atau mengganti rekaman:
    `python3 tools/olah_audio.py folder_hasil_ekstrak audio --nada 1.18` (butuh numpy, scipy, ffmpeg). Angka nada: 1 asli, 1.18 imut, 1.35 kartun.
 4. Tanpa diolah juga bisa: unggah isi zip ke folder `audio/`, termasuk `daftar.json`. File wav baru didahulukan daripada mp3 lama.
 
-Kalau teks soal TK atau permainan diubah, kalimat yang berubah perlu direkam ulang.
+Kalau teks soal atau permainan diubah, kalimat yang berubah perlu direkam ulang.
+
+### Daftar naskah untuk pengisi suara
+
+`node tools/dubbing.mjs --csv naskah.csv` menulis semua kalimat taman bermain beserta nama filenya (bisa dibuka di Excel). Simpan hasil rekaman sebagai mp3 dengan nama itu di `audio/`, lalu tambahkan namanya ke `audio/daftar.json`.
+
+### Dubbing dengan VoiceStudio
+
+Jalan di komputer sendiri, butuh Node 18 ke atas, ffmpeg, dan [VoiceStudio](https://github.com/debpalash/VoiceStudio). Mesin yang disarankan VoxCPM2: mendukung bahasa Indonesia, bisa membuat suara dari deskripsi, lisensi Apache-2.0. Di komputer tanpa GPU yang cocok, satu kalimat bisa makan waktu bermenit-menit.
+
+1. Di VoiceStudio buka **Model Catalogue**, pasang VoxCPM2, lalu pilih **Use**.
+2. Buat contoh suara: `node tools/dubbing.mjs --contoh "cheerful Indonesian little girl, about seven years old, warm and clear voice"`. Dengarkan tiga file di `contoh-suara/`; ubah deskripsinya kalau belum cocok.
+3. Di VoiceStudio, kloning suara dari contoh terbaik (transkripnya: "Halo teman-teman, aku Festi si Kancil. Ayo kita belajar sambil bermain!") dan simpan dengan nama `Festi`. Kloning dari rekaman orang asli hanya dengan izinnya (untuk anak, izin orang tua).
+4. Coba dulu: `node tools/dubbing.mjs --suara Festi --batas 20 --grup "Aktivitas: Angka"`. Dengarkan hasilnya di `audio/`.
+5. Lanjutkan: `node tools/dubbing.mjs --suara Festi`. Boleh dihentikan kapan saja, yang sudah jadi tidak diulang. Tambahkan `--semua` kalau rekaman lama juga mau diganti supaya suaranya seragam.
+
+Periksa dengan telinga bacaan doa, nama huruf hijaiyah, dan soal hitungan sebelum diunggah. Kalau suaranya buatan AI, beri keterangan di halaman Bermain.

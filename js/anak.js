@@ -2,7 +2,7 @@
 import { esc, teks, materiHtml, store } from './app.js';
 import { mascot } from './mascot.js';
 import { GENERATORS, memoryDeck } from './soal-anak.js';
-import { ucap, diam, bacaSoal, PUJIAN, SEMANGAT, SELESAI } from './suara.js';
+import { ucap, diam, bacaSoal, soalAnak, PUJIAN, SEMANGAT, SELESAI } from './suara.js';
 
 export const GAMES = [
   { id: 'hitung', title: 'Hitung Yuk', level: 'TK', icon: '🍎', desc: 'Sentuh dan hitung bendanya', speak: true },
@@ -167,7 +167,7 @@ const shuffled = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0])
 
 export function anakPage(main, game, bank, banks, bergambar = '') {
   if (bank) {
-    const list = shuffled(bank.questions.filter(q => Array.isArray(q.o) && Number.isInteger(q.a) && !q.img && !q.p))
+    const list = shuffled(soalAnak(bank))
       .slice(0, ROUNDS).map(q => ({ prompt: q.q, say: q.baca || bacaSoal(q), options: q.o, answer: q.a, explain: q.e }));
     const stage = shell(main, bank.title, `#/paket/${bank.id}`);
     stage.insertAdjacentHTML('beforebegin', materiHtml(bank));

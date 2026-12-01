@@ -11,8 +11,8 @@ const hasil = new Map();
 let gaya = 1.18, belumDiunduh = false;
 addEventListener('beforeunload', e => { if (belumDiunduh) e.preventDefault(); });
 
-export function rekamPage(main, bankTK) {
-  const groups = naskah(bankTK);
+export function rekamPage(main, banks, topik) {
+  const groups = naskah(banks, topik);
   const texts = groups.flatMap(g => g[1]);
   let aktif = null, tutup = false, player = null, terpasang = new Set();
   diam();
