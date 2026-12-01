@@ -196,7 +196,7 @@ legend { font-weight: 800; margin-bottom: 8px; padding: 0; }
 .verdict.ok { color: var(--ok); }
 .verdict.bad { color: var(--bad); }
 .explain { border-left: 4px solid var(--accent); padding: 2px 0 2px 14px; margin-top: 14px; }
-.explain p { margin: 6px 0; }
+.explain p { margin: 6px 0; white-space: pre-line; }
 .editnote { font-size: .85rem; color: var(--muted); }
 .qnav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; margin-top: 22px; }
 .map h2 { margin: 0 0 12px; font-size: 1rem; }
