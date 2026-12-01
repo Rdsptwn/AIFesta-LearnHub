@@ -65,6 +65,8 @@ let rekaman = null, pemutar = null, giliran = 0;
 export const muatRekaman = () => fetch('audio/daftar.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject())
   .catch(() => [...(rekaman || [])]).then(list => (rekaman = new Set(list)));
 const siap = typeof window === 'undefined' ? null : muatRekaman();
+// tools/dubbing.mjs menaruh penanda ini kalau ada suara buatan mesin
+siap?.then(daftar => daftar.has('suara-ai.txt') && document.querySelector('.foot .wrap')?.insertAdjacentHTML('beforeend', '<p>Sebagian suara di situs ini dibuat dengan AI.</p>'));
 
 export function diam() {
   giliran++;

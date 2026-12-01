@@ -118,7 +118,23 @@ Kalau teks soal atau permainan diubah, kalimat yang berubah perlu direkam ulang.
 
 ### Dubbing dengan VoiceStudio
 
-Jalan di komputer sendiri, butuh Node 18 ke atas, ffmpeg, dan [VoiceStudio](https://github.com/debpalash/VoiceStudio). Mesin yang disarankan VoxCPM2: mendukung bahasa Indonesia, bisa membuat suara dari deskripsi, lisensi Apache-2.0. Di komputer tanpa GPU yang cocok, satu kalimat bisa makan waktu bermenit-menit.
+Jalan di komputer sendiri, butuh Node 18 ke atas, ffmpeg, dan [VoiceStudio](https://github.com/debpalash/VoiceStudio).
+
+#### Windows tanpa GPU NVIDIA: Supertonic-3
+
+[Supertonic-3](https://huggingface.co/Supertone/supertonic-3) jalan di CPU dan mendukung bahasa Indonesia. Suaranya suara bawaan orang dewasa (F3, F4, F5) yang dinaikkan nadanya supaya lebih muda, jadi dengarkan dulu contohnya.
+
+1. Pasang Node (`winget install OpenJS.NodeJS.LTS`), ffmpeg (`winget install Gyan.FFmpeg`), dan VoiceStudio dari halaman rilisnya.
+2. Di VoiceStudio buka **Model Catalogue**, **Install** Supertonic-3, lalu setujui lisensinya. Unduhan model sekitar 400 MB pada pemakaian pertama.
+3. Unduh atau clone repo ini, lalu klik dua kali `dubbing.bat` selagi VoiceStudio terbuka. Pilih 1 untuk contoh suara, 2 untuk tes, 3 untuk memproses semua.
+
+Lisensi modelnya [OpenRAIL-M](https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE): hasil suara wajib diberi keterangan buatan mesin. Skrip menaruh penanda `audio/suara-ai.txt` dan situs menampilkan keterangannya di bagian bawah halaman.
+
+Untuk mengunggah hasilnya pakai GitHub Desktop atau git. Unggah lewat web GitHub dibatasi 100 file sekali kirim.
+
+#### Komputer dengan GPU: VoxCPM2
+
+Mesin yang disarankan VoxCPM2: mendukung bahasa Indonesia, bisa membuat suara dari deskripsi, lisensi Apache-2.0. Di komputer tanpa GPU yang cocok, satu kalimat bisa makan waktu bermenit-menit.
 
 1. Di VoiceStudio buka **Model Catalogue**, pasang VoxCPM2, lalu pilih **Use**.
 2. Buat contoh suara: `node tools/dubbing.mjs --contoh "cheerful Indonesian little girl, about seven years old, warm and clear voice"`. Dengarkan tiga file di `contoh-suara/`; ubah deskripsinya kalau belum cocok.
@@ -126,4 +142,4 @@ Jalan di komputer sendiri, butuh Node 18 ke atas, ffmpeg, dan [VoiceStudio](http
 4. Coba dulu: `node tools/dubbing.mjs --suara Festi --batas 20 --grup "Aktivitas: Angka"`. Dengarkan hasilnya di `audio/`.
 5. Lanjutkan: `node tools/dubbing.mjs --suara Festi`. Boleh dihentikan kapan saja, yang sudah jadi tidak diulang. Tambahkan `--semua` kalau rekaman lama juga mau diganti supaya suaranya seragam.
 
-Periksa dengan telinga bacaan doa, nama huruf hijaiyah, dan soal hitungan sebelum diunggah. Kalau suaranya buatan AI, beri keterangan di halaman Bermain.
+Dengan mesin apa pun, periksa dengan telinga bacaan doa, nama huruf hijaiyah, dan soal hitungan sebelum diunggah.
