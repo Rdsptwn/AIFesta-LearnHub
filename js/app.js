@@ -11,7 +11,7 @@ import { arab } from './arab.js';
 import { lembarPage, lembarTiles } from './lembar.js';
 
 const CATS = {
-  sekolah: 'Sekolah & kuliah', psikotes: 'Psikotes', bumn: 'BUMN', cpns: 'CPNS', toefl: 'TOEFL', luar: 'Luar negeri'
+  sekolah: 'Sekolah & kuliah', psikotes: 'Psikotes', bumn: 'BUMN', cpns: 'CPNS', pppk: 'PPPK', toefl: 'TOEFL', luar: 'Luar negeri'
 };
 const KELAS = { SD: [1, 2, 3, 4, 5, 6], SMP: [7, 8, 9], SMA: [10, 11, 12] };
 const GRUP = { SMA: ['SMA', 'SMK', 'SMA/SMK'] };
@@ -166,7 +166,7 @@ function pack(id) {
     <p class="meta">${n} soal · ${b.minutes} menit untuk semua soal · sumber: ${esc(b.source || '-')}</p>
     ${materiHtml(b)}
     ${topik ? aktivitasLink(topik) : ''}
-    ${b.combine ? `<p class="note">Target tiap bagian mengikuti nilai ambang batas SKD formasi umum (TWK 65, TIU 80, TKP 166)${n < 110 ? ', dihitung proporsional. Ini simulasi mini, jumlah soalnya jauh di bawah 110 soal asli' : ''}.${b.combine.some(c => c.n) ? ' Susunan soal tetap dan berurutan TWK, TIU, TKP, jadi nilaimu adil dibandingkan di peringkat.' : ''}</p>` : ''}
+    ${b.combine?.some(c => c.pg) ? `<p class="note">Target tiap bagian mengikuti nilai ambang batas SKD formasi umum (TWK 65, TIU 80, TKP 166)${n < 110 ? ', dihitung proporsional. Ini simulasi mini, jumlah soalnya jauh di bawah 110 soal asli' : ''}.${b.combine.some(c => c.n) ? ' Susunan soal tetap dan berurutan TWK, TIU, TKP, jadi nilaimu adil dibandingkan di peringkat.' : ''}</p>` : ''}
     ${['TK', 'SD'].includes(b.level) ? `<div class="card kid-cta">${mascot('senang', 'bob')}<div><p><b>Mode anak</b><br>Tombol besar, soal bisa dibacakan, dan dapat bintang.</p><a class="btn primary big" href="#/bermain/paket/${b.id}">Main mode anak</a></div></div><h2>Mode biasa</h2>` : ''}
     <form id="start" class="card">
       <fieldset><legend>Cara mengerjakan</legend>
@@ -349,7 +349,7 @@ function finish(s) {
   const result = { ...s, got, max, pct: Math.round(got / max * 100), used: Math.round(((s.end ? Math.min(Date.now(), s.end) : Date.now()) - s.start) / 1000), at: Date.now() };
   const root = banks.get(s.id), secs = {};
   qs.forEach((q, k) => { if (q.sec) secs[q.sec] = (secs[q.sec] || 0) + points(q, s.v[k]); });
-  const ok = !!root?.combine && root.combine.every(c => secs[c.sec] >= scaledTarget(c.pg, c.max, qs.filter(q => q.sec === c.sec).reduce((n, q) => n + maxPoints(q), 0)));
+  const ok = !!root?.combine && root.combine.every(c => c.pg && secs[c.sec] >= scaledTarget(c.pg, c.max, qs.filter(q => q.sec === c.sec).reduce((n, q) => n + maxPoints(q), 0)));
   if (s.rank) result.rec = { id: (crypto.randomUUID?.() || String(Date.now()) + Math.random().toString(36).slice(2)), n: s.nama, a: s.asal, s: secs, g: got, m: max, p: result.pct, u: result.used, ok };
   store.set('ah-result', result);
   const h = store.get('ah-history', []);
@@ -368,12 +368,12 @@ function resultPage() {
   const empty = r.v.filter(x => x === null).length;
   const secs = [...new Set(qs.map(q => q.sec).filter(Boolean))];
   const combine = banks.get(r.id)?.combine;
-  const table = secs.length > 1 ? `<table><thead><tr><th>Bagian</th><th>Nilai</th>${combine ? '<th>Target</th><th>Status</th>' : ''}</tr></thead><tbody>${secs.map(sec => {
+  const table = secs.length > 1 ? `<table><thead><tr><th>Bagian</th><th>Nilai</th>${combine?.some(c => c.pg) ? '<th>Target</th><th>Status</th>' : ''}</tr></thead><tbody>${secs.map(sec => {
     const ks = qs.map((q, k) => [q, k]).filter(([q]) => q.sec === sec);
     const g = ks.reduce((n, [q, k]) => n + points(q, r.v[k]), 0), m = ks.reduce((n, [q]) => n + maxPoints(q), 0);
     const c = combine?.find(c => c.sec === sec);
-    const t = c && scaledTarget(c.pg, c.max, m);
-    return `<tr><td>${esc(sec)}</td><td>${g} / ${m}</td>${c ? `<td>${t}</td><td class="${g >= t ? 'ok' : 'bad'}">${g >= t ? 'Lolos' : 'Belum lolos'}</td>` : ''}</tr>`;
+    const t = c?.pg && scaledTarget(c.pg, c.max, m);
+    return `<tr><td>${esc(sec)}</td><td>${g} / ${m}</td>${t ? `<td>${t}</td><td class="${g >= t ? 'ok' : 'bad'}">${g >= t ? 'Lolos' : 'Belum lolos'}</td>` : ''}</tr>`;
   }).join('')}</tbody></table>` : '';
   const rsec = {};
   qs.forEach((q, k) => { if (q.sec) rsec[q.sec] = (rsec[q.sec] || 0) + points(q, r.v[k]); });

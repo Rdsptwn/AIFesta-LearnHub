@@ -1,0 +1,31 @@
+{
+ "id": "pppk26-guru-lengkap",
+ "title": "PPPK 2026 guru lengkap (100 soal)",
+ "category": "pppk",
+ "desc": "Paket penuh PPPK guru: Teknis 40, Manajerial 20, Sosial Kultural 20, Wawancara 20, berurutan dalam 120 menit.",
+ "minutes": 120,
+ "source": "AIFesta LearnHub",
+ "combine": [
+  {
+   "bank": "pppk26-guru",
+   "sec": "Teknis",
+   "n": 40
+  },
+  {
+   "bank": "pppk26-manajerial",
+   "sec": "Manajerial",
+   "n": 20
+  },
+  {
+   "bank": "pppk26-sosbud",
+   "sec": "Sosial Kultural",
+   "n": 20
+  },
+  {
+   "bank": "pppk26-wawancara",
+   "sec": "Wawancara",
+   "n": 20
+  }
+ ],
+ "questions": []
+}

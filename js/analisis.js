@@ -23,6 +23,37 @@ const SARAN = {
   'Sosial budaya': 'Pilih sikap yang menghargai perbedaan dan menjaga kerukunan tanpa mengabaikan aturan.',
   'Adaptasi TIK': 'Pilih yang mau belajar teknologi baru, memakainya aman, dan membantu rekan. Tolak sikap alergi teknologi atau memakainya sembarangan.',
   'Profesionalisme': 'Pilih tanggung jawab, kejujuran, disiplin, dan penyelesaian tugas tepat waktu sesuai standar, walau tidak ada yang mengawasi.',
+  'pppk:Integritas': "Pilih jawaban yang jujur, menolak gratifikasi dan manipulasi dokumen, serta melapor lewat jalur resmi.",
+  'pppk:Kerja sama': "Pilih jawaban yang menggali kendala rekan, membantu, dan menyepakati pembagian tugas, bukan menyalahkan atau bekerja sendiri.",
+  'pppk:Komunikasi': "Pilih jawaban yang mengonfirmasi pemahaman, jelas, sopan, dan disesuaikan dengan lawan bicara.",
+  'pppk:Orientasi pada hasil': "Pilih jawaban yang menganalisis penyebab, menyusun rencana perbaikan, dan melapor secara terbuka.",
+  'pppk:Pengembangan diri dan orang lain': "Pilih jawaban yang menyusun rencana belajar, meminta bimbingan, dan berbagi ilmu dengan rekan.",
+  'pppk:Mengelola perubahan': "Pilih jawaban yang memahami tujuan perubahan, beradaptasi, dan memberi masukan konstruktif.",
+  'pppk:Pengambilan keputusan': "Pilih jawaban yang menimbang data dan aturan, mengambil risiko terkecil, lalu bertanggung jawab dan melapor.",
+  'pppk:Keberagaman agama': "Pilih sikap yang menghormati ibadah dan keyakinan orang lain dan menegur candaan SARA dengan santun.",
+  'pppk:Keberagaman suku dan budaya': "Pilih jawaban yang menghargai adat dan logat, meluruskan stereotip, dan memberi kesempatan berdasarkan kompetensi.",
+  'pppk:Kesetaraan gender': "Pilih jawaban yang menilai berdasarkan kompetensi, menolak candaan seksis, dan melindungi korban pelecehan.",
+  'pppk:Inklusi disabilitas': "Pilih jawaban yang menanyakan kebutuhan, menyediakan akses, dan menegur perundungan.",
+  'pppk:Toleransi di ruang digital': "Pilih jawaban yang tidak menyebarkan hoaks atau ujaran kebencian, memeriksa sumber, dan berpendapat santun.",
+  'pppk:Mediasi konflik': "Pilih jawaban yang netral, mendengar semua pihak, mengumpulkan fakta, dan memfasilitasi kesepakatan.",
+  'pppk:Kearifan lokal': "Pilih jawaban yang menghormati adat dan melibatkan tokoh setempat tanpa melanggar aturan.",
+  'pppk:Perekat bangsa': "Pilih jawaban yang menekankan tujuan bersama, netralitas, dan menolak paham yang memecah belah.",
+  'pppk:Motivasi': "Jawab dengan motivasi pengabdian dan pengembangan, tunjukkan bahwa kamu mengenal instansi, dan siap ditempatkan.",
+  'pppk:Pengalaman dan prestasi': "Ceritakan dengan pola situasi, peran, tindakan, hasil. Sertakan angka atau dampak yang nyata.",
+  'pppk:Kelebihan dan kekurangan': "Kelebihan disertai bukti; kekurangan disebut jujur dengan upaya perbaikan. Jangan mengaku tanpa kekurangan.",
+  'pppk:Sikap kerja dan disiplin': "Tekankan taat aturan, menjaga data, netralitas ASN, dan menolak perintah yang melanggar dengan sopan.",
+  'pppk:Kerja sama dan konflik': "Tunjukkan mendengar, mencari akar masalah, dan mengutamakan solusi bersama, bukan menyalahkan.",
+  'pppk:Integritas dan etika': "Tegas menolak suap dan gratifikasi, melaporkan kecurangan, dan menyatakan konflik kepentingan.",
+  'pppk:Visi dan pengembangan diri': "Sampaikan rencana belajar yang terukur, pemanfaatan teknologi, dan kontribusi yang realistis.",
+  'pppk:Situasi mendesak': "Utamakan keselamatan, komunikasikan dengan atasan, ikuti prosedur, dan cari solusi sementara.",
+  'pppk:Perkembangan peserta didik': "Hafalkan tahap Piaget, Erikson, Kohlberg, Maslow, dan konsep ZPD Vygotsky beserta contohnya.",
+  'pppk:Teori belajar dan model pembelajaran': "Bedakan behaviorisme, kognitivisme, konstruktivisme, serta model PBL, PjBL, Jigsaw, dan penemuan. Hafal level Bloom revisi.",
+  'pppk:Kurikulum dan capaian pembelajaran': "Pahami CP, TP, ATP, fase A sampai F, modul ajar, enam dimensi Profil Pelajar Pancasila, dan P5.",
+  'pppk:Pembelajaran berdiferensiasi dan inklusif': "Pahami diferensiasi konten, proses, produk, serta akomodasi untuk ADHD, disleksia, dan disabilitas lain.",
+  'pppk:Asesmen': "Bedakan asesmen diagnostik, formatif, sumatif, serta validitas, reliabilitas, daya beda, remedial, dan pengayaan.",
+  'pppk:Manajemen kelas dan karakter': "Pilih tindakan yang mendidik: dialog, aturan yang disepakati, penguatan positif, dan menolak kekerasan.",
+  'pppk:Literasi, numerasi, dan teknologi': "Pahami literasi, numerasi, asesmen nasional, dan penggunaan teknologi yang aman serta etis.",
+  'pppk:Profesionalisme dan etika guru': "Hafalkan empat kompetensi guru, hak dan kewajiban, kode etik, penolakan gratifikasi, dan perlindungan anak.",
   'Anti radikalisme': 'Pilih jawaban yang menolak paham yang memecah bangsa, tetap santun, dan mengikuti jalur resmi, bukan membenarkan kekerasan.'
 };
 
@@ -51,19 +82,20 @@ export function analisis(r, qs, banks) {
 
   let html = '<h2>Analisis kelemahan</h2>';
   if (combine && sec.size) {
-    const cek = combine.filter(c => sec.has(c.sec)).map(c => { const s = sec.get(c.sec), t = scaledTarget(c.pg, c.max, s.max); return { ...c, ...s, t, selisih: s.got - t }; });
+    const cek = combine.filter(c => sec.has(c.sec)).map(c => { const s = sec.get(c.sec), t = c.pg ? scaledTarget(c.pg, c.max, s.max) : null; return { ...c, ...s, t, selisih: t == null ? 0 : s.got - t }; });
     const gagal = cek.filter(c => c.selisih < 0);
-    html += `<div class="card vonis2 ${gagal.length ? 'bad' : 'ok'}"><p class="meta">Ambang batas per bagian</p>
+    html += !cek.some(c => c.t != null) ? '' : `<div class="card vonis2 ${gagal.length ? 'bad' : 'ok'}"><p class="meta">Ambang batas per bagian</p>
       <h3>${gagal.length ? 'Belum lolos ambang batas' : 'Semua bagian tembus ambang batas'}</h3>
       <p>${gagal.length ? `Yang masih kurang: ${gagal.map(c => `${esc(c.sec)} <b>${-c.selisih} poin</b>`).join(', ')}.` : 'Jaga konsistensi, jangan turun di hari ujian.'}</p></div>
       <div class="secs">${cek.map(c => `<div class="card sec"><div class="row2"><b>${esc(c.sec)}</b><span class="num">${c.got} <small>/ ${c.max}</small></span></div>
-        ${bar(Math.round(c.got / c.max * 100), Math.round(c.t / c.max * 100))}
-        <p class="${c.selisih < 0 ? 'bad' : 'ok'}">${c.selisih < 0 ? `Kurang ${-c.selisih} poin dari target ${c.t}.${c.sec === 'TKP' ? ' Naikkan beberapa jawaban ke pilihan bobot tertinggi.' : ` Setara ${Math.ceil(-c.selisih / 5)} soal benar lagi.`}` : `Lebih ${c.selisih} poin dari target ${c.t}.`}</p></div>`).join('')}</div>`;
+        ${bar(Math.round(c.got / c.max * 100), c.t == null ? null : Math.round(c.t / c.max * 100))}
+        <p class="${c.selisih < 0 ? 'bad' : 'ok'}">${c.t == null ? `${Math.round(c.got / c.max * 100)}% dari poin maksimal.` : c.selisih < 0 ? `Kurang ${-c.selisih} poin dari target ${c.t}.${c.sec === 'TKP' ? ' Naikkan beberapa jawaban ke pilihan bobot tertinggi.' : ` Setara ${Math.ceil(-c.selisih / 5)} soal benar lagi.`}` : `Lebih ${c.selisih} poin dari target ${c.t}.`}</p></div>`).join('')}</div>`;
   }
   if (topik.length) {
     html += `<h3>Per topik, dari yang terlemah</h3><div class="card"><ul class="topik">${topik.map(x => `<li><div class="row2"><span>${x.sec ? `<small>${esc(x.sec)}</small> ` : ''}<b>${esc(x.topik)}</b></span><span class="num">${x.p}% <small>${x.benar}/${x.n} soal</small></span></div>${bar(x.p)}<small class="${warna(x.p)}">${label[warna(x.p)]}</small></li>`).join('')}</ul></div>`;
-    const lemah = topik.filter(x => x.p < 80 && SARAN[x.topik]).slice(0, 3);
-    html += `<h3>Saran belajar</h3>` + (lemah.length ? `<ol class="saran">${lemah.map(x => `<li><b>${esc(x.topik)}</b> (${x.p}%). ${esc(SARAN[x.topik])} <a href="#/paket/${esc(x.bank)}">Latih ${esc(x.sec || 'soal')}</a></li>`).join('')}</ol>` : '<p>Semua topik sudah di atas 80%. Naikkan kecepatan dengan mengerjakan paket tahun lain.</p>');
+    const saran = x => SARAN[(x.bank.startsWith('pppk') ? 'pppk:' : '') + x.topik];
+    const lemah = topik.filter(x => x.p < 80 && saran(x)).slice(0, 3);
+    html += `<h3>Saran belajar</h3>` + (lemah.length ? `<ol class="saran">${lemah.map(x => `<li><b>${esc(x.topik)}</b> (${x.p}%). ${esc(saran(x))} <a href="#/paket/${esc(x.bank)}">Latih ${esc(x.sec || 'soal')}</a></li>`).join('')}</ol>` : '<p>Semua topik sudah di atas 80%. Naikkan kecepatan dengan mengerjakan paket tahun lain.</p>');
   }
   const kosong = r.v.filter(x => x === null).length, per = r.used / r.items.length, jatah = r.end ? (r.end - r.start) / 1000 / r.items.length : 0;
   const tips = [];
