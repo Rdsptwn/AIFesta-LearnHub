@@ -5,7 +5,7 @@
  "desc": "Persamaan akuntansi, jurnal, dan laporan keuangan.",
  "minutes": 15,
  "source": "AIFesta LearnHub",
- "level": "SMK", "kelas": [10, 11, 12], "kelas": [10, 11, 12], "kelas": [10, 11, 12],
+ "level": "SMK", "jur": ["Bisnis dan Manajemen"], "kelas": [10, 11, 12],
  "questions": [
   {"q": "Persamaan dasar akuntansi adalah...", "o": ["Ekuitas = Aset + Liabilitas", "Aset = Pendapatan - Beban", "Aset = Liabilitas + Ekuitas", "Liabilitas = Aset + Ekuitas"], "a": 2, "e": "Harta dibiayai utang dan modal."},
   {"q": "Saldo normal akun kas adalah...", "o": ["Bergantung bulan", "Debit", "Nol", "Kredit"], "a": 1, "e": "Aset bertambah di debit."},

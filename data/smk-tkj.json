@@ -5,7 +5,7 @@
  "desc": "Dasar jaringan komputer dan logika pemrograman.",
  "minutes": 20,
  "source": "AIFesta LearnHub",
- "level": "SMK", "kelas": [10, 11, 12], "kelas": [10, 11, 12], "kelas": [10, 11, 12],
+ "level": "SMK", "jur": ["Teknologi Informasi"], "kelas": [10, 11, 12],
  "questions": [
   {"q": "Jumlah host yang bisa dipakai pada subnet /24 adalah...", "o": ["128", "254", "255", "256"], "a": 1, "e": "256 alamat dikurangi alamat jaringan dan broadcast."},
   {"q": "Protokol yang membagikan alamat IP secara otomatis adalah...", "o": ["DHCP", "DNS", "SMTP", "FTP"], "a": 0, "e": "Dynamic Host Configuration Protocol."},

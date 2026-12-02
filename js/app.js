@@ -13,13 +13,15 @@ import { lembarPage, lembarTiles } from './lembar.js';
 const CATS = {
   sekolah: 'Sekolah & kuliah', psikotes: 'Psikotes', bumn: 'BUMN', cpns: 'CPNS', pppk: 'PPPK', utbk: 'UTBK SNBT', toefl: 'TOEFL', luar: 'Luar negeri'
 };
-const KELAS = { SD: [1, 2, 3, 4, 5, 6], SMP: [7, 8, 9], SMA: [10, 11, 12] };
-const GRUP = { SMA: ['SMA', 'SMK', 'SMA/SMK'] };
-const namaTingkat = l => l === 'SMA' ? 'SMA / SMK' : l;
+const KELAS = { SD: [1, 2, 3, 4, 5, 6], SMP: [7, 8, 9], SMA: [10, 11, 12], SMK: [10, 11, 12] };
+const GRUP = { SMA: ['SMA', 'SMA/SMK'], SMK: ['SMK', 'SMA/SMK'] }; // paket "SMA/SMK" (umum) tampil di keduanya
+const BIDANG = ['Teknologi Informasi', 'Bisnis dan Manajemen', 'Teknologi Manufaktur dan Rekayasa', 'Energi dan Pertambangan', 'Teknologi Konstruksi dan Bangunan', 'Kesehatan dan Pekerjaan Sosial', 'Agribisnis dan Agriteknologi', 'Kemaritiman', 'Pariwisata', 'Seni dan Ekonomi Kreatif'];
+const JUR = { SMA: ['IPA', 'IPS', 'Bahasa'], SMK: BIDANG };
+const namaTingkat = l => l;
 const rentang = k => k.length > 1 ? `${k[0]}–${k.at(-1)}` : k[0];
 const LADDER = [
   ['TK', 'Angka, doa, dan huruf', 'latihan/sekolah/TK'], ['SD', 'Kelas 1–6', 'latihan/sekolah/SD'],
-  ['SMP', 'Kelas 7–9', 'latihan/sekolah/SMP'], ['SMA / SMK', 'Kelas 10–12', 'latihan/sekolah/SMA'],
+  ['SMP', 'Kelas 7–9', 'latihan/sekolah/SMP'], ['SMA', 'IPA, IPS, Bahasa', 'latihan/sekolah/SMA'], ['SMK', '10 bidang keahlian', 'latihan/sekolah/SMK'],
   ['Kuliah', 'TPA dan statistik', 'latihan/sekolah/Kuliah'], ['Kerja', 'Psikotes, BUMN, CPNS', 'latihan/psikotes']
 ];
 const LETTERS = 'ABCDEFGH';
@@ -109,30 +111,32 @@ function tryBox() {
 }
 
 /* ---------- katalog ---------- */
-function catalog(cat, level, kelas) {
-  if (level === 'SMK') level = 'SMA';
+function catalog(cat, level, kelas, jur = '') {
+  if (!JUR[level]) jur = '';
   const chips = [['', 'Semua'], ...Object.entries(CATS)];
   const chip = (hash, label, on) => `<a href="#/latihan/sekolah${hash}" ${on ? 'aria-current="page"' : ''}>${label}</a>`;
   view(`<section class="wrap">
     <div class="cat-head"><h1>Paket latihan</h1>
     <label class="search"><span class="sr">Cari paket</span><input type="search" id="find" placeholder="Cari paket, misalnya deret atau AKHLAK"></label></div>
     <nav class="chips" aria-label="Kategori">${chips.map(([k, n]) => `<a href="#/latihan${k ? '/' + k : ''}" ${k === (cat || '') ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
-    ${cat === 'sekolah' ? `<nav class="chips sub" aria-label="Tingkat">${['', 'TK', 'SD', 'SMP', 'SMA', 'Kuliah'].map(l => chip(l ? '/' + l : '', namaTingkat(l) || 'Semua tingkat', l === (level || ''))).join('')}</nav>` : ''}
-    ${cat === 'sekolah' && KELAS[level] ? `<nav class="chips sub" aria-label="Kelas">${[0, ...KELAS[level]].map(k => chip(`/${level}${k ? '/' + k : ''}`, k ? `Kelas ${k}` : 'Semua kelas', k === (kelas || 0))).join('')}</nav>` : ''}
+    ${cat === 'sekolah' ? `<nav class="chips sub" aria-label="Tingkat">${['', 'TK', 'SD', 'SMP', 'SMA', 'SMK', 'Kuliah'].map(l => chip(l ? '/' + l : '', namaTingkat(l) || 'Semua tingkat', l === (level || ''))).join('')}</nav>` : ''}
+    ${cat === 'sekolah' && KELAS[level] ? `<nav class="chips sub" aria-label="Kelas">${[0, ...KELAS[level]].map(k => chip(`/${level}${k || jur ? '/' + k : ''}${jur ? '/' + encodeURIComponent(jur) : ''}`, k ? `Kelas ${k}` : 'Semua kelas', k === (kelas || 0))).join('')}</nav>` : ''}
+    ${cat === 'sekolah' && JUR[level] ? `<nav class="chips sub" aria-label="${level === 'SMK' ? 'Bidang keahlian' : 'Jurusan'}">${['', 'Umum', ...JUR[level]].map(j => chip(`/${level}${j ? `/${kelas || 0}/${encodeURIComponent(j)}` : kelas ? '/' + kelas : ''}`, j || (level === 'SMK' ? 'Semua bidang' : 'Semua jurusan'), j === jur)).join('')}</nav>` : ''}
     ${level === 'TK' || kelas === 1 ? aktivitasLink() : ''}
     <ul class="packs" id="packs"></ul>
   </section>`, cat ? CATS[cat] : 'Latihan');
   // paket TK yang ditandai kelas 1 ikut tampil di SD
   const setingkat = b => (GRUP[level] || [level]).includes(b.level) || (level === 'SD' && b.level === 'TK' && b.kelas?.includes(1));
-  const rows = list().filter(b => (!cat || b.category === cat) && (!level || setingkat(b)) && (!kelas || b.kelas?.includes(kelas)));
+  const cocokJur = b => !jur || (jur === 'Umum' ? !b.jur?.length : b.jur?.includes(jur));
+  const rows = list().filter(b => (!cat || b.category === cat) && (!level || setingkat(b)) && (!kelas || b.kelas?.includes(kelas)) && cocokJur(b));
   if (level === 'SD') rows.sort((a, b) => (a.level === 'TK') - (b.level === 'TK')); // paket SD tetap paling atas
   const draw = (term = '') => {
     const t = term.toLowerCase();
-    const found = rows.filter(b => `${b.title} ${b.desc} ${b.kur || ''}`.toLowerCase().includes(t));
+    const found = rows.filter(b => `${b.title} ${b.desc} ${b.kur || ''} ${b.jur?.join(' ') || ''}`.toLowerCase().includes(t));
     document.getElementById('packs').innerHTML = found.map(b => {
       const best = bestOf(b.id);
       return `<li><a href="#/paket/${b.id}" data-cat="${b.category}">
-        <div><small>${CATS[b.category]}${b.level ? ' · ' + b.level : ''}${b.kur ? ' · ' + esc(b.kur) : ''}${b.kelas ? `${b.level === 'TK' ? ' · SD' : ' ·'} kelas ${rentang(b.kelas)}` : ''}</small>
+        <div><small>${CATS[b.category]}${b.level ? ' · ' + b.level : ''}${b.kur ? ' · ' + esc(b.kur) : ''}${b.jur?.length ? ' · ' + esc(b.jur.join(' / ')) : ''}${b.kelas ? `${b.level === 'TK' ? ' · SD' : ' ·'} kelas ${rentang(b.kelas)}` : ''}</small>
         <b>${esc(b.title)}</b><span>${esc(b.desc)}</span></div>
         <i><b>${size(b)}</b> soal<br>${b.minutes} menit${best >= 0 ? `<br><mark>terbaik ${best}%</mark>` : ''}</i></a></li>`;
     }).join('') || '<li class="empty">Tidak ada paket yang cocok. Coba kata lain atau pilih kategori Semua.</li>';
@@ -160,7 +164,7 @@ function pack(id) {
   const counts = [10, 25, 50].filter(x => x < n && !b.combine);
   const profil = store.get('ah-profil', {});
   view(`<section class="wrap narrow">
-    <a class="back" href="#/latihan/${b.category}${b.level ? '/' + (GRUP.SMA.includes(b.level) ? 'SMA' : b.level) : ''}${b.level !== 'TK' && b.kelas?.length === 1 ? '/' + b.kelas[0] : ''}">← ${CATS[b.category]}</a>
+    <a class="back" href="#/latihan/${b.category}${b.level ? '/' + (b.level === 'SMA/SMK' ? 'SMA' : b.level) : ''}${b.level !== 'TK' && b.kelas?.length === 1 ? '/' + b.kelas[0] : ''}">← ${CATS[b.category]}</a>
     <h1>${esc(b.title)}</h1>
     <p class="lead">${esc(b.desc)}</p>
     <p class="meta">${n} soal · ${b.minutes} menit untuk semua soal · sumber: ${esc(b.source || '-')}</p>
@@ -464,11 +468,11 @@ function notFound() { view(`<section class="wrap narrow">${mascot('mikir', 'hero
 
 function route() {
   cleanup(); cleanup = () => {};
-  const [page = '', a, b, c] = location.hash.replace(/^#\/?/, '').split('/');
+  const [page = '', a, b, c, d] = location.hash.replace(/^#\/?/, '').split('/');
   if (page === 'main') return; // tautan "lewati ke isi"
   document.querySelectorAll('[data-nav]').forEach(n => n.toggleAttribute('data-on', n.dataset.nav === page));
   const pages = {
-    '': home, latihan: () => catalog(CATS[a] ? a : '', b, +c || 0), paket: () => pack(a), kerjakan: runner, hasil: resultPage,
+    '': home, latihan: () => catalog(CATS[a] ? a : '', b, +c || 0, decodeURIComponent(d || '')), paket: () => pack(a), kerjakan: runner, hasil: resultPage,
     riwayat: historyPage, peringkat: () => rankPage(a), tutorial: () => tutorials(a),
     cv: () => { document.title = 'Pembuat CV ATS · AIFesta LearnHub'; cleanup = cvPage(main) || cleanup; },
     bermain: () => {
