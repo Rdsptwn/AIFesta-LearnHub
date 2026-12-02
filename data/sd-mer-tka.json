@@ -1,0 +1,45 @@
+{
+ "id": "sd-mer-tka",
+ "title": "TKA SD · Kurikulum Merdeka (20 soal)",
+ "category": "sekolah",
+ "level": "SD",
+ "kelas": [
+  6
+ ],
+ "kur": "Merdeka",
+ "desc": "Simulasi Tes Kemampuan Akademik (pengganti UN): Bahasa Indonesia, Matematika. Soal berbasis teks, data, dan kasus (literasi dan numerasi). Soal latihan orisinal.",
+ "minutes": 30,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Bahasa Indonesia",
+   0
+  ],
+  [
+   "Matematika",
+   10
+  ]
+ ],
+ "questions": [
+  {"q": "Bacalah: 'Kemarin Dika membantu nenek menyeberang jalan. Nenek tersenyum dan mengucapkan terima kasih.' Sifat Dika yang tampak adalah...", "o": ["Pemarah", "Sombong", "Penolong", "Pemalu"], "a": 2, "e": "Menyimpulkan."},
+  {"q": "Kata yang tepat melengkapi: 'Adik ... ke sekolah setiap pagi.'", "o": ["berangkat", "memberangkat", "berangkatkan", "diberangkat"], "a": 0, "e": "Kata kerja."},
+  {"q": "Gagasan pokok paragraf 'Kucing adalah hewan peliharaan. Kucing makan ikan dan tidur siang.' adalah...", "o": ["Rumah", "Kucing hewan peliharaan", "Ikan", "Tidur siang"], "a": 1, "e": "Ide pokok."},
+  {"q": "Sinonim kata 'pandai' adalah...", "o": ["Malas", "Bodoh", "Lamban", "Cerdas"], "a": 3, "e": "Sinonim."},
+  {"q": "Tanda baca yang tepat untuk 'Siapa namamu_' adalah...", "o": [".", ",", "!", "?"], "a": 3, "e": "Kalimat tanya."},
+  {"q": "Teks yang menceritakan pengalaman sendiri disebut...", "o": ["Teks recount", "Surat dinas", "Teks pidato", "Pantun"], "a": 0, "e": "Pengalaman."},
+  {"q": "Kalimat perintah yang santun adalah...", "o": ["Tutup!", "Kamu harus tutup!", "Tolong tutup pintunya.", "Cepat tutup!"], "a": 2, "e": "Santun."},
+  {"q": "Kata baku dari 'ijin' adalah...", "o": ["Ijin", "Izin", "Idzin", "Ijjin"], "a": 1, "e": "Baku."},
+  {"q": "Perhatikan teks pendek tentang manfaat air. Tujuan utama teks adalah...", "o": ["Menakuti", "Mengajak membeli", "Menghibur", "Memberi informasi"], "a": 3, "e": "Tujuan."},
+  {"q": "Kalimat tanya yang tepat adalah...", "o": ["Kamu kapan pulang,", "Kapan kamu pulang?", "Kapan pulang kamu!", "Kamu pulang kapan."], "a": 1, "e": "Kalimat tanya."},
+  {"q": "Ani punya 24 permen dibagi sama rata untuk 6 teman. Setiap teman mendapat...", "o": ["4", "3", "6", "5"], "a": 0, "e": "24 : 6."},
+  {"q": "Hasil 25 × 4 =", "o": ["110", "90", "100", "80"], "a": 2, "e": "Perkalian."},
+  {"q": "Pecahan yang lebih besar adalah...", "o": ["1/2", "1/4", "3/4", "1/3"], "a": 2, "e": "Bandingkan."},
+  {"q": "Keliling persegi sisi 5 cm adalah...", "o": ["25 cm", "15 cm", "10 cm", "20 cm"], "a": 3, "e": "4 × 5."},
+  {"q": "Bilangan setelah 999 adalah...", "o": ["1.000", "1.100", "1.001", "990"], "a": 0, "e": "Urutan."},
+  {"q": "Pukul 3 sore sama dengan pukul...", "o": ["17.00", "15.00", "13.00", "5.00"], "a": 1, "e": "24 jam."},
+  {"q": "1 meter sama dengan... cm.", "o": ["50", "1.000", "100", "10"], "a": 2, "e": "Konversi."},
+  {"q": "Rata-rata dari 4, 6, dan 8 adalah...", "o": ["4", "6", "8", "5"], "a": 1, "e": "18 : 3."},
+  {"q": "Luas persegi dengan sisi 7 cm adalah...", "o": ["49 cm²", "28 cm²", "14 cm²", "21 cm²"], "a": 0, "e": "s²."},
+  {"q": "Sebuah buku Rp7.500. Harga 4 buku...", "o": ["Rp25.000", "Rp28.000", "Rp32.000", "Rp30.000"], "a": 3, "e": "4 × 7.500."}
+ ]
+}

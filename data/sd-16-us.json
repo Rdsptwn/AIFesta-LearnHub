@@ -1,0 +1,73 @@
+{
+ "id": "sd-16-us",
+ "title": "US SD · Kurikulum 2013 (2016) (40 soal)",
+ "category": "sekolah",
+ "level": "SD",
+ "kelas": [
+  6
+ ],
+ "kur": "K13 2016",
+ "desc": "Simulasi Ujian Sekolah kelas 6: Bahasa Indonesia, Matematika, IPA, PPKn dan IPS. Dominan konsep dan penerapan langsung. Soal latihan orisinal.",
+ "minutes": 60,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Bahasa Indonesia",
+   0
+  ],
+  [
+   "Matematika",
+   10
+  ],
+  [
+   "IPA",
+   20
+  ],
+  [
+   "PPKn dan IPS",
+   30
+  ]
+ ],
+ "questions": [
+  {"q": "Lawan kata 'tinggi' adalah...", "o": ["Besar", "Luas", "Rendah", "Panjang"], "a": 2, "e": "Antonim."},
+  {"q": "Kata 'membaca' berimbuhan...", "o": ["me-", "ter-", "di-", "ber-"], "a": 0, "e": "Awalan me-."},
+  {"q": "Kalimat yang menggunakan huruf kapital benar adalah...", "o": ["Adik Bermain di taman mini.", "adik Bermain Di Taman Mini.", "adik bermain di taman mini.", "Adik bermain di Taman Mini."], "a": 3, "e": "Huruf kapital."},
+  {"q": "Cerita tentang binatang yang berisi pesan moral disebut...", "o": ["Legenda", "Fabel", "Biografi", "Puisi"], "a": 1, "e": "Fabel."},
+  {"q": "Tanda baca di akhir kalimat tanya adalah...", "o": ["Titik dua", "Titik", "Tanda tanya", "Koma"], "a": 2, "e": "Tanda tanya (?)."},
+  {"q": "Persamaan kata 'indah' adalah...", "o": ["Kecil", "Jelek", "Kotor", "Cantik"], "a": 3, "e": "Sinonim."},
+  {"q": "Surat yang ditulis untuk teman disebut surat...", "o": ["Niaga", "Pribadi", "Dinas", "Undangan resmi"], "a": 1, "e": "Surat pribadi."},
+  {"q": "Kata 'sepatu' termasuk kata...", "o": ["Benda", "Sifat", "Kerja", "Bilangan"], "a": 0, "e": "Nomina."},
+  {"q": "Pantun terdiri dari ... baris dalam satu bait.", "o": ["2", "4", "3", "6"], "a": 1, "e": "Pantun empat baris."},
+  {"q": "Tokoh dalam cerita disebut...", "o": ["Alur", "Amanat", "Pelaku", "Latar"], "a": 2, "e": "Pelaku."},
+  {"q": "125 + 75 =", "o": ["150", "210", "190", "200"], "a": 3, "e": "Penjumlahan."},
+  {"q": "1.000 - 450 =", "o": ["550", "650", "560", "450"], "a": 0, "e": "Pengurangan."},
+  {"q": "12 × 8 =", "o": ["96", "88", "108", "86"], "a": 0, "e": "Perkalian."},
+  {"q": "144 : 12 =", "o": ["14", "12", "11", "10"], "a": 1, "e": "Pembagian."},
+  {"q": "Keliling persegi dengan sisi 6 cm adalah...", "o": ["36 cm", "18 cm", "12 cm", "24 cm"], "a": 3, "e": "4 × sisi."},
+  {"q": "Luas persegi panjang 8 cm × 5 cm adalah...", "o": ["13 cm²", "26 cm²", "40 cm²", "80 cm²"], "a": 2, "e": "p × l."},
+  {"q": "Pecahan yang senilai dengan 1/2 adalah...", "o": ["3/4", "1/3", "2/4", "2/3"], "a": 2, "e": "Pecahan senilai."},
+  {"q": "Bilangan prima di antara 10 dan 20 adalah...", "o": ["15, 18", "10, 20", "12, 14, 16", "11, 13, 17, 19"], "a": 3, "e": "Prima."},
+  {"q": "Volume kubus dengan rusuk 4 cm adalah...", "o": ["64 cm³", "48 cm³", "12 cm³", "16 cm³"], "a": 0, "e": "r³."},
+  {"q": "Pukul 14.30 sama dengan pukul... siang.", "o": ["4.30", "2.30", "1.30", "3.30"], "a": 1, "e": "24 ke 12 jam."},
+  {"q": "Alat pernapasan manusia adalah...", "o": ["Jantung", "Paru-paru", "Lambung", "Ginjal"], "a": 1, "e": "Paru-paru."},
+  {"q": "Tumbuhan membuat makanan dengan...", "o": ["Respirasi", "Pencernaan", "Fotosintesis", "Ekskresi"], "a": 2, "e": "Fotosintesis."},
+  {"q": "Sumber energi utama bagi bumi adalah...", "o": ["Bintang", "Bulan", "Angin", "Matahari"], "a": 3, "e": "Matahari."},
+  {"q": "Benda yang ditarik oleh magnet adalah...", "o": ["Paku besi", "Plastik", "Kertas", "Kayu"], "a": 0, "e": "Bahan magnetik."},
+  {"q": "Hewan yang berkembang biak dengan bertelur adalah...", "o": ["Ayam", "Sapi", "Kucing", "Kambing"], "a": 0, "e": "Ovipar."},
+  {"q": "Air berubah menjadi uap saat...", "o": ["Didinginkan", "Dipanaskan", "Disaring", "Diaduk"], "a": 1, "e": "Penguapan."},
+  {"q": "Planet tempat kita tinggal adalah...", "o": ["Jupiter", "Venus", "Bumi", "Mars"], "a": 2, "e": "Bumi."},
+  {"q": "Bunyi dihasilkan oleh benda yang...", "o": ["Basah", "Diam", "Dingin", "Bergetar"], "a": 3, "e": "Getaran."},
+  {"q": "Contoh perubahan wujud mencair adalah...", "o": ["Air menjadi es", "Es menjadi air", "Air menjadi uap", "Uap menjadi air"], "a": 1, "e": "Mencair."},
+  {"q": "Gigi berfungsi untuk...", "o": ["Mengunyah makanan", "Berjalan", "Mendengar", "Bernapas"], "a": 0, "e": "Gigi."},
+  {"q": "Sila pertama Pancasila berbunyi...", "o": ["Persatuan Indonesia", "Keadilan sosial", "Ketuhanan Yang Maha Esa", "Kemanusiaan yang adil dan beradab"], "a": 2, "e": "Sila pertama."},
+  {"q": "Ibu kota negara Indonesia sebelum IKN adalah...", "o": ["Bandung", "Surabaya", "Medan", "Jakarta"], "a": 3, "e": "Jakarta."},
+  {"q": "Presiden pertama Indonesia adalah...", "o": ["Gus Dur", "Soeharto", "Habibie", "Soekarno"], "a": 3, "e": "Soekarno."},
+  {"q": "Kegiatan menolong tetangga adalah wujud sikap...", "o": ["Egois", "Gotong royong", "Malas", "Sombong"], "a": 1, "e": "Gotong royong."},
+  {"q": "Pahlawan wanita dari Jepara yang memperjuangkan pendidikan wanita adalah...", "o": ["R.A. Kartini", "Martha Christina Tiahahu", "Dewi Sartika", "Cut Nyak Dhien"], "a": 0, "e": "R.A. Kartini."},
+  {"q": "Pulau yang paling padat penduduknya di Indonesia adalah...", "o": ["Papua", "Sulawesi", "Jawa", "Kalimantan"], "a": 2, "e": "Pulau Jawa paling padat."},
+  {"q": "Perbedaan pendapat sebaiknya diselesaikan dengan...", "o": ["Diam", "Paksaan", "Musyawarah", "Pertengkaran"], "a": 2, "e": "Musyawarah."},
+  {"q": "Rumah adat Minangkabau adalah...", "o": ["Tongkonan", "Rumah Gadang", "Joglo", "Honai"], "a": 1, "e": "Rumah Gadang."},
+  {"q": "Hari Kemerdekaan Indonesia diperingati setiap tanggal...", "o": ["20 Mei", "10 November", "28 Oktober", "17 Agustus"], "a": 3, "e": "17 Agustus."},
+  {"q": "Lambang negara Indonesia adalah...", "o": ["Garuda Pancasila", "Naga", "Harimau", "Singa"], "a": 0, "e": "Garuda."}
+ ]
+}

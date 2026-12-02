@@ -1,0 +1,73 @@
+{
+ "id": "sd-mer-us",
+ "title": "US SD · Kurikulum Merdeka (40 soal)",
+ "category": "sekolah",
+ "level": "SD",
+ "kelas": [
+  6
+ ],
+ "kur": "Merdeka",
+ "desc": "Simulasi Ujian Sekolah kelas 6: Bahasa Indonesia, Matematika, IPAS, PPKn. Soal berbasis teks, data, dan kasus (literasi dan numerasi). Soal latihan orisinal.",
+ "minutes": 60,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Bahasa Indonesia",
+   0
+  ],
+  [
+   "Matematika",
+   10
+  ],
+  [
+   "IPAS",
+   20
+  ],
+  [
+   "PPKn",
+   30
+  ]
+ ],
+ "questions": [
+  {"q": "Rani menemukan dompet di taman. Dalam dompet ada kartu pelajar. Tindakan Rani yang baik adalah...", "o": ["Menyimpan di rumah", "Mengambil uangnya", "Membuang dompet", "Menyerahkan kepada petugas atau pemilik"], "a": 3, "e": "Kejujuran."},
+  {"q": "Kalimat 'Budi sedang membaca buku.' predikatnya adalah...", "o": ["Budi", "membaca", "sedang", "buku"], "a": 1, "e": "Predikat."},
+  {"q": "Kata berimbuhan 'bermain' memakai awalan...", "o": ["ber-", "me-", "di-", "ke-"], "a": 0, "e": "Awalan ber-."},
+  {"q": "Judul yang cocok untuk cerita tentang burung yang membantu semut adalah...", "o": ["Hujan Deras", "Kebun Raya", "Persahabatan Burung dan Semut", "Pasar Pagi"], "a": 2, "e": "Judul."},
+  {"q": "Teks eksplanasi sederhana menjelaskan...", "o": ["Resep", "Tokoh", "Proses terjadinya sesuatu", "Puisi"], "a": 2, "e": "Proses."},
+  {"q": "Kalimat yang efektif adalah...", "o": ["Ibu itu adalah memasak di dapur.", "Memasak ibu nasi.", "Ibu memasak di dapur itu nasi.", "Ibu memasak nasi di dapur."], "a": 3, "e": "Efektif."},
+  {"q": "Pantun ditulis dengan pola sajak...", "o": ["a-b-a-b", "a-a-a-a saja", "b-b-c-c", "c-d-e-f"], "a": 0, "e": "Pola pantun."},
+  {"q": "Kata 'rapi' berlawanan dengan...", "o": ["Bersih", "Berantakan", "Tertib", "Indah"], "a": 1, "e": "Antonim."},
+  {"q": "Fakta dalam kalimat berikut adalah...", "o": ["Air terasa enak.", "Air itu paling bagus.", "Air kita cantik.", "Air mendidih pada 100°C."], "a": 3, "e": "Fakta."},
+  {"q": "Surat pribadi diawali dengan...", "o": ["Catatan kaki", "Salam pembuka", "Judul bab", "Daftar isi"], "a": 1, "e": "Surat."},
+  {"q": "Sebuah kebun berbentuk persegi panjang panjang 12 m dan lebar 8 m. Luasnya...", "o": ["20 m²", "192 m²", "96 m²", "40 m²"], "a": 2, "e": "p × l."},
+  {"q": "Hasil dari 0,5 + 0,25 =", "o": ["0,75", "0,55", "0,3", "0,8"], "a": 0, "e": "Desimal."},
+  {"q": "Perbandingan kelereng Ani dan Budi 2 : 3. Jika Ani 10, Budi...", "o": ["20", "15", "5", "12"], "a": 1, "e": "10 : 2 × 3."},
+  {"q": "Bilangan genap dari 1 sampai 10 berjumlah...", "o": ["5 bilangan", "10 bilangan", "4 bilangan", "6 bilangan"], "a": 0, "e": "2, 4, 6, 8, 10."},
+  {"q": "Sebuah pensil harganya Rp2.500. Harga 8 pensil...", "o": ["Rp25.000", "Rp18.000", "Rp20.000", "Rp10.000"], "a": 2, "e": "8 × 2.500."},
+  {"q": "Sudut siku-siku besarnya...", "o": ["360°", "45°", "180°", "90°"], "a": 3, "e": "Siku-siku."},
+  {"q": "Jika sebuah segitiga memiliki 3 sisi sama panjang, disebut segitiga...", "o": ["Sama kaki", "Sama sisi", "Siku-siku", "Sembarang"], "a": 1, "e": "Sama sisi."},
+  {"q": "Volume balok 6 cm × 5 cm × 4 cm adalah...", "o": ["30 cm³", "15 cm³", "120 cm³", "74 cm³"], "a": 2, "e": "p × l × t."},
+  {"q": "Data nilai: 6, 7, 7, 8, 9. Modusnya...", "o": ["9", "6", "8", "7"], "a": 3, "e": "Muncul terbanyak."},
+  {"q": "1 jam 30 menit sama dengan... menit.", "o": ["90", "100", "60", "130"], "a": 0, "e": "60 + 30."},
+  {"q": "Tumbuhan hijau membuat makanan dengan bantuan...", "o": ["Angin", "Cahaya matahari", "Bulan", "Suara"], "a": 1, "e": "Fotosintesis."},
+  {"q": "Gerhana matahari terjadi ketika...", "o": ["Matahari mati", "Bintang jatuh", "Bumi di antara bulan dan matahari", "Bulan berada di antara bumi dan matahari"], "a": 3, "e": "Gerhana."},
+  {"q": "Rantai makanan: padi → tikus → ular. Tikus berperan sebagai...", "o": ["Konsumen", "Produsen", "Pengurai", "Predator puncak"], "a": 0, "e": "Konsumen I."},
+  {"q": "Wujud zat yang tidak memiliki bentuk tetap adalah...", "o": ["Hanya padat", "Padat", "Cair dan gas", "Batu"], "a": 2, "e": "Wujud zat."},
+  {"q": "Sampah plastik sebaiknya...", "o": ["Ditimbun di halaman", "Didaur ulang", "Dibuang ke sungai", "Dibakar"], "a": 1, "e": "3R."},
+  {"q": "Bagian tubuh yang digunakan untuk mencium bau adalah...", "o": ["Lidah", "Telinga", "Hidung", "Kulit"], "a": 2, "e": "Indra."},
+  {"q": "Pada peta, mata angin utara biasanya berada di...", "o": ["Kanan", "Bawah", "Kiri", "Atas"], "a": 3, "e": "Utara di atas."},
+  {"q": "Contoh peninggalan sejarah berupa bangunan adalah...", "o": ["Candi", "Fosil", "Uang kertas", "Buku"], "a": 0, "e": "Candi."},
+  {"q": "Kegiatan jual beli termasuk kegiatan...", "o": ["Olahraga", "Politik", "Seni", "Ekonomi"], "a": 3, "e": "Ekonomi."},
+  {"q": "Sikap yang baik saat berbeda pendapat dengan teman adalah...", "o": ["Mengejek", "Pergi", "Mendengarkan dan menghargai", "Berteriak"], "a": 2, "e": "Menghargai."},
+  {"q": "Contoh pelaksanaan sila ketiga di sekolah adalah...", "o": ["Bermain bersama tanpa membedakan teman", "Mengejek teman", "Memilih teman tertentu", "Bertengkar"], "a": 0, "e": "Persatuan."},
+  {"q": "Peraturan dibuat agar...", "o": ["Orang bingung", "Hidup tertib dan aman", "Anak takut", "Pergaulan terbatas"], "a": 1, "e": "Tujuan aturan."},
+  {"q": "Lambang sila kelima adalah...", "o": ["Pohon beringin", "Rantai", "Padi dan kapas", "Bintang"], "a": 2, "e": "Padi dan kapas."},
+  {"q": "Sikap peduli lingkungan adalah...", "o": ["Membakar sampah", "Membuang sampah pada tempatnya", "Mencoret dinding", "Menginjak taman"], "a": 1, "e": "Peduli."},
+  {"q": "Hak anak antara lain...", "o": ["Bekerja berat", "Tidak dilindungi", "Tidak sekolah", "Mendapat pendidikan"], "a": 3, "e": "Hak anak."},
+  {"q": "Bhinneka Tunggal Ika berarti...", "o": ["Berbeda-beda tetapi tetap satu", "Satu suku", "Satu daerah", "Satu tujuan"], "a": 0, "e": "Makna."},
+  {"q": "Kewajiban siswa adalah...", "o": ["Mencontek", "Datang terlambat", "Belajar dengan tekun", "Membolos"], "a": 2, "e": "Kewajiban."},
+  {"q": "Pemilihan ketua kelas dilakukan secara...", "o": ["Demokratis", "Acak", "Rahasia pribadi", "Paksaan"], "a": 0, "e": "Demokrasi."},
+  {"q": "Menghargai perbedaan agama disebut...", "o": ["Diskriminasi", "Toleransi", "Intoleran", "Egois"], "a": 1, "e": "Toleransi."},
+  {"q": "Kerja bakti membersihkan kelas adalah wujud...", "o": ["Pertengkaran", "Individualisme", "Persaingan", "Gotong royong"], "a": 3, "e": "Gotong royong."}
+ ]
+}

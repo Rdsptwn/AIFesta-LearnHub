@@ -1,0 +1,73 @@
+{
+ "id": "sd-18-us",
+ "title": "US SD · Kurikulum 2013 Revisi (2018) (40 soal)",
+ "category": "sekolah",
+ "level": "SD",
+ "kelas": [
+  6
+ ],
+ "kur": "K13 Revisi 2018",
+ "desc": "Simulasi Ujian Sekolah kelas 6: Bahasa Indonesia, Matematika, IPA, PPKn dan IPS. Mulai banyak soal bernalar (HOTS) dengan stimulus pendek. Soal latihan orisinal.",
+ "minutes": 60,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Bahasa Indonesia",
+   0
+  ],
+  [
+   "Matematika",
+   10
+  ],
+  [
+   "IPA",
+   20
+  ],
+  [
+   "PPKn dan IPS",
+   30
+  ]
+ ],
+ "questions": [
+  {"q": "Rina membantu ibu menyapu halaman setiap pagi. Sifat Rina adalah...", "o": ["Malas", "Pelit", "Sombong", "Rajin dan peduli"], "a": 3, "e": "Menyimpulkan sifat tokoh."},
+  {"q": "Kalimat yang menggunakan tanda seru dengan tepat adalah...", "o": ["Tolong, jaga kebersihan kelas!", "Apa kabar!", "Dia pergi ke pasar!?", "Buku itu baru!."], "a": 0, "e": "Kalimat perintah."},
+  {"q": "Kata baku yang tepat adalah...", "o": ["Sistym", "Sistemm", "Sistem", "Sistim"], "a": 2, "e": "Baku."},
+  {"q": "Teks yang berisi langkah membuat teh manis adalah teks...", "o": ["Puisi", "Prosedur", "Dongeng", "Narasi"], "a": 1, "e": "Prosedur."},
+  {"q": "Gagasan utama paragraf biasanya terletak pada...", "o": ["Nomor halaman", "Judul", "Kalimat penutup saja", "Kalimat utama"], "a": 3, "e": "Ide pokok."},
+  {"q": "Kata 'tekun' berarti...", "o": ["Suka bermain", "Cepat marah", "Rajin dan sungguh-sungguh", "Mudah lupa"], "a": 2, "e": "Makna kata."},
+  {"q": "Awalan yang tepat untuk kata 'tulis' agar bermakna melakukan pekerjaan adalah...", "o": ["bertulis", "menulis", "pertulis", "tertulis"], "a": 1, "e": "Awalan me-."},
+  {"q": "Pesan moral cerita 'Kancil dan Buaya' adalah...", "o": ["Kecerdikan dipakai dengan jujur", "Tidak perlu belajar", "Berbohong menguntungkan", "Kekuatan selalu menang"], "a": 0, "e": "Amanat."},
+  {"q": "Surat undangan harus memuat...", "o": ["Nama hewan", "Soal ujian", "Waktu dan tempat acara", "Daftar belanja"], "a": 2, "e": "Isi undangan."},
+  {"q": "Perbedaan fakta dan opini: 'Gunung Bromo ada di Jawa Timur' adalah...", "o": ["Opini", "Slogan", "Pantun", "Fakta"], "a": 3, "e": "Fakta."},
+  {"q": "Ibu membeli 3 kg apel seharga Rp25.000 per kg. Total biayanya...", "o": ["Rp28.000", "Rp75.000", "Rp22.000", "Rp50.000"], "a": 1, "e": "3 × 25.000."},
+  {"q": "Hasil 3/4 - 1/4 =", "o": ["1/2", "1/4", "3/8", "2/4"], "a": 0, "e": "2/4 = 1/2."},
+  {"q": "Luas segitiga dengan alas 10 cm dan tinggi 6 cm adalah...", "o": ["16 cm²", "60 cm²", "20 cm²", "30 cm²"], "a": 3, "e": "½ × a × t."},
+  {"q": "Bilangan 3,5 jika dibulatkan ke satuan terdekat menjadi...", "o": ["3", "5", "4", "3,5"], "a": 2, "e": "Pembulatan."},
+  {"q": "FPB dari 12 dan 18 adalah...", "o": ["3", "6", "9", "36"], "a": 1, "e": "Faktor persekutuan terbesar."},
+  {"q": "KPK dari 6 dan 8 adalah...", "o": ["24", "12", "48", "14"], "a": 0, "e": "Kelipatan persekutuan terkecil."},
+  {"q": "Kecepatan 60 km/jam. Jarak yang ditempuh dalam 3 jam...", "o": ["20 km", "63 km", "120 km", "180 km"], "a": 3, "e": "Jarak = kecepatan × waktu."},
+  {"q": "Rata-rata nilai 70, 80, 90 adalah...", "o": ["85", "80", "90", "70"], "a": 1, "e": "240 : 3."},
+  {"q": "Sebuah lingkaran berjari-jari 7 cm. Kelilingnya (π = 22/7)...", "o": ["44 cm", "22 cm", "154 cm", "14 cm"], "a": 0, "e": "2πr."},
+  {"q": "2⁵ =", "o": ["16", "25", "32", "10"], "a": 2, "e": "2×2×2×2×2."},
+  {"q": "Perubahan es menjadi air karena menerima...", "o": ["Bunyi", "Kalor", "Gaya", "Cahaya"], "a": 1, "e": "Mencair."},
+  {"q": "Hewan yang termasuk karnivora adalah...", "o": ["Kambing", "Kelinci", "Harimau", "Sapi"], "a": 2, "e": "Pemakan daging."},
+  {"q": "Bagian bunga yang menjadi buah adalah...", "o": ["Bakal buah", "Kelopak", "Benang sari", "Mahkota"], "a": 0, "e": "Putik berisi bakal buah."},
+  {"q": "Alat gerak pasif pada manusia adalah...", "o": ["Otot", "Kulit", "Saraf", "Tulang"], "a": 3, "e": "Tulang."},
+  {"q": "Contoh gaya tarik adalah...", "o": ["Menarik meja", "Menendang bola", "Mendorong pintu", "Memukul bola"], "a": 0, "e": "Gaya tarik."},
+  {"q": "Siklus air dimulai dari...", "o": ["Hujan", "Penguapan", "Pencairan", "Banjir"], "a": 1, "e": "Evaporasi."},
+  {"q": "Sumber bunyi pada gitar adalah...", "o": ["Tali tas", "Kayu", "Senar yang bergetar", "Cat"], "a": 2, "e": "Getaran senar."},
+  {"q": "Energi yang digunakan untuk menyalakan lampu adalah energi...", "o": ["Angin", "Pasang surut", "Nuklir", "Listrik"], "a": 3, "e": "Listrik."},
+  {"q": "Pencemaran udara berasal dari...", "o": ["Asap kendaraan", "Air hujan", "Daun jatuh", "Angin"], "a": 0, "e": "Polusi."},
+  {"q": "Zat makanan yang menjadi sumber tenaga utama adalah...", "o": ["Mineral", "Air", "Vitamin", "Karbohidrat"], "a": 3, "e": "Karbohidrat."},
+  {"q": "Contoh perilaku jujur adalah...", "o": ["Berbohong", "Menyontek", "Mengembalikan barang yang ditemukan", "Mengambil milik teman"], "a": 2, "e": "Jujur."},
+  {"q": "Pemimpin yang dipilih dalam musyawarah melambangkan...", "o": ["Keadilan", "Kerakyatan", "Ketuhanan", "Persatuan"], "a": 1, "e": "Sila keempat."},
+  {"q": "Candi Borobudur terletak di...", "o": ["Makassar", "Magelang", "Bandung", "Medan"], "a": 1, "e": "Magelang, Jawa Tengah."},
+  {"q": "Tokoh yang dijuluki Bapak Pendidikan Nasional adalah...", "o": ["Hatta", "Diponegoro", "Ki Hajar Dewantara", "Soekarno"], "a": 2, "e": "Ki Hajar Dewantara."},
+  {"q": "Kegiatan menanam pohon di sekolah bermanfaat untuk...", "o": ["Merusak lahan", "Mengurangi udara", "Membuang waktu", "Menjaga lingkungan"], "a": 3, "e": "Lingkungan."},
+  {"q": "Hak anak untuk bersekolah dijamin oleh...", "o": ["Negara", "Warung", "Teman", "Tetangga"], "a": 0, "e": "Pendidikan."},
+  {"q": "Kerajaan Majapahit mencapai puncak kejayaan di bawah...", "o": ["Sanjaya", "Raden Wijaya", "Airlangga", "Hayam Wuruk"], "a": 3, "e": "Hayam Wuruk dan Gajah Mada."},
+  {"q": "Mata pencaharian penduduk daerah pegunungan umumnya...", "o": ["Berkebun sayur", "Menambang garam", "Berlayar", "Menangkap ikan"], "a": 0, "e": "Pertanian."},
+  {"q": "Alat tukar yang sah di Indonesia adalah...", "o": ["Yen", "Dolar", "Rupiah", "Baht"], "a": 2, "e": "Rupiah."},
+  {"q": "Sikap menghormati teman berbeda agama disebut...", "o": ["Diskriminasi", "Toleransi", "Egois", "Sombong"], "a": 1, "e": "Toleransi."}
+ ]
+}
