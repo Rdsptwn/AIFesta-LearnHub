@@ -1,0 +1,73 @@
+{
+ "id": "smp-16-un",
+ "title": "UN SMP · Kurikulum 2013 (2016) (40 soal)",
+ "category": "sekolah",
+ "level": "SMP",
+ "kelas": [
+  9
+ ],
+ "kur": "K13 2016",
+ "desc": "Simulasi Ujian Nasional bergaya kurikulum ini: Bahasa Indonesia, Matematika, IPA, Bahasa Inggris. Dominan konsep dan penerapan langsung. UN terakhir digelar 2019; ini latihan orisinal, bukan soal asli.",
+ "minutes": 60,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Bahasa Indonesia",
+   0
+  ],
+  [
+   "Matematika",
+   10
+  ],
+  [
+   "IPA",
+   20
+  ],
+  [
+   "Bahasa Inggris",
+   30
+  ]
+ ],
+ "questions": [
+  {"q": "Antonim kata 'rajin' adalah...", "o": ["Malas", "Tekun", "Giat", "Ulet"], "a": 0, "e": "Antonim."},
+  {"q": "Kalimat yang memakai huruf kapital dengan benar adalah...", "o": ["ibu pergi ke Bandung.", "ibu Pergi ke bandung.", "Ibu pergi ke Bandung.", "Ibu pergi ke bandung."], "a": 2, "e": "Huruf kapital."},
+  {"q": "Gagasan pokok paragraf terdapat pada...", "o": ["Kalimat penjelas", "Kalimat utama", "Judul", "Kalimat penutup"], "a": 1, "e": "Kalimat utama."},
+  {"q": "Teks yang menceritakan kejadian berurutan adalah teks...", "o": ["Deskripsi", "Eksposisi", "Argumentasi", "Narasi"], "a": 3, "e": "Narasi."},
+  {"q": "Pasangan kata yang bersinonim adalah...", "o": ["Besar - kecil", "Cantik - indah", "Tinggi - rendah", "Panas - dingin"], "a": 1, "e": "Sinonim."},
+  {"q": "Imbuhan pada kata 'membaca' adalah...", "o": ["me-", "-an", "ke-", "ber-"], "a": 0, "e": "Awalan me-."},
+  {"q": "Isi surat undangan memuat...", "o": ["Laporan", "Tagihan", "Keluhan", "Waktu, tempat, dan acara"], "a": 3, "e": "Undangan."},
+  {"q": "Kata 'sepeda' termasuk jenis kata...", "o": ["Adjektiva", "Adverbia", "Nomina", "Verba"], "a": 2, "e": "Benda."},
+  {"q": "Tanda tanya (?) digunakan pada kalimat...", "o": ["Interogatif", "Eksklamatif", "Imperatif", "Deklaratif"], "a": 0, "e": "Tanya."},
+  {"q": "Majas 'Ia berhati batu' termasuk majas...", "o": ["Simile", "Hiperbola", "Metafora", "Ironi"], "a": 2, "e": "Perbandingan langsung."},
+  {"q": "Hasil dari -5 + 8 adalah...", "o": ["-3", "3", "13", "-13"], "a": 1, "e": "Bilangan bulat."},
+  {"q": "Hasil dari 3/5 × 10 adalah...", "o": ["5", "15", "3", "6"], "a": 3, "e": "3×2."},
+  {"q": "Nilai x pada 3x = 21 adalah...", "o": ["63", "8", "6", "7"], "a": 3, "e": "21 : 3."},
+  {"q": "Luas segitiga alas 10 cm tinggi 6 cm adalah...", "o": ["20 cm²", "16 cm²", "30 cm²", "60 cm²"], "a": 2, "e": "½ × a × t."},
+  {"q": "Keliling lingkaran berjari-jari 7 cm (π = 22/7) adalah...", "o": ["44 cm", "154 cm", "14 cm", "22 cm"], "a": 0, "e": "2πr."},
+  {"q": "Hasil 2² × 2³ adalah...", "o": ["10", "32", "64", "16"], "a": 1, "e": "2⁵."},
+  {"q": "Perbandingan 2 : 3. Jika yang pertama 8, yang kedua...", "o": ["16", "9", "12", "10"], "a": 2, "e": "8 ÷ 2 × 3."},
+  {"q": "Rata-rata 4, 6, 8, 10 adalah...", "o": ["8", "9", "6", "7"], "a": 3, "e": "28 : 4."},
+  {"q": "Banyaknya diagonal segi enam adalah...", "o": ["12", "9", "15", "6"], "a": 1, "e": "n(n-3)/2."},
+  {"q": "Volume balok 5 × 4 × 3 cm adalah...", "o": ["60 cm³", "47 cm³", "120 cm³", "12 cm³"], "a": 0, "e": "p × l × t."},
+  {"q": "Alat untuk mengukur suhu adalah...", "o": ["Amperemeter", "Barometer", "Termometer", "Dinamometer"], "a": 2, "e": "Termometer."},
+  {"q": "Organ pencernaan yang menyerap sari makanan adalah...", "o": ["Mulut", "Usus halus", "Kerongkongan", "Lambung"], "a": 1, "e": "Usus halus."},
+  {"q": "Perubahan kimia ditandai dengan...", "o": ["Terbentuk zat baru", "Wujud berubah", "Bentuk berubah", "Ukuran berubah"], "a": 0, "e": "Zat baru."},
+  {"q": "Gaya gravitasi menyebabkan benda...", "o": ["Hilang", "Terapung", "Meledak", "Jatuh ke bumi"], "a": 3, "e": "Gravitasi."},
+  {"q": "Tumbuhan berbiji tertutup disebut...", "o": ["Pteridophyta", "Angiospermae", "Gymnospermae", "Bryophyta"], "a": 1, "e": "Angiospermae."},
+  {"q": "Satuan energi adalah...", "o": ["Newton", "Watt", "Pascal", "Joule"], "a": 3, "e": "Joule."},
+  {"q": "Bagian sel yang mengatur kegiatan sel adalah...", "o": ["Dinding sel", "Sitoplasma", "Inti sel", "Vakuola"], "a": 2, "e": "Nukleus."},
+  {"q": "Campuran air dan pasir disebut...", "o": ["Suspensi", "Koloid", "Emulsi", "Larutan"], "a": 0, "e": "Suspensi."},
+  {"q": "Pembiasan cahaya terjadi pada...", "o": ["Papan", "Lensa", "Batu", "Cermin datar"], "a": 1, "e": "Pembiasan."},
+  {"q": "Planet yang memiliki cincin paling terkenal adalah...", "o": ["Mars", "Merkurius", "Venus", "Saturnus"], "a": 3, "e": "Saturnus."},
+  {"q": "My father ... a doctor.", "o": ["is", "am", "are", "be"], "a": 0, "e": "To be."},
+  {"q": "The opposite of 'hot' is...", "o": ["boiling", "warm", "cold", "heat"], "a": 2, "e": "Antonym."},
+  {"q": "She ... TV now.", "o": ["watches", "watch", "is watching", "watched"], "a": 2, "e": "Present continuous."},
+  {"q": "'Good morning' is used in the...", "o": ["evening", "night", "afternoon", "morning"], "a": 3, "e": "Greeting."},
+  {"q": "They ... to the market yesterday.", "o": ["went", "go", "going", "goes"], "a": 0, "e": "Past."},
+  {"q": "How many days are there in a week?", "o": ["Six", "Seven", "Five", "Eight"], "a": 1, "e": "Seven."},
+  {"q": "Choose: 'I have ... apple.'", "o": ["a", "the", "two", "an"], "a": 3, "e": "Article."},
+  {"q": "The plural of 'child' is...", "o": ["childes", "childrens", "children", "childs"], "a": 2, "e": "Irregular plural."},
+  {"q": "What is the color of the sky?", "o": ["Blue", "Red", "Black", "Green"], "a": 0, "e": "Blue."},
+  {"q": "A: 'Thank you.' B: '...'", "o": ["Good night.", "You're welcome.", "I'm sorry.", "See you."], "a": 1, "e": "Response."}
+ ]
+}

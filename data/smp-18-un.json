@@ -1,0 +1,73 @@
+{
+ "id": "smp-18-un",
+ "title": "UN SMP · Kurikulum 2013 Revisi (2018) (40 soal)",
+ "category": "sekolah",
+ "level": "SMP",
+ "kelas": [
+  9
+ ],
+ "kur": "K13 Revisi 2018",
+ "desc": "Simulasi Ujian Nasional bergaya kurikulum ini: Bahasa Indonesia, Matematika, IPA, Bahasa Inggris. Mulai banyak soal bernalar (HOTS) dengan stimulus pendek. UN terakhir digelar 2019; ini latihan orisinal, bukan soal asli.",
+ "minutes": 60,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Bahasa Indonesia",
+   0
+  ],
+  [
+   "Matematika",
+   10
+  ],
+  [
+   "IPA",
+   20
+  ],
+  [
+   "Bahasa Inggris",
+   30
+  ]
+ ],
+ "questions": [
+  {"q": "'Hari ini cuaca sangat cerah sehingga kami bermain di taman.' Kata 'sehingga' menyatakan...", "o": ["Perlawanan", "Tujuan", "Syarat", "Akibat"], "a": 3, "e": "Hubungan akibat."},
+  {"q": "Penulisan kata gabung yang benar adalah...", "o": ["Mata hari", "Matahari", "Mata-hari", "Mata_hari"], "a": 1, "e": "Kata majemuk padu."},
+  {"q": "Kalimat yang berpola S-P-O adalah...", "o": ["Adik menendang bola.", "Adik sedang tidur.", "Adik di rumah.", "Adik pintar."], "a": 0, "e": "Ada objek."},
+  {"q": "Ide pokok sebuah teks berita dinyatakan dalam...", "o": ["Penutup", "Judul saja", "Teras berita", "Tajuk"], "a": 2, "e": "Teras."},
+  {"q": "Struktur teks laporan hasil observasi adalah...", "o": ["Tesis, argumen", "Aksi", "Orientasi, krisis, resolusi", "Pernyataan umum, deskripsi bagian, dan deskripsi manfaat"], "a": 3, "e": "Struktur."},
+  {"q": "Kata 'dermawan' bermakna...", "o": ["Suka memberi", "Pelit", "Kaya", "Pemalu"], "a": 0, "e": "Makna."},
+  {"q": "Kutipan langsung diapit dengan...", "o": ["Titik dua", "Tanda kurung", "Tanda petik", "Garis miring"], "a": 2, "e": "Tanda baca."},
+  {"q": "Pernyataan yang berupa fakta adalah...", "o": ["Hari ini menyenangkan.", "Indonesia memiliki 38 provinsi.", "Makanan itu enak.", "Lagu itu bagus."], "a": 1, "e": "Fakta dapat dibuktikan."},
+  {"q": "Majas yang melebih-lebihkan adalah...", "o": ["Simile", "Hiperbola", "Eufemisme", "Litotes"], "a": 1, "e": "Hiperbola."},
+  {"q": "Surat resmi diakhiri dengan...", "o": ["Salam penutup dan tanda tangan", "Pantun", "Curhat", "Lelucon"], "a": 0, "e": "Surat resmi."},
+  {"q": "Hasil dari (-3) × (-4) adalah...", "o": ["7", "-7", "-12", "12"], "a": 3, "e": "Negatif × negatif."},
+  {"q": "Bentuk akar √81 =...", "o": ["8", "7", "9", "10"], "a": 2, "e": "9²."},
+  {"q": "Garis yang melalui (0,0) dan (2,4) memiliki persamaan...", "o": ["y = x/2", "y = 4x", "y = 2x", "y = x + 2"], "a": 2, "e": "Gradien 2."},
+  {"q": "Sistem x + y = 8 dan x - y = 2. Nilai x adalah...", "o": ["5", "6", "4", "3"], "a": 0, "e": "2x = 10."},
+  {"q": "Luas permukaan kubus rusuk 3 cm adalah...", "o": ["36 cm²", "27 cm²", "18 cm²", "54 cm²"], "a": 3, "e": "6s²."},
+  {"q": "Jika sin θ = 3/5 pada segitiga siku-siku, nilai cos θ adalah...", "o": ["5/3", "4/5", "1/5", "3/4"], "a": 1, "e": "Pythagoras 3-4-5."},
+  {"q": "Faktorisasi x² + 5x + 6 adalah...", "o": ["(x+1)(x+6)", "(x+5)(x+1)", "(x+2)(x+3)", "(x-2)(x-3)"], "a": 2, "e": "Faktor."},
+  {"q": "Rata-rata nilai 5 siswa adalah 80. Jumlah nilai mereka...", "o": ["85", "400", "16", "380"], "a": 1, "e": "5 × 80."},
+  {"q": "Peluang muncul sisi gambar pada koin adalah...", "o": ["1/2", "1/4", "0", "1"], "a": 0, "e": "Dua sisi."},
+  {"q": "Barisan 2, 5, 8, 11, ... suku ke-10 adalah...", "o": ["30", "32", "27", "29"], "a": 3, "e": "2 + 9×3."},
+  {"q": "Energi yang dimiliki benda bergerak disebut...", "o": ["Energi kinetik", "Energi panas", "Energi potensial", "Energi kimia"], "a": 0, "e": "Kinetik."},
+  {"q": "Persamaan reaksi pembakaran menghasilkan...", "o": ["N₂", "O₂", "H₂", "CO₂ dan H₂O"], "a": 3, "e": "Pembakaran sempurna."},
+  {"q": "Sistem koloid contohnya...", "o": ["Gula larut", "Air garam", "Susu", "Besi"], "a": 2, "e": "Koloid."},
+  {"q": "Hukum Ohm: V = ...", "o": ["R / I", "I × R", "I + R", "I / R"], "a": 1, "e": "V = IR."},
+  {"q": "Ciri makhluk hidup yang membedakan dari benda mati adalah...", "o": ["Berubah bentuk", "Berubah wujud", "Tumbuh dan berkembang biak", "Bergerak karena didorong"], "a": 2, "e": "Ciri hidup."},
+  {"q": "Pembelahan sel untuk pertumbuhan disebut...", "o": ["Meiosis", "Mitosis", "Fertilisasi", "Osmosis"], "a": 1, "e": "Mitosis."},
+  {"q": "Planet yang dijuluki planet merah adalah...", "o": ["Mars", "Saturnus", "Jupiter", "Venus"], "a": 0, "e": "Mars."},
+  {"q": "Energi alternatif ramah lingkungan adalah...", "o": ["Gas alam", "Batu bara", "Minyak bumi", "Energi angin"], "a": 3, "e": "Terbarukan."},
+  {"q": "Hasil perkalian gaya dan jarak disebut...", "o": ["Daya", "Momentum", "Usaha", "Tekanan"], "a": 2, "e": "W = F × s."},
+  {"q": "Alat ekskresi berupa paru-paru mengeluarkan...", "o": ["CO₂ dan uap air", "Keringat", "Empedu", "Urea"], "a": 0, "e": "Ekskresi paru."},
+  {"q": "My sister ... in the kitchen now.", "o": ["cooked", "is cooking", "cooks", "cook"], "a": 1, "e": "Present continuous."},
+  {"q": "Choose the correct one: 'There ... two books on the desk.'", "o": ["is", "be", "am", "are"], "a": 3, "e": "There are."},
+  {"q": "The synonym of 'big' is...", "o": ["small", "short", "tiny", "large"], "a": 3, "e": "Synonym."},
+  {"q": "Yesterday, we ... a movie.", "o": ["watches", "watch", "watched", "watching"], "a": 2, "e": "Past."},
+  {"q": "'Excuse me, where is the library?' The expression asks for...", "o": ["Name", "Direction", "Price", "Time"], "a": 1, "e": "Asking directions."},
+  {"q": "The text 'No smoking' is a...", "o": ["Prohibition sign", "Invitation", "Poem", "Menu"], "a": 0, "e": "Notice."},
+  {"q": "He is taller ... his brother.", "o": ["then", "than", "that", "as"], "a": 1, "e": "Comparative."},
+  {"q": "'I'm sorry I'm late.' The response is...", "o": ["Happy birthday.", "Good luck.", "That's all right.", "Congratulations!"], "a": 2, "e": "Apology response."},
+  {"q": "The past tense of 'write' is...", "o": ["written", "writed", "writes", "wrote"], "a": 3, "e": "Irregular."},
+  {"q": "A: 'What do you want to be?' B: 'I want to be ...'", "o": ["a pilot", "pilot", "the pilot of", "pilots"], "a": 0, "e": "Article."}
+ ]
+}

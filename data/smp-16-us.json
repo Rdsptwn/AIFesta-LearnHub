@@ -1,0 +1,69 @@
+{
+ "id": "smp-16-us",
+ "title": "US SMP · Kurikulum 2013 (2016) (40 soal)",
+ "category": "sekolah",
+ "level": "SMP",
+ "kelas": [
+  9
+ ],
+ "kur": "K13 2016",
+ "desc": "Simulasi Ujian Sekolah kelas 9: PPKn, IPS, IPA. Dominan konsep dan penerapan langsung. Soal latihan orisinal.",
+ "minutes": 60,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "PPKn",
+   0
+  ],
+  [
+   "IPS",
+   10
+  ],
+  [
+   "IPA",
+   25
+  ]
+ ],
+ "questions": [
+  {"q": "Lambang sila kedua Pancasila adalah...", "o": ["Kepala banteng", "Pohon beringin", "Rantai", "Bintang"], "a": 2, "e": "Sila kedua: rantai."},
+  {"q": "Sikap gotong royong ditunjukkan dengan...", "o": ["Menolak bantuan", "Kerja bakti membersihkan lingkungan", "Mementingkan diri", "Bermalas-malasan"], "a": 1, "e": "Gotong royong."},
+  {"q": "Hak warga negara untuk mendapat pendidikan tercantum dalam Pasal...", "o": ["31 UUD 1945", "30", "33", "27"], "a": 0, "e": "Pasal 31."},
+  {"q": "Kewajiban siswa di sekolah adalah...", "o": ["Datang sesukanya", "Merusak fasilitas", "Mencontek", "Menaati tata tertib"], "a": 3, "e": "Disiplin."},
+  {"q": "Lagu kebangsaan Indonesia adalah...", "o": ["Garuda Pancasila", "Indonesia Raya", "Hari Merdeka", "Padamu Negeri"], "a": 1, "e": "Indonesia Raya."},
+  {"q": "Pimpinan tertinggi di tingkat desa adalah...", "o": ["Camat", "Bupati", "Kepala desa", "Gubernur"], "a": 2, "e": "Kepala desa."},
+  {"q": "Perbedaan suku bangsa di Indonesia harus disikapi dengan...", "o": ["Toleransi", "Persaingan", "Pemisahan", "Permusuhan"], "a": 0, "e": "Toleransi."},
+  {"q": "Bendera Merah Putih berwarna...", "o": ["Merah dan kuning", "Biru dan putih", "Putih dan hijau", "Merah dan putih"], "a": 3, "e": "Merah di atas, putih di bawah."},
+  {"q": "Musyawarah dilakukan untuk mencapai...", "o": ["Perpecahan", "Paksaan", "Kemenangan", "Mufakat"], "a": 3, "e": "Musyawarah mufakat."},
+  {"q": "Lembaga yang membuat undang-undang bersama presiden adalah...", "o": ["DPR", "KPK", "BPK", "MA"], "a": 0, "e": "DPR."},
+  {"q": "Kegiatan ekonomi yang menghasilkan barang disebut...", "o": ["Konsumsi", "Produksi", "Tabungan", "Distribusi"], "a": 1, "e": "Produksi."},
+  {"q": "Ibu kota Provinsi Jawa Barat adalah...", "o": ["Surabaya", "Semarang", "Bandung", "Serang"], "a": 2, "e": "Bandung."},
+  {"q": "Benua terluas di dunia adalah...", "o": ["Afrika", "Australia", "Eropa", "Asia"], "a": 3, "e": "Asia."},
+  {"q": "Interaksi sosial yang menghasilkan kerja sama disebut proses...", "o": ["Asosiatif", "Kompetisi", "Disosiatif", "Konflik"], "a": 0, "e": "Asosiatif."},
+  {"q": "Mata uang Jepang adalah...", "o": ["Baht", "Yen", "Ringgit", "Won"], "a": 1, "e": "Yen."},
+  {"q": "Zaman batu tertua disebut zaman...", "o": ["Mesolitikum", "Neolitikum", "Paleolitikum", "Megalitikum"], "a": 2, "e": "Paleolitikum."},
+  {"q": "Letak astronomis Indonesia berada pada...", "o": ["10°LU-20°LU", "6°LU - 11°LS dan 95°BT - 141°BT", "100°BT-150°BT", "0°-90°LU"], "a": 1, "e": "Letak astronomis."},
+  {"q": "Sistem pertukaran barang tanpa uang disebut...", "o": ["Barter", "Kredit", "Tabungan", "Investasi"], "a": 0, "e": "Barter."},
+  {"q": "Candi Borobudur merupakan peninggalan agama...", "o": ["Islam", "Hindu", "Kristen", "Buddha"], "a": 3, "e": "Buddha."},
+  {"q": "Pekerjaan pokok penduduk daerah pantai adalah...", "o": ["Peternak", "Penambang", "Nelayan", "Perajin kayu"], "a": 2, "e": "Nelayan."},
+  {"q": "Kerajaan Islam pertama di Indonesia adalah...", "o": ["Samudra Pasai", "Banten", "Demak", "Mataram"], "a": 0, "e": "Samudra Pasai."},
+  {"q": "Peta berskala besar menampilkan wilayah yang...", "o": ["Seluruh dunia", "Luas", "Tidak tampak", "Sempit dengan detail"], "a": 3, "e": "Skala besar."},
+  {"q": "Lembaga yang menyalurkan kredit disebut...", "o": ["Pasar", "Toko", "Bank", "Koperasi"], "a": 2, "e": "Bank."},
+  {"q": "Perubahan sosial yang lambat disebut...", "o": ["Reformasi", "Evolusi", "Restorasi", "Revolusi"], "a": 1, "e": "Evolusi."},
+  {"q": "Hasil tambang utama Papua adalah...", "o": ["Batu bara", "Timah", "Nikel", "Tembaga"], "a": 3, "e": "Tembaga dan emas."},
+  {"q": "Alat gerak aktif pada manusia adalah...", "o": ["Kulit", "Otot", "Sendi", "Tulang"], "a": 1, "e": "Otot adalah alat gerak aktif."},
+  {"q": "Zat yang tidak bisa diuraikan lagi secara kimia disebut...", "o": ["Larutan", "Senyawa", "Unsur", "Campuran"], "a": 2, "e": "Unsur."},
+  {"q": "Planet terdekat dari matahari adalah...", "o": ["Merkurius", "Bumi", "Venus", "Mars"], "a": 0, "e": "Merkurius."},
+  {"q": "Perubahan fisika contohnya...", "o": ["Susu basi", "Kayu terbakar", "Besi berkarat", "Es mencair"], "a": 3, "e": "Perubahan wujud."},
+  {"q": "Alat pernapasan ikan adalah...", "o": ["Paru-paru", "Insang", "Kulit", "Trakea"], "a": 1, "e": "Insang."},
+  {"q": "Satuan massa dalam SI adalah...", "o": ["Kilogram", "Newton", "Liter", "Gram"], "a": 0, "e": "kg."},
+  {"q": "Tumbuhan menyerap air dengan...", "o": ["Bunga", "Batang", "Akar", "Daun"], "a": 2, "e": "Akar."},
+  {"q": "Energi yang tersimpan pada makanan disebut energi...", "o": ["Cahaya", "Kalor", "Kimia", "Bunyi"], "a": 2, "e": "Kimia."},
+  {"q": "Bunyi tidak dapat merambat pada...", "o": ["Besi", "Udara", "Air", "Ruang hampa"], "a": 3, "e": "Perlu medium."},
+  {"q": "Hewan pemakan tumbuhan disebut...", "o": ["Herbivora", "Omnivora", "Karnivora", "Insektivora"], "a": 0, "e": "Herbivora."},
+  {"q": "Wujud zat yang bentuk dan volumenya tetap adalah...", "o": ["Plasma", "Padat", "Cair", "Gas"], "a": 1, "e": "Padat."},
+  {"q": "Peristiwa gerhana bulan terjadi saat...", "o": ["Bulan purnama saja", "Bumi di antara matahari dan bulan", "Matahari di antara bumi dan bulan", "Bulan di antara bumi dan matahari"], "a": 1, "e": "Gerhana bulan."},
+  {"q": "Magnet memiliki...", "o": ["Dua kutub", "Tiga kutub", "Satu kutub", "Tidak ada kutub"], "a": 0, "e": "Utara dan selatan."},
+  {"q": "Proses pembentukan gula pada tumbuhan terjadi pada...", "o": ["Inti sel", "Mitokondria", "Kloroplas", "Dinding sel"], "a": 2, "e": "Kloroplas."},
+  {"q": "Contoh tuas jenis pertama adalah...", "o": ["Pembuka botol", "Sekop", "Pemotong kuku", "Gunting"], "a": 3, "e": "Titik tumpu di tengah."}
+ ]
+}

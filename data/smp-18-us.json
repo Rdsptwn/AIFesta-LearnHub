@@ -1,0 +1,69 @@
+{
+ "id": "smp-18-us",
+ "title": "US SMP · Kurikulum 2013 Revisi (2018) (40 soal)",
+ "category": "sekolah",
+ "level": "SMP",
+ "kelas": [
+  9
+ ],
+ "kur": "K13 Revisi 2018",
+ "desc": "Simulasi Ujian Sekolah kelas 9: PPKn, IPS, IPA. Mulai banyak soal bernalar (HOTS) dengan stimulus pendek. Soal latihan orisinal.",
+ "minutes": 60,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "PPKn",
+   0
+  ],
+  [
+   "IPS",
+   10
+  ],
+  [
+   "IPA",
+   25
+  ]
+ ],
+ "questions": [
+  {"q": "Siswa melihat temannya dirundung. Sikap yang sesuai nilai kemanusiaan adalah...", "o": ["Membela korban dan melapor ke guru", "Menonton", "Ikut merundung", "Menertawakan"], "a": 0, "e": "Sila kedua."},
+  {"q": "Contoh perilaku yang mencerminkan sila kelima adalah...", "o": ["Mengambil hak orang", "Membagi hasil panen dengan adil", "Menang sendiri", "Menimbun barang"], "a": 1, "e": "Keadilan sosial."},
+  {"q": "Tata urutan peraturan yang tertinggi adalah...", "o": ["Peraturan Presiden", "Perda", "Peraturan Menteri", "UUD 1945"], "a": 3, "e": "UUD 1945."},
+  {"q": "Dalam rapat OSIS, usulan ditolak. Sikap yang tepat adalah...", "o": ["Marah", "Menyebar fitnah", "Menerima keputusan dengan lapang dada", "Membuat OSIS tandingan"], "a": 2, "e": "Menghargai keputusan."},
+  {"q": "Hak untuk memeluk agama diatur dalam Pasal...", "o": ["29 UUD 1945", "34", "31", "33"], "a": 0, "e": "Pasal 29."},
+  {"q": "Bhinneka Tunggal Ika berarti...", "o": ["Satu untuk semua", "Berbeda-beda tetapi tetap satu", "Bersatu dalam seragam", "Berbeda tak bersatu"], "a": 1, "e": "Makna."},
+  {"q": "Contoh kewajiban membayar pajak bermanfaat untuk...", "o": ["Hiburan", "Hadiah", "Kepentingan pribadi pejabat", "Pembangunan fasilitas umum"], "a": 3, "e": "Pajak."},
+  {"q": "Penerapan demokrasi di sekolah adalah...", "o": ["Larangan berpendapat", "Hukuman", "Pemilihan ketua OSIS", "Penunjukan sepihak"], "a": 2, "e": "Demokrasi."},
+  {"q": "Konflik antarteman diselesaikan dengan...", "o": ["Mengabaikan", "Dialog dan saling memaafkan", "Kekerasan", "Mengadu domba"], "a": 1, "e": "Penyelesaian damai."},
+  {"q": "Kewajiban warga terhadap negara adalah...", "o": ["Menunda pemilu", "Menolak aturan", "Membela negara", "Menolak pajak"], "a": 2, "e": "Bela negara."},
+  {"q": "Faktor penyebab terjadinya mobilitas penduduk ke kota adalah...", "o": ["Peluang kerja yang lebih banyak", "Biaya murah", "Banyak sawah", "Udara bersih"], "a": 0, "e": "Faktor penarik."},
+  {"q": "Politik Etis dicetuskan oleh...", "o": ["Raffles", "Du Bus", "Daendels", "Van Deventer"], "a": 3, "e": "Van Deventer."},
+  {"q": "Persebaran penduduk Indonesia paling padat di pulau...", "o": ["Jawa", "Sulawesi", "Papua", "Kalimantan"], "a": 0, "e": "Jawa."},
+  {"q": "Kegiatan jual-beli di pasar tradisional contoh kegiatan...", "o": ["Investasi", "Konsumsi", "Distribusi", "Produksi"], "a": 2, "e": "Distribusi."},
+  {"q": "Agama Hindu-Buddha masuk ke Indonesia melalui...", "o": ["Perang Jepang", "Perdagangan dengan India", "Tanam paksa", "Penjajahan Eropa"], "a": 1, "e": "Interaksi dagang."},
+  {"q": "Contoh lembaga sosial adalah...", "o": ["Bank", "Pasar", "Pabrik", "Keluarga"], "a": 3, "e": "Lembaga sosial."},
+  {"q": "Kerajaan Kediri terkenal dengan raja...", "o": ["Jayabaya", "Hayam Wuruk", "Purnawarman", "Mulawarman"], "a": 0, "e": "Jayabaya."},
+  {"q": "Benua tempat Indonesia berada adalah...", "o": ["Australia", "Eropa", "Asia", "Afrika"], "a": 2, "e": "Asia."},
+  {"q": "Penyimpangan sosial berupa tawuran termasuk...", "o": ["Interaksi positif", "Perilaku menyimpang", "Perilaku normal", "Kerja sama"], "a": 1, "e": "Penyimpangan."},
+  {"q": "Letak geografis Indonesia terhadap samudra adalah antara Samudra...", "o": ["Atlantik dan Arktik", "Pasifik dan Arktik", "Hindia dan Atlantik", "Hindia dan Pasifik"], "a": 3, "e": "Posisi silang."},
+  {"q": "Benda peninggalan zaman megalitikum adalah...", "o": ["Perunggu", "Kapak lonjong", "Nekara", "Menhir"], "a": 3, "e": "Menhir."},
+  {"q": "Tujuan koperasi adalah...", "o": ["Mencari untung pribadi", "Menyejahterakan anggota", "Menyaingi bank", "Menguasai pasar"], "a": 1, "e": "Koperasi."},
+  {"q": "Pemerintah mengatur harga bahan pokok agar...", "o": ["Langka", "Tidak ada pajak", "Stabil dan terjangkau", "Mahal"], "a": 2, "e": "Stabilitas harga."},
+  {"q": "Sumber daya alam yang tidak dapat diperbarui adalah...", "o": ["Minyak bumi", "Ikan", "Hutan", "Air"], "a": 0, "e": "Fosil."},
+  {"q": "Faktor pendorong urbanisasi dari desa adalah...", "o": ["Kota sepi", "Gaji tinggi", "Lahan sempit", "Banyak fasilitas"], "a": 2, "e": "Pendorong."},
+  {"q": "Ibu menjemur pakaian basah di bawah terik matahari. Pakaian kering karena terjadi...", "o": ["Pengendapan", "Pemuaian", "Pembekuan", "Penguapan"], "a": 3, "e": "Penguapan."},
+  {"q": "Rangkaian listrik paralel memiliki sifat...", "o": ["Tegangan sama pada tiap cabang", "Arus sama", "Satu jalur saja", "Hambatan bertambah"], "a": 0, "e": "Paralel."},
+  {"q": "Sistem organ yang berfungsi mengeluarkan sisa metabolisme adalah sistem...", "o": ["Pencernaan", "Ekskresi", "Pernapasan", "Saraf"], "a": 1, "e": "Ekskresi."},
+  {"q": "Benda tenggelam di air karena massa jenisnya...", "o": ["Sama", "Nol", "Lebih besar daripada air", "Lebih kecil"], "a": 2, "e": "Archimedes."},
+  {"q": "Larutan dengan pH 3 bersifat...", "o": ["Asam", "Basa", "Netral", "Garam"], "a": 0, "e": "pH < 7."},
+  {"q": "Perkembangbiakan vegetatif alami terjadi pada...", "o": ["Biji kacang", "Umbi ubi jalar", "Telur", "Spora jamur saja"], "a": 1, "e": "Umbi."},
+  {"q": "Alat optik yang membantu melihat benda sangat kecil adalah...", "o": ["Kamera", "Teleskop", "Periskop", "Mikroskop"], "a": 3, "e": "Mikroskop."},
+  {"q": "Rantai makanan dimulai dari...", "o": ["Pengurai", "Konsumen III", "Konsumen I", "Produsen"], "a": 3, "e": "Produsen."},
+  {"q": "Getaran yang merambat disebut...", "o": ["Gelombang", "Gaya", "Arus", "Tekanan"], "a": 0, "e": "Gelombang."},
+  {"q": "Faktor yang mempercepat korosi besi adalah...", "o": ["Cat", "Air dan oksigen", "Lapisan seng", "Minyak"], "a": 1, "e": "Karat."},
+  {"q": "Gerak lurus beraturan memiliki...", "o": ["Kecepatan berubah", "Percepatan tetap", "Kecepatan tetap", "Selalu berhenti"], "a": 2, "e": "GLB."},
+  {"q": "Atom bermuatan positif disebut...", "o": ["Netron", "Ion negatif", "Molekul", "Ion positif"], "a": 3, "e": "Kation."},
+  {"q": "Penyakit akibat kekurangan vitamin C adalah...", "o": ["Sariawan (skorbut)", "Rabun senja", "Rakitis", "Beri-beri"], "a": 0, "e": "Vitamin C."},
+  {"q": "Planet yang kita tinggali termasuk planet...", "o": ["Katai", "Luar", "Dalam (inferior)", "Gas"], "a": 2, "e": "Bumi planet dalam."},
+  {"q": "Bunyi dengan frekuensi di atas 20.000 Hz disebut...", "o": ["Infrasonik", "Ultrasonik", "Resonansi", "Audiosonik"], "a": 1, "e": "Ultrasonik."}
+ ]
+}

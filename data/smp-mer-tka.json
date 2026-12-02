@@ -1,0 +1,45 @@
+{
+ "id": "smp-mer-tka",
+ "title": "TKA SMP · Kurikulum Merdeka (20 soal)",
+ "category": "sekolah",
+ "level": "SMP",
+ "kelas": [
+  9
+ ],
+ "kur": "Merdeka",
+ "desc": "Simulasi Tes Kemampuan Akademik (pengganti UN): Bahasa Indonesia, Matematika. Soal berbasis teks, data, dan kasus (literasi dan numerasi). Soal latihan orisinal.",
+ "minutes": 30,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Bahasa Indonesia",
+   0
+  ],
+  [
+   "Matematika",
+   10
+  ]
+ ],
+ "questions": [
+  {"q": "Bacalah: 'Bank sampah sekolah mengumpulkan 50 kg plastik setiap minggu. Hasil penjualannya digunakan untuk membeli tanaman.' Tujuan bank sampah dalam teks adalah...", "o": ["Menambah sampah", "Menghindari pajak", "Mengelola sampah dan menghijaukan sekolah", "Membeli komputer"], "a": 2, "e": "Isi teks."},
+  {"q": "Kalimat yang merupakan opini adalah...", "o": ["Kantin buka pukul 07.00.", "Kantin sekolah paling bersih.", "Kantin memiliki 10 meja.", "Kantin menjual bakso."], "a": 1, "e": "Opini."},
+  {"q": "Ide pokok paragraf adalah...", "o": ["Judul", "Kesimpulan", "Contoh", "Gagasan utama yang dibahas"], "a": 3, "e": "Ide pokok."},
+  {"q": "Kata baku dari 'apotik' adalah...", "o": ["Apotek", "Apotex", "Apotik", "Apothek"], "a": 0, "e": "Baku."},
+  {"q": "Teks yang menyajikan langkah membuat sesuatu adalah teks...", "o": ["Eksposisi", "Prosedur", "Persuasi", "Narasi"], "a": 1, "e": "Prosedur."},
+  {"q": "Sinonim kata 'solusi' adalah...", "o": ["Hambatan", "Masalah", "Pertanyaan", "Pemecahan"], "a": 3, "e": "Sinonim."},
+  {"q": "Perhatikan kalimat: 'Siswa itu rajin belajar, tetapi nilainya belum memuaskan.' Hubungan antarklausa adalah...", "o": ["Pertentangan", "Sebab", "Waktu", "Syarat"], "a": 0, "e": "Konjungsi."},
+  {"q": "Judul yang cocok untuk teks tentang manfaat membaca buku adalah...", "o": ["Sejarah Kertas", "Daftar Harga Buku", "Membaca, Jendela Pengetahuan", "Toko Buku Baru"], "a": 2, "e": "Judul."},
+  {"q": "Penggunaan tanda koma yang tepat terdapat pada kalimat...", "o": ["Ayah membeli, buku pena dan tas.", "Ayah, membeli buku pena dan tas.", "Ayah membeli buku pena, dan, tas.", "Ayah membeli buku, pena, dan tas."], "a": 3, "e": "Perincian."},
+  {"q": "Tujuan penulisan teks iklan adalah...", "o": ["Menceritakan kisah", "Mempromosikan produk", "Menjelaskan proses", "Menghibur"], "a": 1, "e": "Iklan."},
+  {"q": "Sebuah toko menjual 3 pensil seharga Rp9.000. Harga 5 pensil adalah...", "o": ["Rp15.000", "Rp12.000", "Rp18.000", "Rp10.000"], "a": 0, "e": "Rp3.000 per pensil."},
+  {"q": "Hasil dari 1/2 + 1/3 adalah...", "o": ["2/5", "1/6", "5/6", "2/6"], "a": 2, "e": "Samakan penyebut."},
+  {"q": "Nilai x dari 4x - 3 = 13 adalah...", "o": ["4", "6", "5", "3"], "a": 0, "e": "4x = 16."},
+  {"q": "Luas jajar genjang alas 12 cm tinggi 5 cm adalah...", "o": ["30 cm²", "60 cm²", "120 cm²", "17 cm²"], "a": 1, "e": "Alas × tinggi."},
+  {"q": "Grafik menunjukkan data: 10, 20, 30, 40. Rata-ratanya adalah...", "o": ["35", "30", "20", "25"], "a": 3, "e": "100 : 4."},
+  {"q": "Hasil 2⁴ adalah...", "o": ["8", "6", "16", "32"], "a": 2, "e": "2×2×2×2."},
+  {"q": "Keliling persegi dengan sisi 9 cm adalah...", "o": ["81 cm", "36 cm", "27 cm", "18 cm"], "a": 1, "e": "4 × 9."},
+  {"q": "Sebuah kereta menempuh 120 km dalam 2 jam. Kecepatan rata-ratanya...", "o": ["240 km/jam", "100 km/jam", "60 km/jam", "30 km/jam"], "a": 2, "e": "120 : 2."},
+  {"q": "Himpunan faktor dari 12 adalah...", "o": ["{2, 4, 6, 12}", "{1, 2, 3, 6}", "{1, 12}", "{1, 2, 3, 4, 6, 12}"], "a": 3, "e": "Faktor."},
+  {"q": "Persentase 25 dari 200 adalah...", "o": ["12,5%", "8%", "50%", "25%"], "a": 0, "e": "25/200."}
+ ]
+}

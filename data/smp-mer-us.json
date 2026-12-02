@@ -1,0 +1,69 @@
+{
+ "id": "smp-mer-us",
+ "title": "US SMP · Kurikulum Merdeka (40 soal)",
+ "category": "sekolah",
+ "level": "SMP",
+ "kelas": [
+  9
+ ],
+ "kur": "Merdeka",
+ "desc": "Simulasi Ujian Sekolah kelas 9: PPKn, IPS, IPA. Soal berbasis teks, data, dan kasus (literasi dan numerasi). Soal latihan orisinal.",
+ "minutes": 60,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "PPKn",
+   0
+  ],
+  [
+   "IPS",
+   10
+  ],
+  [
+   "IPA",
+   25
+  ]
+ ],
+ "questions": [
+  {"q": "Dalam kerja kelompok IPS, ada anggota pasif. Sikap yang menunjukkan gotong royong adalah...", "o": ["Mengeluarkannya", "Mengajaknya terlibat dan membagi tugas yang sesuai", "Melaporkan tanpa bicara", "Mengerjakan sendiri"], "a": 1, "e": "Gotong royong."},
+  {"q": "Seorang siswa menggunakan media sosial untuk menyebarkan informasi benar tentang bencana. Ini menunjukkan...", "o": ["Ujaran kebencian", "Pelanggaran privasi", "Tanggung jawab sebagai warga digital", "Sikap acuh"], "a": 2, "e": "Literasi digital."},
+  {"q": "Prinsip kesetaraan di sekolah berarti...", "o": ["Siswa laki-laki diutamakan", "Siswa pandai diutamakan", "Siswa kaya diutamakan", "Semua siswa mendapat perlakuan adil tanpa membedakan latar belakang"], "a": 3, "e": "Kesetaraan."},
+  {"q": "Lembaga yang mengadili pelanggar hukum adalah...", "o": ["Pengadilan", "BPK", "Kantor pos", "DPR"], "a": 0, "e": "Kekuasaan kehakiman."},
+  {"q": "Nilai-nilai Pancasila dalam profil pelajar Pancasila dapat dilihat pada...", "o": ["Persaingan tidak sehat", "Ketergantungan", "Gotong royong dan berkebinekaan global", "Egoisme"], "a": 2, "e": "Profil pelajar."},
+  {"q": "Aturan yang dibuat bersama di kelas sebaiknya...", "o": ["Diubah sepihak", "Dilanggar", "Dibuat guru saja", "Disepakati dan dipatuhi semua"], "a": 3, "e": "Aturan bersama."},
+  {"q": "Contoh sikap toleran dalam beragama adalah...", "o": ["Mengejek", "Menghormati teman yang sedang beribadah", "Menjauhi", "Memaksa"], "a": 1, "e": "Toleransi."},
+  {"q": "Pemilihan ketua kelas secara langsung mencerminkan...", "o": ["Demokrasi", "Anarki", "Monarki", "Otoriter"], "a": 0, "e": "Demokrasi."},
+  {"q": "Menjaga lingkungan sekolah termasuk...", "o": ["Kewajiban semua warga sekolah", "Tugas petugas saja", "Pilihan", "Tugas kepala sekolah"], "a": 0, "e": "Tanggung jawab."},
+  {"q": "Nilai kearifan lokal dapat ditunjukkan dengan...", "o": ["Mengejek adat", "Meninggalkan adat", "Melestarikan tradisi daerah", "Menjual adat"], "a": 2, "e": "Pelestarian."},
+  {"q": "Peta konsep menunjukkan bahwa kegiatan ekonomi terdiri dari produksi, distribusi, dan...", "o": ["Inflasi", "Tabungan", "Investasi", "Konsumsi"], "a": 3, "e": "Tiga kegiatan."},
+  {"q": "Jalur perdagangan rempah memengaruhi penyebaran...", "o": ["Listrik", "Agama dan budaya", "Teknologi komputer", "Radio"], "a": 1, "e": "Interaksi."},
+  {"q": "Penduduk padat di kota menyebabkan masalah...", "o": ["Kemacetan dan permukiman padat", "Banyak sawah", "Udara sejuk", "Hutan lebat"], "a": 0, "e": "Dampak."},
+  {"q": "Letak Indonesia di antara dua benua dan dua samudra disebut letak...", "o": ["Geologis", "Geografis", "Fisiografis", "Astronomis"], "a": 1, "e": "Silang."},
+  {"q": "Perubahan sosial akibat teknologi digital contohnya...", "o": ["Tradisi adat", "Barter", "Belanja daring", "Kerja bakti"], "a": 2, "e": "Perubahan."},
+  {"q": "Tokoh yang memproklamasikan kemerdekaan Indonesia adalah...", "o": ["Sudirman", "Ki Hajar Dewantara", "Kartini", "Soekarno dan Hatta"], "a": 3, "e": "Dwitunggal."},
+  {"q": "Kegiatan menabung di bank bertujuan...", "o": ["Mengurangi harta", "Menghabiskan uang", "Membayar pajak", "Menyiapkan dana masa depan"], "a": 3, "e": "Menabung."},
+  {"q": "Interaksi antara kebutuhan dan alat pemenuhan menimbulkan...", "o": ["Investasi", "Kelimpahan", "Kelangkaan", "Barter"], "a": 2, "e": "Kelangkaan."},
+  {"q": "Contoh keragaman budaya Indonesia adalah...", "o": ["Rumah adat berbeda-beda", "Satu suku saja", "Satu agama saja", "Satu bahasa saja"], "a": 0, "e": "Keragaman."},
+  {"q": "Candi Prambanan peninggalan agama...", "o": ["Kristen", "Hindu", "Buddha", "Islam"], "a": 1, "e": "Hindu."},
+  {"q": "Pengaruh letak geografis Indonesia terhadap iklim adalah iklim...", "o": ["Kutub", "Tropis", "Sedang", "Dingin"], "a": 1, "e": "Tropis."},
+  {"q": "Sumber informasi sejarah berupa tulisan adalah...", "o": ["Fosil", "Alat batu", "Prasasti", "Candi"], "a": 2, "e": "Prasasti."},
+  {"q": "Lembaga keuangan nonbank contohnya...", "o": ["BRI", "Mandiri", "BNI", "Pegadaian"], "a": 3, "e": "Nonbank."},
+  {"q": "Migrasi penduduk keluar negeri disebut...", "o": ["Emigrasi", "Imigrasi", "Urbanisasi", "Transmigrasi"], "a": 0, "e": "Emigrasi."},
+  {"q": "Pelestarian lingkungan oleh siswa dapat dimulai dengan...", "o": ["Menebang pohon", "Membuang di sungai", "Membakar sampah", "Memilah sampah"], "a": 3, "e": "Aksi nyata."},
+  {"q": "Data pengamatan: tanaman A disiram, tanaman B tidak, A tumbuh lebih baik. Kesimpulan yang tepat adalah...", "o": ["Cahaya tidak penting", "Air memengaruhi pertumbuhan tanaman", "Semua tanaman sama", "Tanah tidak perlu"], "a": 1, "e": "Kesimpulan eksperimen."},
+  {"q": "Rantai makanan: rumput → belalang → katak → ular. Konsumen tingkat II adalah...", "o": ["Ular", "Rumput", "Katak", "Belalang"], "a": 2, "e": "Belalang tingkat I, katak tingkat II."},
+  {"q": "Perubahan wujud padat menjadi gas disebut...", "o": ["Menyublim", "Menguap", "Mengembun", "Mencair"], "a": 0, "e": "Sublimasi."},
+  {"q": "Kalor dapat berpindah melalui konduksi, konveksi, dan...", "o": ["Respirasi", "Reaksi", "Refleksi", "Radiasi"], "a": 3, "e": "Perpindahan kalor."},
+  {"q": "Gaya gesek memperlambat benda karena...", "o": ["Nol", "Searah gerak", "Berlawanan arah gerak", "Tegak lurus"], "a": 2, "e": "Gaya gesek."},
+  {"q": "Contoh perubahan kimia adalah...", "o": ["Air membeku", "Nasi menjadi basi", "Es mencair", "Gula larut"], "a": 1, "e": "Zat baru."},
+  {"q": "Fungsi akar tumbuhan adalah...", "o": ["Menyerap air dan mineral", "Menggugurkan daun", "Menyimpan hormon", "Fotosintesis"], "a": 0, "e": "Akar."},
+  {"q": "Pemanasan global sering dikaitkan dengan peningkatan...", "o": ["Oksigen", "Ozon", "Nitrogen", "Gas rumah kaca"], "a": 3, "e": "GRK."},
+  {"q": "Pencernaan makanan secara kimia dibantu oleh...", "o": ["Otot", "Saraf", "Enzim", "Tulang"], "a": 2, "e": "Enzim."},
+  {"q": "Alat untuk mengukur kuat arus listrik adalah...", "o": ["Amperemeter", "Barometer", "Voltmeter", "Ohmmeter"], "a": 0, "e": "Amperemeter."},
+  {"q": "Bunyi pantul disebut...", "o": ["Dengung", "Gema", "Resonansi", "Frekuensi"], "a": 1, "e": "Gema."},
+  {"q": "Bumi berotasi sehingga terjadi...", "o": ["Pergantian musim", "Gerhana", "Pasang surut", "Siang dan malam"], "a": 3, "e": "Rotasi."},
+  {"q": "Zat yang memberi warna hijau pada daun adalah...", "o": ["Karotenoid", "Klorofil", "Xantofil", "Antosianin"], "a": 1, "e": "Klorofil."},
+  {"q": "Pencemaran air dapat dikurangi dengan...", "o": ["Mengolah limbah", "Membakar plastik", "Membuang limbah ke sungai", "Menebang hutan"], "a": 0, "e": "Pencegahan."},
+  {"q": "Satuan tekanan dalam SI adalah...", "o": ["Newton", "Joule", "Pascal", "Watt"], "a": 2, "e": "Pascal."}
+ ]
+}
