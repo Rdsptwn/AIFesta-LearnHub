@@ -1,0 +1,73 @@
+{
+ "id": "sma-16-us",
+ "title": "US SMA · Kurikulum 2013 (2016) (40 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "kelas": [
+  12
+ ],
+ "kur": "K13 2016",
+ "desc": "Simulasi Ujian Sekolah kelas 12: PPKn, Sejarah Indonesia, Geografi, Ekonomi. Dominan konsep dan penerapan langsung. Soal latihan orisinal.",
+ "minutes": 60,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "PPKn",
+   0
+  ],
+  [
+   "Sejarah Indonesia",
+   10
+  ],
+  [
+   "Geografi",
+   20
+  ],
+  [
+   "Ekonomi",
+   30
+  ]
+ ],
+ "questions": [
+  {"q": "Sila pertama Pancasila adalah...", "o": ["Ketuhanan Yang Maha Esa", "Keadilan sosial bagi seluruh rakyat Indonesia", "Kemanusiaan yang adil dan beradab", "Persatuan Indonesia"], "a": 0, "e": "Sila pertama: Ketuhanan Yang Maha Esa."},
+  {"q": "Pembukaan UUD 1945 terdiri dari ... alinea.", "o": ["2", "3", "5", "4"], "a": 3, "e": "Pembukaan UUD NRI 1945 memiliki empat alinea."},
+  {"q": "Lembaga negara yang berwenang menguji undang-undang terhadap UUD adalah...", "o": ["Mahkamah Agung", "Badan Pemeriksa Keuangan", "Mahkamah Konstitusi", "DPR"], "a": 2, "e": "Pengujian UU terhadap UUD adalah wewenang MK."},
+  {"q": "Pasal dalam UUD 1945 yang menyatakan Indonesia adalah negara hukum adalah Pasal...", "o": ["2 ayat (1)", "1 ayat (3)", "1 ayat (1)", "27 ayat (1)"], "a": 1, "e": "Pasal 1 ayat (3): Negara Indonesia adalah negara hukum."},
+  {"q": "Sikap yang menunjukkan penerapan sila ketiga adalah...", "o": ["Memilih teman sedaerah saja", "Menolak kerja sama antarsuku", "Memaksakan kehendak", "Mengutamakan kepentingan bangsa di atas kepentingan golongan"], "a": 3, "e": "Sila ketiga: persatuan."},
+  {"q": "Hak dan kewajiban warga negara ikut serta dalam usaha pertahanan dan keamanan negara diatur dalam Pasal...", "o": ["28 UUD 1945", "30 UUD 1945", "33 UUD 1945", "31 UUD 1945"], "a": 1, "e": "Pasal 30: pertahanan dan keamanan negara."},
+  {"q": "Pemilihan umum di Indonesia berasaskan...", "o": ["Langsung, umum, bebas, rahasia, jujur, dan adil", "Wajib dan terbuka", "Tidak langsung", "Terbatas dan tertutup"], "a": 0, "e": "Asas pemilu: luber jurdil."},
+  {"q": "Otonomi daerah bertujuan untuk...", "o": ["Mengurangi jumlah penduduk", "Menghapus pemerintah pusat", "Meningkatkan pelayanan dan kesejahteraan masyarakat daerah", "Memisahkan daerah dari negara"], "a": 2, "e": "Tujuan otonomi daerah."},
+  {"q": "Contoh pelanggaran HAM berat adalah...", "o": ["Genosida", "Mencontek", "Pencurian ringan", "Terlambat sekolah"], "a": 0, "e": "Genosida termasuk pelanggaran HAM berat."},
+  {"q": "Semboyan Bhinneka Tunggal Ika terdapat pada...", "o": ["Lagu kebangsaan", "Bendera", "Mata uang saja", "Lambang negara Garuda Pancasila"], "a": 3, "e": "Terdapat pada pita Garuda Pancasila."},
+  {"q": "Kerajaan Hindu tertua di Indonesia adalah...", "o": ["Mataram", "Sriwijaya", "Kutai", "Majapahit"], "a": 2, "e": "Kutai (Kalimantan Timur) tercatat sebagai kerajaan Hindu tertua."},
+  {"q": "Sumpah Pemuda dicetuskan pada tahun...", "o": ["1945", "1928", "1908", "1930"], "a": 1, "e": "Kongres Pemuda II, 28 Oktober 1928."},
+  {"q": "Organisasi pergerakan nasional pertama adalah...", "o": ["Indische Partij", "Budi Utomo", "PNI", "Sarekat Islam"], "a": 1, "e": "Budi Utomo berdiri 20 Mei 1908."},
+  {"q": "Proklamasi kemerdekaan Indonesia dibacakan di...", "o": ["Istana Merdeka", "Gedung Merdeka", "Lapangan Ikada", "Jalan Pegangsaan Timur 56"], "a": 3, "e": "Dibacakan di Pegangsaan Timur 56, Jakarta."},
+  {"q": "Tokoh yang mengetik naskah proklamasi adalah...", "o": ["Ir. Soekarno", "Ahmad Soebardjo", "Sayuti Melik", "Moh. Hatta"], "a": 2, "e": "Sayuti Melik mengetik naskah proklamasi."},
+  {"q": "Peristiwa Rengasdengklok bertujuan...", "o": ["Mendesak Soekarno-Hatta segera memproklamasikan kemerdekaan", "Menyusun UUD", "Membentuk kabinet", "Membentuk PPKI"], "a": 0, "e": "Golongan muda membawa Soekarno-Hatta ke Rengasdengklok."},
+  {"q": "Perundingan yang mengakui kedaulatan RI atas Jawa, Madura, dan Sumatra adalah...", "o": ["Renville", "Konferensi Meja Bundar", "Roem-Royen", "Linggarjati"], "a": 3, "e": "Linggarjati 1946."},
+  {"q": "Sistem tanam paksa (cultuurstelsel) diterapkan oleh...", "o": ["J.P. Coen", "Van den Bosch", "Raffles", "Daendels"], "a": 1, "e": "Gubernur Jenderal Van den Bosch, 1830."},
+  {"q": "Dekrit Presiden 5 Juli 1959 berisi...", "o": ["Kembali ke UUD 1945", "Pembentukan DPRGR", "Pembubaran PKI", "Pemilu 1955"], "a": 0, "e": "Dekrit: kembali ke UUD 1945 dan pembubaran Konstituante."},
+  {"q": "Gerakan Reformasi 1998 ditandai dengan...", "o": ["Dekrit Presiden", "Pemilu 1955", "Mundurnya Presiden Soeharto", "Pembentukan ASEAN"], "a": 2, "e": "Soeharto mundur 21 Mei 1998."},
+  {"q": "Garis lintang 0 derajat disebut...", "o": ["Meridian", "Tropis", "Kutub", "Khatulistiwa"], "a": 3, "e": "Khatulistiwa adalah garis lintang 0°."},
+  {"q": "Lapisan atmosfer tempat terjadinya cuaca adalah...", "o": ["Termosfer", "Troposfer", "Stratosfer", "Mesosfer"], "a": 1, "e": "Cuaca terjadi di troposfer."},
+  {"q": "Gunung api yang meletus dahsyat pada 1883 adalah...", "o": ["Krakatau", "Merapi", "Kelud", "Tambora"], "a": 0, "e": "Krakatau 1883."},
+  {"q": "Jenis tanah yang subur di sekitar gunung api adalah...", "o": ["Kapur", "Gambut", "Vulkanis", "Pasir"], "a": 2, "e": "Tanah vulkanis kaya mineral."},
+  {"q": "Pola permukiman yang mengikuti jalan disebut...", "o": ["Mengelompok", "Melingkar", "Tersebar", "Memanjang"], "a": 3, "e": "Mengikuti jalur transportasi."},
+  {"q": "Skala peta 1:100.000. Jarak di peta 5 cm berarti jarak sebenarnya...", "o": ["500 km", "5 km", "0,5 km", "50 km"], "a": 1, "e": "5 cm × 100.000 = 500.000 cm = 5 km."},
+  {"q": "Garis yang membatasi fauna tipe Asia di sebelah barat dengan fauna peralihan di sebelah timur adalah garis...", "o": ["Wallace", "Weber", "Sunda", "Lydekker"], "a": 0, "e": "Garis Wallace."},
+  {"q": "Penyebab utama banjir di perkotaan adalah...", "o": ["Angin kencang", "Hujan sedikit", "Drainase buruk dan berkurangnya daerah resapan", "Gempa"], "a": 2, "e": "Faktor tata kota dan lingkungan."},
+  {"q": "Mata pencaharian penduduk pesisir umumnya...", "o": ["Petani sawah", "Peternak sapi perah", "Penambang batu bara", "Nelayan"], "a": 3, "e": "Pesisir identik dengan nelayan."},
+  {"q": "Pemanasan global terutama disebabkan meningkatnya gas...", "o": ["Karbon dioksida", "Nitrogen", "Oksigen", "Argon"], "a": 0, "e": "Gas rumah kaca seperti CO₂."},
+  {"q": "Kegiatan ekonomi yang mengubah bahan mentah menjadi barang jadi adalah...", "o": ["Distribusi", "Produksi", "Investasi", "Konsumsi"], "a": 1, "e": "Produksi menciptakan atau menambah nilai guna."},
+  {"q": "Harga naik, jumlah barang yang diminta turun. Pernyataan ini menunjukkan hukum...", "o": ["Gresham", "Penawaran", "Permintaan", "Gossen"], "a": 2, "e": "Hukum permintaan."},
+  {"q": "Pasar yang dikuasai satu penjual disebut...", "o": ["Monopsoni", "Oligopoli", "Monopoli", "Persaingan sempurna"], "a": 2, "e": "Monopoli: satu penjual."},
+  {"q": "Alat pembayaran yang sah di Indonesia adalah...", "o": ["Rupiah", "Saham", "Yen", "Dolar"], "a": 0, "e": "Rupiah adalah mata uang sah."},
+  {"q": "Lembaga yang mengatur kebijakan moneter di Indonesia adalah...", "o": ["Kementerian Keuangan", "BPK", "OJK", "Bank Indonesia"], "a": 3, "e": "BI menjalankan kebijakan moneter."},
+  {"q": "Inflasi adalah...", "o": ["Kenaikan upah", "Kenaikan harga barang secara umum dan terus-menerus", "Penurunan harga", "Penurunan produksi"], "a": 1, "e": "Definisi inflasi."},
+  {"q": "Koperasi didirikan berdasarkan asas...", "o": ["Persaingan", "Kekeluargaan", "Keuntungan semata", "Kekuasaan"], "a": 1, "e": "Asas kekeluargaan (UUD 1945 Pasal 33)."},
+  {"q": "Pajak penghasilan termasuk pajak...", "o": ["Bumi", "Daerah", "Tidak langsung", "Langsung"], "a": 3, "e": "Pajak langsung dibebankan kepada wajib pajak."},
+  {"q": "Pendapatan nasional diukur antara lain dengan...", "o": ["Produk Domestik Bruto", "Kurs", "Inflasi", "Neraca perdagangan"], "a": 0, "e": "PDB mengukur nilai barang dan jasa."},
+  {"q": "Barang substitusi dari teh adalah...", "o": ["Air", "Gula", "Kopi", "Cangkir"], "a": 2, "e": "Barang pengganti."}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "sma-18-us",
+ "title": "US SMA · Kurikulum 2013 Revisi (2018) (40 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "kelas": [
+  12
+ ],
+ "kur": "K13 Revisi 2018",
+ "desc": "Simulasi Ujian Sekolah kelas 12: PPKn, Sejarah Indonesia, Geografi, Ekonomi. Mulai banyak soal bernalar (HOTS) dengan stimulus pendek. Soal latihan orisinal.",
+ "minutes": 60,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "PPKn",
+   0
+  ],
+  [
+   "Sejarah Indonesia",
+   10
+  ],
+  [
+   "Geografi",
+   20
+  ],
+  [
+   "Ekonomi",
+   30
+  ]
+ ],
+ "questions": [
+  {"q": "Seorang siswa menemukan teman membuang sampah ke sungai. Sikap yang mencerminkan nilai Pancasila adalah...", "o": ["Memarahi di depan umum", "Membiarkan karena bukan urusannya", "Ikut membuang", "Mengingatkan dengan baik dan mengajak menjaga lingkungan"], "a": 3, "e": "Peduli sesama dan lingkungan (sila kedua dan kelima)."},
+  {"q": "Perda sebuah kabupaten bertentangan dengan UU. Menurut hierarki peraturan, yang berlaku adalah...", "o": ["Keduanya sama", "UU, karena kedudukannya lebih tinggi", "Perda, karena lebih dekat dengan rakyat", "Yang terbit lebih dulu"], "a": 1, "e": "Peraturan yang lebih rendah tidak boleh bertentangan dengan yang lebih tinggi."},
+  {"q": "Warga memprotes kebijakan pemerintah dengan demonstrasi damai. Hal ini mencerminkan...", "o": ["Kebebasan menyampaikan pendapat yang dijamin konstitusi", "Pelanggaran hukum", "Pembangkangan", "Ancaman persatuan"], "a": 0, "e": "Pasal 28E ayat (3) UUD 1945."},
+  {"q": "Dalam musyawarah RW, usulan A ditolak mayoritas. Sikap yang tepat adalah...", "o": ["Keluar dari forum", "Menyebarkan keberatan", "Menerima keputusan dan melaksanakannya bersama", "Memaksa usulan diterima"], "a": 2, "e": "Menghargai keputusan bersama."},
+  {"q": "Berita bohong yang memecah belah antarsuku tersebar di grup pesan. Tindakan paling tepat...", "o": ["Menambah komentar", "Mengabaikan", "Tidak meneruskan, mengklarifikasi, dan melaporkan bila perlu", "Meneruskan agar orang waspada"], "a": 2, "e": "Menjaga persatuan di ruang digital."},
+  {"q": "Ketentuan bahwa kedaulatan berada di tangan rakyat tercantum dalam Pasal...", "o": ["3 ayat (1)", "1 ayat (2)", "1 ayat (3)", "2 ayat (1)"], "a": 1, "e": "Pasal 1 ayat (2): kedaulatan di tangan rakyat."},
+  {"q": "Kasus: pelamar kerja ditolak karena agamanya. Hal ini melanggar prinsip...", "o": ["Otonomi daerah", "Desentralisasi", "Pembagian kekuasaan", "Nondiskriminasi dan kesetaraan"], "a": 3, "e": "HAM melarang diskriminasi."},
+  {"q": "Fungsi Mahkamah Agung dalam sistem ketatanegaraan adalah...", "o": ["Kekuasaan kehakiman tertinggi", "Pengawas keuangan", "Pembuat UU", "Pelaksana pemilu"], "a": 0, "e": "MA menjalankan kekuasaan kehakiman."},
+  {"q": "Contoh pelaksanaan kewajiban warga negara membayar pajak adalah...", "o": ["Melapor SPT tepat waktu", "Mengecilkan penghasilan", "Menghindar", "Menunda sampai ditegur"], "a": 0, "e": "Kewajiban perpajakan."},
+  {"q": "Ancaman nonmiliter di era digital yang paling relevan adalah...", "o": ["Perang konvensional", "Blokade laut", "Invasi darat", "Serangan siber dan hoaks"], "a": 3, "e": "Ancaman nonmiliter."},
+  {"q": "Pernyataan: 'Politik Etis menjadikan sebagian kaum pribumi terdidik.' Dampaknya terhadap pergerakan nasional adalah...", "o": ["Menguatnya feodalisme", "Berakhirnya penjajahan", "Munculnya kaum terpelajar yang memelopori organisasi modern", "Hilangnya perlawanan"], "a": 2, "e": "Pendidikan melahirkan elite pergerakan."},
+  {"q": "Isi pokok Politik Etis adalah...", "o": ["Kolonisasi, perdagangan, dan misi", "Irigasi, edukasi, dan emigrasi", "Reformasi, restorasi, dan revolusi", "Tanam paksa, pajak, dan kerja rodi"], "a": 1, "e": "Trilogi Van Deventer."},
+  {"q": "Pendudukan Jepang di Indonesia berlangsung sejak...", "o": ["1950", "1939", "1942", "1945"], "a": 2, "e": "Maret 1942."},
+  {"q": "Pembentukan BPUPKI bertujuan...", "o": ["Membentuk tentara", "Menyatukan partai", "Menyusun kabinet", "Menyelidiki usaha persiapan kemerdekaan"], "a": 3, "e": "BPUPKI menyiapkan kemerdekaan."},
+  {"q": "Pertempuran 10 November 1945 di Surabaya diperingati sebagai...", "o": ["Hari Pahlawan", "Hari Kebangkitan Nasional", "Hari Sumpah Pemuda", "Hari Pendidikan"], "a": 0, "e": "Hari Pahlawan."},
+  {"q": "Sistem demokrasi terpimpin berlaku pada masa...", "o": ["1998-sekarang", "1959-1966", "1950-1959", "1966-1998"], "a": 1, "e": "Masa Soekarno 1959–1966."},
+  {"q": "Pembentukan Orde Baru ditandai dengan keluarnya...", "o": ["Piagam Jakarta", "Proklamasi", "Dekrit 1959", "Supersemar"], "a": 3, "e": "Surat Perintah Sebelas Maret 1966."},
+  {"q": "Konferensi Asia Afrika 1955 diselenggarakan di...", "o": ["Bandung", "Surabaya", "Jakarta", "Yogyakarta"], "a": 0, "e": "KAA di Bandung."},
+  {"q": "Tragedi Mei 1998 menjadi salah satu pemicu...", "o": ["Konfrontasi", "Dekrit presiden", "Reformasi", "KAA"], "a": 2, "e": "Memicu runtuhnya Orde Baru."},
+  {"q": "Dampak positif pendudukan Jepang bagi bangsa Indonesia adalah...", "o": ["Tanam paksa", "Pelatihan militer seperti PETA", "Pajak tinggi", "Monopoli garam"], "a": 1, "e": "PETA melatih pemuda."},
+  {"q": "Data: curah hujan tinggi sepanjang tahun, suhu rata-rata 27°C. Iklim ini adalah...", "o": ["Sedang", "Hujan tropis", "Kutub", "Gurun"], "a": 1, "e": "Iklim tropis basah."},
+  {"q": "Peta tematik adalah peta yang menggambarkan...", "o": ["Hanya batas negara", "Hanya jalan", "Seluruh unsur permukaan", "Satu tema tertentu seperti penyebaran penduduk"], "a": 3, "e": "Peta tematik."},
+  {"q": "Interaksi desa-kota yang menguntungkan desa adalah...", "o": ["Pemasaran hasil pertanian ke kota", "Urbanisasi massal", "Alih fungsi lahan", "Hilangnya budaya"], "a": 0, "e": "Desa menjual hasil tani."},
+  {"q": "Gempa tektonik terjadi akibat...", "o": ["Runtuhnya gua", "Longsor", "Pergerakan lempeng bumi", "Letusan gunung api"], "a": 2, "e": "Tektonik: pergeseran lempeng."},
+  {"q": "Piramida penduduk berbentuk ekspansif menunjukkan...", "o": ["Penduduk stabil", "Angka kematian tinggi saja", "Penduduk menua", "Angka kelahiran tinggi"], "a": 3, "e": "Dasar lebar: banyak penduduk muda."},
+  {"q": "Dampak negatif urbanisasi yang berlebihan adalah...", "o": ["Meningkatnya lahan hijau", "Menurunnya harga tanah", "Munculnya permukiman kumuh", "Berkurangnya kemacetan"], "a": 2, "e": "Beban kota meningkat."},
+  {"q": "Sumber daya alam yang dapat diperbarui adalah...", "o": ["Batu bara", "Hutan", "Minyak bumi", "Gas bumi"], "a": 1, "e": "Hutan bisa pulih bila dikelola."},
+  {"q": "Tujuan penginderaan jauh adalah...", "o": ["Memperoleh informasi permukaan bumi tanpa kontak langsung", "Menentukan harga tanah", "Mengukur kedalaman laut saja", "Menghitung penduduk"], "a": 0, "e": "Penginderaan jauh."},
+  {"q": "Mitigasi bencana banjir yang tepat adalah...", "o": ["Membangun di bantaran sungai", "Menutup drainase", "Menebang hutan", "Membuat sumur resapan dan menjaga daerah aliran sungai"], "a": 3, "e": "Mitigasi struktural dan nonstruktural."},
+  {"q": "Negara anggota ASEAN yang beribu kota Bangkok adalah...", "o": ["Thailand", "Vietnam", "Filipina", "Malaysia"], "a": 0, "e": "Bangkok ibu kota Thailand."},
+  {"q": "Harga cabai naik karena pasokan berkurang. Kurva yang bergeser adalah...", "o": ["Permintaan bergeser ke kanan", "Penawaran bergeser ke kiri", "Permintaan bergeser ke kiri", "Penawaran bergeser ke kanan"], "a": 1, "e": "Pasokan turun, penawaran ke kiri."},
+  {"q": "Pemerintah menurunkan suku bunga untuk mendorong investasi. Kebijakan ini termasuk...", "o": ["Perdagangan", "Fiskal", "Moneter", "Subsidi"], "a": 2, "e": "Suku bunga adalah instrumen moneter."},
+  {"q": "APBN yang defisit berarti...", "o": ["Belanja sama dengan pendapatan", "Belanja lebih besar daripada pendapatan", "Pendapatan lebih besar", "Tidak ada utang"], "a": 1, "e": "Defisit anggaran."},
+  {"q": "Contoh barang ekonomi adalah...", "o": ["Pakaian", "Udara", "Air hujan", "Sinar matahari"], "a": 0, "e": "Barang ekonomi memerlukan pengorbanan."},
+  {"q": "Biaya yang tetap tidak berubah meski jumlah produksi berubah disebut...", "o": ["Biaya total", "Biaya variabel", "Biaya marginal", "Biaya tetap"], "a": 3, "e": "Contoh: sewa tempat."},
+  {"q": "Pelaku UMKM menjual barang lewat marketplace. Manfaat utamanya adalah...", "o": ["Pajak dihapus", "Persaingan hilang", "Jangkauan pasar lebih luas", "Biaya produksi hilang"], "a": 2, "e": "Pemasaran digital."},
+  {"q": "Bank sentral menjalankan fungsi...", "o": ["Menerima tabungan masyarakat", "Mengelola pasar modal", "Memberi pinjaman usaha kecil", "Mengatur peredaran uang"], "a": 3, "e": "Fungsi bank sentral."},
+  {"q": "Neraca perdagangan surplus artinya...", "o": ["Ekspor lebih besar dari impor", "Ekspor sama impor", "Tidak ada perdagangan", "Impor lebih besar dari ekspor"], "a": 0, "e": "Surplus: ekspor > impor."},
+  {"q": "Pasar modal memperdagangkan...", "o": ["Pakaian", "Mobil dan motor", "Saham dan obligasi", "Sayur dan buah"], "a": 2, "e": "Instrumen keuangan jangka panjang."},
+  {"q": "Kebutuhan sekunder bagi pelajar misalnya...", "o": ["Tempat tinggal", "Laptop untuk tugas", "Air minum", "Makanan pokok"], "a": 1, "e": "Sekunder menunjang aktivitas."}
+ ]
+}

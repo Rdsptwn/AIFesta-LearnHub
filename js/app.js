@@ -128,11 +128,11 @@ function catalog(cat, level, kelas) {
   if (level === 'SD') rows.sort((a, b) => (a.level === 'TK') - (b.level === 'TK')); // paket SD tetap paling atas
   const draw = (term = '') => {
     const t = term.toLowerCase();
-    const found = rows.filter(b => `${b.title} ${b.desc}`.toLowerCase().includes(t));
+    const found = rows.filter(b => `${b.title} ${b.desc} ${b.kur || ''}`.toLowerCase().includes(t));
     document.getElementById('packs').innerHTML = found.map(b => {
       const best = bestOf(b.id);
       return `<li><a href="#/paket/${b.id}" data-cat="${b.category}">
-        <div><small>${CATS[b.category]}${b.level ? ' · ' + b.level : ''}${b.kelas ? `${b.level === 'TK' ? ' · SD' : ' ·'} kelas ${rentang(b.kelas)}` : ''}</small>
+        <div><small>${CATS[b.category]}${b.level ? ' · ' + b.level : ''}${b.kur ? ' · ' + esc(b.kur) : ''}${b.kelas ? `${b.level === 'TK' ? ' · SD' : ' ·'} kelas ${rentang(b.kelas)}` : ''}</small>
         <b>${esc(b.title)}</b><span>${esc(b.desc)}</span></div>
         <i><b>${size(b)}</b> soal<br>${b.minutes} menit${best >= 0 ? `<br><mark>terbaik ${best}%</mark>` : ''}</i></a></li>`;
     }).join('') || '<li class="empty">Tidak ada paket yang cocok. Coba kata lain atau pilih kategori Semua.</li>';

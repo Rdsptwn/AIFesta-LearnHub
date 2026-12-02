@@ -1,0 +1,73 @@
+{
+ "id": "sma-16-un",
+ "title": "UN SMA · Kurikulum 2013 (2016) (40 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "kelas": [
+  12
+ ],
+ "kur": "K13 2016",
+ "desc": "Simulasi Ujian Nasional bergaya kurikulum ini: Bahasa Indonesia, Bahasa Inggris, Matematika, IPA. Dominan konsep dan penerapan langsung. UN terakhir digelar 2019; ini latihan orisinal, bukan soal asli.",
+ "minutes": 60,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Bahasa Indonesia",
+   0
+  ],
+  [
+   "Bahasa Inggris",
+   10
+  ],
+  [
+   "Matematika",
+   20
+  ],
+  [
+   "IPA",
+   30
+  ]
+ ],
+ "questions": [
+  {"q": "Kalimat efektif adalah kalimat yang...", "o": ["Panjang dan berulang", "Hemat kata, jelas, dan sesuai kaidah", "Tanpa subjek", "Memakai banyak istilah asing"], "a": 1, "e": "Ciri kalimat efektif."},
+  {"q": "Penulisan kata baku yang benar adalah...", "o": ["Analisis", "Analisa", "Analisys", "Analis is"], "a": 0, "e": "Baku: analisis."},
+  {"q": "Teks yang bertujuan meyakinkan pembaca untuk melakukan sesuatu adalah teks...", "o": ["Narasi", "Deskripsi", "Eksposisi", "Persuasi"], "a": 3, "e": "Persuasi mengajak."},
+  {"q": "Unsur intrinsik cerpen yang berkaitan dengan waktu dan tempat adalah...", "o": ["Alur", "Tema", "Latar", "Amanat"], "a": 2, "e": "Latar: waktu, tempat, suasana."},
+  {"q": "Majas yang membandingkan secara langsung dengan kata 'seperti' adalah...", "o": ["Simile", "Personifikasi", "Metafora", "Hiperbola"], "a": 0, "e": "Simile memakai kata pembanding."},
+  {"q": "Kalimat 'Ayah membaca koran di teras.' memiliki predikat...", "o": ["di teras", "koran", "Ayah", "membaca"], "a": 3, "e": "Predikat: membaca."},
+  {"q": "Paragraf yang kalimat utamanya di awal disebut paragraf...", "o": ["Naratif", "Deduktif", "Induktif", "Campuran"], "a": 1, "e": "Deduktif: gagasan utama di awal."},
+  {"q": "Ejaan yang tepat: '...' (di/ke) rumah.", "o": ["dirumah", "di-rumah", "di rumah", "di_rumah"], "a": 2, "e": "'di' sebagai kata depan ditulis terpisah."},
+  {"q": "Kata 'mengapa' digunakan untuk menanyakan...", "o": ["Jumlah", "Waktu", "Tempat", "Alasan atau sebab"], "a": 3, "e": "Kata tanya sebab."},
+  {"q": "Isi surat lamaran pekerjaan yang tepat adalah...", "o": ["Identitas diri, kemampuan, dan permohonan", "Daftar gaji", "Curhat pribadi", "Kritik perusahaan"], "a": 0, "e": "Isi surat lamaran."},
+  {"q": "She ... to school every day.", "o": ["gone", "goes", "going", "go"], "a": 1, "e": "Subjek tunggal memakai goes."},
+  {"q": "They ... football yesterday.", "o": ["playing", "play", "played", "plays"], "a": 2, "e": "Simple past."},
+  {"q": "I have lived here ... 2010.", "o": ["on", "since", "at", "for"], "a": 1, "e": "Since dengan titik waktu."},
+  {"q": "The antonym of 'expensive' is...", "o": ["cheap", "dear", "costly", "pricey"], "a": 0, "e": "Antonym: cheap."},
+  {"q": "If I ... rich, I would travel the world.", "o": ["will be", "am", "were", "was being"], "a": 2, "e": "Conditional type 2."},
+  {"q": "The book ... by the teacher.", "o": ["writes", "wrote", "is writing", "was written"], "a": 3, "e": "Passive voice."},
+  {"q": "What is the main idea of a paragraph?", "o": ["A small detail", "The central point", "A conclusion only", "An example"], "a": 1, "e": "Main idea."},
+  {"q": "He is the ... student in the class.", "o": ["smart", "smarter", "more smart", "smartest"], "a": 3, "e": "Superlatif."},
+  {"q": "'I am tired,' she said. The indirect speech is: She said that she ... tired.", "o": ["was", "had been", "is", "were"], "a": 0, "e": "Backshift."},
+  {"q": "The word 'however' shows...", "o": ["time", "addition", "contrast", "cause"], "a": 2, "e": "Kontras."},
+  {"q": "Nilai dari 2³ + 3² adalah...", "o": ["13", "17", "15", "19"], "a": 1, "e": "8 + 9 = 17."},
+  {"q": "Hasil dari 3/4 + 1/2 adalah...", "o": ["4/6", "1", "3/6", "5/4"], "a": 3, "e": "3/4 + 2/4 = 5/4."},
+  {"q": "Persamaan 2x + 6 = 14 mempunyai x =...", "o": ["3", "5", "4", "6"], "a": 2, "e": "2x = 8."},
+  {"q": "Gradien garis y = 3x - 2 adalah...", "o": ["3", "2", "1/3", "-2"], "a": 0, "e": "Koefisien x."},
+  {"q": "Luas lingkaran berjari-jari 7 cm (π = 22/7) adalah...", "o": ["22 cm²", "154 cm²", "308 cm²", "44 cm²"], "a": 1, "e": "22/7 × 49 = 154."},
+  {"q": "Jumlah 10 suku pertama deret aritmetika 2, 4, 6, ... adalah...", "o": ["100", "120", "110", "90"], "a": 2, "e": "S10 = 10/2 (2+20) = 110."},
+  {"q": "Peluang muncul angka genap pada dadu adalah...", "o": ["2/3", "1/3", "1/6", "1/2"], "a": 3, "e": "3 dari 6."},
+  {"q": "Nilai sin 30° adalah...", "o": ["1/2", "√2/2", "1", "√3/2"], "a": 0, "e": "Nilai trigonometri dasar."},
+  {"q": "Median dari 3, 5, 7, 9, 11 adalah...", "o": ["7", "9", "5", "8"], "a": 0, "e": "Nilai tengah."},
+  {"q": "Akar-akar x² - 5x + 6 = 0 adalah...", "o": ["-2 dan -3", "2 dan 3", "1 dan 6", "2 dan -3"], "a": 1, "e": "(x-2)(x-3)."},
+  {"q": "Satuan SI untuk gaya adalah...", "o": ["Watt", "Pascal", "Newton", "Joule"], "a": 2, "e": "Newton (N)."},
+  {"q": "Rumus kimia air adalah...", "o": ["CO₂", "NaCl", "O₂", "H₂O"], "a": 3, "e": "Dua H dan satu O."},
+  {"q": "Organel penghasil energi pada sel adalah...", "o": ["Mitokondria", "Ribosom", "Lisosom", "Vakuola"], "a": 0, "e": "Mitokondria."},
+  {"q": "Proses fotosintesis menghasilkan...", "o": ["Air dan karbon dioksida", "Lemak", "Glukosa dan oksigen", "Protein"], "a": 2, "e": "Fotosintesis."},
+  {"q": "Hukum Newton I berkaitan dengan...", "o": ["Gravitasi", "Aksi-reaksi", "Percepatan", "Kelembaman"], "a": 3, "e": "Inersia."},
+  {"q": "Percepatan benda 4 kg dengan gaya 20 N adalah...", "o": ["0,2 m/s²", "5 m/s²", "16 m/s²", "80 m/s²"], "a": 1, "e": "a = F/m."},
+  {"q": "Unsur dengan nomor atom 11 adalah...", "o": ["Litium", "Magnesium", "Kalium", "Natrium"], "a": 3, "e": "Na."},
+  {"q": "Pewarisan sifat dipelajari dalam cabang biologi...", "o": ["Ekologi", "Anatomi", "Genetika", "Taksonomi"], "a": 2, "e": "Genetika."},
+  {"q": "pH larutan asam adalah...", "o": ["Kurang dari 7", "Selalu 14", "Tepat 7", "Lebih dari 7"], "a": 0, "e": "Asam pH < 7."},
+  {"q": "Gelombang yang membutuhkan medium adalah gelombang...", "o": ["Cahaya", "Mekanik", "Radio", "Elektromagnetik"], "a": 1, "e": "Gelombang mekanik."}
+ ]
+}

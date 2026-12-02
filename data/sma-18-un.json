@@ -1,0 +1,73 @@
+{
+ "id": "sma-18-un",
+ "title": "UN SMA · Kurikulum 2013 Revisi (2018) (40 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "kelas": [
+  12
+ ],
+ "kur": "K13 Revisi 2018",
+ "desc": "Simulasi Ujian Nasional bergaya kurikulum ini: Bahasa Indonesia, Bahasa Inggris, Matematika, IPA. Mulai banyak soal bernalar (HOTS) dengan stimulus pendek. UN terakhir digelar 2019; ini latihan orisinal, bukan soal asli.",
+ "minutes": 60,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Bahasa Indonesia",
+   0
+  ],
+  [
+   "Bahasa Inggris",
+   10
+  ],
+  [
+   "Matematika",
+   20
+  ],
+  [
+   "IPA",
+   30
+  ]
+ ],
+ "questions": [
+  {"q": "'Pemuda itu mengerjakan tugas dengan tekun, sehingga hasilnya memuaskan.' Hubungan antarklausa adalah...", "o": ["Waktu", "Syarat", "Pertentangan", "Sebab-akibat"], "a": 3, "e": "Kata 'sehingga' menyatakan akibat."},
+  {"q": "Kalimat yang menggunakan kata tidak baku adalah...", "o": ["Ia mengubah resep itu.", "Ia memakai jaket yang hangat.", "Ia sudah menyetujui usul itu.", "Ia merubah posisi duduk."], "a": 1, "e": "Baku: mengubah, bukan merubah."},
+  {"q": "Tujuan teks eksposisi adalah...", "o": ["Menghibur pembaca", "Menceritakan kejadian", "Menjelaskan gagasan disertai fakta", "Mengajak membeli produk"], "a": 2, "e": "Eksposisi memaparkan informasi."},
+  {"q": "Struktur teks prosedur adalah...", "o": ["Tujuan, bahan atau alat, dan langkah-langkah", "Orientasi, komplikasi, resolusi", "Tesis, argumen, penegasan", "Identifikasi dan deskripsi"], "a": 0, "e": "Struktur teks prosedur."},
+  {"q": "Kalimat topik paragraf adalah kalimat yang...", "o": ["Berisi kutipan", "Berisi contoh", "Menutup paragraf", "Memuat gagasan utama paragraf"], "a": 3, "e": "Gagasan pokok."},
+  {"q": "Gagasan utama bacaan yang membahas dampak plastik bagi laut dapat dirumuskan...", "o": ["Nelayan kehilangan kapal", "Laut itu luas", "Plastik merusak ekosistem laut", "Plastik murah"], "a": 2, "e": "Pokok pikiran."},
+  {"q": "Kata 'optimis' bermakna...", "o": ["Berpengharapan baik", "Ragu", "Marah", "Putus asa"], "a": 0, "e": "Makna kata."},
+  {"q": "Pantun yang benar sampirannya memuat...", "o": ["Dua baris terakhir", "Dua baris pertama", "Baris kedua saja", "Empat baris"], "a": 1, "e": "Sampiran di dua baris awal."},
+  {"q": "Kalimat 'Rapat dimulai pukul 09.00 tepat.' merupakan kalimat...", "o": ["Eksklamatif", "Imperatif", "Deklaratif", "Interogatif"], "a": 2, "e": "Kalimat berita."},
+  {"q": "Tanda baca yang tepat dalam 'Ibu membeli apel_ jeruk_ dan mangga.'", "o": ["Titik", "Titik dua", "Tanda seru", "Koma"], "a": 3, "e": "Perincian dipisah koma."},
+  {"q": "Dina: 'Could you help me with this?' Tom: '...'", "o": ["Sure, no problem.", "I am fine.", "Yes, I was.", "See you."], "a": 0, "e": "Respons permintaan bantuan."},
+  {"q": "The text states that recycling reduces waste. The text is mainly about...", "o": ["Cooking", "Environmental protection", "Fashion", "Sports"], "a": 1, "e": "Main idea."},
+  {"q": "'Although it rained, they continued the match.' 'Although' expresses...", "o": ["Cause", "Concession", "Time", "Purpose"], "a": 1, "e": "Penyataan kontras."},
+  {"q": "Choose the correct sentence.", "o": ["He doesn't likes coffee.", "He not like coffee.", "He doesn't like coffee.", "He don't like coffee."], "a": 2, "e": "Simple present negative."},
+  {"q": "The synonym of 'begin' is...", "o": ["start", "finish", "stop", "close"], "a": 0, "e": "Synonym."},
+  {"q": "By the time we arrived, the film ... .", "o": ["has start", "starting", "starts", "had started"], "a": 3, "e": "Past perfect."},
+  {"q": "A: 'How about going to the beach?' B: '...'", "o": ["Take care.", "That sounds great!", "I'm sorry to hear that.", "Congratulations!"], "a": 1, "e": "Agreeing to a suggestion."},
+  {"q": "'The committee ... the proposal last week.' (approve)", "o": ["has approve", "approving", "approved", "approves"], "a": 2, "e": "Simple past."},
+  {"q": "An announcement is intended to...", "o": ["Inform people about something", "Entertain readers", "Tell a story", "Persuade buyers"], "a": 0, "e": "Purpose of an announcement."},
+  {"q": "The underlined word 'it' in 'The dog barked because it was hungry' refers to...", "o": ["the owner", "the hunger", "the bark", "the dog"], "a": 3, "e": "Reference."},
+  {"q": "Sebuah toko memberi diskon 20% untuk baju seharga Rp150.000. Harga setelah diskon adalah...", "o": ["Rp130.000", "Rp120.000", "Rp170.000", "Rp30.000"], "a": 1, "e": "150.000 × 0,8."},
+  {"q": "Fungsi f(x) = 2x + 3. Nilai f(4) adalah...", "o": ["11", "9", "10", "14"], "a": 0, "e": "2·4+3."},
+  {"q": "Panjang sisi miring segitiga siku-siku dengan sisi 6 dan 8 adalah...", "o": ["9", "14", "10", "12"], "a": 2, "e": "Pythagoras."},
+  {"q": "Himpunan penyelesaian 3x - 5 > 7 adalah...", "o": ["x < 4", "x > 2", "x < 2", "x > 4"], "a": 3, "e": "3x > 12."},
+  {"q": "Rata-rata dari 6, 7, 8, 9, 10 adalah...", "o": ["7", "8", "10", "9"], "a": 1, "e": "Jumlah 40 : 5."},
+  {"q": "Volume kubus dengan rusuk 5 cm adalah...", "o": ["75 cm³", "150 cm³", "25 cm³", "125 cm³"], "a": 3, "e": "5³."},
+  {"q": "Suku ke-8 barisan aritmetika dengan a = 3 dan b = 4 adalah...", "o": ["31", "32", "35", "27"], "a": 0, "e": "3 + 7×4."},
+  {"q": "Peluang terambil kartu As dari 52 kartu adalah...", "o": ["4/13", "1/52", "1/13", "1/4"], "a": 2, "e": "4/52."},
+  {"q": "Bentuk sederhana (x²-9)/(x-3) adalah...", "o": ["x² + 3", "x - 3", "x", "x + 3"], "a": 3, "e": "Selisih kuadrat."},
+  {"q": "Nilai 5! / 3! adalah...", "o": ["2", "120", "20", "60"], "a": 2, "e": "5×4."},
+  {"q": "Sebuah mobil bergerak 72 km/jam. Kecepatan dalam m/s adalah...", "o": ["36", "20", "72", "10"], "a": 1, "e": "72 : 3,6."},
+  {"q": "Dalam rangkaian listrik seri, kuat arus pada setiap hambatan...", "o": ["Sama", "Berubah-ubah", "Berbeda", "Nol"], "a": 0, "e": "Seri: arus sama."},
+  {"q": "Reaksi antara asam dan basa menghasilkan...", "o": ["Garam dan air", "Karat", "Gas dan api", "Logam"], "a": 0, "e": "Penetralan."},
+  {"q": "Sistem peredaran darah yang membawa darah ke seluruh tubuh dipompa oleh...", "o": ["Paru-paru", "Jantung", "Ginjal", "Hati"], "a": 1, "e": "Jantung memompa darah."},
+  {"q": "Energi potensial benda bergantung pada...", "o": ["Kecepatan saja", "Warna", "Massa dan ketinggian", "Suhu"], "a": 2, "e": "Ep = mgh."},
+  {"q": "Gas yang dihasilkan hewan saat bernapas adalah...", "o": ["Nitrogen", "Oksigen", "Hidrogen", "Karbon dioksida"], "a": 3, "e": "Hasil respirasi."},
+  {"q": "Alat untuk mengukur tekanan udara adalah...", "o": ["Termometer", "Anemometer", "Higrometer", "Barometer"], "a": 3, "e": "Barometer."},
+  {"q": "Ikatan antara atom Na dan Cl adalah ikatan...", "o": ["Kovalen", "Ion", "Logam", "Hidrogen"], "a": 1, "e": "NaCl: ikatan ion."},
+  {"q": "Perubahan wujud dari gas menjadi cair disebut...", "o": ["Membeku", "Menyublim", "Mengembun", "Menguap"], "a": 2, "e": "Kondensasi."},
+  {"q": "Ekosistem yang terdiri dari makhluk hidup dan lingkungannya adalah...", "o": ["Interaksi biotik dan abiotik", "Hanya tumbuhan", "Hanya manusia", "Hanya hewan"], "a": 0, "e": "Definisi ekosistem."}
+ ]
+}

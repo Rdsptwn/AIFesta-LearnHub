@@ -1,0 +1,73 @@
+{
+ "id": "sma-mer-us",
+ "title": "US SMA · Kurikulum Merdeka (40 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "kelas": [
+  12
+ ],
+ "kur": "Merdeka",
+ "desc": "Simulasi Ujian Sekolah kelas 12: PPKn, Sejarah Indonesia, Geografi, Ekonomi. Soal berbasis teks, data, dan kasus (literasi dan numerasi). Soal latihan orisinal.",
+ "minutes": 60,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "PPKn",
+   0
+  ],
+  [
+   "Sejarah Indonesia",
+   10
+  ],
+  [
+   "Geografi",
+   20
+  ],
+  [
+   "Ekonomi",
+   30
+  ]
+ ],
+ "questions": [
+  {"q": "Dalam proyek kelas, kelompokmu berbeda pendapat tentang topik. Penerapan nilai musyawarah yang tepat adalah...", "o": ["Voting tanpa diskusi", "Memilih usulan ketua", "Mendengar semua usulan lalu menyepakati bersama", "Mengerjakan sendiri-sendiri"], "a": 2, "e": "Musyawarah mufakat (sila keempat)."},
+  {"q": "Seorang warganet mengkritik kebijakan sekolah dengan data dan bahasa santun. Hal ini sesuai dengan...", "o": ["Pelanggaran etika", "Ujaran kebencian", "Ancaman persatuan", "Kebebasan berpendapat yang bertanggung jawab"], "a": 3, "e": "Pendapat boleh, disertai tanggung jawab."},
+  {"q": "Prinsip pemisahan kekuasaan antara legislatif, eksekutif, dan yudikatif bertujuan...", "o": ["Mencegah penyalahgunaan kekuasaan", "Menghemat anggaran", "Menyatukan lembaga", "Mempercepat keputusan"], "a": 0, "e": "Checks and balances."},
+  {"q": "Pemuda di desa wisata menjaga adat sambil memanfaatkan media sosial. Sikap ini menunjukkan...", "o": ["Mengabaikan adat", "Cinta tanah air dan pelestarian budaya", "Meniru budaya asing", "Menolak modernitas"], "a": 1, "e": "Wawasan kebangsaan."},
+  {"q": "Kasus: pelajar menyontek saat ujian. Nilai Pancasila yang paling dilanggar adalah...", "o": ["Kejujuran sebagai wujud kemanusiaan yang adil dan beradab", "Persatuan", "Kerakyatan", "Ketuhanan semata"], "a": 0, "e": "Kejujuran."},
+  {"q": "Perubahan UUD 1945 dilakukan oleh...", "o": ["Presiden", "MPR", "DPR", "MK"], "a": 1, "e": "MPR berwenang mengubah dan menetapkan UUD."},
+  {"q": "Dalam negara demokrasi, partisipasi aktif warga dapat dilakukan melalui...", "o": ["Memakai kekerasan", "Menghindari politik", "Menolak pajak", "Memilih dalam pemilu dan mengawasi kebijakan"], "a": 3, "e": "Partisipasi politik."},
+  {"q": "Moderasi beragama bertujuan...", "o": ["Memisahkan umat", "Menghapus ibadah", "Menjaga kerukunan di tengah keberagaman", "Menyeragamkan agama"], "a": 2, "e": "Moderasi beragama."},
+  {"q": "Hak atas lingkungan hidup yang baik dan sehat terdapat dalam Pasal...", "o": ["28H ayat (1)", "31", "27 ayat (1)", "30"], "a": 0, "e": "Pasal 28H (1) UUD 1945."},
+  {"q": "Kebijakan afirmasi bagi daerah 3T bertujuan...", "o": ["Mengurangi pajak", "Pemerataan akses pendidikan", "Menaikkan gaji", "Memisahkan daerah"], "a": 1, "e": "Keadilan sosial."},
+  {"q": "Jalur rempah membuat Nusantara dikenal dunia. Dampak jangka panjangnya bagi kepulauan ini adalah...", "o": ["Berakhirnya pelayaran", "Tertutupnya pelabuhan", "Masuknya pedagang dan pengaruh budaya asing", "Hilangnya kerajaan"], "a": 2, "e": "Perdagangan memicu interaksi budaya."},
+  {"q": "Pengaruh Islam masuk ke Nusantara terutama melalui...", "o": ["Perkawinan paksa saja", "Perang", "Penaklukan", "Perdagangan"], "a": 3, "e": "Jalur perdagangan dan dakwah damai."},
+  {"q": "Kerajaan maritim yang menguasai Selat Malaka pada abad ke-7 adalah...", "o": ["Majapahit", "Singasari", "Mataram Kuno", "Sriwijaya"], "a": 3, "e": "Sriwijaya."},
+  {"q": "Sumpah Palapa diucapkan oleh...", "o": ["Hayam Wuruk", "Gajah Mada", "Raden Wijaya", "Airlangga"], "a": 1, "e": "Gajah Mada, Majapahit."},
+  {"q": "Perjuangan melawan VOC di Makassar dipimpin oleh...", "o": ["Diponegoro", "Sultan Agung", "Sultan Hasanuddin", "Pattimura"], "a": 2, "e": "Hasanuddin, Perang Makassar."},
+  {"q": "Resolusi yang menandai gerakan pemuda tahun 1928 menegaskan...", "o": ["Satu nusa, satu bangsa, satu bahasa", "Otonomi khusus", "Federasi daerah", "Kerja sama dengan Belanda"], "a": 0, "e": "Tiga ikrar."},
+  {"q": "Peristiwa 1 Maret 1949 dikenal sebagai...", "o": ["Peristiwa Madiun", "KMB", "Agresi Militer I", "Serangan Umum di Yogyakarta"], "a": 3, "e": "Serangan Umum 1 Maret."},
+  {"q": "Pemilu pertama Indonesia diselenggarakan pada tahun...", "o": ["1955", "1959", "1945", "1971"], "a": 0, "e": "Pemilu 1955."},
+  {"q": "Dampak krisis moneter 1997-1998 bagi Indonesia adalah...", "o": ["Kenaikan ekspor", "Melemahnya rupiah dan krisis politik", "Stabilitas harga", "Surplus anggaran"], "a": 1, "e": "Awal reformasi."},
+  {"q": "Pembelajaran dari peristiwa sejarah dapat digunakan untuk...", "o": ["Menghafal tahun saja", "Menyalahkan tokoh", "Mengambil pelajaran dan menghindari kesalahan serupa", "Mengubah masa lalu"], "a": 2, "e": "Berpikir historis."},
+  {"q": "Tabel menunjukkan suhu rata-rata kota di pesisir lebih tinggi daripada pegunungan. Faktor yang menyebabkan adalah...", "o": ["Jenis tanah", "Luas hutan", "Ketinggian tempat", "Jumlah penduduk"], "a": 2, "e": "Semakin tinggi, suhu semakin rendah."},
+  {"q": "Pemetaan partisipatif oleh warga bermanfaat untuk...", "o": ["Menggambarkan wilayah berdasarkan pengetahuan lokal", "Menghindari survei", "Mengurangi data", "Menghapus batas"], "a": 0, "e": "Peta partisipatif."},
+  {"q": "Alih fungsi lahan sawah menjadi perumahan berdampak pada...", "o": ["Meningkatnya hutan", "Menurunnya produksi pangan", "Berkurangnya penduduk", "Naiknya curah hujan"], "a": 1, "e": "Ketahanan pangan."},
+  {"q": "Energi terbarukan yang memanfaatkan sinar matahari adalah...", "o": ["Gas alam", "Batu bara", "Panas bumi", "Surya"], "a": 3, "e": "Tenaga surya."},
+  {"q": "Daerah rawan tsunami umumnya berada di...", "o": ["Dataran tinggi", "Pegunungan tinggi", "Pesisir dekat zona subduksi", "Gurun"], "a": 2, "e": "Terkait gempa laut."},
+  {"q": "Jumlah penduduk usia produktif yang besar disebut peluang...", "o": ["Bonus demografi", "Urbanisasi", "Ledakan penduduk", "Transmigrasi"], "a": 0, "e": "Bonus demografi."},
+  {"q": "Kerja sama ASEAN di bidang ekonomi dikenal dengan...", "o": ["APEC", "Masyarakat Ekonomi ASEAN", "G20", "OPEC"], "a": 1, "e": "MEA."},
+  {"q": "Mitigasi perubahan iklim yang dapat dilakukan individu adalah...", "o": ["Memakai plastik", "Menebang hutan", "Membakar sampah", "Menghemat energi dan menanam pohon"], "a": 3, "e": "Aksi nyata."},
+  {"q": "Citra satelit digunakan untuk memantau...", "o": ["Nilai ujian", "Harga barang", "Isi buku", "Perubahan tutupan lahan"], "a": 3, "e": "Penginderaan jauh."},
+  {"q": "Pola aliran sungai yang berbentuk menyebar dari puncak gunung disebut...", "o": ["Rektangular", "Radial", "Dendritik", "Trellis"], "a": 1, "e": "Pola radial."},
+  {"q": "Pelaku usaha kecil ingin memperluas usaha lewat pembiayaan. Lembaga yang paling sesuai adalah...", "o": ["Lembaga pajak", "Bursa efek", "Bank atau koperasi simpan pinjam", "Bank sentral"], "a": 2, "e": "Sumber modal UMKM."},
+  {"q": "Grafik menunjukkan inflasi naik 8%. Dampak bagi daya beli masyarakat adalah...", "o": ["Menurun", "Tidak berubah", "Meningkat", "Menjadi nol"], "a": 0, "e": "Harga naik, daya beli turun."},
+  {"q": "Ekonomi kreatif adalah kegiatan ekonomi berbasis...", "o": ["Pertanian", "Sumber alam saja", "Impor", "Kreativitas dan inovasi"], "a": 3, "e": "Ekonomi kreatif."},
+  {"q": "Literasi keuangan yang baik ditunjukkan dengan...", "o": ["Membuat anggaran dan menabung", "Membeli semua keinginan", "Menghindari bank", "Berutang tanpa rencana"], "a": 0, "e": "Pengelolaan keuangan."},
+  {"q": "Perdagangan internasional terjadi karena...", "o": ["Persamaan sumber daya", "Kurangnya penduduk", "Perbedaan sumber daya antarnegara", "Larangan pemerintah"], "a": 2, "e": "Keunggulan komparatif."},
+  {"q": "Pajak yang dikenakan atas penjualan barang dan jasa adalah...", "o": ["PBB", "PPN", "PPh", "Bea masuk"], "a": 1, "e": "Pajak pertambahan nilai."},
+  {"q": "Dalam kurva permintaan, naiknya pendapatan konsumen cenderung...", "o": ["Tidak berpengaruh", "Menaikkan harga seketika", "Menaikkan permintaan barang normal", "Menurunkan permintaan"], "a": 2, "e": "Barang normal."},
+  {"q": "Pembangunan berkelanjutan berarti...", "o": ["Menghentikan produksi", "Memenuhi kebutuhan kini tanpa merusak generasi mendatang", "Mengeksploitasi alam", "Mengutamakan impor"], "a": 1, "e": "SDGs."},
+  {"q": "Uang elektronik mempermudah...", "o": ["Transaksi nontunai yang cepat", "Penyimpanan emas", "Penghapusan pajak", "Penghapusan bank"], "a": 0, "e": "Digitalisasi pembayaran."},
+  {"q": "Perusahaan rintisan (startup) umumnya berfokus pada...", "o": ["Pertambangan", "Industri berat", "Perkebunan", "Inovasi berbasis teknologi"], "a": 3, "e": "Startup."}
+ ]
+}

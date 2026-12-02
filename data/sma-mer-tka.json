@@ -1,0 +1,73 @@
+{
+ "id": "sma-mer-tka",
+ "title": "TKA SMA · Kurikulum Merdeka (40 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "kelas": [
+  12
+ ],
+ "kur": "Merdeka",
+ "desc": "Simulasi Tes Kemampuan Akademik (pengganti UN): Bahasa Indonesia, Bahasa Inggris, Matematika, Pilihan: Biologi dan Ekonomi. Soal berbasis teks, data, dan kasus (literasi dan numerasi). Soal latihan orisinal.",
+ "minutes": 60,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Bahasa Indonesia",
+   0
+  ],
+  [
+   "Bahasa Inggris",
+   10
+  ],
+  [
+   "Matematika",
+   20
+  ],
+  [
+   "Pilihan: Biologi dan Ekonomi",
+   30
+  ]
+ ],
+ "questions": [
+  {"q": "Bacalah: 'Sampah plastik di sungai meningkat 30% tahun ini. Warga mulai membuat bank sampah.' Informasi yang sesuai bacaan adalah...", "o": ["Sampah menurun", "Warga mulai menanggulangi sampah dengan bank sampah", "Sungai bersih", "Plastik dilarang"], "a": 1, "e": "Memahami isi teks."},
+  {"q": "Pernyataan yang merupakan opini adalah...", "o": ["Film itu paling membosankan.", "Film itu berdurasi 120 menit.", "Film itu dirilis 2024.", "Film itu bergenre drama."], "a": 0, "e": "Opini bersifat penilaian."},
+  {"q": "Kalimat 'Berdasarkan data, kasus meningkat.' kata 'berdasarkan' berfungsi sebagai...", "o": ["Nomina", "Adjektiva", "Konjungsi preposisi", "Verba"], "a": 2, "e": "Kata penghubung."},
+  {"q": "Penggunaan tanda petik yang tepat terdapat pada...", "o": ["Ia berkata: \"saya setuju\"", "Ia berkata, saya \"setuju.\"", "Ia berkata \"saya setuju\".", "Ia berkata, \"Saya setuju.\""], "a": 3, "e": "Kalimat langsung."},
+  {"q": "Teks ulasan memuat unsur...", "o": ["Langkah dan bahan", "Orientasi dan komplikasi", "Tesis dan argumen", "Identitas karya, sinopsis, dan penilaian"], "a": 3, "e": "Struktur ulasan."},
+  {"q": "Sinonim kata 'signifikan' adalah...", "o": ["Sepele", "Kecil", "Bermakna", "Rendah"], "a": 2, "e": "Makna."},
+  {"q": "Kalimat efektif adalah...", "o": ["Rapat membahas anggaran tahun depan.", "Rapat tersebut membahas tentang anggaran tahun depan itu.", "Rapat adalah membahas anggaran.", "Rapat daripada anggaran."], "a": 0, "e": "Hemat dan jelas."},
+  {"q": "Tujuan penulis artikel opini adalah...", "o": ["Menghibur dengan cerita", "Menyampaikan sudut pandang dengan argumen", "Mengiklankan", "Memberi resep"], "a": 1, "e": "Opini."},
+  {"q": "Bacaan: 'Dengan mengurangi daging merah, risiko penyakit jantung dapat ditekan.' Pernyataan ini bersifat...", "o": ["Urutan", "Definisi", "Sebab-akibat", "Perbandingan"], "a": 2, "e": "Hubungan."},
+  {"q": "Judul yang paling tepat untuk teks tentang manfaat berjalan kaki bagi kesehatan adalah...", "o": ["Berjalan Kaki, Cara Sederhana Menjaga Kesehatan", "Sejarah Sepatu", "Pentingnya Olahraga Berat", "Kota Macet"], "a": 0, "e": "Judul."},
+  {"q": "Read: 'The library will close at 5 p.m. on Friday.' The text is about...", "o": ["A recipe", "A sports match", "A birthday", "A schedule change"], "a": 3, "e": "Short notice."},
+  {"q": "Choose the best word: 'The meeting was ... because of the storm.'", "o": ["painted", "postponed", "grown", "cooked"], "a": 1, "e": "Vocabulary."},
+  {"q": "'She has been studying for two hours.' The tense is...", "o": ["Present perfect continuous", "Future", "Past perfect", "Simple past"], "a": 0, "e": "Tense."},
+  {"q": "The opposite of 'increase' is...", "o": ["grow", "decrease", "expand", "raise"], "a": 1, "e": "Antonym."},
+  {"q": "'Neither Tom nor his friends ... late.'", "o": ["is", "has", "were", "was"], "a": 2, "e": "Neither/nor."},
+  {"q": "The purpose of the email is to...", "o": ["Tell a joke", "Complain about food", "Sell cars", "Invite colleagues to a workshop"], "a": 3, "e": "Purpose."},
+  {"q": "Which sentence is polite?", "o": ["Would you mind opening the window?", "Open the window.", "You open window.", "Window open now!"], "a": 0, "e": "Polite request."},
+  {"q": "'The new policy aims to reduce plastic use.' The word 'aims' means...", "o": ["breaks", "forgets", "hides", "intends"], "a": 3, "e": "Vocabulary in context."},
+  {"q": "'If it ... tomorrow, we will cancel the trip.'", "o": ["will rain", "rained", "rains", "rain"], "a": 2, "e": "First conditional."},
+  {"q": "What does 'it' refer to in: 'The report is long, but it is useful.'", "o": ["the reader", "the report", "the length", "the use"], "a": 1, "e": "Reference."},
+  {"q": "Sebuah grafik menunjukkan kenaikan penjualan 10% setiap bulan dari 100 unit. Penjualan bulan ke-2 adalah...", "o": ["200 unit", "110 unit", "120 unit", "121 unit"], "a": 1, "e": "Bulan ke-2 setelah naik sekali = 110."},
+  {"q": "Sistem x + y = 10 dan x - y = 2. Nilai x adalah...", "o": ["6", "8", "5", "4"], "a": 0, "e": "Jumlahkan: 2x = 12."},
+  {"q": "Diketahui f(x) = x² - 4x + 3. Nilai minimumnya adalah...", "o": ["3", "1", "0", "-1"], "a": 3, "e": "Titik puncak di x = 2, f(2) = -1."},
+  {"q": "Keliling persegi panjang 30 cm dan lebar 5 cm. Luasnya adalah...", "o": ["75 cm²", "100 cm²", "50 cm²", "25 cm²"], "a": 2, "e": "Panjang 10."},
+  {"q": "Log 100 dengan basis 10 adalah...", "o": ["2", "1", "10", "100"], "a": 0, "e": "10² = 100."},
+  {"q": "Modus dari data 2, 3, 3, 4, 5, 3, 6 adalah...", "o": ["2", "3", "5", "4"], "a": 1, "e": "Muncul terbanyak."},
+  {"q": "Dalam sebuah kantong ada 3 bola merah dan 2 biru. Peluang terambil biru adalah...", "o": ["1/5", "3/5", "1/2", "2/5"], "a": 3, "e": "2 dari 5."},
+  {"q": "Jika 2^x = 32, maka x =...", "o": ["6", "3", "5", "4"], "a": 2, "e": "2⁵ = 32."},
+  {"q": "Gradien garis yang melalui (1, 2) dan (3, 6) adalah...", "o": ["3", "2", "1/2", "4"], "a": 1, "e": "(6-2)/(3-1)."},
+  {"q": "Bunga tunggal 10% per tahun atas Rp1.000.000 selama 2 tahun adalah...", "o": ["Rp200.000", "Rp100.000", "Rp210.000", "Rp110.000"], "a": 0, "e": "1.000.000 × 10% × 2."},
+  {"q": "Organ yang berfungsi menyaring darah pada manusia adalah...", "o": ["Hati", "Usus", "Lambung", "Ginjal"], "a": 3, "e": "Ginjal menyaring darah."},
+  {"q": "Enzim amilase mengubah...", "o": ["Gula menjadi pati", "Lemak menjadi asam lemak", "Pati menjadi gula", "Protein menjadi asam amino"], "a": 2, "e": "Amilase memecah pati."},
+  {"q": "Sel darah putih berfungsi...", "o": ["Mengangkut oksigen", "Mengangkut hormon", "Membekukan darah", "Melawan infeksi"], "a": 3, "e": "Leukosit."},
+  {"q": "Peristiwa pindah silang terjadi saat...", "o": ["Meiosis", "Fotosintesis", "Mitosis", "Respirasi"], "a": 0, "e": "Meiosis I."},
+  {"q": "Pernapasan sel aerob menghasilkan...", "o": ["Alkohol", "Oksigen", "CO₂, air, dan energi", "Asam laktat"], "a": 2, "e": "Respirasi aerob."},
+  {"q": "Bila harga naik dan permintaan tetap, pendapatan penjual...", "o": ["Turun", "Cenderung naik", "Nol", "Tidak berubah"], "a": 1, "e": "Pendapatan = harga × jumlah."},
+  {"q": "Pasar yang sempurna ditandai dengan...", "o": ["Tidak ada pembeli", "Satu penjual", "Dua penjual", "Banyak penjual dan pembeli"], "a": 3, "e": "Persaingan sempurna."},
+  {"q": "Bank Indonesia menaikkan suku bunga acuan, dampaknya terhadap kredit adalah...", "o": ["Bunga kredit cenderung naik", "Bunga kredit turun", "Kredit gratis", "Tidak ada kredit"], "a": 0, "e": "Transmisi moneter."},
+  {"q": "Biaya total = ...", "o": ["Biaya tetap - variabel", "Biaya tetap + biaya variabel", "Pendapatan - laba", "Biaya variabel saja"], "a": 1, "e": "Rumus."},
+  {"q": "Contoh pajak daerah adalah...", "o": ["PPN", "PPh", "Pajak kendaraan bermotor", "Bea cukai"], "a": 2, "e": "Pajak provinsi."}
+ ]
+}
