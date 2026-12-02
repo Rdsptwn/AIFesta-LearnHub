@@ -1,0 +1,31 @@
+{
+ "id": "utbk-pk",
+ "title": "UTBK SNBT: Pengetahuan Kuantitatif",
+ "category": "utbk",
+ "desc": "PK: hitungan, perbandingan, peluang, dan data.",
+ "minutes": 20,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Pengetahuan kuantitatif",
+   0
+  ]
+ ],
+ "questions": [
+  {"q": "Hasil dari 12 × 15 − 20 × 4 adalah...", "o": ["140", "60", "100", "160", "120"], "a": 2, "e": "12 × 15 = 180, 20 × 4 = 80, selisih 100."},
+  {"q": "Jika 3x + 5 = 20, nilai x² + 1 adalah...", "o": ["36", "26", "10", "16", "25"], "a": 1, "e": "3x = 15 sehingga x = 5; x² + 1 = 26."},
+  {"q": "Rata-rata lima bilangan adalah 12. Jika satu bilangan 8 dihapus, rata-rata sisanya adalah...", "o": ["15", "14", "12", "11", "13"], "a": 4, "e": "Jumlah = 60; sisa 52 dibagi 4 = 13."},
+  {"q": "Sebuah barang didiskon 20% lalu 10%. Total potongan dari harga awal adalah...", "o": ["25%", "29%", "27%", "28%", "30%"], "a": 3, "e": "0,8 × 0,9 = 0,72 sehingga potongan 28%."},
+  {"q": "Perbandingan umur ayah dan anak 7 : 2. Selisih umur 30 tahun. Umur anak adalah...", "o": ["12", "10", "6", "14", "15"], "a": 0, "e": "Selisih 5 bagian = 30, 1 bagian = 6, anak = 12."},
+  {"q": "Sebuah mobil menempuh 180 km dalam 3 jam. Kecepatan rata-rata jika waktu menjadi 4 jam dengan jarak yang sama adalah...", "o": ["55", "50", "45", "40", "60"], "a": 2, "e": "180/4 = 45 km/jam."},
+  {"q": "Luas persegi panjang 96 cm² dan lebarnya 8 cm. Kelilingnya adalah...", "o": ["48", "40", "52", "20", "36"], "a": 1, "e": "Panjang = 12; keliling = 2(12 + 8) = 40."},
+  {"q": "Nilai dari 2⁵ + 3³ − 4² adalah...", "o": ["43", "45", "47", "39", "41"], "a": 0, "e": "32 + 27 − 16 = 43."},
+  {"q": "Jika 40% dari suatu bilangan adalah 28, bilangan itu adalah...", "o": ["112", "60", "72", "70", "11.2"], "a": 3, "e": "28/0,4 = 70."},
+  {"q": "Bilangan prima antara 20 dan 40 berjumlah...", "o": ["100", "130", "91", "118", "120"], "a": 4, "e": "23 + 29 + 31 + 37 = 120."},
+  {"q": "Nilai dari (3/4 + 1/6) : 1/3 adalah...", "o": ["11/4", "11/12", "5/2", "3", "7/4"], "a": 0, "e": "3/4 + 1/6 = 11/12; dibagi 1/3 menjadi 11/4."},
+  {"q": "Jika a : b = 2 : 3 dan b : c = 4 : 5, maka a : c adalah...", "o": ["2 : 5", "8 : 15", "6 : 5", "8 : 12", "4 : 15"], "a": 1, "e": "a:b = 8:12 dan b:c = 12:15, sehingga a:c = 8:15."},
+  {"q": "Tiga bilangan berurutan berjumlah 75. Bilangan terbesar adalah...", "o": ["28", "24", "26", "27", "25"], "a": 2, "e": "Tengah 25, terbesar 26."},
+  {"q": "Dua dadu dilempar. Peluang jumlah mata dadu 7 adalah...", "o": ["5/36", "1/12", "1/4", "1/9", "1/6"], "a": 4, "e": "Ada 6 kombinasi dari 36, peluang 6/36 = 1/6."},
+  {"q": "Sebuah tangki berisi 300 liter, dikuras 2/5 bagian lalu ditambah 50 liter. Isi akhir adalah...", "o": ["200", "180", "250", "230", "260"], "a": 3, "e": "300 − 120 = 180; 180 + 50 = 230."}
+ ]
+}

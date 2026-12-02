@@ -1,0 +1,31 @@
+{
+ "id": "utbk-penalaran-matematika",
+ "title": "UTBK SNBT: Penalaran Matematika",
+ "category": "utbk",
+ "desc": "Soal cerita, aljabar, barisan, geometri, dan peluang.",
+ "minutes": 20,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Penalaran matematika",
+   0
+  ]
+ ],
+ "questions": [
+  {"q": "Sebuah toko menjual 3 pensil dan 2 buku Rp17.000, sedangkan 2 pensil dan 3 buku Rp18.000. Harga 1 pensil adalah...", "o": ["Rp3.500", "Rp5.000", "Rp4.000", "Rp3.000", "Rp2.000"], "a": 3, "e": "Dari 3p + 2b = 17000 dan 2p + 3b = 18000 diperoleh p = 3000 dan b = 4000."},
+  {"q": "Jumlah dua bilangan 25 dan hasil kalinya 144. Selisih kedua bilangan adalah...", "o": ["7", "5", "13", "11", "9"], "a": 0, "e": "Bilangannya 16 dan 9; selisih 7."},
+  {"q": "Sebuah bola dijatuhkan dari ketinggian 8 m dan memantul setinggi 3/4 tinggi sebelumnya. Tinggi pantulan kedua adalah...", "o": ["3 m", "6 m", "5 m", "4 m", "4,5 m"], "a": 4, "e": "Pantul pertama 6 m, kedua 6 × 3/4 = 4,5 m."},
+  {"q": "Suku ke-10 barisan aritmetika 5, 8, 11, ... adalah...", "o": ["30", "32", "35", "38", "29"], "a": 1, "e": "U10 = 5 + 9×3 = 32."},
+  {"q": "Jumlah 8 suku pertama deret 2, 4, 8, ... adalah...", "o": ["256", "1022", "510", "512", "254"], "a": 2, "e": "Deret geometri: 2(2⁸ − 1)/(2 − 1) = 510."},
+  {"q": "Garis y = 2x + 3 memotong sumbu Y di titik...", "o": ["(0, 3)", "(3, 0)", "(0, −3)", "(0, 2)", "(2, 3)"], "a": 0, "e": "Pada x = 0, y = 3."},
+  {"q": "Jika f(x) = 3x − 2 dan g(x) = x², nilai (f∘g)(2) adalah...", "o": ["4", "12", "16", "10", "6"], "a": 3, "e": "g(2) = 4; f(4) = 10."},
+  {"q": "Panjang diagonal persegi dengan sisi 10 cm adalah...", "o": ["10√3 cm", "10√2 cm", "20 cm", "10 cm", "5√2 cm"], "a": 1, "e": "d = s√2."},
+  {"q": "Sebuah pekerjaan selesai oleh A dalam 6 hari dan B dalam 12 hari. Jika bekerja bersama, selesai dalam...", "o": ["5 hari", "9 hari", "3 hari", "6 hari", "4 hari"], "a": 4, "e": "1/6 + 1/12 = 1/4 sehingga 4 hari."},
+  {"q": "Dalam kantong ada 5 bola merah dan 3 biru. Dua bola diambil tanpa pengembalian. Peluang keduanya merah adalah...", "o": ["3/14", "1/2", "5/14", "5/16", "25/64"], "a": 2, "e": "5/8 × 4/7 = 20/56 = 5/14."},
+  {"q": "Nilai maksimum fungsi f(x) = −x² + 6x − 5 adalah...", "o": ["3", "5", "4", "9", "6"], "a": 2, "e": "Puncak di x = 3, f(3) = −9 + 18 − 5 = 4."},
+  {"q": "Jumlah akar-akar persamaan x² − 7x + 10 = 0 adalah...", "o": ["−7", "10", "2", "5", "7"], "a": 4, "e": "Jumlah akar = −b/a = 7."},
+  {"q": "Sebuah kerucut berjari-jari 3 cm dan tinggi 4 cm. Panjang garis pelukisnya adalah...", "o": ["4 cm", "7 cm", "6 cm", "5 cm", "√7 cm"], "a": 3, "e": "s = √(3² + 4²) = 5."},
+  {"q": "Median dari data 4, 8, 6, 10, 12 adalah...", "o": ["6", "8", "9", "7", "10"], "a": 1, "e": "Diurutkan 4, 6, 8, 10, 12; tengahnya 8."},
+  {"q": "Modal Rp1.000.000 dibungakan tunggal 6% per tahun selama 2 tahun. Total uang menjadi...", "o": ["Rp1.120.000", "Rp1.123.600", "Rp1.200.000", "Rp1.060.000", "Rp1.012.000"], "a": 0, "e": "Bunga = 1.000.000 × 6% × 2 = 120.000."}
+ ]
+}

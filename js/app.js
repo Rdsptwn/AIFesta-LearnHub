@@ -11,7 +11,7 @@ import { arab } from './arab.js';
 import { lembarPage, lembarTiles } from './lembar.js';
 
 const CATS = {
-  sekolah: 'Sekolah & kuliah', psikotes: 'Psikotes', bumn: 'BUMN', cpns: 'CPNS', pppk: 'PPPK', toefl: 'TOEFL', luar: 'Luar negeri'
+  sekolah: 'Sekolah & kuliah', psikotes: 'Psikotes', bumn: 'BUMN', cpns: 'CPNS', pppk: 'PPPK', utbk: 'UTBK SNBT', toefl: 'TOEFL', luar: 'Luar negeri'
 };
 const KELAS = { SD: [1, 2, 3, 4, 5, 6], SMP: [7, 8, 9], SMA: [10, 11, 12] };
 const GRUP = { SMA: ['SMA', 'SMK', 'SMA/SMK'] };

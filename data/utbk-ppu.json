@@ -1,0 +1,39 @@
+{
+ "id": "utbk-ppu",
+ "title": "UTBK SNBT: Pengetahuan dan Pemahaman Umum",
+ "category": "utbk",
+ "desc": "PPU: kosakata, ejaan, dan pemahaman makna.",
+ "minutes": 15,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Kosakata dan makna",
+   0
+  ],
+  [
+   "Ejaan dan bentuk kata",
+   7
+  ],
+  [
+   "Pemahaman umum",
+   11
+  ]
+ ],
+ "questions": [
+  {"q": "Sinonim kata 'efektif' adalah...", "o": ["Tidak berguna", "Rumit", "Lambat", "Mahal", "Berhasil guna"], "a": 4, "e": "Efektif berarti berhasil guna."},
+  {"q": "Antonim kata 'transparan' adalah...", "o": ["Terbuka", "Jernih", "Bening", "Tertutup", "Nyata"], "a": 3, "e": "Transparan berarti tembus pandang atau terbuka; lawannya tertutup."},
+  {"q": "Makna kata 'kredibel' adalah...", "o": ["Mudah marah", "Berlebihan", "Dapat dipercaya", "Berbahaya", "Kuno"], "a": 2, "e": "Kredibel berarti dapat dipercaya."},
+  {"q": "Padanan kata 'urgensi' dalam kalimat 'Urgensi pembangunan jembatan itu sangat tinggi' adalah...", "o": ["Kepentingan mendesak", "Keuntungan", "Kelambatan", "Kesulitan", "Keindahan"], "a": 0, "e": "Urgensi berarti hal yang sangat penting dan mendesak."},
+  {"q": "Arti ungkapan 'berat sebelah' adalah...", "o": ["Sebelah kanan", "Tidak adil", "Seimbang", "Ringan", "Sangat berat"], "a": 1, "e": "Berat sebelah berarti memihak atau tidak adil."},
+  {"q": "Kata 'mitigasi' paling tepat dipakai dalam kalimat...", "o": ["Mereka menari mitigasi di pesta.", "Ia membeli mitigasi di toko.", "Mitigasi itu sangat manis.", "Mitigasi berlari kencang.", "Pemerintah menyusun mitigasi untuk mengurangi dampak bencana."], "a": 4, "e": "Mitigasi berarti upaya mengurangi risiko bencana."},
+  {"q": "Lawan kata 'konsisten' adalah...", "o": ["Setia", "Tetap", "Berubah-ubah", "Taat", "Teguh"], "a": 2, "e": "Konsisten berarti tetap pada pendirian; lawannya berubah-ubah."},
+  {"q": "Kata baku yang benar adalah...", "o": ["Analis is", "Analysis", "Analises", "Analisis", "Analisa"], "a": 3, "e": "Bentuk baku: analisis."},
+  {"q": "Penulisan nama tempat membeli obat yang baku adalah...", "o": ["Apotik", "Apotek", "Apothek", "Apoteck", "Apotex"], "a": 1, "e": "Bentuk baku: apotek."},
+  {"q": "Penulisan kata depan yang benar terdapat pada kalimat...", "o": ["Di samping rumah itu ada kebun.", "di-samping rumah itu ada kebun.", "Di sampingrumah itu ada kebun.", "Disamping rumah itu ada kebun.", "Disampingrumah itu ada kebun."], "a": 0, "e": "Di sebagai kata depan ditulis terpisah."},
+  {"q": "Imbuhan yang tepat untuk melengkapi 'Ia ... buku itu di meja' adalah...", "o": ["meletakan", "melatakkan", "meletakkan", "melatakan", "meletakkan-nya"], "a": 2, "e": "Bentuk baku: meletakkan."},
+  {"q": "Pernyataan yang merupakan fakta adalah...", "o": ["Semoga Indonesia aman.", "Indonesia kurang indah.", "Indonesia pasti menjadi negara terkaya.", "Indonesia merdeka pada 17 Agustus 1945.", "Menurutku Indonesia terlalu luas."], "a": 3, "e": "Fakta dapat dibuktikan kebenarannya."},
+  {"q": "Kata 'asumsi' paling tepat bermakna...", "o": ["Dugaan yang dianggap benar", "Bukti ilmiah", "Kesimpulan akhir", "Kebenaran mutlak", "Hasil perhitungan"], "a": 0, "e": "Asumsi adalah dugaan atau anggapan dasar."},
+  {"q": "Pernyataan 'Kerja keras adalah kunci sukses' termasuk jenis kalimat...", "o": ["Perintah", "Opini yang bermakna umum", "Fakta ilmiah", "Pertanyaan", "Seruan"], "a": 1, "e": "Pernyataan itu penilaian atau pandangan umum."},
+  {"q": "Jika seseorang 'angkat tangan' dalam menghadapi masalah, ia...", "o": ["Bersemangat", "Memberi salam", "Meminta izin", "Mengangkat beban", "Menyerah"], "a": 4, "e": "Angkat tangan berarti menyerah."}
+ ]
+}

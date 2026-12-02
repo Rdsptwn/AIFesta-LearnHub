@@ -1,0 +1,39 @@
+{
+ "id": "utbk-simulasi",
+ "title": "UTBK SNBT: simulasi lengkap 7 subtes",
+ "category": "utbk",
+ "desc": "Simulasi penuh dengan urutan subtes UTBK: Penalaran Umum, PPU, PBM, PK, Literasi Indonesia, Literasi Inggris, Penalaran Matematika. Soalnya tetap dan berurutan.",
+ "minutes": 130,
+ "source": "AIFesta LearnHub",
+ "combine": [
+  {
+   "bank": "utbk-penalaran-umum",
+   "sec": "Penalaran Umum"
+  },
+  {
+   "bank": "utbk-ppu",
+   "sec": "Pengetahuan dan Pemahaman Umum"
+  },
+  {
+   "bank": "utbk-pbm",
+   "sec": "Pemahaman Bacaan dan Menulis"
+  },
+  {
+   "bank": "utbk-pk",
+   "sec": "Pengetahuan Kuantitatif"
+  },
+  {
+   "bank": "utbk-literasi-indonesia",
+   "sec": "Literasi Bahasa Indonesia"
+  },
+  {
+   "bank": "utbk-literasi-inggris",
+   "sec": "Literasi Bahasa Inggris"
+  },
+  {
+   "bank": "utbk-penalaran-matematika",
+   "sec": "Penalaran Matematika"
+  }
+ ],
+ "questions": []
+}

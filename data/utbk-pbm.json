@@ -1,0 +1,39 @@
+{
+ "id": "utbk-pbm",
+ "title": "UTBK SNBT: Pemahaman Bacaan dan Menulis",
+ "category": "utbk",
+ "desc": "PBM: kalimat efektif, ejaan, paragraf, dan struktur kalimat.",
+ "minutes": 15,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Kalimat efektif dan ejaan",
+   0
+  ],
+  [
+   "Paragraf",
+   5
+  ],
+  [
+   "Struktur kalimat",
+   9
+  ]
+ ],
+ "questions": [
+  {"q": "Kalimat yang efektif adalah...", "o": ["Rapat itu adalah dimulai pukul 09.00.", "Rapat dimulai pada pukul 09.00 pagi hari.", "Rapat itu dimulai pada jam sekitar pukul 09.00.", "Rapat dimulai daripada pukul 09.00.", "Rapat dimulai pukul 09.00."], "a": 4, "e": "Efektif: singkat, jelas, tidak mubazir."},
+  {"q": "Penulisan huruf kapital yang benar adalah...", "o": ["Ia berasal dari Jawa tengah.", "Ia berasal dari jawa tengah.", "ia berasal dari Jawa Tengah.", "Ia berasal dari Jawa Tengah.", "Ia Berasal Dari Jawa Tengah."], "a": 3, "e": "Nama geografi diawali huruf kapital."},
+  {"q": "Tanda baca yang tepat untuk melengkapi 'Ibu membeli apel__ jeruk__ dan mangga.' adalah...", "o": ["titik", "tanda seru", "koma", "tanda tanya", "titik dua"], "a": 2, "e": "Rincian dipisah koma."},
+  {"q": "Kalimat yang tidak baku adalah...", "o": ["Saya telah mengerjakan tugas itu.", "Saya sedang mengerjakan tugas itu.", "Tugas itu saya kerjakan.", "Saya akan mengerjakan tugas itu.", "Saya sudah ngerjain tugas itu."], "a": 0, "e": "Ngerjain adalah bentuk tidak baku."},
+  {"q": "Pasangan kata berikut yang benar penulisannya adalah...", "o": ["Merobah dan sistem", "Mengubah dan sistem", "Mengubah dan sistim", "Merubah dan sistem", "Merubah dan sistim"], "a": 1, "e": "Bentuk baku: mengubah dan sistem."},
+  {"q": "Kalimat topik pada paragraf biasanya terletak...", "o": ["Tidak ada", "Selalu di tengah", "Selalu di akhir", "Hanya pada judul", "Di awal (deduktif) atau di akhir (induktif)"], "a": 4, "e": "Gagasan utama dapat di awal atau di akhir paragraf."},
+  {"q": "Paragraf yang dimulai dengan kalimat utama dan diikuti penjelas disebut paragraf...", "o": ["Deskriptif", "Campuran", "Deduktif", "Naratif", "Induktif"], "a": 2, "e": "Deduktif: umum ke khusus."},
+  {"q": "Kata penghubung yang tepat untuk menyatakan sebab: 'Ia terlambat ... hujan deras.' adalah...", "o": ["sehingga", "tetapi", "agar", "karena", "meskipun"], "a": 3, "e": "Karena menyatakan sebab."},
+  {"q": "Kata penghubung antarkalimat yang menyatakan pertentangan adalah...", "o": ["Oleh karena itu", "Namun", "Selanjutnya", "Jadi", "Selain itu"], "a": 1, "e": "Namun menyatakan pertentangan."},
+  {"q": "Kalimat yang memiliki subjek dan predikat jelas adalah...", "o": ["Adik membaca buku.", "Yang sedang membaca.", "Di perpustakaan kota.", "Membaca buku di perpustakaan.", "Untuk belajar."], "a": 0, "e": "Adik (S) membaca (P) buku (O)."},
+  {"q": "Kalimat majemuk bertingkat ditandai oleh...", "o": ["Tanda koma saja", "Kata seru", "Konjungsi subordinatif seperti karena atau jika", "Konjungsi dan saja", "Tanda titik"], "a": 2, "e": "Subordinatif menghubungkan induk dan anak kalimat."},
+  {"q": "Perbaikan kalimat 'Para siswa-siswa sedang belajar' yang tepat adalah...", "o": ["Para siswa-siswa sedang belajarlah.", "Siswa para sedang belajar.", "Para siswa-siswa itu sedang belajar.", "Para siswa sedang belajar.", "Siswa-siswa para sedang belajar."], "a": 3, "e": "Para sudah menyatakan jamak."},
+  {"q": "Judul karangan yang efektif harus...", "o": ["Singkat, jelas, dan sesuai isi", "Berisi pertanyaan acak", "Panjang dan berbelit", "Penuh singkatan", "Tidak berhubungan"], "a": 0, "e": "Judul mencerminkan isi."},
+  {"q": "Kalimat yang menggunakan kata depan tepat adalah...", "o": ["Ia berbicara mengenai tentang lingkungan.", "Ia berbicara tentang lingkungan.", "Ia berbicara akan lingkungan.", "Ia berbicara perihal tentang lingkungan.", "Ia berbicara dari lingkungan."], "a": 1, "e": "Tentang menerangkan pokok pembicaraan."},
+  {"q": "Penulisan angka dengan huruf yang tepat di awal kalimat adalah...", "o": ["Tiga0 siswa hadir.", "30 siswa hadir.", "Tigapuluh siswa hadir.", "3 puluh siswa hadir.", "Tiga puluh siswa hadir."], "a": 4, "e": "Awal kalimat tidak dimulai angka."}
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "utbk-penalaran-umum",
+ "title": "UTBK SNBT: Penalaran Umum",
+ "category": "utbk",
+ "desc": "Penalaran umum: logika, penalaran kausal, dan data.",
+ "minutes": 20,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Penalaran logis",
+   0
+  ],
+  [
+   "Penalaran kausal",
+   8
+  ],
+  [
+   "Penalaran kuantitatif data",
+   11
+  ]
+ ],
+ "questions": [
+  {"q": "Semua pilot lulus tes kesehatan. Sebagian orang yang lulus tes kesehatan berusia di bawah 30. Simpulan yang pasti benar adalah...", "o": ["Tidak dapat ditentukan apakah ada pilot yang berusia di bawah 30", "Sebagian pilot tidak lulus tes", "Tidak ada pilot di bawah 30", "Semua orang di bawah 30 adalah pilot", "Semua pilot berusia di bawah 30"], "a": 0, "e": "Himpunan pilot termuat dalam yang lulus tes; irisan dengan usia di bawah 30 tidak dipastikan."},
+  {"q": "Jika hujan turun maka jalan basah. Jalan tidak basah. Simpulan yang valid adalah...", "o": ["Hujan turun", "Hujan tidak turun", "Tidak ada simpulan", "Jalan kering karena hujan", "Mungkin hujan turun"], "a": 1, "e": "Kontraposisi: jalan tidak basah berarti hujan tidak turun."},
+  {"q": "Lima orang A, B, C, D, E berbaris. A di depan B, C di belakang B, D di antara A dan B. Urutan dari depan yang mungkin adalah...", "o": ["A, D, C, B, E", "A, B, D, C, E", "A, D, B, C, E", "D, A, B, C, E", "B, D, A, C, E"], "a": 2, "e": "D harus di antara A dan B, lalu C setelah B: A, D, B, C."},
+  {"q": "Pernyataan: Semua mahasiswa teknik mahir matematika. Rina tidak mahir matematika. Simpulan yang benar adalah...", "o": ["Mahasiswa teknik tidak mahir", "Rina mahasiswa lain yang mahir", "Rina mahasiswa teknik", "Rina bukan mahasiswa teknik", "Tidak dapat disimpulkan"], "a": 3, "e": "Jika mahasiswa teknik pasti mahir, yang tidak mahir bukan mahasiswa teknik."},
+  {"q": "Pola 3, 6, 12, 24, ... suku berikutnya adalah...", "o": ["60", "30", "36", "42", "48"], "a": 4, "e": "Setiap suku dikali 2."},
+  {"q": "Pola huruf B, D, G, K, ... huruf berikutnya adalah...", "o": ["O", "Q", "P", "M", "N"], "a": 2, "e": "Selisih urutan +2, +3, +4, +5: K(11) + 5 = 16 yaitu P."},
+  {"q": "Tiga pernyataan: (1) Andi lebih tinggi daripada Budi. (2) Budi lebih tinggi daripada Cici. (3) Dedi lebih pendek daripada Cici. Siapa yang paling tinggi?", "o": ["Andi", "Budi", "Cici", "Dedi", "Tidak dapat ditentukan"], "a": 0, "e": "Urutan tinggi: Andi > Budi > Cici > Dedi."},
+  {"q": "Jika program berjalan, maka server aktif. Server aktif atau jaringan terputus. Server tidak aktif. Simpulan yang benar adalah...", "o": ["Tidak ada simpulan", "Server aktif", "Program berjalan", "Jaringan terputus dan program tidak berjalan", "Jaringan tidak terputus"], "a": 3, "e": "Server tidak aktif sehingga program tidak berjalan dan jaringan terputus."},
+  {"q": "Dari argumen: 'Kota X macet karena banyak kendaraan.' Penguat yang paling relevan adalah...", "o": ["Penduduk Kota X ramah", "Jumlah kendaraan di Kota X naik 30% dalam dua tahun", "Kota X memiliki banyak taman", "Kota X berdiri sejak abad lalu", "Harga makanan di Kota X murah"], "a": 1, "e": "Data jumlah kendaraan menguatkan penyebab kemacetan."},
+  {"q": "Sebuah iklan menyatakan 'Produk ini terbaik karena dipakai banyak orang.' Kelemahan argumen tersebut adalah...", "o": ["Banyak orang tidak suka iklan", "Produk itu mahal", "Iklan terlalu panjang", "Tidak ada kelemahan", "Popularitas belum tentu membuktikan mutu"], "a": 4, "e": "Argumen ad populum mengandalkan jumlah pengguna sebagai bukti mutu."},
+  {"q": "Penelitian: siswa yang sarapan memiliki nilai lebih tinggi. Simpulan paling hati-hati adalah...", "o": ["Siswa tanpa sarapan pasti bodoh", "Sarapan tidak berpengaruh", "Sarapan pasti menaikkan nilai", "Sarapan berkaitan dengan nilai yang lebih tinggi, tetapi sebabnya perlu diteliti", "Nilai tinggi menyebabkan sarapan"], "a": 3, "e": "Korelasi belum membuktikan sebab-akibat."},
+  {"q": "Tabel: Toko A menjual 120 unit di bulan 1 dan 150 di bulan 2. Toko B menjual 100 di bulan 1 dan 140 di bulan 2. Kenaikan persentase terbesar dimiliki...", "o": ["Toko B (30%)", "Toko A (30%)", "Toko B (40%)", "Toko A (25%)", "Sama besar"], "a": 2, "e": "A naik 30/120 = 25%; B naik 40/100 = 40%."},
+  {"q": "Jika harga naik 25% dan penjualan turun 20%, pendapatan berubah menjadi...", "o": ["Naik 5%", "Turun 10%", "Naik 10%", "Turun 5%", "Tetap sama (100%)"], "a": 4, "e": "1,25 × 0,8 = 1,0."},
+  {"q": "Tiga mesin menghasilkan 90 unit per jam bersama. Jika satu mesin berhenti dan sisanya sama cepat, hasil per jam menjadi...", "o": ["45", "60", "75", "80", "30"], "a": 1, "e": "Tiap mesin 30 unit; dua mesin 60."}
+ ]
+}
