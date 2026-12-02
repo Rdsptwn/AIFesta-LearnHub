@@ -1,0 +1,26 @@
+{
+ "id": "pppk24-umum-lengkap",
+ "title": "PPPK 2024 umum lengkap (100 soal)",
+ "category": "pppk",
+ "desc": "Paket penuh PPPK non-guru: Manajerial 40, Sosial Kultural 30, Wawancara 30, berurutan dalam 100 menit. Soalnya tetap, jadi skor bisa dibandingkan.",
+ "minutes": 100,
+ "source": "AIFesta LearnHub",
+ "combine": [
+  {
+   "bank": "pppk24-manajerial",
+   "sec": "Manajerial",
+   "n": 40
+  },
+  {
+   "bank": "pppk24-sosbud",
+   "sec": "Sosial Kultural",
+   "n": 30
+  },
+  {
+   "bank": "pppk24-wawancara",
+   "sec": "Wawancara",
+   "n": 30
+  }
+ ],
+ "questions": []
+}
