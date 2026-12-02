@@ -114,12 +114,12 @@ function catalog(cat, level, kelas) {
   const chips = [['', 'Semua'], ...Object.entries(CATS)];
   const chip = (hash, label, on) => `<a href="#/latihan/sekolah${hash}" ${on ? 'aria-current="page"' : ''}>${label}</a>`;
   view(`<section class="wrap">
-    <h1>Paket latihan</h1>
+    <div class="cat-head"><h1>Paket latihan</h1>
+    <label class="search"><span class="sr">Cari paket</span><input type="search" id="find" placeholder="Cari paket, misalnya deret atau AKHLAK"></label></div>
     <nav class="chips" aria-label="Kategori">${chips.map(([k, n]) => `<a href="#/latihan${k ? '/' + k : ''}" ${k === (cat || '') ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
     ${cat === 'sekolah' ? `<nav class="chips sub" aria-label="Tingkat">${['', 'TK', 'SD', 'SMP', 'SMA', 'Kuliah'].map(l => chip(l ? '/' + l : '', namaTingkat(l) || 'Semua tingkat', l === (level || ''))).join('')}</nav>` : ''}
     ${cat === 'sekolah' && KELAS[level] ? `<nav class="chips sub" aria-label="Kelas">${[0, ...KELAS[level]].map(k => chip(`/${level}${k ? '/' + k : ''}`, k ? `Kelas ${k}` : 'Semua kelas', k === (kelas || 0))).join('')}</nav>` : ''}
     ${level === 'TK' || kelas === 1 ? aktivitasLink() : ''}
-    <label class="search"><span class="sr">Cari paket</span><input type="search" id="find" placeholder="Cari paket, misalnya deret atau AKHLAK"></label>
     <ul class="packs" id="packs"></ul>
   </section>`, cat ? CATS[cat] : 'Latihan');
   // paket TK yang ditandai kelas 1 ikut tampil di SD
@@ -132,9 +132,9 @@ function catalog(cat, level, kelas) {
     document.getElementById('packs').innerHTML = found.map(b => {
       const best = bestOf(b.id);
       return `<li><a href="#/paket/${b.id}" data-cat="${b.category}">
-        <small>${CATS[b.category]}${b.level ? ' · ' + b.level : ''}${b.kelas ? `${b.level === 'TK' ? ' · SD' : ' ·'} kelas ${rentang(b.kelas)}` : ''}</small>
-        <b>${esc(b.title)}</b><span>${esc(b.desc)}</span>
-        <i>${size(b)} soal · ${b.minutes} menit${best >= 0 ? ` · <mark>terbaik ${best}%</mark>` : ''}</i></a></li>`;
+        <div><small>${CATS[b.category]}${b.level ? ' · ' + b.level : ''}${b.kelas ? `${b.level === 'TK' ? ' · SD' : ' ·'} kelas ${rentang(b.kelas)}` : ''}</small>
+        <b>${esc(b.title)}</b><span>${esc(b.desc)}</span></div>
+        <i><b>${size(b)}</b> soal<br>${b.minutes} menit${best >= 0 ? `<br><mark>terbaik ${best}%</mark>` : ''}</i></a></li>`;
     }).join('') || '<li class="empty">Tidak ada paket yang cocok. Coba kata lain atau pilih kategori Semua.</li>';
   };
   document.getElementById('find').oninput = e => draw(e.target.value);
@@ -417,7 +417,7 @@ async function peringkat(r) {
     if (r.sent) list = await ambil(r.id);
     else { list = (await kirim(r.id, r.rec)).list; store.set('ah-result', { ...r, sent: true }); }
   } catch (e) {
-    if (box?.isConnected) box.innerHTML = `<p class="note">Skor belum terkirim ke peringkat (${esc(e.message)}). Muat ulang halaman ini untuk mencoba lagi.</p>`;
+    if (box?.isConnected) box.innerHTML = '';
     return;
   }
   if (!list.some(x => x.id === r.rec.id)) list.push(r.rec);
@@ -491,12 +491,16 @@ function route() {
   (pages[page] || notFound)();
 }
 
-document.getElementById('theme').onclick = () => {
-  const root = document.documentElement;
-  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-  root.dataset.theme = dark ? 'light' : 'dark';
-  try { localStorage.setItem('ah-theme', root.dataset.theme); } catch { /* mode privat */ }
+const isDark = () => { const t = document.documentElement.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; };
+const markTheme = () => document.querySelectorAll('.theme-seg button').forEach(x => x.setAttribute('aria-pressed', String((x.dataset.t === 'dark') === isDark())));
+document.querySelector('.theme-seg').onclick = e => {
+  const t = e.target.closest('button')?.dataset.t;
+  if (!t) return;
+  document.documentElement.dataset.theme = t;
+  try { localStorage.setItem('ah-theme', t); } catch { /* mode privat */ }
+  markTheme();
 };
+markTheme();
 document.querySelector('.skip').onclick = e => { e.preventDefault(); main.focus(); };
 
 async function load() {
