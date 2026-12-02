@@ -1,0 +1,96 @@
+{
+ "id": "smk-akuntansi-siklus",
+ "title": "SMK Akuntansi: siklus akuntansi (50 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Persamaan akuntansi, jurnal, penyesuaian, laporan keuangan, perusahaan dagang, dan pajak dasar. Cocok untuk Akuntansi dan Keuangan Lembaga.",
+ "minutes": 50,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Persamaan akuntansi",
+   0
+  ],
+  [
+   "Jurnal dan buku besar",
+   8
+  ],
+  [
+   "Penyesuaian dan neraca saldo",
+   18
+  ],
+  [
+   "Laporan keuangan",
+   26
+  ],
+  [
+   "Perusahaan dagang",
+   34
+  ],
+  [
+   "Kas, bank, dan pajak",
+   42
+  ],
+  [
+   "Penutupan dan siklus akuntansi",
+   46
+  ]
+ ],
+ "questions": [
+  {"q": "Hubungan antara aset, kewajiban, dan modal dinyatakan dengan persamaan...", "o": ["Aset + Modal = Kewajiban", "Aset = Kewajiban + Modal", "Modal = Aset + Kewajiban", "Kewajiban = Aset + Modal", "Aset = Modal − Kewajiban"], "a": 1, "e": "Aset dibiayai oleh kewajiban dan modal."},
+  {"q": "Perusahaan memiliki aset Rp80.000.000 dan kewajiban Rp30.000.000. Modalnya adalah...", "o": ["Rp80.000.000", "Rp110.000.000", "Rp20.000.000", "Rp50.000.000", "Rp30.000.000"], "a": 3, "e": "Modal = aset − kewajiban = 80 − 30 = 50 juta."},
+  {"q": "Contoh akun yang termasuk aset lancar adalah...", "o": ["Pendapatan", "Modal", "Piutang usaha", "Peralatan", "Utang usaha"], "a": 2, "e": "Piutang usaha adalah aset lancar karena segera tertagih."},
+  {"q": "Contoh akun kewajiban jangka pendek adalah...", "o": ["Prive", "Beban gaji", "Perlengkapan", "Kas", "Utang usaha"], "a": 4, "e": "Utang usaha harus dilunasi dalam waktu dekat."},
+  {"q": "Pemilik menarik uang kas untuk keperluan pribadi. Transaksi ini dicatat pada akun...", "o": ["Prive", "Pendapatan", "Modal awal", "Beban gaji", "Utang"], "a": 0, "e": "Pengambilan pribadi pemilik dicatat sebagai prive dan mengurangi modal."},
+  {"q": "Pembelian peralatan secara tunai akan...", "o": ["Mengurangi modal", "Menambah modal", "Menambah peralatan dan mengurangi kas", "Menambah peralatan dan menambah utang", "Menambah pendapatan"], "a": 2, "e": "Hanya komposisi aset yang berubah."},
+  {"q": "Akun yang saldo normalnya di sisi kredit adalah...", "o": ["Pendapatan", "Beban gaji", "Kas", "Prive", "Peralatan"], "a": 0, "e": "Pendapatan, kewajiban, dan modal bersaldo normal kredit."},
+  {"q": "Akun yang saldo normalnya di sisi debit adalah...", "o": ["Pendapatan jasa", "Utang bank", "Modal", "Utang usaha", "Beban listrik"], "a": 4, "e": "Aset, beban, dan prive bersaldo normal debit."},
+  {"q": "Mencatat transaksi pertama kali ke dalam jurnal disebut...", "o": ["Pemindahbukuan", "Penutupan", "Pelaporan", "Penjurnalan", "Penyesuaian"], "a": 3, "e": "Penjurnalan adalah pencatatan awal transaksi."},
+  {"q": "Memindahkan catatan dari jurnal ke buku besar disebut...", "o": ["Penutupan", "Posting", "Penyesuaian", "Penjurnalan", "Pelaporan"], "a": 1, "e": "Posting atau pemindahbukuan."},
+  {"q": "Jurnal untuk menerima pendapatan jasa secara tunai Rp2.000.000 adalah...", "o": ["Debit Piutang, kredit Kas", "Debit Beban, kredit Kas", "Debit Pendapatan jasa, kredit Kas", "Debit Kas, kredit Utang", "Debit Kas, kredit Pendapatan jasa"], "a": 4, "e": "Kas bertambah (debit), pendapatan bertambah (kredit)."},
+  {"q": "Membayar gaji karyawan Rp3.000.000 tunai dijurnal...", "o": ["Debit Utang, kredit Kas", "Debit Kas, kredit Beban gaji", "Debit Modal, kredit Kas", "Debit Beban gaji, kredit Kas", "Debit Gaji, kredit Utang"], "a": 3, "e": "Beban bertambah (debit), kas berkurang (kredit)."},
+  {"q": "Membeli perlengkapan secara kredit Rp500.000 dijurnal...", "o": ["Debit Utang usaha, kredit Kas", "Debit Kas, kredit Perlengkapan", "Debit Perlengkapan, kredit Utang usaha", "Debit Perlengkapan, kredit Kas", "Debit Beban, kredit Utang"], "a": 2, "e": "Aset bertambah, utang bertambah."},
+  {"q": "Pemilik menyetor modal tunai Rp10.000.000. Jurnalnya...", "o": ["Debit Kas, kredit Modal", "Debit Prive, kredit Kas", "Debit Modal, kredit Kas", "Debit Kas, kredit Pendapatan", "Debit Aset, kredit Prive"], "a": 0, "e": "Kas bertambah, modal bertambah."},
+  {"q": "Bentuk buku besar yang paling sederhana adalah bentuk...", "o": ["Berkolom dua", "T (skontro)", "Bulanan", "Berkolom empat", "Matriks"], "a": 1, "e": "Bentuk T memisahkan debit di kiri dan kredit di kanan."},
+  {"q": "Ayat jurnal yang jumlah debit dan kreditnya tidak sama berarti...", "o": ["Transaksi benar", "Perusahaan untung", "Terjadi kesalahan pencatatan", "Perusahaan rugi", "Neraca seimbang"], "a": 2, "e": "Prinsip dasar: debit harus sama dengan kredit."},
+  {"q": "Melunasi utang usaha Rp1.200.000 tunai. Jurnalnya...", "o": ["Debit Piutang, kredit Kas", "Debit Utang, kredit Pendapatan", "Debit Kas, kredit Utang usaha", "Debit Beban, kredit Kas", "Debit Utang usaha, kredit Kas"], "a": 4, "e": "Utang berkurang (debit), kas berkurang (kredit)."},
+  {"q": "Menerima pelunasan piutang Rp800.000 tunai. Jurnalnya...", "o": ["Debit Piutang usaha, kredit Kas", "Debit Kas, kredit Modal", "Debit Kas, kredit Pendapatan", "Debit Kas, kredit Piutang usaha", "Debit Piutang, kredit Utang"], "a": 3, "e": "Kas bertambah, piutang berkurang."},
+  {"q": "Daftar saldo semua akun buku besar yang dibuat untuk menguji keseimbangan debit dan kredit adalah...", "o": ["Ikhtisar", "Neraca saldo", "Jurnal umum", "Neraca lajur", "Laba rugi"], "a": 1, "e": "Neraca saldo memuat saldo seluruh akun."},
+  {"q": "Jurnal penyesuaian dibuat pada...", "o": ["Akhir periode akuntansi", "Hanya saat rugi", "Setiap hari", "Awal periode", "Hanya saat untung"], "a": 0, "e": "Penyesuaian memastikan pendapatan dan beban sesuai periode."},
+  {"q": "Perlengkapan awal Rp1.000.000, sisa akhir Rp400.000. Beban perlengkapan adalah...", "o": ["Rp200.000", "Rp600.000", "Rp1.400.000", "Rp400.000", "Rp1.000.000"], "a": 1, "e": "Pemakaian = 1.000.000 − 400.000 = 600.000."},
+  {"q": "Sewa dibayar di muka Rp12.000.000 untuk 12 bulan. Setelah 3 bulan, beban sewa adalah...", "o": ["Rp9.000.000", "Rp12.000.000", "Rp1.000.000", "Rp4.000.000", "Rp3.000.000"], "a": 4, "e": "12 juta/12 × 3 = 3 juta."},
+  {"q": "Penyusutan peralatan Rp10.000.000, umur 5 tahun, nilai residu Rp0 (metode garis lurus), per tahun...", "o": ["Rp10.000.000", "Rp5.000.000", "Rp1.000.000", "Rp2.000.000", "Rp500.000"], "a": 3, "e": "10 juta / 5 = 2 juta per tahun."},
+  {"q": "Gaji yang belum dibayar pada akhir periode dicatat sebagai...", "o": ["Piutang gaji", "Prive", "Utang gaji", "Modal", "Pendapatan gaji"], "a": 2, "e": "Beban yang masih harus dibayar menimbulkan utang."},
+  {"q": "Akun yang termasuk akun nominal (sementara) adalah...", "o": ["Beban gaji", "Utang", "Modal", "Kas", "Peralatan"], "a": 0, "e": "Akun nominal: pendapatan dan beban, ditutup tiap akhir periode."},
+  {"q": "Akun yang termasuk akun riil (permanen) adalah...", "o": ["Ikhtisar laba rugi", "Peralatan", "Beban gaji", "Pendapatan jasa", "Beban sewa"], "a": 1, "e": "Akun riil tidak ditutup; saldonya dibawa ke periode berikutnya."},
+  {"q": "Laporan yang menunjukkan posisi aset, kewajiban, dan ekuitas pada suatu tanggal adalah...", "o": ["Laporan perubahan modal", "Laporan laba rugi", "Laporan arus kas", "Catatan", "Laporan posisi keuangan (neraca)"], "a": 4, "e": "Neraca menggambarkan posisi pada tanggal tertentu."},
+  {"q": "Laporan yang menunjukkan pendapatan dan beban selama periode adalah...", "o": ["Laporan laba rugi", "Neraca", "Perubahan modal", "Buku besar", "Arus kas"], "a": 0, "e": "Laba rugi: pendapatan dikurangi beban."},
+  {"q": "Pendapatan Rp25.000.000 dan beban Rp18.000.000. Laba bersihnya...", "o": ["Rp43.000.000", "Rp25.000.000", "Rp7.000.000", "Rp18.000.000", "Rp3.000.000"], "a": 2, "e": "25 − 18 = 7 juta."},
+  {"q": "Modal awal Rp40.000.000, laba Rp7.000.000, prive Rp2.000.000. Modal akhir...", "o": ["Rp49.000.000", "Rp47.000.000", "Rp33.000.000", "Rp45.000.000", "Rp35.000.000"], "a": 3, "e": "40 + 7 − 2 = 45 juta."},
+  {"q": "Urutan penyajian aset pada neraca dimulai dari...", "o": ["Aset yang paling likuid", "Aset tetap", "Aset yang paling lama", "Aset terbesar", "Aset tak berwujud"], "a": 0, "e": "Aset disusun dari yang paling mudah dicairkan."},
+  {"q": "Laporan perubahan modal menunjukkan perubahan akibat...", "o": ["Utang", "Kas masuk", "Piutang", "Persediaan", "Laba atau rugi, setoran, dan prive"], "a": 4, "e": "Perubahan modal dipengaruhi laba, setoran, dan prive."},
+  {"q": "Laporan arus kas mengelompokkan aktivitas menjadi operasi, investasi, dan...", "o": ["Penutupan", "Pembelian", "Penyesuaian", "Pendanaan", "Penjualan"], "a": 3, "e": "Operasi, investasi, pendanaan."},
+  {"q": "Jika total beban lebih besar dari total pendapatan maka perusahaan...", "o": ["Impas", "Mengalami rugi", "Tidak punya kas", "Mengalami laba", "Tidak punya modal"], "a": 1, "e": "Beban melebihi pendapatan menghasilkan rugi."},
+  {"q": "Pembelian barang dagang tunai Rp5.000.000 dijurnal dengan metode periodik...", "o": ["Debit Kas, kredit Pembelian", "Debit Persediaan, kredit Utang", "Debit Pembelian, kredit Kas", "Debit Beban, kredit Kas", "Debit Pembelian, kredit Utang"], "a": 2, "e": "Metode periodik memakai akun pembelian."},
+  {"q": "Harga pokok penjualan (periodik) dihitung dari...", "o": ["Persediaan awal + pembelian bersih − persediaan akhir", "Laba kotor − beban", "Penjualan − beban", "Pembelian − penjualan", "Persediaan akhir − awal"], "a": 0, "e": "HPP = persediaan awal + pembelian bersih − persediaan akhir."},
+  {"q": "Penjualan Rp30.000.000, HPP Rp20.000.000. Laba kotor...", "o": ["Rp5.000.000", "Rp20.000.000", "Rp50.000.000", "Rp30.000.000", "Rp10.000.000"], "a": 4, "e": "Laba kotor = penjualan − HPP = 10 juta."},
+  {"q": "Retur penjualan berarti...", "o": ["Beban gaji", "Barang yang dikembalikan penjual kepada pemasok", "Barang yang dikembalikan pembeli kepada penjual", "Biaya angkut", "Potongan harga"], "a": 2, "e": "Retur penjualan mengurangi penjualan."},
+  {"q": "Syarat pembayaran 2/10, n/30 berarti...", "o": ["Tidak ada diskon", "Diskon 2% jika dibayar dalam 10 hari, jatuh tempo 30 hari", "Diskon 10% jika dibayar dalam 2 hari", "Bunga 2% per 10 hari", "Pembayaran harus dalam 2 hari"], "a": 1, "e": "2/10 n/30: diskon 2% bila lunas dalam 10 hari."},
+  {"q": "Biaya angkut pembelian (FOB shipping point) ditanggung oleh...", "o": ["Penjual", "Bank", "Perusahaan angkutan", "Pembeli", "Pemerintah"], "a": 3, "e": "FOB shipping point: barang menjadi milik pembeli sejak dikirim."},
+  {"q": "Metode pencatatan persediaan yang memperbarui akun persediaan setiap transaksi adalah...", "o": ["Siklus", "Perpetual", "Periodik", "Tahunan", "Jurnal khusus"], "a": 1, "e": "Perpetual: persediaan diperbarui terus-menerus."},
+  {"q": "Barang dagang yang dibeli dengan harga Rp100.000/unit, 40 unit, retur 5 unit. Pembelian bersih...", "o": ["Rp4.500.000", "Rp4.000.000", "Rp3.000.000", "Rp3.500.000", "Rp500.000"], "a": 3, "e": "(40 − 5) × 100.000 = 3,5 juta."},
+  {"q": "Dokumen yang digunakan untuk mencocokkan saldo kas perusahaan dengan rekening koran adalah...", "o": ["Neraca saldo", "Jurnal penyesuaian", "Rekonsiliasi bank", "Faktur", "Buku besar"], "a": 2, "e": "Rekonsiliasi bank menyamakan catatan perusahaan dan bank."},
+  {"q": "Cek yang telah ditulis perusahaan tetapi belum dicairkan di bank disebut...", "o": ["Cek beredar", "Cek kosong", "Cek tunai", "Cek mundur", "Cek tolakan"], "a": 0, "e": "Cek beredar mengurangi saldo menurut bank nanti."},
+  {"q": "Tarif PPN umum di Indonesia pada 2026 yang berlaku untuk barang dan jasa kena pajak adalah...", "o": ["10%", "15%", "12%", "5%", "11%"], "a": 4, "e": "Tarif PPN 11% (dengan dasar pengenaan pajak sesuai ketentuan)."},
+  {"q": "Pajak Penghasilan (PPh) dikenakan atas...", "o": ["Barang mewah saja", "Barang impor saja", "Penghasilan yang diterima wajib pajak", "Kendaraan saja", "Tanah saja"], "a": 2, "e": "PPh dikenakan atas penghasilan."},
+  {"q": "Tahapan siklus akuntansi perusahaan jasa secara berurutan adalah...", "o": ["Buku besar, bukti, jurnal", "Neraca saldo, bukti, penutupan", "Laporan keuangan, jurnal, buku besar", "Penutupan, jurnal, laporan", "Bukti transaksi, jurnal, buku besar, neraca saldo, penyesuaian, laporan keuangan, penutupan"], "a": 4, "e": "Siklus dimulai dari bukti transaksi dan berakhir pada penutupan."},
+  {"q": "Jurnal penutup dibuat untuk menutup akun...", "o": ["Pendapatan dan beban", "Kas dan piutang", "Peralatan", "Utang dan modal", "Perlengkapan"], "a": 0, "e": "Akun nominal ditutup ke ikhtisar laba rugi."},
+  {"q": "Neraca saldo setelah penutupan hanya memuat akun...", "o": ["Prive saja", "Riil (permanen)", "Beban", "Pendapatan", "Nominal"], "a": 1, "e": "Setelah penutupan, akun nominal bersaldo nol."},
+  {"q": "Bukti transaksi penjualan yang diterima pembeli disebut...", "o": ["Neraca", "Laporan laba rugi", "Buku besar", "Faktur (invoice)", "Jurnal penutup"], "a": 3, "e": "Faktur menjadi bukti transaksi penjualan."}
+ ]
+}

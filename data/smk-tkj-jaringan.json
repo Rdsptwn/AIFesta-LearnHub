@@ -1,0 +1,92 @@
+{
+ "id": "smk-tkj-jaringan",
+ "title": "SMK TKJ: jaringan komputer (50 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Dasar jaringan, IP dan subnetting, perangkat, layanan, server Linux, dan keamanan. Sesuai kompetensi Teknik Komputer dan Jaringan.",
+ "minutes": 50,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Dasar jaringan",
+   0
+  ],
+  [
+   "Pengalamatan IP",
+   10
+  ],
+  [
+   "Perangkat dan media",
+   20
+  ],
+  [
+   "Layanan jaringan",
+   28
+  ],
+  [
+   "Administrasi server",
+   36
+  ],
+  [
+   "Keamanan jaringan",
+   44
+  ]
+ ],
+ "questions": [
+  {"q": "Model referensi OSI memiliki jumlah lapisan sebanyak...", "o": ["8", "4", "6", "7", "5"], "a": 3, "e": "OSI memiliki 7 lapisan: fisik, data link, jaringan, transport, sesi, presentasi, aplikasi."},
+  {"q": "Lapisan OSI yang bertanggung jawab atas pengalamatan logis (alamat IP) adalah lapisan...", "o": ["Session", "Physical", "Data link", "Transport", "Network"], "a": 4, "e": "Lapisan network (3) menangani pengalamatan IP dan routing."},
+  {"q": "Perangkat yang bekerja pada lapisan data link dan meneruskan frame berdasarkan alamat MAC adalah...", "o": ["Switch", "Repeater", "Router", "Hub", "Modem"], "a": 0, "e": "Switch meneruskan frame berdasarkan alamat MAC (lapisan 2)."},
+  {"q": "Protokol yang menjamin pengiriman data andal dengan handshake tiga arah adalah...", "o": ["ARP", "TCP", "IP", "UDP", "ICMP"], "a": 1, "e": "TCP bersifat connection-oriented dengan three-way handshake."},
+  {"q": "Topologi jaringan yang semua perangkatnya terhubung ke satu perangkat pusat disebut...", "o": ["Tree", "Mesh", "Star", "Bus", "Ring"], "a": 2, "e": "Topologi star memusatkan koneksi pada switch atau hub."},
+  {"q": "Jaringan yang mencakup area satu gedung atau kampus disebut...", "o": ["GAN", "LAN", "WAN", "PAN", "MAN"], "a": 1, "e": "LAN mencakup area terbatas seperti satu gedung."},
+  {"q": "Lapisan pada model TCP/IP yang setara dengan lapisan aplikasi, presentasi, dan sesi OSI adalah...", "o": ["Transport", "Physical", "Application", "Internet", "Network access"], "a": 2, "e": "Pada TCP/IP, tiga lapisan atas OSI digabung menjadi lapisan application."},
+  {"q": "Satuan data pada lapisan network adalah...", "o": ["Bit", "Frame", "Datagram sesi", "Paket", "Segmen"], "a": 3, "e": "Lapisan network menggunakan paket; data link memakai frame; transport memakai segmen."},
+  {"q": "Port standar untuk protokol HTTP adalah...", "o": ["80", "21", "443", "25", "22"], "a": 0, "e": "HTTP memakai port 80; HTTPS 443; FTP 21; SSH 22; SMTP 25."},
+  {"q": "Alamat fisik perangkat jaringan yang tertanam pada kartu jaringan disebut...", "o": ["Gateway", "Subnet", "Port", "IP address", "MAC address"], "a": 4, "e": "MAC address berukuran 48 bit dan unik untuk tiap kartu jaringan."},
+  {"q": "Berapa jumlah bit alamat IPv4?", "o": ["32", "128", "16", "64", "48"], "a": 0, "e": "IPv4 berukuran 32 bit, IPv6 128 bit."},
+  {"q": "Alamat 192.168.1.10 termasuk kelas...", "o": ["B", "E", "A", "C", "D"], "a": 3, "e": "Kelas C: oktet pertama 192–223."},
+  {"q": "Subnet mask default kelas C adalah...", "o": ["255.255.0.0", "255.255.255.128", "255.0.0.0", "255.255.255.255", "255.255.255.0"], "a": 4, "e": "Kelas C memakai /24 atau 255.255.255.0."},
+  {"q": "Notasi CIDR /26 setara dengan subnet mask...", "o": ["255.255.255.224", "255.255.255.0", "255.255.255.192", "255.255.255.128", "255.255.255.240"], "a": 2, "e": "/26 = 26 bit satu: 255.255.255.192."},
+  {"q": "Jumlah host yang dapat dipakai pada jaringan 192.168.1.0/24 adalah...", "o": ["253", "254", "256", "255", "252"], "a": 1, "e": "2^8 − 2 = 254 host (dikurangi alamat network dan broadcast)."},
+  {"q": "Alamat broadcast dari jaringan 192.168.10.0/24 adalah...", "o": ["192.168.10.1", "192.168.10.254", "192.168.10.0", "192.168.10.255", "192.168.255.255"], "a": 3, "e": "Broadcast /24 adalah oktet terakhir bernilai 255."},
+  {"q": "Jaringan 192.168.1.0/26 memiliki jumlah host valid sebanyak...", "o": ["62", "60", "64", "30", "126"], "a": 0, "e": "/26 menyisakan 6 bit host: 2^6 − 2 = 62."},
+  {"q": "Alamat IP yang termasuk alamat privat adalah...", "o": ["11.0.0.1", "172.16.5.4", "172.32.5.4", "8.8.8.8", "192.169.1.1"], "a": 1, "e": "Privat: 10.0.0.0/8, 172.16.0.0–172.31.255.255, dan 192.168.0.0/16."},
+  {"q": "Alamat loopback pada IPv4 adalah...", "o": ["192.168.0.1", "0.0.0.0", "127.0.0.1", "255.255.255.255", "169.254.0.1"], "a": 2, "e": "127.0.0.1 digunakan untuk menguji TCP/IP pada perangkat sendiri."},
+  {"q": "Jaringan 10.10.10.0/24 dibagi menjadi 2 subnet sama besar. Alamat network subnet kedua adalah...", "o": ["10.10.10.129", "10.10.10.192", "10.10.10.64", "10.10.10.127", "10.10.10.128"], "a": 4, "e": "Dua subnet sama besar berarti /25 dengan 128 alamat tiap subnet. Subnet kedua dimulai di .128."},
+  {"q": "Kabel UTP yang umum dipakai untuk Fast Ethernet 100 Mbps adalah kategori...", "o": ["Cat1", "Cat3", "Cat9", "Cat5", "Cat2"], "a": 3, "e": "Cat5 mendukung 100 Mbps; Cat5e dan Cat6 mendukung gigabit."},
+  {"q": "Susunan kabel straight-through standar T568B pada ujung pertama dimulai dengan warna...", "o": ["Biru", "Oranye", "Putih cokelat", "Putih hijau", "Putih oranye"], "a": 4, "e": "T568B: putih oranye, oranye, putih hijau, biru, putih biru, hijau, putih cokelat, cokelat."},
+  {"q": "Kabel crossover digunakan untuk menghubungkan...", "o": ["Router ke modem", "Dua perangkat sejenis seperti PC ke PC", "Switch ke access point", "PC ke printer jaringan", "PC ke switch"], "a": 1, "e": "Crossover menukar pasangan kirim dan terima untuk perangkat sejenis."},
+  {"q": "Alat untuk memasang konektor RJ45 pada kabel UTP adalah...", "o": ["Crimping tool", "Spleter", "Obeng", "Cable tester", "Multimeter"], "a": 0, "e": "Crimping tool menjepit konektor RJ45."},
+  {"q": "Alat untuk menguji sambungan kabel UTP adalah...", "o": ["Stripper", "Tang potong", "LAN tester", "Crimping tool", "Solder"], "a": 2, "e": "LAN tester memeriksa kontinuitas tiap pasangan kabel."},
+  {"q": "Panjang maksimum kabel UTP antara dua perangkat aktif adalah...", "o": ["200 meter", "1 kilometer", "50 meter", "500 meter", "100 meter"], "a": 4, "e": "Standar Ethernet UTP: maksimal 100 meter."},
+  {"q": "Media transmisi yang memakai cahaya dan kebal gangguan elektromagnetik adalah...", "o": ["Nirkabel", "Fiber optik", "STP", "Koaksial", "UTP"], "a": 1, "e": "Fiber optik mengirim cahaya dengan redaman rendah dan tahan interferensi."},
+  {"q": "Perangkat yang menghubungkan dua jaringan berbeda dan menentukan jalur paket adalah...", "o": ["Repeater", "NIC", "Router", "Bridge", "Hub"], "a": 2, "e": "Router bekerja pada lapisan network dan melakukan routing."},
+  {"q": "Saat kamu mengetik nama situs di peramban, layanan yang mencari alamat IP-nya adalah...", "o": ["DHCP", "NTP", "FTP", "DNS", "SMTP"], "a": 3, "e": "DNS memetakan nama domain ke IP."},
+  {"q": "Layanan yang memberikan alamat IP otomatis kepada klien adalah...", "o": ["DHCP", "SNMP", "DNS", "SSH", "HTTP"], "a": 0, "e": "DHCP mendistribusikan IP, gateway, dan DNS otomatis."},
+  {"q": "Protokol yang dipakai untuk mentransfer berkas antarkomputer adalah...", "o": ["SMTP", "FTP", "NTP", "SNMP", "ICMP"], "a": 1, "e": "FTP khusus untuk transfer berkas."},
+  {"q": "Protokol yang digunakan untuk mengirim surel adalah...", "o": ["POP3", "IMAP", "SMTP", "DNS", "HTTP"], "a": 2, "e": "SMTP mengirim; POP3 dan IMAP menerima."},
+  {"q": "Perintah untuk menguji konektivitas ke suatu host menggunakan ICMP adalah...", "o": ["route", "netstat", "ipconfig", "ping", "nslookup"], "a": 3, "e": "ping mengirim ICMP echo request."},
+  {"q": "Perintah untuk menampilkan jalur router yang dilewati paket adalah...", "o": ["traceroute", "ifconfig", "hostname", "arp", "ping"], "a": 0, "e": "traceroute (tracert di Windows) menampilkan hop satu per satu."},
+  {"q": "Port bawaan layanan SSH adalah...", "o": ["53", "25", "23", "21", "22"], "a": 4, "e": "SSH memakai port 22; Telnet 23."},
+  {"q": "Protokol yang aman untuk mengakses server jarak jauh dengan enkripsi adalah...", "o": ["SNMP", "Telnet", "FTP", "HTTP", "SSH"], "a": 4, "e": "SSH mengenkripsi sesi, sedangkan Telnet mengirim teks polos."},
+  {"q": "Perintah Linux untuk menampilkan isi direktori adalah...", "o": ["ls", "rm", "pwd", "cd", "mkdir"], "a": 0, "e": "ls (list) menampilkan isi direktori."},
+  {"q": "Perintah Linux untuk berpindah direktori adalah...", "o": ["ls", "cp", "cd", "cat", "mv"], "a": 2, "e": "cd (change directory) berpindah direktori."},
+  {"q": "Perintah untuk mengubah hak akses berkas pada Linux adalah...", "o": ["chgrp", "useradd", "passwd", "chmod", "chown"], "a": 3, "e": "chmod mengubah permission; chown mengubah pemilik."},
+  {"q": "Hak akses 755 pada berkas Linux berarti...", "o": ["Pemilik r-x saja", "Pemilik rwx, grup r-x, lainnya r-x", "Tidak ada akses", "Semua rwx", "Pemilik rw-, grup r--, lainnya r--"], "a": 1, "e": "7 = rwx, 5 = r-x."},
+  {"q": "Perintah untuk menambah pengguna baru pada Linux adalah...", "o": ["passwd", "chmod", "sudo", "useradd", "su"], "a": 3, "e": "useradd membuat akun pengguna."},
+  {"q": "Web server yang populer pada Linux adalah...", "o": ["Notepad", "Excel", "Apache", "Winrar", "Photoshop"], "a": 2, "e": "Apache dan Nginx adalah web server umum."},
+  {"q": "Perintah untuk memasang paket pada Debian atau Ubuntu adalah...", "o": ["chmod", "yum remove", "tar -xf", "rpm erase", "apt install"], "a": 4, "e": "apt install memasang paket dari repositori."},
+  {"q": "Berkas konfigurasi pengguna Linux disimpan di...", "o": ["/dev/null", "/etc/passwd", "/usr/bin", "/bin", "/boot"], "a": 1, "e": "Informasi akun pengguna ada di /etc/passwd."},
+  {"q": "Perangkat atau perangkat lunak yang menyaring lalu lintas jaringan berdasarkan aturan disebut...", "o": ["Firewall", "Repeater", "Hub", "Modem", "Bridge"], "a": 0, "e": "Firewall mengizinkan atau memblokir lalu lintas berdasarkan aturan."},
+  {"q": "Standar keamanan Wi-Fi yang lebih aman daripada WEP adalah...", "o": ["WEP", "SSID", "Open", "WPA2", "WPS tanpa PIN"], "a": 3, "e": "WPA2/WPA3 memakai enkripsi AES yang jauh lebih kuat."},
+  {"q": "Serangan yang membanjiri server dengan permintaan agar layanan lumpuh disebut...", "o": ["Brute force", "DoS atau DDoS", "Phishing", "Sniffing", "Spoofing"], "a": 1, "e": "DoS/DDoS menghabiskan sumber daya layanan."},
+  {"q": "Teknologi yang membuat terowongan terenkripsi melalui internet untuk akses jaringan privat adalah...", "o": ["DNS", "NAT", "VLAN", "DHCP", "VPN"], "a": 4, "e": "VPN membangun koneksi privat aman."},
+  {"q": "Penipuan yang meminta pengguna memasukkan data lewat tautan palsu disebut...", "o": ["Cracking", "Sniffing", "Phishing", "Defacement", "Flooding"], "a": 2, "e": "Phishing menyamar sebagai pihak tepercaya."},
+  {"q": "Teknik membagi jaringan fisik menjadi beberapa jaringan logis pada switch disebut...", "o": ["VLAN", "VPN", "NAT", "CIDR", "DHCP"], "a": 0, "e": "VLAN memisahkan domain broadcast secara logis."}
+ ]
+}

@@ -93,8 +93,8 @@ export function analisis(r, qs, banks) {
   }
   if (topik.length) {
     html += `<h3>Per topik, dari yang terlemah</h3><div class="card"><ul class="topik">${topik.map(x => `<li><div class="row2"><span>${x.sec ? `<small>${esc(x.sec)}</small> ` : ''}<b>${esc(x.topik)}</b></span><span class="num">${x.p}% <small>${x.benar}/${x.n} soal</small></span></div>${bar(x.p)}<small class="${warna(x.p)}">${label[warna(x.p)]}</small></li>`).join('')}</ul></div>`;
-    const saran = x => SARAN[(x.bank.startsWith('pppk') ? 'pppk:' : '') + x.topik];
-    const lemah = topik.filter(x => x.p < 80 && saran(x)).slice(0, 3);
+    const saran = x => SARAN[(x.bank.startsWith('pppk') ? 'pppk:' : '') + x.topik] || 'Ulangi materi ini, baca pembahasan soal yang salah, lalu kerjakan lagi.';
+    const lemah = topik.filter(x => x.p < 80).slice(0, 3);
     html += `<h3>Saran belajar</h3>` + (lemah.length ? `<ol class="saran">${lemah.map(x => `<li><b>${esc(x.topik)}</b> (${x.p}%). ${esc(saran(x))} <a href="#/paket/${esc(x.bank)}">Latih ${esc(x.sec || 'soal')}</a></li>`).join('')}</ol>` : '<p>Semua topik sudah di atas 80%. Naikkan kecepatan dengan mengerjakan paket tahun lain.</p>');
   }
   const kosong = r.v.filter(x => x === null).length, per = r.used / r.items.length, jatah = r.end ? (r.end - r.start) / 1000 / r.items.length : 0;

@@ -1,0 +1,92 @@
+{
+ "id": "smk-perkantoran",
+ "title": "SMK Perkantoran: administrasi dan kearsipan (50 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Korespondensi, kearsipan, etika kantor, rapat, layanan prima, dan aplikasi perkantoran. Untuk Manajemen Perkantoran dan Layanan Bisnis.",
+ "minutes": 45,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Korespondensi",
+   0
+  ],
+  [
+   "Kearsipan",
+   10
+  ],
+  [
+   "Administrasi kantor dan etika",
+   20
+  ],
+  [
+   "Rapat dan perjalanan dinas",
+   28
+  ],
+  [
+   "Layanan prima dan telepon",
+   36
+  ],
+  [
+   "Aplikasi perkantoran",
+   42
+  ]
+ ],
+ "questions": [
+  {"q": "Bagian surat yang berisi nama dan alamat instansi pengirim serta logo disebut...", "o": ["Tembusan", "Kop surat", "Isi surat", "Nomor surat", "Salam pembuka"], "a": 1, "e": "Kop surat berisi identitas instansi pengirim."},
+  {"q": "Bagian surat yang menyebutkan pihak lain yang menerima salinan surat disebut...", "o": ["Alamat tujuan", "Perihal", "Lampiran", "Kop", "Tembusan"], "a": 4, "e": "Tembusan ditulis di akhir surat."},
+  {"q": "Surat yang dikirim antarunit dalam satu instansi disebut surat...", "o": ["Intern", "Niaga", "Ekstern", "Edaran", "Pribadi"], "a": 0, "e": "Surat intern beredar dalam lingkungan satu instansi."},
+  {"q": "Bentuk surat yang seluruh bagian diketik rata kiri disebut...", "o": ["Hanging indented", "Modified block", "Full block style", "Semi block style", "Indented style"], "a": 2, "e": "Full block: semua baris rata kiri."},
+  {"q": "Surat yang ditujukan kepada banyak pihak dengan isi sama disebut surat...", "o": ["Dinas", "Pribadi", "Lamaran", "Edaran", "Kuasa"], "a": 3, "e": "Surat edaran dibuat untuk banyak penerima."},
+  {"q": "Bahasa dalam surat dinas harus...", "o": ["Baku, jelas, dan singkat", "Penuh singkatan gaul", "Santai", "Panjang dan berputar", "Menggunakan bahasa daerah"], "a": 0, "e": "Surat dinas memakai bahasa Indonesia baku."},
+  {"q": "Salam pembuka pada surat dinas yang umum digunakan adalah...", "o": ["Halo,", "Hai,", "Dengan hormat,", "Assalamu'alaikum saja tanpa tanda baca", "Dear,"], "a": 2, "e": "Salam pembuka resmi: Dengan hormat,"},
+  {"q": "Bagian surat yang menjelaskan inti surat dalam satu frasa disebut...", "o": ["Salam penutup", "Tembusan", "Nomor", "Lampiran", "Perihal"], "a": 4, "e": "Perihal ringkas menyatakan isi surat."},
+  {"q": "Kode surat pada nomor surat biasanya menunjukkan...", "o": ["Nama penerima", "Unit pembuat dan klasifikasi surat", "Jumlah lampiran", "Tanggal surat", "Alamat"], "a": 1, "e": "Kode surat menunjukkan klasifikasi dan unit kerja."},
+  {"q": "Surat yang diterima perusahaan dan harus dibalas disebut...", "o": ["Memo", "Surat edaran", "Notulen", "Surat masuk", "Surat keluar"], "a": 3, "e": "Surat masuk dicatat dalam buku agenda surat masuk."},
+  {"q": "Sistem penyimpanan arsip berdasarkan abjad nama disebut sistem...", "o": ["Tanggal", "Wilayah", "Subjek", "Nomor", "Abjad"], "a": 4, "e": "Sistem abjad mengurutkan nama dari A sampai Z."},
+  {"q": "Sistem penyimpanan arsip berdasarkan urutan tanggal disebut sistem...", "o": ["Wilayah", "Kronologis", "Abjad", "Subjek", "Nomor"], "a": 1, "e": "Kronologis mengurutkan berdasarkan tanggal."},
+  {"q": "Arsip yang masih sering digunakan dalam kegiatan sehari-hari disebut arsip...", "o": ["Vital", "Inaktif", "Aktif", "Dinamis tidak aktif", "Statis"], "a": 2, "e": "Arsip aktif masih sering dipakai."},
+  {"q": "Arsip yang bernilai abadi dan disimpan permanen disebut arsip...", "o": ["Statis", "Kerja", "Kontrak", "Inaktif", "Aktif"], "a": 0, "e": "Arsip statis memiliki nilai guna berkelanjutan."},
+  {"q": "Kegiatan menentukan masa simpan arsip disebut...", "o": ["Penataan", "Peminjaman", "Pemeliharaan", "Penyusutan arsip", "Pengiriman"], "a": 3, "e": "Penyusutan mencakup pemindahan, pemusnahan, dan penyerahan arsip."},
+  {"q": "Alat untuk menyimpan arsip secara tegak adalah...", "o": ["Stempel", "Perforator", "Stapler", "Paper clip", "Filing cabinet"], "a": 4, "e": "Filing cabinet menyimpan arsip secara vertikal."},
+  {"q": "Lembar pengganti yang dipasang saat arsip dipinjam disebut...", "o": ["Guide", "Folder", "Map", "Tunjuk silang atau out guide", "Perforasi"], "a": 3, "e": "Out guide menandai arsip yang sedang dipinjam."},
+  {"q": "Urutan langkah penyimpanan arsip yang benar dimulai dengan...", "o": ["Mengindeks", "Memberi kode", "Memeriksa surat", "Menyimpan", "Menyortir"], "a": 2, "e": "Urutan: memeriksa, mengindeks, memberi tanda, menyortir, menyimpan."},
+  {"q": "Arsip dalam bentuk digital disebut...", "o": ["Arsip elektronik", "Arsip foto", "Arsip tekstual", "Arsip kertas", "Arsip peta"], "a": 0, "e": "Arsip elektronik disimpan dalam media digital."},
+  {"q": "Pemusnahan arsip yang sudah habis masa retensinya dilakukan dengan...", "o": ["Dibuang ke tempat sampah", "Berita acara dan persetujuan pejabat berwenang", "Dijual", "Dibakar tanpa catatan", "Dibagikan"], "a": 1, "e": "Pemusnahan harus tercatat resmi."},
+  {"q": "Dokumen yang dibuat untuk mencatat hasil rapat disebut...", "o": ["Agenda", "Laporan keuangan", "Undangan", "Notulen", "Memorandum"], "a": 3, "e": "Notulen mencatat jalannya dan hasil rapat."},
+  {"q": "Tugas utama seorang sekretaris atau staf administrasi adalah...", "o": ["Mengemudi", "Memperbaiki mesin", "Menghitung pajak saja", "Menjual barang", "Mendukung kelancaran pekerjaan pimpinan dan administrasi kantor"], "a": 4, "e": "Administrasi kantor mendukung operasional dan pimpinan."},
+  {"q": "Etika berpakaian di kantor adalah...", "o": ["Bebas apa saja", "Rapi, sopan, dan sesuai aturan perusahaan", "Pakaian pesta", "Pakaian olahraga", "Sandal jepit"], "a": 1, "e": "Penampilan profesional menunjukkan etika kerja."},
+  {"q": "Prinsip kerja 5R di kantor meliputi ringkas, rapi, resik, rawat, dan...", "o": ["Renyah", "Rendah hati", "Rajin", "Ramah", "Resah"], "a": 2, "e": "5R: ringkas, rapi, resik, rawat, rajin."},
+  {"q": "Alat untuk menjepit lembaran kertas dengan kawat adalah...", "o": ["Stapler", "Stempel", "Perforator", "Cutter", "Lem"], "a": 0, "e": "Stapler menjepit kertas dengan staples."},
+  {"q": "Alat untuk melubangi kertas sebelum dimasukkan ke ordner adalah...", "o": ["Penggaris", "Stapler", "Gunting", "Perforator", "Kalkulator"], "a": 3, "e": "Perforator membuat lubang."},
+  {"q": "Pengelolaan inventaris kantor bertujuan...", "o": ["Menghilangkan barang", "Mencatat dan mengawasi barang milik kantor", "Mengurangi pegawai", "Menambah beban", "Menunda pekerjaan"], "a": 1, "e": "Inventaris menjaga aset kantor tercatat."},
+  {"q": "Jadwal kegiatan pimpinan dicatat pada...", "o": ["Buku tamu", "Buku kas", "Buku besar", "Buku ekspedisi", "Buku agenda"], "a": 4, "e": "Agenda mencatat jadwal kegiatan."},
+  {"q": "Surat yang memberi tahu waktu, tempat, dan acara rapat disebut...", "o": ["Notulen", "Surat kuasa", "Undangan rapat", "Laporan", "Memo"], "a": 2, "e": "Undangan rapat berisi informasi pelaksanaan rapat."},
+  {"q": "Urutan kegiatan acara rapat yang sudah disusun disebut...", "o": ["Agenda rapat", "Kuitansi", "Surat tugas", "Notulen", "Absen"], "a": 0, "e": "Agenda memuat urutan acara."},
+  {"q": "Orang yang mencatat jalannya rapat adalah...", "o": ["Peserta", "Sponsor", "Tamu", "Moderator", "Notulis"], "a": 4, "e": "Notulis membuat notulen."},
+  {"q": "Orang yang memimpin jalannya diskusi rapat adalah...", "o": ["Pimpinan rapat atau moderator", "Satpam", "Peserta pasif", "Tamu undangan", "Notulis"], "a": 0, "e": "Moderator mengarahkan diskusi."},
+  {"q": "Dokumen resmi yang memberi wewenang pegawai melakukan perjalanan dinas adalah...", "o": ["Kuitansi", "Faktur", "Notulen", "Surat tugas atau SPPD", "Memo"], "a": 3, "e": "SPPD memberi dasar perjalanan dinas."},
+  {"q": "Bukti pembayaran yang diterima setelah membayar adalah...", "o": ["Memo", "Kuitansi", "Surat edaran", "Notulen", "Agenda"], "a": 1, "e": "Kuitansi adalah tanda terima pembayaran."},
+  {"q": "Persiapan rapat yang baik meliputi...", "o": ["Menyiapkan hadiah", "Hanya mengirim undangan", "Menyiapkan ruang, peralatan, bahan, dan konsumsi", "Menunda ruang", "Tidak ada persiapan"], "a": 2, "e": "Persiapan menyeluruh membuat rapat lancar."},
+  {"q": "Hasil keputusan rapat harus...", "o": ["Dituangkan dalam notulen dan dibagikan", "Dirahasiakan dari peserta", "Dihapus", "Diubah sendiri", "Dilupakan"], "a": 0, "e": "Notulen menjadi dasar tindak lanjut."},
+  {"q": "Saat menerima telepon kantor, kalimat pembuka yang baik adalah...", "o": ["Halo siapa ini?", "Ya?", "Selamat pagi, dengan (nama kantor), ada yang bisa dibantu?", "Salah sambung", "Tunggu sebentar"], "a": 2, "e": "Menyapa, menyebut identitas, dan menawarkan bantuan."},
+  {"q": "Jika pimpinan tidak ada saat ada telepon penting, sebaiknya...", "o": ["Menunda pesan", "Mencatat pesan lengkap dan menyampaikannya", "Menutup telepon", "Memberi nomor pribadi pimpinan tanpa izin", "Mengatakan tidak tahu"], "a": 1, "e": "Pesan dicatat dan disampaikan."},
+  {"q": "Sikap melayani tamu yang tepat adalah...", "o": ["Mengabaikan tamu", "Menyuruh menunggu tanpa kabar", "Bertanya dengan nada tinggi", "Menyapa ramah, menanyakan keperluan, dan mengarahkan", "Bersikap acuh"], "a": 3, "e": "Layanan prima: ramah, cepat, tepat."},
+  {"q": "Hal yang dicatat pada buku tamu adalah...", "o": ["Hobi tamu", "Gaji tamu", "Alamat rumah pimpinan", "Nomor kartu", "Nama, instansi, keperluan, dan waktu kunjungan"], "a": 4, "e": "Buku tamu memuat identitas dan tujuan kunjungan."},
+  {"q": "Menghadapi pelanggan yang marah, sikap terbaik adalah...", "o": ["Membalas dengan marah", "Menyalahkan pelanggan", "Mendengarkan, meminta maaf, dan mencari solusi", "Mengabaikan", "Menutup pintu"], "a": 2, "e": "Empati dan solusi meredakan situasi."},
+  {"q": "Dalam komunikasi di kantor, 3S yang dikenal adalah senyum, salam, dan...", "o": ["Sapa", "Susah", "Sumbang", "Santai", "Suka"], "a": 0, "e": "3S: senyum, salam, sapa."},
+  {"q": "Pintasan keyboard untuk menyalin teks pada Word adalah...", "o": ["Ctrl + X", "Ctrl + C", "Ctrl + Z", "Ctrl + V", "Ctrl + S"], "a": 1, "e": "Ctrl + C menyalin (copy)."},
+  {"q": "Pintasan keyboard untuk menyimpan dokumen adalah...", "o": ["Ctrl + A", "Ctrl + P", "Ctrl + N", "Ctrl + S", "Ctrl + O"], "a": 3, "e": "Ctrl + S menyimpan."},
+  {"q": "Rumus Excel untuk menjumlahkan sel A1 sampai A5 adalah...", "o": ["=SUMA(A1-A5)", "=PLUS(A1:A5)", "=ADD(A1:A5)", "=TOTAL(A1;A5)", "=SUM(A1:A5)"], "a": 4, "e": "Fungsi SUM menjumlahkan rentang sel."},
+  {"q": "Rumus Excel untuk menghitung rata-rata adalah...", "o": ["=MEAN()", "=MIDDLE()", "=AVERAGE()", "=RATA()", "=COUNT()"], "a": 2, "e": "AVERAGE menghitung rata-rata."},
+  {"q": "Fungsi Excel untuk mencari nilai tertinggi dalam rentang adalah...", "o": ["=TOP()", "=LARGEST()", "=HIGH()", "=MIN()", "=MAX()"], "a": 4, "e": "MAX mengembalikan nilai terbesar."},
+  {"q": "Fitur Word untuk menggabungkan surat dengan daftar alamat penerima disebut...", "o": ["Macro", "Header", "Table of Contents", "Mail Merge", "Track Changes"], "a": 3, "e": "Mail Merge membuat surat massal dengan data penerima."},
+  {"q": "Fitur Word untuk menampilkan nomor halaman biasanya diletakkan pada...", "o": ["Header atau footer", "Catatan kaki saja", "Daftar isi", "Margin gambar", "Tabel"], "a": 0, "e": "Nomor halaman ada di header atau footer."},
+  {"q": "Format penyimpanan dokumen yang umum dan tidak mudah diubah adalah...", "o": ["PPTX", "PDF", "DOCX", "XLSX", "TXT"], "a": 1, "e": "PDF mempertahankan tata letak dokumen."}
+ ]
+}
