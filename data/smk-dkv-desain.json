@@ -1,0 +1,90 @@
+{
+ "id": "smk-dkv-desain",
+ "title": "SMK DKV: dasar desain komunikasi visual (48 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Elemen dan prinsip desain, warna, tipografi, layout, fotografi, dan branding. Untuk Desain Komunikasi Visual.",
+ "minutes": 45,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Elemen dan prinsip desain",
+   0
+  ],
+  [
+   "Teori warna",
+   10
+  ],
+  [
+   "Tipografi",
+   20
+  ],
+  [
+   "Layout dan komposisi",
+   28
+  ],
+  [
+   "Fotografi dan media digital",
+   34
+  ],
+  [
+   "Branding dan aplikasi desain",
+   40
+  ]
+ ],
+ "questions": [
+  {"q": "Unsur desain berupa titik yang bergerak dan memiliki panjang disebut...", "o": ["Bidang", "Warna", "Garis", "Tekstur", "Ruang"], "a": 2, "e": "Garis terbentuk dari titik yang bergerak."},
+  {"q": "Prinsip desain yang memberi tekanan agar suatu elemen paling menonjol adalah...", "o": ["Emphasis", "Unity", "Repetition", "Rhythm", "Balance"], "a": 0, "e": "Emphasis (penekanan) menarik perhatian pada fokus."},
+  {"q": "Susunan elemen yang seimbang di kiri dan kanan disebut keseimbangan...", "o": ["Acak", "Asimetris", "Radial", "Diagonal", "Simetris"], "a": 4, "e": "Simetris memiliki bobot sama pada dua sisi."},
+  {"q": "Pengulangan elemen secara teratur menciptakan...", "o": ["Dominasi", "Kontras", "Skala", "Ritme", "Jarak"], "a": 3, "e": "Pengulangan menghasilkan ritme."},
+  {"q": "Perbedaan mencolok antarelemen seperti terang dan gelap disebut...", "o": ["Proporsi", "Kontras", "Gradasi", "Unity", "Harmoni"], "a": 1, "e": "Kontras memperjelas hierarki visual."},
+  {"q": "Bidang kosong di sekitar elemen desain disebut...", "o": ["White space", "Layer", "Margin saja", "Bleed", "Grid"], "a": 0, "e": "White space memberi ruang bernapas."},
+  {"q": "Prinsip yang menjaga elemen terlihat sebagai satu kesatuan adalah...", "o": ["Pattern", "Unity", "Contrast", "Emphasis", "Movement"], "a": 1, "e": "Unity menyatukan elemen."},
+  {"q": "Perbandingan ukuran antarelemen disebut...", "o": ["Fokus", "Ritme", "Tekstur", "Gradasi", "Proporsi"], "a": 4, "e": "Proporsi mengatur hubungan ukuran."},
+  {"q": "Tekstur pada desain visual berfungsi...", "o": ["Mengubah format", "Menentukan ukuran kertas", "Memberi kesan permukaan atau kedalaman", "Mengatur resolusi", "Menyimpan berkas"], "a": 2, "e": "Tekstur menambah karakter visual."},
+  {"q": "Jenis garis yang memberi kesan dinamis dan gerak adalah garis...", "o": ["Lurus tipis", "Datar sempurna", "Vertikal", "Diagonal", "Horizontal"], "a": 3, "e": "Garis diagonal terasa dinamis."},
+  {"q": "Warna primer pada model warna pigmen tradisional adalah...", "o": ["Merah, hijau, biru", "Hijau, oranye, ungu", "Merah, kuning, biru", "Hitam, putih, abu", "Cyan, magenta, kuning"], "a": 2, "e": "Primer tradisional RYB."},
+  {"q": "Model warna untuk layar digital adalah...", "o": ["Grayscale", "Indexed", "Pantone saja", "RGB", "CMYK"], "a": 3, "e": "RGB memadukan cahaya merah, hijau, biru."},
+  {"q": "Model warna untuk percetakan adalah...", "o": ["RGB", "Lab", "HSL", "Hex", "CMYK"], "a": 4, "e": "Cetak memakai cyan, magenta, yellow, key (hitam)."},
+  {"q": "Warna yang letaknya berseberangan pada roda warna disebut...", "o": ["Tetradik", "Komplementer", "Analogus", "Triadik", "Monokromatik"], "a": 1, "e": "Komplementer saling berlawanan."},
+  {"q": "Skema warna dari satu hue dengan variasi terang gelap adalah...", "o": ["Monokromatik", "Analogus", "Triadik", "Komplementer", "Split"], "a": 0, "e": "Monokromatik memakai satu hue."},
+  {"q": "Warna hangat contohnya...", "o": ["Biru dan hijau", "Hitam dan biru tua", "Abu dan putih", "Ungu dan biru", "Merah dan oranye"], "a": 4, "e": "Merah, oranye, kuning terasa hangat."},
+  {"q": "Warna biru pada desain sering dikaitkan dengan...", "o": ["Kemarahan", "Kemewahan saja", "Kepercayaan dan ketenangan", "Bahaya", "Energi panas"], "a": 2, "e": "Biru memberi kesan tenang dan tepercaya."},
+  {"q": "Tingkat kecerahan suatu warna disebut...", "o": ["Value", "Saturasi", "Kontras tipis", "Tint saja", "Hue"], "a": 0, "e": "Value menyatakan terang atau gelap."},
+  {"q": "Intensitas atau kemurnian warna disebut...", "o": ["Hue", "Saturasi", "Value", "Tekstur", "Bleed"], "a": 1, "e": "Saturasi menunjukkan kemurnian warna."},
+  {"q": "Kode warna heksadesimal #FFFFFF menghasilkan warna...", "o": ["Merah", "Abu", "Biru", "Putih", "Hitam"], "a": 3, "e": "FF untuk semua kanal RGB = putih."},
+  {"q": "Jenis huruf yang memiliki kaki atau serif disebut...", "o": ["Monospace", "Display", "Sans serif", "Script", "Serif"], "a": 4, "e": "Serif memiliki ujung hiasan."},
+  {"q": "Jenis huruf tanpa kaki yang terlihat modern adalah...", "o": ["Roman", "Serif", "Gothic lama", "Sans serif", "Blackletter"], "a": 3, "e": "Sans serif tanpa serif."},
+  {"q": "Jarak antarbaris teks disebut...", "o": ["Leading", "Bleed", "Kerning", "Margin", "Tracking"], "a": 0, "e": "Leading adalah spasi antarbaris."},
+  {"q": "Pengaturan jarak antara dua huruf tertentu disebut...", "o": ["Alignment", "Indent", "Kerning", "Leading", "Bleed"], "a": 2, "e": "Kerning mengatur jarak pasangan huruf."},
+  {"q": "Pengaturan jarak seluruh huruf dalam suatu blok teks disebut...", "o": ["Leading", "Tracking", "Kerning", "Justify", "Ligature"], "a": 1, "e": "Tracking mengubah jarak huruf secara merata."},
+  {"q": "Hierarki tipografi bertujuan...", "o": ["Menambah warna", "Memperkecil file", "Mengubah resolusi", "Memperbanyak font", "Mengarahkan urutan membaca"], "a": 4, "e": "Hierarki memandu pembaca."},
+  {"q": "Untuk teks panjang di layar, huruf yang sebaiknya dipilih adalah yang...", "o": ["Mudah dibaca dengan ukuran cukup", "Sangat dekoratif", "Kapital semua", "Miring semua", "Sangat tipis kecil"], "a": 0, "e": "Keterbacaan utama pada teks panjang."},
+  {"q": "Penataan teks rata kiri dan kanan disebut...", "o": ["Indent", "Center", "Left", "Justify", "Right"], "a": 3, "e": "Justify memenuhi lebar kolom."},
+  {"q": "Aturan membagi bidang menjadi 3×3 untuk penempatan objek disebut...", "o": ["Z pattern", "Gutter", "Rule of thirds", "Bleed", "Golden ratio saja"], "a": 2, "e": "Rule of thirds menempatkan objek pada garis bagi."},
+  {"q": "Pola membaca layout dari kiri atas ke kanan atas lalu diagonal ke kiri bawah dan kanan bawah adalah...", "o": ["Zigzag acak", "Z pattern", "Spiral", "F pattern", "Radial"], "a": 1, "e": "Pola Z untuk layout yang sederhana."},
+  {"q": "Garis bantu yang mengatur penataan elemen dalam layout disebut...", "o": ["Crop mark", "Mask", "Bleed", "Layer", "Grid"], "a": 4, "e": "Grid menjaga konsistensi."},
+  {"q": "Area cetak yang melebihi batas potong untuk mencegah tepi putih disebut...", "o": ["Padding", "Bleed", "Gutter", "Trim", "Margin"], "a": 1, "e": "Bleed biasanya 3 mm."},
+  {"q": "Ruang di antara kolom disebut...", "o": ["Frame", "Padding", "Margin", "Gutter", "Bleed"], "a": 3, "e": "Gutter memisahkan kolom."},
+  {"q": "Titik fokus visual utama pada layout disebut...", "o": ["Focal point", "Margin", "Layer", "Kerning", "Gutter"], "a": 0, "e": "Focal point menarik mata pertama kali."},
+  {"q": "Pengaturan lubang lensa yang mengontrol cahaya dan kedalaman bidang adalah...", "o": ["White balance", "Shutter speed", "Aperture", "ISO", "Zoom"], "a": 2, "e": "Aperture mengatur cahaya dan depth of field."},
+  {"q": "Pengaturan kecepatan penutup kamera disebut...", "o": ["Shutter speed", "Flash", "ISO", "Aperture", "Fokus"], "a": 0, "e": "Shutter speed menentukan lama sensor terpapar."},
+  {"q": "ISO yang terlalu tinggi menghasilkan...", "o": ["Cahaya berkurang", "Noise atau bintik pada gambar", "Gambar lebih tajam", "Warna pudar", "Warna lebih akurat"], "a": 1, "e": "ISO tinggi menaikkan sensitivitas dan noise."},
+  {"q": "Sudut pengambilan gambar dari bawah ke atas disebut...", "o": ["Bird eye", "High angle", "Low angle", "Eye level", "Dutch angle"], "a": 2, "e": "Low angle membuat objek tampak besar."},
+  {"q": "Format gambar raster dengan latar transparan adalah...", "o": ["BMP", "GIF animasi saja", "TIFF", "PNG", "JPG"], "a": 3, "e": "PNG mendukung transparansi."},
+  {"q": "Resolusi standar untuk cetak berkualitas baik adalah...", "o": ["72 dpi", "50 dpi", "10 dpi", "150 dpi saja", "300 dpi"], "a": 4, "e": "Cetak memakai 300 dpi; layar 72 ppi."},
+  {"q": "Aplikasi yang menghasilkan gambar vektor adalah...", "o": ["CorelDRAW atau Illustrator", "Word", "Notepad", "Excel", "Paint"], "a": 0, "e": "Vektor memakai kurva matematis sehingga tidak pecah saat diperbesar."},
+  {"q": "Gambar vektor memiliki keunggulan...", "o": ["Ukuran selalu besar", "Tidak bisa diedit", "Tidak pecah saat diperbesar", "Tidak bisa dicetak", "Hanya hitam putih"], "a": 2, "e": "Vektor skalabel tanpa kehilangan kualitas."},
+  {"q": "Gambar raster tersusun dari...", "o": ["Teks", "Piksel", "Garis vektor", "Layer saja", "Kurva"], "a": 1, "e": "Raster terdiri dari piksel."},
+  {"q": "Logo yang baik memiliki ciri...", "o": ["Sulit dibaca", "Mengikuti logo lain", "Penuh detail", "Rumit", "Sederhana, mudah diingat, dan fleksibel"], "a": 4, "e": "Logo efektif sederhana dan unik."},
+  {"q": "Identitas visual yang dipakai konsisten di semua media disebut...", "o": ["Cropping", "Rendering", "Layering", "Branding", "Masking"], "a": 3, "e": "Branding menjaga konsistensi merek."},
+  {"q": "Pedoman penggunaan logo, warna, dan huruf merek disebut...", "o": ["Thumbnail", "Moodboard", "Brand guideline", "Storyboard", "Wireframe"], "a": 2, "e": "Brand guideline menjelaskan aturan identitas visual."},
+  {"q": "Susunan gambar acuan untuk menentukan nuansa desain disebut...", "o": ["Mockup", "Moodboard", "Bleed", "Layer", "Draft cetak"], "a": 1, "e": "Moodboard mengumpulkan referensi visual."},
+  {"q": "Tampilan simulasi desain pada produk nyata sebelum dicetak disebut...", "o": ["Mockup", "Thumbnail", "Moodboard", "Brief", "Gutter"], "a": 0, "e": "Mockup menampilkan desain pada konteks nyata."}
+ ]
+}

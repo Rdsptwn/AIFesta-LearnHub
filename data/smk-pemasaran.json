@@ -1,0 +1,82 @@
+{
+ "id": "smk-pemasaran",
+ "title": "SMK Pemasaran: bauran pemasaran dan penjualan (44 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Bauran pemasaran, STP, perilaku konsumen, penjualan, promosi digital, dan hitungan harga. Untuk Pemasaran dan Bisnis Digital.",
+ "minutes": 45,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Konsep dan bauran pemasaran",
+   0
+  ],
+  [
+   "Segmentasi dan perilaku konsumen",
+   10
+  ],
+  [
+   "Penjualan dan layanan",
+   18
+  ],
+  [
+   "Promosi dan pemasaran digital",
+   26
+  ],
+  [
+   "Harga dan perhitungan",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Empat unsur bauran pemasaran (4P) adalah product, price, place, dan...", "o": ["People", "Promotion", "Process", "Planning", "Profit"], "a": 1, "e": "4P: product, price, place, promotion."},
+  {"q": "Unsur 'place' pada bauran pemasaran berkaitan dengan...", "o": ["Harga produk", "Merek", "Distribusi dan lokasi penjualan", "Kemasan", "Iklan"], "a": 2, "e": "Place mengatur saluran distribusi."},
+  {"q": "Unsur 'price' pada bauran pemasaran berkaitan dengan...", "o": ["Penetapan harga", "Kualitas bahan", "Iklan", "Lokasi", "Pelayanan"], "a": 0, "e": "Price adalah penentuan harga."},
+  {"q": "Kegiatan pemasaran yang berorientasi pada kebutuhan dan keinginan konsumen disebut orientasi...", "o": ["Biaya", "Produksi", "Penjualan", "Pasar", "Produk"], "a": 3, "e": "Orientasi pasar menempatkan konsumen sebagai pusat."},
+  {"q": "Kebutuhan konsumen yang ditunjang kemampuan membeli disebut...", "o": ["Persaingan", "Penawaran", "Keinginan", "Kebutuhan dasar", "Permintaan (demand)"], "a": 4, "e": "Demand adalah keinginan disertai daya beli."},
+  {"q": "Merek (brand) berfungsi untuk...", "o": ["Mengurangi mutu", "Menentukan harga pajak", "Menambah beban", "Membedakan produk dari pesaing", "Menghapus pesaing"], "a": 3, "e": "Merek membangun identitas dan kepercayaan."},
+  {"q": "Siklus hidup produk terdiri atas tahap pengenalan, pertumbuhan, kedewasaan, dan...", "o": ["Pembukaan", "Penurunan", "Penutupan", "Persiapan", "Penyusutan"], "a": 1, "e": "Tahap terakhir adalah penurunan."},
+  {"q": "Tambahan tujuh unsur bauran pemasaran jasa selain 4P antara lain...", "o": ["People, process, physical evidence", "Plan, press, pack", "Party, power, price", "Pull, push, pack", "Profit, pay, plan"], "a": 0, "e": "7P: product, price, place, promotion, people, process, physical evidence."},
+  {"q": "Kegiatan mengemas produk agar menarik dan melindungi disebut...", "o": ["Posisi", "Distribusi", "Promosi", "Segmentasi", "Pengemasan (packaging)"], "a": 4, "e": "Kemasan melindungi dan menarik pembeli."},
+  {"q": "Tujuan utama pemasaran adalah...", "o": ["Menaikkan harga saja", "Mengurangi stok", "Menciptakan nilai dan hubungan dengan pelanggan", "Menunda penjualan", "Menghindari pelanggan"], "a": 2, "e": "Pemasaran menciptakan nilai bagi pelanggan."},
+  {"q": "STP dalam pemasaran adalah segmentasi, targeting, dan...", "o": ["Planning", "Promotion", "Production", "Pricing", "Positioning"], "a": 4, "e": "STP: segmentasi, targeting, positioning."},
+  {"q": "Pembagian pasar berdasarkan usia dan pendapatan disebut segmentasi...", "o": ["Demografis", "Perilaku", "Psikografis", "Geografis", "Teknologi"], "a": 0, "e": "Usia dan pendapatan adalah variabel demografis."},
+  {"q": "Pembagian pasar berdasarkan wilayah disebut segmentasi...", "o": ["Psikografis", "Geografis", "Pendidikan", "Perilaku", "Demografis"], "a": 1, "e": "Wilayah atau kota adalah variabel geografis."},
+  {"q": "Pembagian pasar berdasarkan gaya hidup disebut segmentasi...", "o": ["Demografis", "Fisik", "Psikografis", "Hukum", "Geografis"], "a": 2, "e": "Gaya hidup dan nilai termasuk psikografis."},
+  {"q": "Menentukan citra produk di benak konsumen disebut...", "o": ["Segmentasi", "Distribusi", "Targeting", "Positioning", "Diversifikasi"], "a": 3, "e": "Positioning membangun posisi produk."},
+  {"q": "Faktor yang memengaruhi keputusan pembelian dari lingkungan sekitar adalah faktor...", "o": ["Sosial", "Teknis", "Kimia", "Mekanis", "Kalender"], "a": 0, "e": "Keluarga dan kelompok referensi adalah faktor sosial."},
+  {"q": "Tahap awal proses keputusan pembelian konsumen adalah...", "o": ["Pembelian", "Evaluasi alternatif", "Pengenalan kebutuhan", "Perilaku pascabeli", "Pencarian informasi"], "a": 2, "e": "Dimulai dari pengenalan kebutuhan."},
+  {"q": "Riset pemasaran bertujuan...", "o": ["Membuat laporan keuangan", "Menentukan gaji", "Menghitung pajak", "Mengumpulkan informasi untuk keputusan pemasaran", "Mengurangi stok"], "a": 3, "e": "Riset mendasari keputusan pemasaran."},
+  {"q": "Langkah penjualan yang dimulai dengan menemukan calon pembeli disebut...", "o": ["Follow up", "Prospecting", "Closing", "Negosiasi", "Presentasi"], "a": 1, "e": "Prospecting mencari calon pelanggan."},
+  {"q": "Menutup penjualan hingga terjadi pembelian disebut...", "o": ["Approach", "Display", "Prospecting", "Upselling", "Closing"], "a": 4, "e": "Closing menyelesaikan transaksi."},
+  {"q": "Menawarkan barang lebih mahal atau tambahan kepada pembeli disebut...", "o": ["Refund", "Barter", "Diskon", "Retur", "Upselling dan cross-selling"], "a": 4, "e": "Upselling menawarkan versi lebih tinggi."},
+  {"q": "Sikap penjual yang baik terhadap pelanggan adalah...", "o": ["Berbohong", "Memaksa", "Ramah, jujur, dan membantu", "Berdebat", "Mengabaikan"], "a": 2, "e": "Pelayanan baik membangun loyalitas."},
+  {"q": "Penataan produk agar menarik di toko disebut...", "o": ["Display atau visual merchandising", "Piutang", "Audit", "Inventaris", "Retur"], "a": 0, "e": "Display mendorong pembelian."},
+  {"q": "Layanan setelah penjualan seperti garansi disebut layanan...", "o": ["Pajak", "Prapenjualan", "Distribusi", "Purna jual", "Promosi"], "a": 3, "e": "Layanan purna jual menjaga kepuasan."},
+  {"q": "Pelanggan yang komplain sebaiknya...", "o": ["Diabaikan", "Didengarkan dan dibantu mencari solusi", "Dimarahi", "Dihindari", "Dipermalukan"], "a": 1, "e": "Komplain ditangani dengan empati."},
+  {"q": "Penjualan dari mulut ke mulut yang timbul karena kepuasan pelanggan disebut...", "o": ["Konsinyasi", "Spam", "Word of mouth", "Barter", "Cold calling"], "a": 2, "e": "WOM memperluas penjualan secara alami."},
+  {"q": "Empat bauran promosi antara lain periklanan, promosi penjualan, penjualan pribadi, dan...", "o": ["Produksi", "Pengemasan", "Pajak", "Distribusi", "Hubungan masyarakat"], "a": 4, "e": "Bauran promosi: iklan, promosi penjualan, personal selling, PR, pemasaran langsung."},
+  {"q": "Pemasaran yang memanfaatkan internet dan media sosial disebut...", "o": ["Konsinyasi", "Barter", "Billboard", "Digital marketing", "Direct mail saja"], "a": 3, "e": "Digital marketing memakai kanal daring."},
+  {"q": "Singkatan SEO adalah...", "o": ["Secure Email Output", "Search Engine Optimization", "Site Entry Option", "Social Engine Offer", "Sales Email Outreach"], "a": 1, "e": "SEO mengoptimalkan peringkat di mesin pencari."},
+  {"q": "Iklan berbayar yang dihitung per klik disebut...", "o": ["PPC (pay per click)", "SEO", "Organik", "Retur", "Barter"], "a": 0, "e": "PPC membayar tiap klik."},
+  {"q": "Konten yang dibuat untuk menarik dan mempertahankan audiens disebut...", "o": ["Cold calling", "Barter", "Door to door", "Content marketing", "Konsinyasi"], "a": 3, "e": "Content marketing memberi nilai lewat konten."},
+  {"q": "Kolaborasi dengan figur berpengaruh di media sosial untuk promosi disebut...", "o": ["Influencer marketing", "Direct selling", "Outsourcing", "Franchise", "Telemarketing"], "a": 0, "e": "Influencer marketing memakai figur publik."},
+  {"q": "Potongan harga sementara untuk menarik pembeli disebut...", "o": ["Margin", "Diskon promosi", "Bunga", "Pajak", "Retur"], "a": 1, "e": "Diskon termasuk promosi penjualan."},
+  {"q": "Metrik yang menunjukkan persentase pengunjung yang melakukan pembelian adalah...", "o": ["Bounce rate", "Reach", "Impression", "Followers", "Conversion rate"], "a": 4, "e": "Conversion rate = pembeli / pengunjung × 100%."},
+  {"q": "Marketplace adalah...", "o": ["Kurir", "Toko tunggal fisik", "Platform daring tempat banyak penjual menjual produk", "Bank", "Gudang barang"], "a": 2, "e": "Marketplace mempertemukan penjual dan pembeli."},
+  {"q": "Iklan yang dirancang menyampaikan pesan produk dalam waktu singkat di televisi disebut...", "o": ["Katalog", "Kuitansi", "Brosur", "Spot iklan", "Faktur"], "a": 3, "e": "Spot iklan tayang singkat."},
+  {"q": "Harga beli Rp80.000 dijual Rp100.000. Laba per unit adalah...", "o": ["Rp20.000", "Rp10.000", "Rp80.000", "Rp180.000", "Rp100.000"], "a": 0, "e": "100.000 − 80.000 = 20.000."},
+  {"q": "Harga beli Rp50.000 dengan markup 20%. Harga jual adalah...", "o": ["Rp70.000", "Rp55.000", "Rp60.000", "Rp52.000", "Rp65.000"], "a": 2, "e": "50.000 × 1,2 = 60.000."},
+  {"q": "Margin laba dari harga jual Rp200.000 dan harga pokok Rp150.000 adalah...", "o": ["50%", "33%", "20%", "75%", "25%"], "a": 4, "e": "Margin = 50.000/200.000 = 25%."},
+  {"q": "Diskon 25% dari harga Rp240.000 menghasilkan harga bayar...", "o": ["Rp190.000", "Rp180.000", "Rp215.000", "Rp60.000", "Rp200.000"], "a": 1, "e": "240.000 × 0,75 = 180.000."},
+  {"q": "Titik impas terjadi ketika...", "o": ["Biaya nol", "Laba maksimal", "Penjualan nol", "Rugi terbesar", "Total pendapatan sama dengan total biaya"], "a": 4, "e": "Break even: pendapatan = biaya."},
+  {"q": "Harga pokok Rp300.000 dijual rugi 10%. Harga jualnya...", "o": ["Rp310.000", "Rp290.000", "Rp240.000", "Rp270.000", "Rp330.000"], "a": 3, "e": "300.000 × 0,9 = 270.000."},
+  {"q": "Penjual menaikkan harga 10% lalu menurunkan 10%. Harga akhir dibandingkan awal...", "o": ["Lebih rendah 1%", "Sama", "Lebih tinggi 10%", "Lebih rendah 10%", "Lebih tinggi 1%"], "a": 0, "e": "1,1 × 0,9 = 0,99 → turun 1%."},
+  {"q": "Biaya tetap Rp1.000.000 dan biaya variabel Rp5.000 per unit. Biaya total untuk 400 unit...", "o": ["Rp1.005.000", "Rp3.000.000", "Rp5.000.000", "Rp2.000.000", "Rp1.400.000"], "a": 1, "e": "1.000.000 + 400 × 5.000 = 3.000.000."}
+ ]
+}

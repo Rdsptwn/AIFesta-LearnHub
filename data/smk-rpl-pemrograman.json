@@ -1,0 +1,92 @@
+{
+ "id": "smk-rpl-pemrograman",
+ "title": "SMK RPL: pemrograman dan basis data (50 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Algoritma, dasar pemrograman, web, SQL, OOP, dan rekayasa perangkat lunak. Untuk Rekayasa Perangkat Lunak.",
+ "minutes": 50,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Algoritma dan logika",
+   0
+  ],
+  [
+   "Dasar pemrograman",
+   8
+  ],
+  [
+   "Pemrograman web",
+   18
+  ],
+  [
+   "Basis data",
+   28
+  ],
+  [
+   "Pemrograman berorientasi objek",
+   38
+  ],
+  [
+   "Rekayasa perangkat lunak",
+   44
+  ]
+ ],
+ "questions": [
+  {"q": "Urutan langkah logis untuk menyelesaikan suatu masalah disebut...", "o": ["Algoritma", "Kompilasi", "Variabel", "Protokol", "Basis data"], "a": 0, "e": "Algoritma adalah langkah terurut untuk menyelesaikan masalah."},
+  {"q": "Simbol flowchart berbentuk belah ketupat menunjukkan...", "o": ["Input atau output", "Penghubung", "Percabangan atau keputusan", "Proses", "Mulai atau selesai"], "a": 2, "e": "Belah ketupat mewakili kondisi ya atau tidak."},
+  {"q": "Simbol flowchart berbentuk oval digunakan untuk...", "o": ["Keputusan", "Dokumen", "Penyimpanan", "Mulai dan selesai", "Proses"], "a": 3, "e": "Terminator berbentuk oval."},
+  {"q": "Hasil dari ekspresi 17 mod 5 adalah...", "o": ["1", "3", "0", "4", "2"], "a": 4, "e": "17 = 3 × 5 + 2, sisa 2."},
+  {"q": "Operator logika yang bernilai benar hanya jika kedua kondisi benar adalah...", "o": ["OR", "AND", "NOT", "XOR", "NAND saja"], "a": 1, "e": "AND memerlukan kedua operand benar."},
+  {"q": "Hasil dari NOT(true) adalah...", "o": ["null", "false", "1", "true", "undefined"], "a": 1, "e": "NOT membalik nilai logika."},
+  {"q": "Pseudocode adalah...", "o": ["Penulisan algoritma menyerupai bahasa manusia dan kode", "Kode biner", "Bahasa mesin", "Diagram jaringan", "Basis data"], "a": 0, "e": "Pseudocode menjelaskan algoritma tanpa terikat sintaks bahasa."},
+  {"q": "Struktur kontrol yang mengulang perintah selama kondisi terpenuhi adalah...", "o": ["Rekursi saja", "Percabangan", "Perulangan", "Fungsi", "Sekuensial"], "a": 2, "e": "Loop mengulang blok instruksi."},
+  {"q": "Tempat menyimpan data yang nilainya dapat berubah disebut...", "o": ["Fungsi", "Operator", "Konstanta", "Variabel", "Komentar"], "a": 3, "e": "Variabel menampung nilai yang dapat berubah."},
+  {"q": "Tipe data yang menyimpan bilangan bulat adalah...", "o": ["Char", "String", "Float", "Boolean", "Integer"], "a": 4, "e": "Integer menyimpan bilangan bulat."},
+  {"q": "Tipe data yang hanya bernilai true atau false adalah...", "o": ["Boolean", "Integer", "Array", "String", "Float"], "a": 0, "e": "Boolean hanya dua nilai."},
+  {"q": "Dalam JavaScript, kata kunci untuk mendeklarasikan variabel yang dapat diubah adalah...", "o": ["const", "dim", "final", "static", "let"], "a": 4, "e": "let mendeklarasikan variabel ber-scope blok yang bisa diubah."},
+  {"q": "Hasil dari console.log(2 + '3') pada JavaScript adalah...", "o": ["error", "23", "NaN", "undefined", "5"], "a": 1, "e": "Penjumlahan angka dan string menjadi penggabungan teks: '23'."},
+  {"q": "Struktur perulangan yang jumlah iterasinya diketahui biasanya memakai...", "o": ["return", "break", "if", "for", "switch"], "a": 3, "e": "for cocok untuk iterasi dengan jumlah tertentu."},
+  {"q": "Kumpulan data bertipe sama yang diakses dengan indeks disebut...", "o": ["Kelas", "Fungsi", "Array", "Konstanta", "Objek tunggal"], "a": 2, "e": "Array menyimpan banyak elemen berindeks."},
+  {"q": "Indeks elemen pertama pada array umumnya adalah...", "o": ["0", "-1", "Tergantung ukuran", "1", "2"], "a": 0, "e": "Indeks dimulai dari 0."},
+  {"q": "Blok kode yang dapat dipanggil berulang dengan nama tertentu disebut...", "o": ["Variabel", "Fungsi", "Operator", "Komentar", "Tipe"], "a": 1, "e": "Fungsi mengemas logika yang dapat dipakai ulang."},
+  {"q": "Pernyataan yang dipakai untuk memilih satu dari banyak kondisi nilai adalah...", "o": ["return saja", "for", "break saja", "switch", "while"], "a": 3, "e": "switch memilih cabang berdasarkan nilai ekspresi."},
+  {"q": "Bahasa untuk menyusun struktur halaman web adalah...", "o": ["SQL", "C++", "CSS", "Python", "HTML"], "a": 4, "e": "HTML membangun struktur konten."},
+  {"q": "Bahasa untuk mengatur tampilan halaman web adalah...", "o": ["Java", "HTML", "CSS", "SQL", "PHP"], "a": 2, "e": "CSS mengatur gaya dan tata letak."},
+  {"q": "Tag HTML untuk judul paling besar adalah...", "o": ["<title>", "<head>", "<h6>", "<h1>", "<p>"], "a": 3, "e": "h1 adalah level judul tertinggi."},
+  {"q": "Tag HTML untuk membuat tautan adalah...", "o": ["<p>", "<a>", "<img>", "<div>", "<link>"], "a": 1, "e": "Elemen a dengan atribut href membuat tautan."},
+  {"q": "Properti CSS untuk mengubah warna latar belakang adalah...", "o": ["font-size", "border", "color", "margin", "background-color"], "a": 4, "e": "background-color mengatur warna latar."},
+  {"q": "Properti CSS untuk jarak di luar elemen adalah...", "o": ["margin", "border", "width", "padding", "display"], "a": 0, "e": "margin adalah jarak luar; padding jarak dalam."},
+  {"q": "Bahasa pemrograman yang berjalan di peramban untuk membuat halaman interaktif adalah...", "o": ["Pascal", "SQL", "JavaScript", "C", "Assembly"], "a": 2, "e": "JavaScript mengeksekusi logika di sisi klien."},
+  {"q": "Atribut HTML untuk menentukan alamat gambar pada tag img adalah...", "o": ["src", "alt", "id", "href", "class"], "a": 0, "e": "src berisi lokasi berkas gambar."},
+  {"q": "Selector CSS untuk elemen dengan id 'menu' adalah...", "o": [".menu", "menu", "*menu", "@menu", "#menu"], "a": 4, "e": "Selector id memakai tanda pagar."},
+  {"q": "Layout CSS satu dimensi yang fleksibel untuk baris atau kolom adalah...", "o": ["Frame", "Table", "Float", "Flexbox", "Marquee"], "a": 3, "e": "Flexbox mengatur tata letak satu dimensi."},
+  {"q": "Untuk membaca atau menampilkan data dari tabel, perintah SQL yang dipakai adalah...", "o": ["INSERT", "UPDATE", "SELECT", "DELETE", "CREATE"], "a": 2, "e": "SELECT membaca data."},
+  {"q": "Perintah SQL untuk menambah baris data adalah...", "o": ["GRANT", "INSERT", "DROP", "SELECT", "ALTER"], "a": 1, "e": "INSERT menambah data."},
+  {"q": "Perintah SQL untuk mengubah data yang sudah ada adalah...", "o": ["TRUNCATE", "INSERT", "SELECT", "CREATE", "UPDATE"], "a": 4, "e": "UPDATE mengubah nilai kolom."},
+  {"q": "Kolom yang mengidentifikasi setiap baris secara unik disebut...", "o": ["View", "Primary key", "Trigger", "Index saja", "Foreign key"], "a": 1, "e": "Primary key unik dan tidak boleh null."},
+  {"q": "Kolom yang menghubungkan tabel dengan primary key tabel lain disebut...", "o": ["Check", "Unique", "Foreign key", "Default", "Primary key"], "a": 2, "e": "Foreign key menjaga relasi antartabel."},
+  {"q": "Klausa SQL untuk menyaring baris berdasarkan kondisi adalah...", "o": ["WHERE", "LIMIT", "ORDER BY", "AS", "GROUP BY"], "a": 0, "e": "WHERE menyaring baris."},
+  {"q": "Klausa SQL untuk mengurutkan hasil adalah...", "o": ["WHERE", "UNION", "JOIN", "ORDER BY", "HAVING"], "a": 3, "e": "ORDER BY mengurutkan hasil."},
+  {"q": "Fungsi agregat SQL untuk menghitung jumlah baris adalah...", "o": ["MIN", "MAX", "COUNT", "AVG", "SUM"], "a": 2, "e": "COUNT menghitung baris."},
+  {"q": "Perintah untuk menggabungkan data dari dua tabel berdasarkan kolom yang berelasi adalah...", "o": ["JOIN", "DISTINCT", "LIMIT", "TRUNCATE", "UNION"], "a": 0, "e": "JOIN menggabungkan tabel."},
+  {"q": "Proses merapikan struktur tabel untuk mengurangi redundansi disebut...", "o": ["Kompresi", "Normalisasi", "Replikasi", "Enkripsi", "Indeksasi"], "a": 1, "e": "Normalisasi mengurangi duplikasi data."},
+  {"q": "Cetak biru untuk membuat objek disebut...", "o": ["Array", "Loop", "Fungsi", "Variabel", "Kelas"], "a": 4, "e": "Kelas mendefinisikan atribut dan perilaku objek."},
+  {"q": "Prinsip OOP yang menyembunyikan detail internal objek disebut...", "o": ["Polimorfisme", "Pewarisan", "Iterasi", "Enkapsulasi", "Rekursi"], "a": 3, "e": "Enkapsulasi menyembunyikan data internal."},
+  {"q": "Kemampuan kelas turunan mewarisi sifat kelas induk disebut...", "o": ["Overload", "Pewarisan", "Enkapsulasi", "Abstraksi saja", "Casting"], "a": 1, "e": "Inheritance mewariskan atribut dan metode."},
+  {"q": "Objek adalah...", "o": ["Tipe data primitif", "Jenis perulangan", "Instansiasi dari kelas", "Basis data", "Kelas itu sendiri"], "a": 2, "e": "Objek dibuat dari kelas."},
+  {"q": "Metode dengan nama sama tetapi perilaku berbeda pada kelas turunan menunjukkan...", "o": ["Polimorfisme", "Kompilasi", "Modularitas", "Normalisasi", "Enkapsulasi"], "a": 0, "e": "Polimorfisme: satu antarmuka banyak bentuk."},
+  {"q": "Fungsi khusus yang dipanggil saat objek dibuat disebut...", "o": ["Interface", "Destruktor", "Modul", "Getter", "Konstruktor"], "a": 4, "e": "Konstruktor menginisialisasi objek."},
+  {"q": "Singkatan SDLC adalah...", "o": ["System Data Link Control", "Server Data Life Cycle", "Software Design Language Code", "Software Development Life Cycle", "Secure Development Logic Control"], "a": 3, "e": "SDLC: siklus pengembangan perangkat lunak."},
+  {"q": "Diagram UML yang menggambarkan interaksi aktor dengan sistem adalah...", "o": ["Component diagram", "Use case diagram", "Sequence diagram", "Class diagram", "Activity diagram"], "a": 1, "e": "Use case menunjukkan fitur dari sudut pandang pengguna."},
+  {"q": "Pengujian yang memeriksa fungsi tanpa melihat kode internal disebut...", "o": ["White box testing", "Unit testing", "Refactoring", "Black box testing", "Debugging"], "a": 3, "e": "Black box menguji dari luar."},
+  {"q": "Sistem kontrol versi yang populer untuk kode adalah...", "o": ["Photoshop", "Excel", "Notepad", "Zip", "Git"], "a": 4, "e": "Git mencatat riwayat perubahan kode."},
+  {"q": "Metode pengembangan yang bekerja dalam iterasi singkat dan kolaboratif adalah...", "o": ["Waterfall", "Hafalan", "Agile", "Big bang", "Spiral lama"], "a": 2, "e": "Agile mengutamakan iterasi dan umpan balik cepat."},
+  {"q": "Proses mencari dan memperbaiki kesalahan pada kode disebut...", "o": ["Debugging", "Mockup", "Compiling", "Branding", "Deploying"], "a": 0, "e": "Debugging memperbaiki bug."}
+ ]
+}
