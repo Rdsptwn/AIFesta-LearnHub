@@ -1,0 +1,64 @@
+{
+ "id": "sma-bhs-ing-12",
+ "title": "SMA Bahasa Inggris kelas 12 (29 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "Bahasa"
+ ],
+ "kelas": [
+  12
+ ],
+ "desc": "Bahasa Inggris untuk peminatan Bahasa kelas 10 sampai 12. Soal latihan orisinal: Reported speech, Analytical and hortatory exposition, News item and other texts, Advanced grammar and expressions.",
+ "minutes": 38,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Reported speech",
+   0
+  ],
+  [
+   "Analytical and hortatory exposition",
+   8
+  ],
+  [
+   "News item and other texts",
+   15
+  ],
+  [
+   "Advanced grammar and expressions",
+   21
+  ]
+ ],
+ "questions": [
+  {"q": "Tom said, 'I am hungry.' The reported speech is...", "o": ["Tom said that he is hungry.", "Tom said that he was hungry.", "Tom said that he were hungry.", "Tom said that I was hungry."], "a": 1, "e": "Backshift present menjadi past."},
+  {"q": "She said, 'I will call you tomorrow.' becomes...", "o": ["She said that she would call me the next day.", "She said that she would call you tomorrow.", "She said that she will call me tomorrow.", "She said that she called me next day."], "a": 0, "e": "Will menjadi would, tomorrow menjadi the next day."},
+  {"q": "He asked, 'Where do you live?' becomes...", "o": ["He asked that where I lived.", "He asked where I live.", "He asked where do I live.", "He asked where I lived."], "a": 3, "e": "Pertanyaan tidak lagi memakai inversi."},
+  {"q": "The teacher said to us, 'Open your books.' becomes...", "o": ["The teacher asked us opening our books.", "The teacher told us that open our books.", "The teacher told us to open our books.", "The teacher said us to open your books."], "a": 2, "e": "Imperatif menjadi told + to V."},
+  {"q": "Ani said, 'I have finished my work.' becomes...", "o": ["Ani said that she has finished her work.", "Ani said that she had finished her work.", "Ani said that she finished her works.", "Ani said that I had finished my work."], "a": 1, "e": "Present perfect menjadi past perfect."},
+  {"q": "'Did you see the film?' he asked me. becomes...", "o": ["He asked me if I had seen the film.", "He asked me that I saw the film.", "He asked me did I see the film.", "He asked me if I see the film."], "a": 0, "e": "Yes/no question memakai if."},
+  {"q": "They said, 'We are leaving now.' becomes...", "o": ["They told that they were leave then.", "They said that we were leaving now.", "They said that they are leaving now.", "They said that they were leaving then."], "a": 3, "e": "Now menjadi then dan present continuous menjadi past continuous."},
+  {"q": "Budi said, 'I lost my wallet yesterday.' becomes...", "o": ["Budi said that he has lost his wallet the day before.", "Budi said that I had lost my wallet the day before.", "Budi said that he had lost his wallet the day before.", "Budi said that he lost his wallet yesterday."], "a": 2, "e": "Simple past menjadi past perfect, yesterday menjadi the day before."},
+  {"q": "The purpose of an analytical exposition text is to...", "o": ["Give directions", "Retell events", "Entertain the reader", "Persuade the reader that something is the case"], "a": 3, "e": "Analytical exposition meyakinkan dengan argumen."},
+  {"q": "The structure of an analytical exposition is...", "o": ["Thesis, arguments, reiteration", "Orientation, complication, resolution", "Goal, steps", "Identification, description"], "a": 0, "e": "Struktur analytical exposition."},
+  {"q": "In a hortatory exposition, the last part is...", "o": ["Newsworthy event", "Recommendation", "Resolution", "Orientation"], "a": 1, "e": "Berisi saran atau ajakan."},
+  {"q": "'Students should bring their own bottles to reduce plastic waste.' This sentence is most likely from a...", "o": ["Recount", "Descriptive text", "Hortatory exposition", "Narrative"], "a": 2, "e": "Mengandung ajakan."},
+  {"q": "Which expression is used to give an argument?", "o": ["First, plastic harms the environment.", "Once upon a time...", "Yesterday, I went to the market.", "Mix the flour."], "a": 0, "e": "Argumen diawali first/second."},
+  {"q": "'In conclusion, online learning is beneficial.' The sentence is part of the...", "o": ["Orientation", "Thesis", "Reiteration", "Argument"], "a": 2, "e": "Penegasan ulang."},
+  {"q": "Which word is a conjunction of contrast?", "o": ["Therefore", "However", "Besides", "Moreover"], "a": 1, "e": "However menunjukkan pertentangan."},
+  {"q": "A news item text aims to...", "o": ["Give instructions", "Describe things", "Entertain with stories", "Inform readers about events that are newsworthy"], "a": 3, "e": "News item menyampaikan peristiwa."},
+  {"q": "'A fire destroyed a market in Bogor on Monday night.' This sentence is the...", "o": ["Background event", "Source", "Newsworthy event", "Thesis"], "a": 2, "e": "Peristiwa utama berita."},
+  {"q": "Which tense is commonly used in news items?", "o": ["Simple present continuous only", "Future only", "Past perfect only", "Simple past tense"], "a": 3, "e": "Peristiwa sudah terjadi."},
+  {"q": "Newspaper headlines are usually written in...", "o": ["Past perfect", "Simple present tense", "Present perfect continuous", "Future perfect"], "a": 1, "e": "Headline memakai present untuk kesan terkini."},
+  {"q": "'The Minister said, 'We will build more roads.'' This is...", "o": ["Direct speech", "Passive", "Indirect speech", "Conditional"], "a": 0, "e": "Menggunakan tanda petik."},
+  {"q": "The phrase 'in the wake of' in a news text means...", "o": ["during", "against", "before", "following"], "a": 3, "e": "Setelah/berikut."},
+  {"q": "I wish I ... a car now.", "o": ["would have", "had", "have", "will have"], "a": 1, "e": "Wish untuk keadaan sekarang memakai past."},
+  {"q": "'The government should take a firm stance on illegal logging.' The word 'firm' is closest in meaning to...", "o": ["uncertain", "soft", "strong and clear", "temporary"], "a": 2, "e": "Firm = tegas."},
+  {"q": "'It's raining cats and dogs.' This idiom means...", "o": ["It is raining very hard.", "It is a little drizzly.", "The rain has stopped.", "It is raining animals."], "a": 0, "e": "Idiom untuk hujan sangat deras."},
+  {"q": "He suggested that we ... early.", "o": ["left", "leaves", "leaving", "leave"], "a": 3, "e": "Suggest that + bare infinitive."},
+  {"q": "Not only ... smart, but she is also kind.", "o": ["does she", "is she", "she is", "she does"], "a": 1, "e": "Inversi setelah not only."},
+  {"q": "The meeting ... because of the storm.", "o": ["has postpone", "postponed", "was postponed", "is postponing"], "a": 2, "e": "Passive."},
+  {"q": "By next year, he ... his degree.", "o": ["will have finished", "finished", "will finish", "finishes"], "a": 0, "e": "Future perfect."},
+  {"q": "The concert ... by thousands of people last night.", "o": ["has attended", "attended", "is attended", "was attended"], "a": 3, "e": "Passive past."}
+ ]
+}

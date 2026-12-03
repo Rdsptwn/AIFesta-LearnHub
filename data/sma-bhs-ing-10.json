@@ -1,0 +1,67 @@
+{
+ "id": "sma-bhs-ing-10",
+ "title": "SMA Bahasa Inggris kelas 10 (32 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "Bahasa"
+ ],
+ "kelas": [
+  10
+ ],
+ "desc": "Bahasa Inggris untuk peminatan Bahasa kelas 10 sampai 12. Soal latihan orisinal: Tenses dan modals, Expressions, Descriptive and recount text, Vocabulary and grammar basics.",
+ "minutes": 42,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Tenses dan modals",
+   0
+  ],
+  [
+   "Expressions",
+   10
+  ],
+  [
+   "Descriptive and recount text",
+   16
+  ],
+  [
+   "Vocabulary and grammar basics",
+   24
+  ]
+ ],
+ "questions": [
+  {"q": "My sister ... to school by bus every day.", "o": ["is go", "go", "going", "goes"], "a": 3, "e": "Simple present dengan subjek orang ketiga tunggal memakai verb + s."},
+  {"q": "They ... football when it started to rain.", "o": ["play", "were playing", "are playing", "have played"], "a": 1, "e": "Past continuous untuk kegiatan yang sedang berlangsung ketika terjadi interupsi."},
+  {"q": "I ... my homework yet.", "o": ["am not finish", "didn't finished", "haven't finished", "don't finish"], "a": 2, "e": "Yet dipakai pada present perfect negatif."},
+  {"q": "She ... in Bandung since 2018.", "o": ["has lived", "lives", "lived", "is living"], "a": 0, "e": "Since menandakan present perfect."},
+  {"q": "Look at the sky! It ... rain soon.", "o": ["did", "is going to", "will be", "has"], "a": 1, "e": "Prediksi berdasarkan bukti yang terlihat memakai be going to."},
+  {"q": "My father ... the newspaper every morning.", "o": ["is reading", "read", "has read", "reads"], "a": 3, "e": "Kebiasaan memakai simple present."},
+  {"q": "He ... football yesterday afternoon.", "o": ["is playing", "plays", "played", "has played"], "a": 2, "e": "Yesterday menandakan simple past."},
+  {"q": "You ... wear a helmet when riding a motorcycle. It is the law.", "o": ["must", "may", "might", "could"], "a": 0, "e": "Must menyatakan kewajiban."},
+  {"q": "'... I borrow your pen?' is a polite request. The missing word is...", "o": ["Did", "Will be", "May", "Must"], "a": 2, "e": "May dipakai untuk meminta izin dengan sopan."},
+  {"q": "The students ... be quiet in the library.", "o": ["might", "can", "would have", "should"], "a": 3, "e": "Should menyatakan saran atau kewajiban ringan."},
+  {"q": "A: 'Thank you for helping me.' B: '...'", "o": ["You're welcome.", "Never mind.", "Excuse me.", "I'm sorry."], "a": 0, "e": "Jawaban sopan atas ucapan terima kasih."},
+  {"q": "Which sentence expresses congratulation?", "o": ["I'm sorry to hear that.", "Well done! You won the contest.", "Don't worry about it.", "Could you repeat that?"], "a": 1, "e": "Well done untuk memberi selamat."},
+  {"q": "'I'm sorry I'm late.' The best response is...", "o": ["Good luck.", "Congratulations.", "That's all right.", "You're welcome."], "a": 2, "e": "Menerima permintaan maaf."},
+  {"q": "To ask someone to repeat something, we say...", "o": ["Pardon? Could you say that again?", "Good luck!", "Congratulations!", "Have a nice day."], "a": 0, "e": "Pardon / could you repeat..."},
+  {"q": "'I'd like to invite you to my birthday party.' The best reply to accept is...", "o": ["No, thanks.", "Thank you. I'd love to come.", "You're welcome.", "I'm afraid I can't."], "a": 1, "e": "Menerima undangan."},
+  {"q": "'Could you pass the salt, please?' This is...", "o": ["An order", "A complaint", "An apology", "A polite request"], "a": 3, "e": "Could you... please adalah permintaan sopan."},
+  {"q": "The purpose of a descriptive text is to...", "o": ["Persuade the reader", "Tell a past experience", "Explain how to do something", "Describe a person, place, or thing in detail"], "a": 3, "e": "Descriptive text menggambarkan sesuatu."},
+  {"q": "The generic structure of a descriptive text is...", "o": ["Identification and description", "Thesis, arguments, reiteration", "Orientation, events, re-orientation", "Goal, materials, steps"], "a": 0, "e": "Teks deskriptif terdiri dari identifikasi dan deskripsi."},
+  {"q": "'Rina has long black hair and bright eyes. She always wears a smile.' The text mainly describes...", "o": ["Rina's trip", "Rina's daily routine", "Rina's appearance", "Rina's job"], "a": 2, "e": "Menjelaskan ciri fisik."},
+  {"q": "A recount text is written to...", "o": ["Argue a point", "Retell past events in order", "Describe a place", "Give instructions"], "a": 1, "e": "Recount menceritakan ulang pengalaman."},
+  {"q": "Which tense is mostly used in a recount text?", "o": ["Present perfect", "Future tense", "Simple past tense", "Simple present tense"], "a": 2, "e": "Menceritakan masa lampau."},
+  {"q": "'Last Sunday, my family went to the beach.' This sentence belongs to the... of a recount text.", "o": ["Re-orientation", "Conclusion", "Events", "Orientation"], "a": 3, "e": "Bagian orientasi menjelaskan siapa, kapan, dan di mana."},
+  {"q": "'We were tired but happy after the trip.' This sentence is the... of the text.", "o": ["Re-orientation", "Orientation", "Thesis", "Complication"], "a": 0, "e": "Bagian penutup berupa komentar pribadi."},
+  {"q": "The word 'bright' in 'bright eyes' is a/an...", "o": ["Adverb", "Adjective", "Verb", "Noun"], "a": 1, "e": "Bright menerangkan noun."},
+  {"q": "The synonym of 'enormous' is...", "o": ["very big", "very cheap", "very small", "very old"], "a": 0, "e": "Enormous berarti sangat besar."},
+  {"q": "The antonym of 'ancient' is...", "o": ["huge", "old", "modern", "dirty"], "a": 2, "e": "Ancient lawan dari modern."},
+  {"q": "'The teacher ... us a lot of homework.' Choose the correct word.", "o": ["give", "gives", "giving", "gave to"], "a": 1, "e": "Subjek tunggal memakai gives."},
+  {"q": "There ... two cats under the table.", "o": ["was", "is", "be", "are"], "a": 3, "e": "Two cats jamak sehingga are."},
+  {"q": "My cousin is much taller ... me.", "o": ["than", "as", "then", "that"], "a": 0, "e": "Comparative memakai than."},
+  {"q": "This is the ... mountain in Indonesia.", "o": ["higher", "more high", "highest", "high"], "a": 2, "e": "Superlative untuk membandingkan lebih dari dua."},
+  {"q": "I have ... apples in my bag.", "o": ["much", "an", "a little", "a few"], "a": 3, "e": "Apples dapat dihitung."},
+  {"q": "'My mother is cooking in the kitchen.' The sentence uses...", "o": ["Simple past", "Present continuous", "Present perfect", "Simple present"], "a": 1, "e": "Rumus is + V-ing."}
+ ]
+}

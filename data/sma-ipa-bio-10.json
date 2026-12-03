@@ -1,0 +1,76 @@
+{
+ "id": "sma-ipa-bio-10",
+ "title": "SMA Biologi kelas 10 (33 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA"
+ ],
+ "kelas": [
+  10
+ ],
+ "desc": "Biologi untuk jurusan IPA kelas 10 sampai 12. Soal latihan orisinal: Keanekaragaman hayati dan klasifikasi, Virus dan bakteri, Protista dan jamur, Tumbuhan dan hewan, Ekosistem, Perubahan lingkungan.",
+ "minutes": 43,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Keanekaragaman hayati dan klasifikasi",
+   0
+  ],
+  [
+   "Virus dan bakteri",
+   7
+  ],
+  [
+   "Protista dan jamur",
+   14
+  ],
+  [
+   "Tumbuhan dan hewan",
+   19
+  ],
+  [
+   "Ekosistem",
+   23
+  ],
+  [
+   "Perubahan lingkungan",
+   30
+  ]
+ ],
+ "questions": [
+  {"q": "Keanekaragaman hayati tingkat gen dapat dilihat dari...", "o": ["Perbedaan jenis ikan di laut dan di sungai", "Variasi warna dan bentuk bunga pada satu spesies mawar", "Perbedaan antara hutan hujan dan padang rumput", "Perbedaan antara kucing dan anjing"], "a": 1, "e": "Variasi dalam satu spesies disebabkan perbedaan gen."},
+  {"q": "Keanekaragaman hayati tingkat ekosistem ditunjukkan oleh...", "o": ["Perbedaan bentuk paruh burung satu spesies", "Beragam jenis mangga di kebun", "Adanya hutan bakau, terumbu karang, dan padang lamun", "Beragam warna kulit buah jeruk"], "a": 2, "e": "Tingkat ekosistem mencakup keragaman habitat dan komunitas."},
+  {"q": "Urutan takson dari yang tertinggi ke terendah yang benar adalah...", "o": ["Kingdom, filum, kelas, ordo, famili, genus, spesies", "Kingdom, kelas, filum, ordo, genus, famili, spesies", "Filum, kingdom, kelas, famili, ordo, genus, spesies", "Spesies, genus, famili, ordo, kelas, filum, kingdom"], "a": 0, "e": "Hierarki takson dimulai dari kingdom hingga spesies."},
+  {"q": "Penamaan ilmiah makhluk hidup dengan sistem binomial nomenklatur diperkenalkan oleh...", "o": ["Charles Darwin", "Gregor Mendel", "Louis Pasteur", "Carolus Linnaeus"], "a": 3, "e": "Linnaeus menamai organisme dengan genus dan spesies."},
+  {"q": "Nama ilmiah yang penulisannya benar adalah...", "o": ["Oryza sativa", "oryza Sativa", "Oryza Sativa", "ORYZA sativa"], "a": 0, "e": "Huruf awal genus kapital, spesies huruf kecil, dan dicetak miring."},
+  {"q": "Kunci determinasi digunakan untuk...", "o": ["Mengukur pH tanah", "Mengidentifikasi makhluk hidup berdasarkan ciri yang berpasangan", "Menghitung jumlah individu dalam populasi", "Menentukan umur fosil"], "a": 1, "e": "Kunci determinasi berisi pilihan ciri berpasangan hingga ditemukan nama organisme."},
+  {"q": "Sistem klasifikasi lima kingdom dikemukakan oleh...", "o": ["Haeckel", "Linnaeus", "Mendel", "Whittaker"], "a": 3, "e": "Whittaker membagi dunia makhluk hidup menjadi Monera, Protista, Fungi, Plantae, dan Animalia."},
+  {"q": "Virus tidak digolongkan sebagai sel karena...", "o": ["Ukurannya sangat besar", "Memiliki inti sel sejati", "Tidak memiliki struktur sel dan hanya hidup di dalam sel inang", "Dapat berfotosintesis"], "a": 2, "e": "Virus bersifat aseluler dan parasit obligat."},
+  {"q": "Pada daur litik, virus...", "o": ["Tidak merusak sel inang sama sekali", "Menghancurkan sel inang setelah berkembang biak", "Menyisipkan DNA tanpa pernah aktif", "Hanya menempel di luar sel"], "a": 1, "e": "Sel inang pecah (lisis) dan melepaskan virus baru."},
+  {"q": "Urutan tahap replikasi virus yang benar adalah...", "o": ["Injeksi, adsorpsi, lisis, sintesis, perakitan", "Sintesis, adsorpsi, injeksi, lisis, perakitan", "Adsorpsi, perakitan, injeksi, sintesis, lisis", "Adsorpsi, injeksi, sintesis, perakitan, lisis"], "a": 3, "e": "Virus menempel dahulu lalu memasukkan materi genetik."},
+  {"q": "Contoh penyakit yang disebabkan oleh virus adalah...", "o": ["Kolera", "Tuberkulosis", "Campak", "Tipus"], "a": 2, "e": "Campak disebabkan oleh virus morbili; tipus, kolera, dan TBC oleh bakteri."},
+  {"q": "Bakteri termasuk organisme prokariotik karena...", "o": ["Tidak memiliki membran inti", "Memiliki kloroplas", "Memiliki retikulum endoplasma", "Memiliki mitokondria"], "a": 0, "e": "DNA bakteri tidak dibungkus membran inti."},
+  {"q": "Peran bakteri Rhizobium bagi tanaman kacang-kacangan adalah...", "o": ["Menyebabkan busuk akar", "Mengikat nitrogen bebas dari udara", "Menguraikan selulosa", "Membentuk antibodi"], "a": 1, "e": "Rhizobium bersimbiosis di bintil akar dan memfiksasi nitrogen."},
+  {"q": "Bakteri yang digunakan dalam pembuatan yoghurt adalah...", "o": ["Escherichia coli", "Salmonella", "Lactobacillus", "Vibrio cholerae"], "a": 2, "e": "Lactobacillus mengubah laktosa menjadi asam laktat."},
+  {"q": "Protista mirip tumbuhan yang memiliki klorofil dan bergerak dengan flagela adalah...", "o": ["Euglena", "Paramecium", "Trypanosoma", "Amoeba"], "a": 0, "e": "Euglena berfotosintesis sekaligus dapat bergerak."},
+  {"q": "Penyakit malaria disebabkan oleh protozoa dari genus...", "o": ["Giardia", "Entamoeba", "Trichomonas", "Plasmodium"], "a": 3, "e": "Plasmodium ditularkan oleh nyamuk Anopheles betina."},
+  {"q": "Ciri utama kingdom Fungi adalah...", "o": ["Tidak berdinding sel", "Dinding sel dari kitin dan bersifat heterotrof", "Dinding sel dari selulosa dan fotosintetik", "Autotrof dengan klorofil"], "a": 1, "e": "Jamur menyerap nutrisi dari lingkungan dan berdinding kitin."},
+  {"q": "Jamur yang digunakan dalam pembuatan tempe adalah...", "o": ["Penicillium notatum", "Aspergillus oryzae", "Rhizopus oligosporus", "Saccharomyces cerevisiae"], "a": 2, "e": "Rhizopus tumbuh pada kedelai dan membentuk miselium putih."},
+  {"q": "Simbiosis antara jamur dan alga disebut...", "o": ["Mikoriza", "Parasitisme", "Bintil akar", "Lumut kerak (liken)"], "a": 3, "e": "Liken tersusun dari jamur dan alga atau sianobakteri."},
+  {"q": "Tumbuhan paku berkembang biak secara aseksual dengan...", "o": ["Spora", "Bunga", "Buah", "Biji"], "a": 0, "e": "Paku menghasilkan spora pada sorus."},
+  {"q": "Ciri tumbuhan dikotil adalah...", "o": ["Berkeping biji satu", "Akar serabut dan daun sejajar", "Akar tunggang dan tulang daun menyirip", "Berkas pembuluh tersebar"], "a": 2, "e": "Dikotil berkeping dua, akar tunggang."},
+  {"q": "Hewan yang tidak memiliki tulang belakang dan tubuhnya beruas-ruas dengan rangka luar dari kitin adalah...", "o": ["Arthropoda", "Mollusca", "Porifera", "Aves"], "a": 0, "e": "Arthropoda memiliki eksoskeleton kitin."},
+  {"q": "Mamalia ditandai dengan...", "o": ["Berdarah dingin", "Bernapas dengan insang seumur hidup", "Bertelur tanpa kelenjar susu", "Memiliki kelenjar susu dan rambut"], "a": 3, "e": "Kelenjar susu dan rambut adalah ciri khas mamalia."},
+  {"q": "Komponen abiotik dalam ekosistem kolam adalah...", "o": ["Plankton dan bakteri", "Suhu air dan cahaya matahari", "Ikan dan teratai", "Katak dan siput"], "a": 1, "e": "Abiotik adalah benda tak hidup."},
+  {"q": "Organisme yang mampu membuat makanan sendiri disebut...", "o": ["Detritivor", "Konsumen tingkat I", "Produsen", "Dekomposer"], "a": 2, "e": "Produsen bersifat autotrof."},
+  {"q": "Pada rantai makanan rumput - belalang - katak - ular, belalang berperan sebagai...", "o": ["Konsumen tingkat II", "Konsumen tingkat I", "Produsen", "Dekomposer"], "a": 1, "e": "Belalang memakan produsen."},
+  {"q": "Menurut aturan 10 persen, jika produsen menyimpan energi 10.000 kJ, energi yang tersedia bagi konsumen tingkat II adalah...", "o": ["1.000 kJ", "10.000 kJ", "10 kJ", "100 kJ"], "a": 3, "e": "10.000 x 10% = 1.000 untuk tingkat I, lalu x 10% = 100."},
+  {"q": "Hubungan antara lebah dan bunga merupakan contoh...", "o": ["Mutualisme", "Komensalisme", "Amensalisme", "Parasitisme"], "a": 0, "e": "Lebah mendapat nektar dan bunga terserbuki."},
+  {"q": "Anggrek yang menempel pada batang pohon tanpa merugikan pohon merupakan contoh...", "o": ["Predasi", "Komensalisme", "Mutualisme", "Parasitisme"], "a": 1, "e": "Anggrek diuntungkan sedangkan pohon tidak dirugikan."},
+  {"q": "Daur nitrogen yang mengubah amonia menjadi nitrat dilakukan oleh bakteri...", "o": ["Amonifikasi", "Denitrifikasi", "Fiksasi", "Nitrifikasi"], "a": 3, "e": "Nitrosomonas dan Nitrobacter melakukan nitrifikasi."},
+  {"q": "Penyebab utama efek rumah kaca yang meningkat adalah...", "o": ["Meningkatnya oksigen", "Meningkatnya uap air di laut", "Akumulasi karbon dioksida dan metana di atmosfer", "Menipisnya nitrogen"], "a": 2, "e": "Gas rumah kaca menahan panas."},
+  {"q": "Eutrofikasi di danau terjadi akibat...", "o": ["Kelebihan nutrien seperti fosfat dan nitrat", "Suhu terlalu rendah", "Kekurangan garam", "Kekurangan cahaya"], "a": 0, "e": "Nutrien berlebih memicu ledakan alga dan menurunkan oksigen."},
+  {"q": "Contoh upaya pelestarian ex situ adalah...", "o": ["Suaka margasatwa", "Cagar alam", "Taman nasional", "Kebun binatang"], "a": 3, "e": "Ex situ dilakukan di luar habitat asli."}
+ ]
+}

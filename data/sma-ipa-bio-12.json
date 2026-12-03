@@ -1,0 +1,65 @@
+{
+ "id": "sma-ipa-bio-12",
+ "title": "SMA Biologi kelas 12 (30 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA"
+ ],
+ "kelas": [
+  12
+ ],
+ "desc": "Biologi untuk jurusan IPA kelas 10 sampai 12. Soal latihan orisinal: Pertumbuhan dan perkembangan, Metabolisme dan enzim, Genetika dan ekspresi gen, Evolusi dan bioteknologi.",
+ "minutes": 39,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Pertumbuhan dan perkembangan",
+   0
+  ],
+  [
+   "Metabolisme dan enzim",
+   6
+  ],
+  [
+   "Genetika dan ekspresi gen",
+   14
+  ],
+  [
+   "Evolusi dan bioteknologi",
+   22
+  ]
+ ],
+ "questions": [
+  {"q": "Hormon pada tumbuhan yang memacu pemanjangan batang adalah...", "o": ["Asam absisat", "Etilen", "Sitokinin", "Giberelin"], "a": 3, "e": "Giberelin merangsang pertumbuhan batang."},
+  {"q": "Hormon yang mempercepat pematangan buah adalah...", "o": ["Etilen", "Auksin", "Giberelin", "Sitokinin"], "a": 0, "e": "Etilen berwujud gas."},
+  {"q": "Fototropisme positif pada batang disebabkan oleh...", "o": ["Auksin terkumpul di sisi terang", "Auksin terkumpul di sisi gelap", "Sitokinin berkurang", "Giberelin berlebih"], "a": 1, "e": "Sisi gelap tumbuh lebih cepat sehingga membengkok ke arah cahaya."},
+  {"q": "Pertumbuhan primer pada tumbuhan terjadi karena aktivitas...", "o": ["Kambium gabus", "Parenkim", "Meristem apikal", "Kambium"], "a": 2, "e": "Meristem apikal memanjangkan akar dan batang."},
+  {"q": "Perkecambahan hipogeal ditandai dengan...", "o": ["Kotiledon terangkat ke atas", "Akar tidak tumbuh", "Kotiledon tetap di dalam tanah", "Hipokotil memanjang"], "a": 2, "e": "Epikotil memanjang, kotiledon tinggal."},
+  {"q": "Tahap awal perkembangan embrio hewan setelah zigot adalah...", "o": ["Pembelahan (cleavage)", "Organogenesis", "Gastrulasi", "Neurulasi"], "a": 0, "e": "Zigot membelah menjadi morula dan blastula."},
+  {"q": "Enzim bekerja dengan cara...", "o": ["Menambah energi aktivasi", "Menurunkan energi aktivasi", "Menjadi produk reaksi", "Habis setelah bereaksi"], "a": 1, "e": "Enzim adalah biokatalis yang dapat dipakai ulang."},
+  {"q": "Pada suhu yang sangat tinggi aktivitas enzim menurun karena...", "o": ["Enzim menjadi aktif", "pH menurun", "Substrat bertambah", "Enzim mengalami denaturasi"], "a": 3, "e": "Struktur 3D protein enzim rusak."},
+  {"q": "Inhibitor kompetitif menghambat enzim dengan cara...", "o": ["Menempati sisi aktif enzim", "Mengubah suhu", "Menambah substrat", "Mengikat produk"], "a": 0, "e": "Inhibitor bersaing dengan substrat."},
+  {"q": "Hasil akhir fotosintesis reaksi terang adalah...", "o": ["Glukosa dan CO2", "Hanya glukosa", "ATP, NADPH, dan oksigen", "Asam piruvat"], "a": 2, "e": "Reaksi terang terjadi di tilakoid."},
+  {"q": "Reaksi gelap (siklus Calvin) berlangsung di...", "o": ["Sitoplasma", "Stroma", "Tilakoid", "Mitokondria"], "a": 1, "e": "CO2 difiksasi menjadi gula di stroma."},
+  {"q": "Glikolisis menghasilkan bersih ... ATP per molekul glukosa.", "o": ["38", "36", "4", "2"], "a": 3, "e": "Dibentuk 4 ATP dan dipakai 2 ATP."},
+  {"q": "Siklus Krebs berlangsung di...", "o": ["Membran dalam mitokondria", "Sitoplasma", "Kloroplas", "Matriks mitokondria"], "a": 3, "e": "Asetil-KoA dioksidasi menghasilkan NADH dan FADH2."},
+  {"q": "Fermentasi alkohol menghasilkan...", "o": ["Etanol dan CO2", "Hanya air", "Asam asetat", "Asam laktat"], "a": 0, "e": "Ragi mengubah piruvat menjadi etanol."},
+  {"q": "Persilangan monohibrid Tt x Tt akan menghasilkan perbandingan fenotipe...", "o": ["9 : 3 : 3 : 1", "1 : 1", "3 : 1", "1 : 2 : 1"], "a": 2, "e": "Dominan lengkap memberi 3 dominan : 1 resesif."},
+  {"q": "Persilangan dihibrid AaBb x AaBb menghasilkan rasio fenotipe...", "o": ["3 : 1", "9 : 3 : 3 : 1", "1 : 2 : 1", "1 : 1 : 1 : 1"], "a": 1, "e": "Hukum Mendel II."},
+  {"q": "Jika TT berbunga merah dan tt putih, hasil persilangan keduanya semuanya...", "o": ["Tt berfenotipe dominan", "TT", "tt", "Campuran TT dan tt"], "a": 0, "e": "F1 heterozigot."},
+  {"q": "Pewarisan pada manusia yang hanya terpaut pada kromosom X resesif contohnya...", "o": ["Sidik jari", "Tinggi badan", "Golongan darah", "Buta warna"], "a": 3, "e": "Buta warna lebih sering pada laki-laki."},
+  {"q": "Urutan basa DNA 3'-TAC-5' ditranskripsi menjadi kodon mRNA...", "o": ["TAC", "UAC", "AUG", "ATG"], "a": 2, "e": "Adenin berpasangan dengan urasil pada RNA."},
+  {"q": "Tahap sintesis protein di ribosom disebut...", "o": ["Replikasi", "Translasi", "Transkripsi", "Mutasi"], "a": 1, "e": "tRNA membawa asam amino sesuai kodon."},
+  {"q": "Mutasi gen disebabkan oleh perubahan pada...", "o": ["Urutan nukleotida DNA", "Jumlah mitokondria", "Jumlah ribosom", "Bentuk sel"], "a": 0, "e": "Mutasi titik mengubah basa."},
+  {"q": "Sindrom Down terjadi karena...", "o": ["Monosomi kromosom X", "Trisomi kromosom 21", "Trisomi kromosom 18", "Delesi kromosom 5"], "a": 1, "e": "Terdapat tiga kromosom 21."},
+  {"q": "Teori seleksi alam dikemukakan oleh...", "o": ["Pasteur", "Lamarck", "Charles Darwin", "Mendel"], "a": 2, "e": "Individu yang cocok lingkungan bertahan dan berkembang biak."},
+  {"q": "Organ homolog adalah organ yang...", "o": ["Asalnya beda tetapi fungsinya sama", "Terbentuk karena kebiasaan", "Tidak punya fungsi", "Asalnya sama tetapi fungsinya dapat berbeda"], "a": 3, "e": "Contoh: lengan manusia dan sayap kelelawar."},
+  {"q": "Sayap burung dan sayap serangga merupakan organ...", "o": ["Analog", "Vestigial", "Homolog", "Mutan"], "a": 0, "e": "Fungsi sama tetapi asal berbeda."},
+  {"q": "Hukum Hardy-Weinberg menyatakan bahwa frekuensi alel...", "o": ["Hanya berlaku pada tumbuhan", "Tetap jika tidak ada seleksi, mutasi, migrasi, dan genetic drift", "Hilang tiap generasi", "Selalu berubah"], "a": 1, "e": "Populasi berada dalam keseimbangan."},
+  {"q": "Jika frekuensi alel resesif q = 0,2 maka frekuensi genotipe homozigot resesif (q²) adalah...", "o": ["0,2", "0,4", "0,04", "0,64"], "a": 2, "e": "0,2 x 0,2 = 0,04."},
+  {"q": "Teknik untuk memperbanyak DNA secara in vitro disebut...", "o": ["Fermentasi", "Kultur jaringan", "Elektroforesis", "PCR"], "a": 3, "e": "Polymerase chain reaction."},
+  {"q": "Kultur jaringan didasarkan pada sifat sel tumbuhan yang...", "o": ["Mutasi", "Heterozigositas", "Totipotensi", "Kemampuan fotosintesis"], "a": 2, "e": "Sel dapat tumbuh menjadi individu utuh."},
+  {"q": "Bakteri yang disisipi gen manusia untuk menghasilkan insulin merupakan contoh...", "o": ["Seleksi alam", "Fermentasi", "Imunisasi", "Rekayasa genetika"], "a": 3, "e": "DNA rekombinan ditransfer ke bakteri."}
+ ]
+}

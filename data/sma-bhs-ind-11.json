@@ -1,0 +1,65 @@
+{
+ "id": "sma-bhs-ind-11",
+ "title": "SMA Bahasa dan Sastra Indonesia kelas 11 (30 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "Bahasa"
+ ],
+ "kelas": [
+  11
+ ],
+ "desc": "Bahasa dan Sastra Indonesia untuk peminatan Bahasa kelas 10 sampai 12. Soal latihan orisinal: Teks argumentasi dan persuasi, Berita dan editorial, Puisi, Drama dan sastra lama.",
+ "minutes": 39,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Teks argumentasi dan persuasi",
+   0
+  ],
+  [
+   "Berita dan editorial",
+   7
+  ],
+  [
+   "Puisi",
+   15
+  ],
+  [
+   "Drama dan sastra lama",
+   21
+  ]
+ ],
+ "questions": [
+  {"q": "Struktur teks argumentasi adalah...", "o": ["Tujuan, langkah, penutup", "Judul, isi, tanda tangan", "Pendahuluan, argumen, simpulan", "Orientasi, komplikasi, resolusi"], "a": 2, "e": "Argumentasi berisi pendapat yang didukung bukti."},
+  {"q": "Pernyataan yang merupakan opini adalah...", "o": ["Sekolah di kota ini paling baik di Indonesia.", "Sekolah itu memiliki lima laboratorium.", "Sekolah itu terletak di dekat terminal.", "Sekolah itu berdiri tahun 1990."], "a": 0, "e": "Kata paling bersifat penilaian subjektif."},
+  {"q": "Ciri teks persuasi adalah...", "o": ["Menceritakan tokoh rekaan", "Berisi data tanpa ajakan", "Berisi urutan langkah", "Mengajak dan meyakinkan pembaca"], "a": 3, "e": "Persuasi bertujuan membujuk."},
+  {"q": "Kalimat persuasi yang tepat adalah...", "o": ["Kebersihan tidak ada gunanya.", "Mari bersama-sama menjaga kebersihan lingkungan sekolah kita.", "Kebersihan sekolah memiliki luas dua hektare.", "Sekolah kami berdiri sejak lama."], "a": 1, "e": "Persuasi memakai ajakan."},
+  {"q": "Fakta yang mendukung argumen biasanya berupa...", "o": ["Sindiran", "Data, hasil penelitian, atau contoh nyata", "Dugaan yang belum terbukti", "Perasaan penulis"], "a": 1, "e": "Argumen kuat didukung bukti."},
+  {"q": "Kutipan: 'Banyak siswa mengantuk di kelas karena kurang tidur. Karena itu, sekolah perlu meninjau jam masuk.' Kalimat kedua merupakan...", "o": ["Fakta", "Definisi", "Orientasi", "Rekomendasi"], "a": 3, "e": "Kalimat berisi saran."},
+  {"q": "Konjungsi yang menyatakan sebab adalah...", "o": ["Sehingga", "Sedangkan", "Karena", "Tetapi"], "a": 2, "e": "Karena menunjukkan alasan."},
+  {"q": "Unsur 5W+1H terdiri atas...", "o": ["What, who, when, where, why, how", "What, which, when, where, which, how", "Who, when, where, whom, what, how", "Who, whom, when, whose, why, how"], "a": 0, "e": "Unsur berita: apa, siapa, kapan, di mana, mengapa, bagaimana."},
+  {"q": "Bagian berita yang berisi inti peristiwa adalah...", "o": ["Penutup", "Teras berita (lead)", "Latar peristiwa", "Tubuh berita"], "a": 1, "e": "Teras memuat unsur terpenting."},
+  {"q": "Struktur berita disusun dengan pola...", "o": ["Piramida terbalik", "Piramida tegak", "Melingkar", "Sebab akibat"], "a": 0, "e": "Informasi terpenting diletakkan di awal."},
+  {"q": "Berita yang objektif ditandai oleh...", "o": ["Pendapat penulis yang tegas", "Penggunaan kata kiasan berlebih", "Penyampaian fakta tanpa opini pribadi", "Ajakan kepada pembaca"], "a": 2, "e": "Berita bersifat faktual."},
+  {"q": "Editorial atau tajuk rencana berisi...", "o": ["Kisah fiksi", "Iklan baris", "Daftar harga barang", "Pendapat redaksi terhadap isu aktual"], "a": 3, "e": "Editorial mencerminkan sikap media."},
+  {"q": "Bagian editorial yang memuat sudut pandang redaksi disebut...", "o": ["Tesis dan argumentasi", "Resolusi", "Komplikasi", "Orientasi"], "a": 0, "e": "Editorial menyampaikan tesis dan alasan."},
+  {"q": "Judul berita yang baik harus...", "o": ["Berupa pertanyaan acak", "Panjang dan rumit", "Singkat, jelas, dan menarik", "Mengandung opini"], "a": 2, "e": "Judul menggambarkan isi."},
+  {"q": "Kalimat berita yang mengandung unsur 'mengapa' adalah...", "o": ["Warga mengungsi ke balai desa.", "Banjir melanda Desa Sukamaju.", "Banjir melanda desa itu pada Senin pagi.", "Banjir melanda desa itu karena tanggul jebol."], "a": 3, "e": "Kata karena menyatakan sebab."},
+  {"q": "Unsur fisik puisi yang berupa pilihan kata disebut...", "o": ["Rima", "Diksi", "Tipografi", "Larik"], "a": 1, "e": "Diksi adalah pemilihan kata."},
+  {"q": "Pengulangan bunyi pada akhir larik disebut...", "o": ["Bait", "Rima", "Enjambemen", "Ritme"], "a": 1, "e": "Rima membuat puisi merdu."},
+  {"q": "Kutipan: 'Senja menggantung pelan di bahu kota.' Kata 'menggantung' menunjukkan majas...", "o": ["Hiperbola", "Ironi", "Litotes", "Personifikasi"], "a": 3, "e": "Senja bertindak seperti manusia."},
+  {"q": "Tema puisi yang berisi kekaguman pada alam disebut tema...", "o": ["Sosial", "Cinta", "Alam", "Ketuhanan"], "a": 2, "e": "Pembicaraan mengenai alam."},
+  {"q": "Susunan larik dan bait dalam puisi disebut...", "o": ["Tipografi", "Amanat", "Diksi", "Rima"], "a": 0, "e": "Tipografi berkaitan tata letak."},
+  {"q": "Makna konotatif terdapat pada kalimat...", "o": ["Ia memakai cincin emas.", "Ia memiliki hati emas.", "Harga emas naik.", "Emas dijual di toko itu."], "a": 1, "e": "Hati emas berarti baik hati."},
+  {"q": "Dialog dalam naskah drama berfungsi...", "o": ["Menjelaskan pesan moral saja", "Menunjukkan tata cahaya", "Menunjukkan lokasi saja", "Menyampaikan cerita dan karakter"], "a": 3, "e": "Dialog adalah inti drama."},
+  {"q": "Teks di dalam kurung dalam naskah drama yang menjelaskan gerak atau sikap tokoh disebut...", "o": ["Epilog", "Prolog", "Kramagung (petunjuk lakuan)", "Monolog"], "a": 2, "e": "Memberi petunjuk laku."},
+  {"q": "Hikayat termasuk karya sastra...", "o": ["Lama", "Kontemporer", "Modern", "Populer"], "a": 0, "e": "Hikayat adalah prosa lama."},
+  {"q": "Pantun terdiri atas sampiran dan...", "o": ["Bait awal", "Judul", "Amanat", "Isi"], "a": 3, "e": "Dua larik pertama sampiran, dua larik terakhir isi."},
+  {"q": "Pola rima pantun yang lazim adalah...", "o": ["a-a-a-a", "a-b-b-a", "a-b-a-b", "a-a-b-b"], "a": 2, "e": "Pantun bersajak silang."},
+  {"q": "Syair berbeda dari pantun karena syair...", "o": ["Hanya terdiri dua larik", "Seluruh lariknya berisi makna dan bersajak a-a-a-a", "Terdiri atas sampiran dan isi", "Bersajak a-b-a-b"], "a": 1, "e": "Syair tidak bersampiran dan bersajak a-a-a-a."},
+  {"q": "Pemeran yang menyampaikan kata pembuka sebelum drama dimulai disebut...", "o": ["Prolog", "Epilog", "Dialog", "Monolog"], "a": 0, "e": "Prolog adalah pengantar drama."},
+  {"q": "Bagian drama yang berisi pembicaraan seorang tokoh seorang diri disebut...", "o": ["Prolog", "Dialog", "Monolog", "Epilog"], "a": 2, "e": "Monolog dilakukan sendirian."},
+  {"q": "Kutipan: 'Aku akan kembali, Bu, dan membawa kabar baik,' kata Bayu sambil menahan tangis. Perasaan Bayu ditunjukkan oleh...", "o": ["Sebutan Bu", "Kabar baik saja", "Kata kembali", "Menahan tangis saat berpamitan"], "a": 3, "e": "Menahan tangis menunjukkan haru dan sedih."}
+ ]
+}

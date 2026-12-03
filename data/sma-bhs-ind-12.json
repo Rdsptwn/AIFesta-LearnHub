@@ -1,0 +1,64 @@
+{
+ "id": "sma-bhs-ind-12",
+ "title": "SMA Bahasa dan Sastra Indonesia kelas 12 (29 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "Bahasa"
+ ],
+ "kelas": [
+  12
+ ],
+ "desc": "Bahasa dan Sastra Indonesia untuk peminatan Bahasa kelas 10 sampai 12. Soal latihan orisinal: Teks ulasan dan novel, Menyunting dan kalimat efektif, Teks lain dan kutipan, Analisis kebahasaan dan sastra.",
+ "minutes": 38,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Teks ulasan dan novel",
+   0
+  ],
+  [
+   "Menyunting dan kalimat efektif",
+   7
+  ],
+  [
+   "Teks lain dan kutipan",
+   14
+  ],
+  [
+   "Analisis kebahasaan dan sastra",
+   21
+  ]
+ ],
+ "questions": [
+  {"q": "Teks ulasan berisi...", "o": ["Surat resmi", "Berita peristiwa", "Langkah kerja", "Penilaian terhadap karya"], "a": 3, "e": "Ulasan menilai kelebihan dan kekurangan."},
+  {"q": "Dalam ulasan buku, kalimat yang menyatakan kekurangan buku adalah...", "o": ["Buku ini diterbitkan tahun 2015.", "Buku ini setebal 300 halaman.", "Alurnya terlalu cepat sehingga pembaca kurang memahami konfliknya.", "Pengarangnya lahir di Padang."], "a": 2, "e": "Menyatakan penilaian negatif."},
+  {"q": "Latar sosial dalam novel menunjukkan...", "o": ["Kondisi masyarakat dan adat", "Alur cerita", "Sudut pandang", "Waktu kejadian saja"], "a": 0, "e": "Latar sosial berupa budaya dan kebiasaan."},
+  {"q": "Alur yang dimulai dari akhir cerita lalu kembali ke masa lalu disebut alur...", "o": ["Campuran", "Mundur", "Maju", "Lurus"], "a": 1, "e": "Cerita dimulai dari peristiwa akhir."},
+  {"q": "Novel angkatan Balai Pustaka umumnya bertema...", "o": ["Adat dan kawin paksa", "Eksistensialisme", "Perjuangan kemerdekaan", "Perdamaian dunia"], "a": 0, "e": "Contoh Siti Nurbaya."},
+  {"q": "Teknik penokohan yang menggambarkan watak melalui perilaku tokoh disebut...", "o": ["Deskriptif", "Dramatik", "Narasi", "Analitik"], "a": 1, "e": "Watak digambarkan lewat tindakan."},
+  {"q": "Kalimat 'Ia tidak pernah lelah berjuang meski hidupnya sulit' menggambarkan watak tokoh yang...", "o": ["Sombong", "Pengecut", "Pemalas", "Gigih"], "a": 3, "e": "Terus berjuang walau sulit."},
+  {"q": "Menyunting teks bertujuan...", "o": ["Menghapus paragraf pertama", "Menambah panjang tulisan", "Memperbaiki kesalahan agar tulisan baik dan benar", "Mengubah isi seluruhnya"], "a": 2, "e": "Penyuntingan memperbaiki ejaan, diksi, dan struktur."},
+  {"q": "Perbaikan yang tepat untuk kalimat 'Dia berangkat kesekolah naik sepeda.' adalah...", "o": ["Dia berangkat ke sekolah, naik sepeda.", "Dia berangkat ke sekolah naik sepeda.", "Dia berangkat kesekolah naik, sepeda.", "Dia berangkat ke Sekolah naik sepeda."], "a": 1, "e": "Kata depan ke dipisah."},
+  {"q": "Kalimat yang mengandung kesalahan diksi adalah...", "o": ["Hal ini terjadi karena hujan deras.", "Hujan deras menyebabkan hal ini.", "Hal ini disebabkan karena hujan deras.", "Hal ini disebabkan hujan deras."], "a": 2, "e": "Kata disebabkan dan karena tumpang tindih."},
+  {"q": "Kalimat yang kurang tepat karena tidak memiliki subjek adalah...", "o": ["Sekolah itu mengajarkan disiplin yang tinggi.", "Di sekolah itu diajarkan disiplin yang tinggi.", "Guru mengajarkan disiplin di sekolah itu.", "Di sekolah itu mengajarkan disiplin yang tinggi."], "a": 3, "e": "Awalan di- menghilangkan subjek."},
+  {"q": "Kata penghubung antarparagraf yang menyatakan pertentangan adalah...", "o": ["Namun", "Oleh karena itu", "Selain itu", "Dengan demikian"], "a": 0, "e": "Namun menandai kontras."},
+  {"q": "Penulisan singkatan yang benar adalah...", "o": ["d.l.l.", "dll", "dll.", "Dll"], "a": 2, "e": "Singkatan umum diikuti titik, ditulis huruf kecil."},
+  {"q": "Kalimat 'Harga-harga barang di pasar itu naik semuanya' tidak efektif karena...", "o": ["Tidak ada predikat", "Penjamakan berlebihan", "Subjek tidak jelas", "Tanda baca salah"], "a": 1, "e": "Sudah ada kata semuanya."},
+  {"q": "Surat lamaran kerja ditulis dengan bahasa...", "o": ["Bahasa daerah", "Bahasa kias", "Bahasa gaul", "Resmi dan sopan"], "a": 3, "e": "Surat resmi menggunakan ragam formal."},
+  {"q": "Bagian akhir surat lamaran terdiri atas...", "o": ["Penutup, salam, dan tanda tangan", "Nomor surat", "Hanya salam", "Alamat tujuan"], "a": 0, "e": "Surat dimulai salam pembuka dan diakhiri salam penutup."},
+  {"q": "Teks negosiasi bertujuan...", "o": ["Menyajikan fakta ilmiah", "Menceritakan pengalaman", "Mencapai kesepakatan antar pihak", "Menghibur pembaca"], "a": 2, "e": "Negosiasi mencari titik temu."},
+  {"q": "Kutipan: 'Menurut Prof. Hadi (2020), literasi digital penting bagi pelajar.' Kutipan tersebut termasuk...", "o": ["Kutipan langsung", "Kutipan tidak langsung", "Parafrasa saja", "Plagiat"], "a": 1, "e": "Tidak ditulis di dalam tanda petik."},
+  {"q": "Daftar pustaka disusun berdasarkan urutan...", "o": ["Panjang judul", "Jumlah halaman", "Tahun terbit saja", "Abjad nama penulis"], "a": 3, "e": "Urutan alfabetis."},
+  {"q": "Ciri bahasa ilmiah adalah...", "o": ["Objektif, lugas, dan baku", "Berbunga-bunga", "Penuh singkatan", "Emosional"], "a": 0, "e": "Bahasa ilmiah menghindari ambiguitas."},
+  {"q": "Kalimat yang menyatakan simpulan biasanya diawali kata...", "o": ["Misalnya", "Kecuali", "Sebab", "Jadi"], "a": 3, "e": "Jadi menandai kesimpulan."},
+  {"q": "Kata 'nasi' dalam 'Ayah mencari nasi untuk keluarga' bermakna...", "o": ["Makanan pokok saja", "Penghidupan (konotatif)", "Beras yang dimasak", "Sawah"], "a": 1, "e": "Mencari nasi berarti mencari nafkah."},
+  {"q": "Gaya bahasa 'Berat sama dipikul, ringan sama dijinjing' termasuk...", "o": ["Gurindam", "Pantun", "Peribahasa", "Syair"], "a": 2, "e": "Peribahasa menyatakan kebersamaan."},
+  {"q": "Kalimat majemuk setara ditandai dengan konjungsi...", "o": ["Dan, tetapi, atau", "Sehingga, agar", "Meskipun, sebab", "Karena, jika, ketika"], "a": 0, "e": "Konjungsi koordinatif menghubungkan klausa sederajat."},
+  {"q": "Kalimat 'Ketika hujan reda, kami pulang' termasuk kalimat...", "o": ["Perintah", "Majemuk setara", "Tunggal", "Majemuk bertingkat"], "a": 3, "e": "Ada anak kalimat Ketika hujan reda."},
+  {"q": "Imbuhan ber- pada kata 'bersepeda' bermakna...", "o": ["Saling", "Memiliki", "Mengendarai", "Melakukan berulang"], "a": 2, "e": "Bersepeda berarti naik sepeda."},
+  {"q": "Pasangan kata yang tepat penggunaannya adalah...", "o": ["Sebab - akibat", "Sebab - karena", "Akibat - maka itu", "Sebab - bahwa"], "a": 0, "e": "Sebab dan akibat berpasangan makna."},
+  {"q": "Kutipan: 'Tokoh Dimas dikenal jujur; ia mengembalikan dompet yang ditemukannya.' Watak Dimas adalah...", "o": ["Licik", "Jujur", "Cuek", "Serakah"], "a": 1, "e": "Tindakan mengembalikan dompet menunjukkan kejujuran."},
+  {"q": "Teks anekdot berisi...", "o": ["Langkah kerja", "Ulasan buku", "Kisah lucu yang mengandung kritik", "Berita resmi"], "a": 2, "e": "Anekdot lucu dengan sindiran."}
+ ]
+}

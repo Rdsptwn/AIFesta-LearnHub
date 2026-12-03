@@ -1,0 +1,63 @@
+{
+ "id": "sma-bhs-ing-11",
+ "title": "SMA Bahasa Inggris kelas 11 (28 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "Bahasa"
+ ],
+ "kelas": [
+  11
+ ],
+ "desc": "Bahasa Inggris untuk peminatan Bahasa kelas 10 sampai 12. Soal latihan orisinal: Narrative and procedure text, Conditional and passive, Relative clauses and report, Vocabulary in context.",
+ "minutes": 36,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Narrative and procedure text",
+   0
+  ],
+  [
+   "Conditional and passive",
+   8
+  ],
+  [
+   "Relative clauses and report",
+   16
+  ],
+  [
+   "Vocabulary in context",
+   22
+  ]
+ ],
+ "questions": [
+  {"q": "A narrative text aims to...", "o": ["Report current events", "Entertain the reader with a story", "Give instructions", "Describe a thing"], "a": 1, "e": "Narrative bertujuan menghibur."},
+  {"q": "The generic structure of a narrative text is...", "o": ["Newsworthy event, background", "Thesis, arguments, recommendation", "Orientation, complication, resolution", "Goal, materials, steps"], "a": 2, "e": "Struktur narrative."},
+  {"q": "'Once upon a time, a poor farmer lived near a river.' This sentence belongs to the...", "o": ["Coda", "Complication", "Resolution", "Orientation"], "a": 3, "e": "Memperkenalkan tokoh, waktu, tempat."},
+  {"q": "'Suddenly, a giant appeared and took the farmer's cow.' This is the...", "o": ["Complication", "Resolution", "Evaluation", "Orientation"], "a": 0, "e": "Munculnya masalah."},
+  {"q": "Which one is a connective to show time sequence in a procedure text?", "o": ["However", "Next", "Although", "Because"], "a": 1, "e": "Next menunjukkan urutan."},
+  {"q": "Procedure texts mostly use...", "o": ["Questions", "Future tense", "Imperative sentences", "Past tense"], "a": 2, "e": "Contoh: Mix the flour."},
+  {"q": "'Add two spoons of sugar. Stir well.' These sentences are...", "o": ["Past statements", "Exclamations", "Questions", "Imperatives"], "a": 3, "e": "Kalimat perintah."},
+  {"q": "The word 'resolution' in a narrative text means...", "o": ["The solution to the problem", "The title", "The introduction", "The setting"], "a": 0, "e": "Bagian penyelesaian masalah."},
+  {"q": "If I ... enough money, I will buy a new bike.", "o": ["having", "had", "would have", "have"], "a": 3, "e": "Conditional type 1 memakai present simple di klausa if."},
+  {"q": "If she studied harder, she ... the exam.", "o": ["will pass", "would pass", "passed", "passes"], "a": 1, "e": "Conditional type 2 memakai would + V1."},
+  {"q": "If I had known the answer, I ... you.", "o": ["would have told", "would tell", "told", "will tell"], "a": 0, "e": "Conditional type 3."},
+  {"q": "The sentence 'If it rains, the match will be cancelled' is conditional type...", "o": ["2", "0", "1", "3"], "a": 2, "e": "Kemungkinan nyata di masa depan."},
+  {"q": "The window ... by Tono yesterday.", "o": ["has broke", "was broken", "is broken", "broke"], "a": 1, "e": "Passive past: was + V3."},
+  {"q": "English ... in many countries all over the world.", "o": ["is spoken", "speaks", "is speaking", "spoke"], "a": 0, "e": "Passive present: is + V3."},
+  {"q": "The letter ... by tomorrow morning.", "o": ["will send", "is sent", "sends", "will be sent"], "a": 3, "e": "Passive future: will be + V3."},
+  {"q": "The passive form of 'They are repairing the road.' is...", "o": ["The road is repaired.", "The road was repairing.", "The road is being repaired.", "The road has repaired."], "a": 2, "e": "Present continuous passive: is being + V3."},
+  {"q": "The man ... lives next door is a doctor.", "o": ["whose", "who", "whom", "which"], "a": 1, "e": "Who untuk orang sebagai subjek."},
+  {"q": "This is the book ... I bought yesterday.", "o": ["which", "where", "who", "whose"], "a": 0, "e": "Which untuk benda."},
+  {"q": "The girl ... bag was stolen reported it to the police.", "o": ["who", "whom", "whose", "which"], "a": 2, "e": "Whose menyatakan kepemilikan."},
+  {"q": "A report text describes...", "o": ["One's experience", "An imaginary story", "A step-by-step process", "Things in general based on analysis"], "a": 3, "e": "Report text menjelaskan sesuatu secara umum."},
+  {"q": "'Whales are the largest mammals. They live in the ocean.' This kind of text is called...", "o": ["Narrative", "Recount", "Report", "Procedure"], "a": 2, "e": "Memberi fakta umum tentang whales."},
+  {"q": "A report text generally uses...", "o": ["Simple present tense", "Future tense", "Past perfect", "Simple past tense"], "a": 0, "e": "Fakta umum."},
+  {"q": "'The company decided to expand its business abroad.' The word 'expand' is closest in meaning to...", "o": ["reduce", "enlarge", "sell", "close"], "a": 1, "e": "Expand berarti memperluas."},
+  {"q": "'He was reluctant to join the team.' The word 'reluctant' means...", "o": ["ready", "eager", "brave", "unwilling"], "a": 3, "e": "Reluctant = enggan."},
+  {"q": "'The heavy rain caused severe damage to the village.' The word 'severe' means...", "o": ["slight", "funny", "useful", "serious"], "a": 3, "e": "Severe berarti parah."},
+  {"q": "'She tried to conceal her disappointment.' The word 'conceal' is the opposite of...", "o": ["hide", "keep", "reveal", "cover"], "a": 2, "e": "Conceal = menyembunyikan."},
+  {"q": "'Please be punctual.' The word 'punctual' means...", "o": ["silent", "on time", "polite", "careful"], "a": 1, "e": "Punctual = tepat waktu."},
+  {"q": "'Rina is diligent; she never skips class.' The word 'diligent' means...", "o": ["hardworking", "clever", "famous", "lazy"], "a": 0, "e": "Diligent = rajin."}
+ ]
+}

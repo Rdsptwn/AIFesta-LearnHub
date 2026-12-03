@@ -1,0 +1,73 @@
+{
+ "id": "sma-ipa-bio-11",
+ "title": "SMA Biologi kelas 11 (34 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA"
+ ],
+ "kelas": [
+  11
+ ],
+ "desc": "Biologi untuk jurusan IPA kelas 10 sampai 12. Soal latihan orisinal: Sel, Jaringan tumbuhan dan hewan, Sistem pencernaan dan pernapasan, Sistem peredaran darah dan ekskresi, Sistem koordinasi dan imunitas.",
+ "minutes": 44,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Sel",
+   0
+  ],
+  [
+   "Jaringan tumbuhan dan hewan",
+   8
+  ],
+  [
+   "Sistem pencernaan dan pernapasan",
+   13
+  ],
+  [
+   "Sistem peredaran darah dan ekskresi",
+   20
+  ],
+  [
+   "Sistem koordinasi dan imunitas",
+   27
+  ]
+ ],
+ "questions": [
+  {"q": "Organel yang berfungsi sebagai pusat pembentukan energi (ATP) pada sel adalah...", "o": ["Badan Golgi", "Lisosom", "Ribosom", "Mitokondria"], "a": 3, "e": "Respirasi sel menghasilkan ATP di mitokondria."},
+  {"q": "Organel tempat sintesis protein adalah...", "o": ["Ribosom", "Vakuola", "Lisosom", "Sentriol"], "a": 0, "e": "Ribosom menerjemahkan mRNA menjadi protein."},
+  {"q": "Perbedaan sel tumbuhan dan sel hewan adalah sel tumbuhan memiliki...", "o": ["Sitoplasma dan inti", "Membran sel dan ribosom", "Dinding sel dan kloroplas", "Mitokondria dan nukleus"], "a": 2, "e": "Dinding sel dan kloroplas tidak dimiliki sel hewan."},
+  {"q": "Model membran sel yang diterima saat ini adalah...", "o": ["Sandwich", "Mosaik cair", "Dinding kaku", "Lapisan tunggal protein"], "a": 1, "e": "Fosfolipid bilayer dengan protein yang bergerak bebas."},
+  {"q": "Perpindahan molekul dari konsentrasi tinggi ke rendah tanpa energi disebut...", "o": ["Eksositosis", "Difusi", "Transpor aktif", "Endositosis"], "a": 1, "e": "Difusi mengikuti gradien konsentrasi."},
+  {"q": "Sel darah merah ditaruh pada larutan hipertonik, maka sel akan...", "o": ["Tetap sama", "Pecah karena air masuk", "Mengerut karena air keluar", "Membesar"], "a": 2, "e": "Air bergerak keluar menuju larutan pekat (krenasi)."},
+  {"q": "Pompa natrium-kalium merupakan contoh...", "o": ["Transpor aktif", "Difusi terfasilitasi", "Difusi sederhana", "Osmosis"], "a": 0, "e": "Perlu ATP untuk melawan gradien konsentrasi."},
+  {"q": "Organel yang mengandung enzim hidrolitik untuk mencerna zat asing adalah...", "o": ["Peroksisom", "Nukleolus", "Kloroplas", "Lisosom"], "a": 3, "e": "Lisosom berisi enzim pencernaan intrasel."},
+  {"q": "Jaringan meristem pada tumbuhan berfungsi...", "o": ["Mengangkut air", "Melindungi permukaan", "Membelah menghasilkan sel baru", "Menyimpan cadangan makanan"], "a": 2, "e": "Meristem adalah jaringan embrional."},
+  {"q": "Jaringan pengangkut air dan mineral dari akar ke daun adalah...", "o": ["Parenkim", "Epidermis", "Floem", "Xilem"], "a": 3, "e": "Xilem mengangkut air."},
+  {"q": "Jaringan ikat yang berfungsi menghubungkan otot dengan tulang adalah...", "o": ["Ligamen", "Tendon", "Lemak", "Tulang rawan"], "a": 1, "e": "Ligamen menghubungkan tulang dengan tulang."},
+  {"q": "Otot yang bekerja tidak sadar dan bercorak lurik terdapat pada...", "o": ["Jantung", "Lambung", "Lengan", "Paha"], "a": 0, "e": "Otot jantung bercorak tetapi tidak sadar."},
+  {"q": "Jaringan epitel yang cocok untuk pertukaran gas di alveolus adalah...", "o": ["Epitel pipih selapis", "Epitel transisional", "Epitel kubus berlapis", "Epitel silindris berlapis"], "a": 0, "e": "Selapis tipis mempermudah difusi."},
+  {"q": "Enzim amilase dalam air liur berfungsi memecah...", "o": ["Lemak menjadi asam lemak", "Amilum menjadi maltosa", "Protein menjadi asam amino", "Sukrosa menjadi laktosa"], "a": 1, "e": "Pencernaan karbohidrat dimulai di mulut."},
+  {"q": "Pencernaan protein dimulai di...", "o": ["Kerongkongan", "Usus besar", "Lambung", "Mulut"], "a": 2, "e": "Pepsin aktif pada pH asam lambung."},
+  {"q": "Empedu yang dihasilkan hati berfungsi...", "o": ["Menyerap air", "Memecah protein", "Memecah amilum", "Mengemulsikan lemak"], "a": 3, "e": "Empedu memecah lemak menjadi butiran halus."},
+  {"q": "Penyerapan sari makanan terutama terjadi di...", "o": ["Usus besar", "Kerongkongan", "Lambung", "Usus halus"], "a": 3, "e": "Vili memperluas permukaan penyerapan."},
+  {"q": "Pertukaran gas oksigen dan karbon dioksida terjadi di...", "o": ["Alveolus", "Bronkus", "Laring", "Trakea"], "a": 0, "e": "Alveolus dikelilingi kapiler darah."},
+  {"q": "Saat inspirasi dada, otot yang berkontraksi adalah...", "o": ["Otot perut berkontraksi saja", "Diafragma naik", "Diafragma turun dan otot antartulang rusuk berkontraksi", "Tulang rusuk turun"], "a": 2, "e": "Rongga dada membesar sehingga udara masuk."},
+  {"q": "Volume udara yang masih tersisa setelah ekspirasi maksimal disebut...", "o": ["Kapasitas vital", "Volume residu", "Volume cadangan inspirasi", "Volume tidal"], "a": 1, "e": "Udara residu tidak dapat dikeluarkan."},
+  {"q": "Darah dari seluruh tubuh yang miskin oksigen masuk ke jantung melalui...", "o": ["Atrium kiri", "Ventrikel kiri", "Atrium kanan", "Ventrikel kanan"], "a": 2, "e": "Vena cava bermuara di atrium kanan."},
+  {"q": "Pembuluh yang membawa darah kaya oksigen dari jantung ke seluruh tubuh adalah...", "o": ["Arteri pulmonalis", "Vena pulmonalis", "Vena cava", "Aorta"], "a": 3, "e": "Aorta keluar dari ventrikel kiri."},
+  {"q": "Komponen darah yang berperan dalam pembekuan darah adalah...", "o": ["Trombosit", "Leukosit", "Eritrosit", "Plasma saja"], "a": 0, "e": "Trombosit membantu pembentukan sumbat."},
+  {"q": "Orang bergolongan darah AB dapat menerima darah dari golongan...", "o": ["AB saja", "A, B, AB, dan O", "A saja", "B saja"], "a": 1, "e": "AB adalah penerima universal."},
+  {"q": "Unit fungsional ginjal adalah...", "o": ["Neuron", "Nefron", "Vili", "Alveolus"], "a": 1, "e": "Nefron menyaring darah dan membentuk urine."},
+  {"q": "Proses penyaringan darah di glomerulus menghasilkan...", "o": ["Filtrat glomerulus (urine primer)", "Urine sesungguhnya", "Urine sekunder", "Plasma darah utuh"], "a": 0, "e": "Penyaringan terjadi di kapsul Bowman."},
+  {"q": "Penyakit akibat kurangnya hormon antidiuretik (ADH) adalah...", "o": ["Gondok", "Diabetes melitus", "Gigantisme", "Diabetes insipidus"], "a": 3, "e": "Urine menjadi sangat encer dan banyak."},
+  {"q": "Sel saraf terdiri atas badan sel, dendrit, dan...", "o": ["Vili", "Miosit", "Akson", "Kapiler"], "a": 2, "e": "Akson menghantar impuls menjauhi badan sel."},
+  {"q": "Lengkung refleks yang benar adalah...", "o": ["Reseptor, otak, efektor", "Efektor, neuron motorik, reseptor", "Reseptor, neuron sensorik, sumsum tulang belakang, neuron motorik, efektor", "Neuron motorik, otak, sensorik"], "a": 2, "e": "Refleks tidak melalui otak."},
+  {"q": "Bagian otak yang mengatur keseimbangan dan koordinasi gerak adalah...", "o": ["Medula oblongata", "Talamus", "Otak besar", "Otak kecil"], "a": 3, "e": "Serebelum mengendalikan keseimbangan."},
+  {"q": "Hormon insulin dihasilkan oleh...", "o": ["Sel beta pankreas", "Kelenjar tiroid", "Hipofisis", "Kelenjar adrenal"], "a": 0, "e": "Insulin menurunkan kadar gula darah."},
+  {"q": "Hormon tiroksin berfungsi...", "o": ["Merangsang kontraksi rahim", "Mengatur laju metabolisme", "Mengatur kadar kalsium", "Menaikkan gula darah"], "a": 1, "e": "Tiroksin diproduksi kelenjar tiroid."},
+  {"q": "Vaksin memberikan kekebalan...", "o": ["Aktif alami", "Aktif buatan", "Pasif alami", "Pasif buatan"], "a": 1, "e": "Vaksin merangsang tubuh membuat antibodi sendiri."},
+  {"q": "Sel darah putih yang menghasilkan antibodi adalah...", "o": ["Limfosit B", "Limfosit T", "Neutrofil", "Trombosit"], "a": 0, "e": "Sel B berdiferensiasi menjadi sel plasma."}
+ ]
+}

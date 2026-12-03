@@ -1,0 +1,51 @@
+{
+ "id": "sma-ipa-mat-11",
+ "title": "SMA Matematika (IPA) kelas 11 (16 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA"
+ ],
+ "kelas": [
+  11
+ ],
+ "desc": "Matematika untuk jurusan IPA. Soal latihan orisinal: Barisan dan deret, Matriks, Limit dan turunan awal, Transformasi dan program linear.",
+ "minutes": 21,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Barisan dan deret",
+   0
+  ],
+  [
+   "Matriks",
+   4
+  ],
+  [
+   "Limit dan turunan awal",
+   8
+  ],
+  [
+   "Transformasi dan program linear",
+   12
+  ]
+ ],
+ "questions": [
+  {"q": "Suku ke-10 barisan aritmetika 3, 7, 11, ... adalah...", "o": ["39", "40", "36", "43"], "a": 0, "e": "3 + 9×4."},
+  {"q": "Jumlah 10 suku pertama barisan 2, 4, 6, ... adalah...", "o": ["100", "120", "110", "90"], "a": 2, "e": "S = n(n+1)."},
+  {"q": "Suku ke-6 barisan geometri 2, 4, 8, ... adalah...", "o": ["48", "32", "128", "64"], "a": 3, "e": "2 × 2⁵."},
+  {"q": "Jumlah tak hingga deret geometri 8 + 4 + 2 + ... adalah...", "o": ["12", "16", "32", "8"], "a": 1, "e": "a/(1-r) = 8/(1/2)."},
+  {"q": "Hasil kali matriks [[1,2],[3,4]] dengan [[1,0],[0,1]] adalah...", "o": ["[[0,0],[0,0]]", "[[1,0],[0,1]]", "[[1,2],[3,4]]", "[[4,3],[2,1]]"], "a": 2, "e": "Perkalian dengan identitas."},
+  {"q": "Determinan matriks [[2,3],[1,4]] adalah...", "o": ["5", "8", "11", "-5"], "a": 0, "e": "2·4 - 3·1."},
+  {"q": "Jika A = [[1,2],[3,4]] dan B = [[1,1],[1,1]], maka A + B =...", "o": ["[[2,2],[2,2]]", "[[2,3],[4,5]]", "[[0,1],[2,3]]", "[[1,2],[3,4]]"], "a": 1, "e": "Penjumlahan unsur seletak."},
+  {"q": "Invers matriks [[2,0],[0,2]] adalah...", "o": ["[[0,1/2],[1/2,0]]", "[[-2,0],[0,-2]]", "[[2,0],[0,2]]", "[[1/2,0],[0,1/2]]"], "a": 3, "e": "Kebalikan diagonal."},
+  {"q": "lim x→2 (x² - 4)/(x - 2) =", "o": ["tidak ada", "0", "2", "4"], "a": 3, "e": "(x+2) → 4."},
+  {"q": "lim x→3 (2x + 1) =", "o": ["5", "7", "6", "3"], "a": 1, "e": "Substitusi."},
+  {"q": "Turunan f(x) = x³ adalah...", "o": ["3x²", "x²", "x⁴/4", "3x"], "a": 0, "e": "Aturan pangkat."},
+  {"q": "Turunan f(x) = 5x² + 3x adalah...", "o": ["10x²", "5x + 3", "10x + 3", "10x"], "a": 2, "e": "Aturan turunan."},
+  {"q": "Titik (3, 2) dicerminkan terhadap sumbu x menjadi...", "o": ["(3, -2)", "(-3, -2)", "(-3, 2)", "(2, 3)"], "a": 0, "e": "y berubah tanda."},
+  {"q": "Titik (1, 2) digeser (3, -1) menjadi...", "o": ["(4, 3)", "(4, 1)", "(2, 3)", "(-2, 3)"], "a": 1, "e": "Translasi."},
+  {"q": "Nilai maksimum Z = 2x + y dengan x + y ≤ 4, x, y ≥ 0 adalah...", "o": ["6", "2", "4", "8"], "a": 3, "e": "Titik (4, 0): 8."},
+  {"q": "Titik pojok daerah penyelesaian program linear dipakai untuk...", "o": ["Mencari limit", "Menggambar parabola", "Menentukan nilai optimum", "Menghitung determinan"], "a": 2, "e": "Prinsip optimasi."}
+ ]
+}

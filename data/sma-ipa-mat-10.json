@@ -1,0 +1,55 @@
+{
+ "id": "sma-ipa-mat-10",
+ "title": "SMA Matematika (IPA) kelas 10 (20 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA"
+ ],
+ "kelas": [
+  10
+ ],
+ "desc": "Matematika untuk jurusan IPA. Soal latihan orisinal: Eksponen, Logaritma, Persamaan dan fungsi kuadrat, Trigonometri dasar.",
+ "minutes": 26,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Eksponen",
+   0
+  ],
+  [
+   "Logaritma",
+   5
+  ],
+  [
+   "Persamaan dan fungsi kuadrat",
+   10
+  ],
+  [
+   "Trigonometri dasar",
+   15
+  ]
+ ],
+ "questions": [
+  {"q": "Bentuk sederhana dari 2⁵ × 2³ adalah...", "o": ["2¹⁵", "2⁸", "4⁸", "2²"], "a": 1, "e": "Pangkat dijumlah: 5 + 3."},
+  {"q": "Nilai dari (3²)³ adalah...", "o": ["243", "27", "81", "729"], "a": 3, "e": "3⁶ = 729."},
+  {"q": "Nilai dari 5⁻² adalah...", "o": ["-25", "1/10", "1/25", "-10"], "a": 2, "e": "a⁻ⁿ = 1/aⁿ."},
+  {"q": "Bentuk sederhana dari 16^(1/2) adalah...", "o": ["4", "8", "32", "2"], "a": 0, "e": "Akar kuadrat 16."},
+  {"q": "Nilai x yang memenuhi 2ˣ = 32 adalah...", "o": ["4", "6", "5", "16"], "a": 2, "e": "2⁵ = 32."},
+  {"q": "Nilai ²log 8 adalah...", "o": ["8", "4", "2", "3"], "a": 3, "e": "2³ = 8."},
+  {"q": "Nilai ³log 81 adalah...", "o": ["4", "27", "9", "3"], "a": 0, "e": "3⁴ = 81."},
+  {"q": "Hasil ²log 4 + ²log 8 adalah...", "o": ["32", "5", "12", "7"], "a": 1, "e": "²log 32 = 5."},
+  {"q": "Nilai ¹⁰log 1000 adalah...", "o": ["10", "2", "3", "100"], "a": 2, "e": "10³."},
+  {"q": "Jika ²log 3 = a, maka ²log 12 =...", "o": ["a + 3", "2a", "3a", "a + 2"], "a": 3, "e": "²log 12 = ²log 3 + ²log 4."},
+  {"q": "Akar-akar x² - 7x + 12 = 0 adalah...", "o": ["3 dan 4", "-3 dan -4", "1 dan 12", "2 dan 6"], "a": 0, "e": "(x-3)(x-4) = 0."},
+  {"q": "Jumlah akar-akar x² - 5x + 6 = 0 adalah...", "o": ["-6", "5", "-5", "6"], "a": 1, "e": "-b/a."},
+  {"q": "Hasil kali akar-akar 2x² + 3x - 8 = 0 adalah...", "o": ["4", "-3/2", "-4", "3/2"], "a": 2, "e": "c/a = -8/2."},
+  {"q": "Diskriminan x² - 4x + 4 = 0 adalah...", "o": ["0", "-8", "8", "16"], "a": 0, "e": "b² - 4ac = 16 - 16."},
+  {"q": "Titik puncak parabola y = x² - 4x + 3 adalah...", "o": ["(2, 1)", "(2, -1)", "(4, 3)", "(-2, -1)"], "a": 1, "e": "x = -b/2a = 2, y = -1."},
+  {"q": "Berapakah hasil sin 30°?", "o": ["√3/2", "√2/2", "1", "1/2"], "a": 3, "e": "Nilai istimewa."},
+  {"q": "Nilai cos 60° adalah...", "o": ["√3/2", "1/2", "0", "1"], "a": 1, "e": "Nilai istimewa."},
+  {"q": "Nilai tan 45° adalah...", "o": ["1", "0", "1/2", "√3"], "a": 0, "e": "tan 45° = 1."},
+  {"q": "Pada segitiga siku-siku, sisi depan 3 dan sisi miring 5, maka sin θ =...", "o": ["3/4", "4/5", "5/3", "3/5"], "a": 3, "e": "depan/miring."},
+  {"q": "Sudut 180° sama dengan... radian.", "o": ["2π", "π/4", "π", "π/2"], "a": 2, "e": "180° = π rad."}
+ ]
+}

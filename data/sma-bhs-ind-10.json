@@ -1,0 +1,71 @@
+{
+ "id": "sma-bhs-ind-10",
+ "title": "SMA Bahasa dan Sastra Indonesia kelas 10 (32 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "Bahasa"
+ ],
+ "kelas": [
+  10
+ ],
+ "desc": "Bahasa dan Sastra Indonesia untuk peminatan Bahasa kelas 10 sampai 12. Soal latihan orisinal: Ejaan dan tata bahasa, Kalimat efektif dan diksi, Teks eksposisi, laporan, dan prosedur, Cerpen dan unsur intrinsik, Majas.",
+ "minutes": 42,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Ejaan dan tata bahasa",
+   0
+  ],
+  [
+   "Kalimat efektif dan diksi",
+   7
+  ],
+  [
+   "Teks eksposisi, laporan, dan prosedur",
+   14
+  ],
+  [
+   "Cerpen dan unsur intrinsik",
+   21
+  ],
+  [
+   "Majas",
+   28
+  ]
+ ],
+ "questions": [
+  {"q": "Penulisan kata yang benar sesuai PUEBI adalah...", "o": ["Anallisis", "Analises", "Analisis", "Analisa"], "a": 2, "e": "Bentuk baku serapan adalah analisis."},
+  {"q": "Kalimat yang menggunakan huruf kapital dengan tepat adalah...", "o": ["Adik membeli Buku di pasar minggu.", "adik membeli buku di Pasar Minggu.", "Adik Membeli buku di pasar Minggu.", "Adik membeli buku di Pasar Minggu."], "a": 3, "e": "Huruf kapital dipakai di awal kalimat dan nama geografi."},
+  {"q": "Penulisan kata depan di- yang benar terdapat pada kalimat...", "o": ["Buku itu diletakkan di atas meja.", "Buku itu diletakkan diatas meja.", "Buku itu di letakkan diatas meja.", "Buku itu di letakkan di atas meja."], "a": 0, "e": "Di- sebagai awalan ditulis serangkai, sebagai kata depan dipisah."},
+  {"q": "Tanda koma yang tepat terdapat pada kalimat...", "o": ["Ibu, membeli apel jeruk dan anggur.", "Ibu membeli apel, jeruk, dan anggur.", "Ibu membeli apel jeruk, dan, anggur.", "Ibu membeli, apel jeruk, dan anggur."], "a": 1, "e": "Koma dipakai untuk memisahkan unsur dalam perincian."},
+  {"q": "Bentuk baku dari kata 'sistim' adalah...", "o": ["Sistim", "Sistym", "Sistem", "Sisthem"], "a": 2, "e": "Bentuk baku KBBI: sistem."},
+  {"q": "Kata yang penulisannya baku adalah...", "o": ["Aphotek", "Apotheek", "Apotik", "Apotek"], "a": 3, "e": "KBBI menetapkan apotek."},
+  {"q": "Kata 'mengubah' berasal dari kata dasar...", "o": ["Ubah", "Bubah", "Rubah", "Ngubah"], "a": 0, "e": "Awalan meng- + ubah menjadi mengubah."},
+  {"q": "Kalimat yang efektif adalah...", "o": ["Para siswa-siswa mengikuti upacara bendera di lapangan.", "Para siswa mengikuti upacara bendera di lapangan.", "Para siswa-siswa itu banyak sekali mengikuti upacara.", "Siswa-siswa para mengikuti upacara bendera."], "a": 1, "e": "Kata 'para' sudah menyatakan jamak sehingga tidak perlu diulang."},
+  {"q": "Kalimat yang mengandung pleonasme adalah...", "o": ["Ia bernyanyi di panggung.", "Naik ke atas panggung, ia bernyanyi.", "Ia bernyanyi dengan merdu.", "Ia naik panggung dan bernyanyi."], "a": 1, "e": "Kata naik sudah bermakna ke atas."},
+  {"q": "Penggunaan kata 'dimana' yang benar terdapat pada kalimat...", "o": ["Kota dimana ia lahir sangat indah.", "Rumah dimana kami tinggal besar.", "Di mana kamu menyimpan buku itu?", "Ia tahu dimana letak masalahnya."], "a": 2, "e": "Kata tanya 'di mana' dipakai untuk menanyakan tempat."},
+  {"q": "Sinonim kata 'cermat' adalah...", "o": ["Cepat", "Kasar", "Lamban", "Teliti"], "a": 3, "e": "Cermat bermakna teliti."},
+  {"q": "Antonim kata 'hemat' adalah...", "o": ["Boros", "Irit", "Cermat", "Pelit"], "a": 0, "e": "Hemat berlawanan dengan boros."},
+  {"q": "Kalimat yang tidak efektif karena kurang hemat adalah...", "o": ["Buku itu sudah dibaca siswa.", "Siswa sudah membaca buku itu.", "Buku itu telah dibaca siswa.", "Buku-buku itu sudah dibaca oleh para siswa semuanya."], "a": 3, "e": "Penjamakan ganda membuat kalimat boros."},
+  {"q": "Pilihan kata yang tepat untuk melengkapi: 'Pemerintah ... bantuan kepada korban banjir.' adalah...", "o": ["Menyaluri", "Menyalur", "Menyalurkan", "Menyalurkani"], "a": 2, "e": "Kata kerja transitif menyalurkan bantuan."},
+  {"q": "Ciri utama teks eksposisi adalah...", "o": ["Menceritakan pengalaman pribadi secara kronologis", "Memaparkan informasi atau pengetahuan secara jelas", "Menyindir perilaku tertentu", "Mengajak pembaca membeli sesuatu"], "a": 1, "e": "Eksposisi bertujuan memaparkan/menjelaskan."},
+  {"q": "Struktur teks eksposisi yang benar adalah...", "o": ["Tesis, argumentasi, penegasan ulang", "Judul, tujuan, langkah", "Orientasi, komplikasi, resolusi", "Pernyataan umum, deskripsi bagian, deskripsi manfaat"], "a": 0, "e": "Struktur eksposisi: tesis, argumentasi, penegasan ulang."},
+  {"q": "Teks laporan hasil observasi berisi...", "o": ["Perdebatan dua pihak", "Langkah-langkah membuat sesuatu", "Pernyataan umum dan deskripsi hasil pengamatan", "Kisah rekaan tokoh"], "a": 2, "e": "Laporan menyampaikan hasil pengamatan objektif."},
+  {"q": "Kata yang menandai teks prosedur adalah...", "o": ["Menurut saya, sebaiknya", "Pertama, kemudian, selanjutnya", "Sementara itu pada tahun lalu", "Konon, alkisah"], "a": 1, "e": "Teks prosedur berurutan langkah."},
+  {"q": "Bagian teks prosedur yang memuat bahan dan alat disebut...", "o": ["Resolusi", "Orientasi", "Langkah penutup", "Tujuan dan bahan"], "a": 3, "e": "Bagian awal berisi tujuan dan alat serta bahan."},
+  {"q": "Ide pokok sebuah paragraf biasanya terdapat pada...", "o": ["Kalimat utama", "Kalimat penjelas", "Kalimat penutup saja", "Judul teks saja"], "a": 0, "e": "Kalimat utama memuat gagasan utama."},
+  {"q": "Paragraf yang kalimat utamanya terdapat di awal disebut paragraf...", "o": ["Deduktif", "Campuran", "Naratif", "Induktif"], "a": 0, "e": "Deduktif: umum ke khusus."},
+  {"q": "Unsur intrinsik cerpen yang berupa urutan peristiwa adalah...", "o": ["Amanat", "Latar", "Tema", "Alur"], "a": 3, "e": "Alur adalah rangkaian peristiwa."},
+  {"q": "Latar dalam cerita meliputi...", "o": ["Sudut pandang", "Pesan moral", "Tempat, waktu, dan suasana", "Tokoh dan watak"], "a": 2, "e": "Latar berkaitan dengan tempat, waktu, suasana."},
+  {"q": "Kutipan: 'Rani menatap rapornya sambil tersenyum. Semua kerja kerasnya terbayar.' Perasaan Rani adalah...", "o": ["Takut", "Bahagia dan lega", "Kecewa", "Marah"], "a": 1, "e": "Senyum dan kata terbayar menunjukkan kebahagiaan."},
+  {"q": "Kutipan: 'Aku berlari ke pintu ketika kudengar ketukan.' Sudut pandang cerita ini adalah...", "o": ["Orang ketiga pengamat", "Orang ketiga serba tahu", "Orang pertama pelaku utama", "Orang kedua"], "a": 2, "e": "Menggunakan kata aku."},
+  {"q": "Tokoh yang wataknya berubah dari malas menjadi rajin disebut tokoh...", "o": ["Protagonis saja", "Statis", "Figuran", "Dinamis"], "a": 3, "e": "Tokoh dinamis mengalami perubahan watak."},
+  {"q": "Pesan yang ingin disampaikan pengarang kepada pembaca disebut...", "o": ["Alur", "Amanat", "Latar", "Tema"], "a": 1, "e": "Amanat berupa nilai atau pesan moral."},
+  {"q": "Konflik batin tokoh dengan dirinya sendiri disebut konflik...", "o": ["Internal", "Sosial", "Fisik", "Eksternal"], "a": 0, "e": "Pertentangan terjadi dalam diri tokoh."},
+  {"q": "Majas 'Wajahnya secerah mentari pagi' tergolong...", "o": ["Hiperbola", "Metafora", "Personifikasi", "Simile"], "a": 3, "e": "Perbandingan memakai kata seperti/se-."},
+  {"q": "Majas 'Angin berbisik di telingaku' adalah...", "o": ["Hiperbola", "Metonimia", "Personifikasi", "Ironi"], "a": 2, "e": "Angin diberi sifat manusia."},
+  {"q": "Majas 'Suaranya menggelegar membelah langit' adalah...", "o": ["Hiperbola", "Eufemisme", "Sinekdoke", "Litotes"], "a": 0, "e": "Melebih-lebihkan keadaan."},
+  {"q": "Ungkapan 'Ia bukan anak yang bodoh' bermakna cerdas, termasuk majas...", "o": ["Ironi", "Litotes", "Paradoks", "Hiperbola"], "a": 1, "e": "Litotes merendahkan untuk menyatakan sebaliknya."}
+ ]
+}
