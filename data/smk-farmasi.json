@@ -1,0 +1,87 @@
+{
+ "id": "smk-farmasi",
+ "title": "SMK Farmasi Klinis dan Komunitas (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Kesehatan dan Pekerjaan Sosial"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Farmasi Klinis dan Komunitas: penggolongan obat, bentuk sediaan, perhitungan farmasi, pelayanan resep, pengelolaan perbekalan, farmakologi dasar, dan pelayanan informasi obat. Soal latihan orisinal: Penggolongan obat dan dasar perundangan, Bentuk sediaan farmasi, Perhitungan farmasi, Pelayanan resep dan penyerahan obat, Pengelolaan perbekalan farmasi, Farmakologi dasar dan pelayanan informasi obat.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Penggolongan obat dan dasar perundangan",
+   0
+  ],
+  [
+   "Bentuk sediaan farmasi",
+   7
+  ],
+  [
+   "Perhitungan farmasi",
+   14
+  ],
+  [
+   "Pelayanan resep dan penyerahan obat",
+   21
+  ],
+  [
+   "Pengelolaan perbekalan farmasi",
+   28
+  ],
+  [
+   "Farmakologi dasar dan pelayanan informasi obat",
+   35
+  ]
+ ],
+ "questions": [
+  {"q": "Obat bebas ditandai dengan lingkaran berwarna...", "o": ["merah dengan huruf K", "kuning dengan garis tepi putih", "hijau dengan garis tepi hitam", "biru dengan garis tepi hitam"], "a": 2, "e": "Logo obat bebas berupa lingkaran hijau bergaris tepi hitam."},
+  {"q": "Obat bebas terbatas memiliki tanda lingkaran berwarna...", "o": ["merah", "biru dengan garis tepi hitam", "hijau", "putih"], "a": 1, "e": "Logo obat bebas terbatas lingkaran biru bergaris tepi hitam."},
+  {"q": "Obat keras ditandai dengan lingkaran berwarna merah dengan garis tepi hitam dan huruf K di tengah. Obat ini hanya boleh diserahkan...", "o": ["oleh siapa saja", "tanpa batasan di warung", "dengan kartu identitas saja", "dengan resep dokter"], "a": 3, "e": "Obat keras wajib diserahkan dengan resep dokter."},
+  {"q": "Obat narkotika ditandai dengan logo...", "o": ["palang berwarna merah dalam lingkaran", "lingkaran hijau", "lingkaran biru", "segitiga kuning"], "a": 0, "e": "Narkotika dilambangkan palang medali merah."},
+  {"q": "Peringatan P No. 1 pada kemasan obat bebas terbatas berbunyi...", "o": ["Hentikan penggunaan setelah sembuh", "Simpan di lemari es", "Awas! Obat keras. Baca aturan pemakaiannya", "Hanya untuk dioleskan"], "a": 2, "e": "Peringatan P1 menekankan membaca aturan pakai obat bebas terbatas."},
+  {"q": "Orang yang berwenang melakukan pekerjaan kefarmasian sebagai penanggung jawab apotek adalah...", "o": ["perawat umum", "apoteker", "petugas kebersihan", "pegawai administrasi"], "a": 1, "e": "Apoteker bertanggung jawab atas pelayanan kefarmasian di apotek."},
+  {"q": "Tenaga yang membantu apoteker melakukan pekerjaan kefarmasian adalah...", "o": ["tenaga vokasi farmasi (asisten apoteker)", "petugas parkir", "perawat gigi", "dokter spesialis"], "a": 0, "e": "Tenaga vokasi farmasi membantu apoteker menyiapkan dan menyerahkan obat."},
+  {"q": "Sediaan padat berisi obat dalam cangkang yang mudah larut disebut...", "o": ["supositoria", "sirup", "salep", "kapsul"], "a": 3, "e": "Kapsul membungkus obat dalam cangkang gelatin atau sejenisnya."},
+  {"q": "Sediaan cair dengan partikel tidak larut yang harus dikocok sebelum dipakai adalah...", "o": ["sirup bening", "suspensi", "eliksir", "larutan"], "a": 1, "e": "Partikel mengendap pada suspensi sehingga perlu dikocok."},
+  {"q": "Sediaan setengah padat yang dioleskan pada kulit dengan basis lemak disebut...", "o": ["tablet", "sirup", "salep", "aerosol"], "a": 2, "e": "Salep memakai basis berminyak atau berlemak untuk pemakaian luar."},
+  {"q": "Tablet salut enterik (enteric coated) tidak boleh digerus karena...", "o": ["dirancang agar tidak larut di lambung tetapi di usus", "mudah menguap", "rasanya manis", "berwarna terang"], "a": 0, "e": "Penggerusan merusak lapisan pelindung."},
+  {"q": "Sediaan yang dimasukkan ke dubur dan melebur pada suhu tubuh adalah...", "o": ["pil", "tetes mata", "kapsul lunak", "supositoria"], "a": 3, "e": "Supositoria meleleh pada suhu tubuh untuk melepaskan obat."},
+  {"q": "Tetes mata yang sudah dibuka sebaiknya dipakai paling lama sesuai petunjuk, biasanya sekitar satu bulan, karena...", "o": ["botol menjadi basi", "dapat terkontaminasi mikroorganisme setelah dibuka", "rasanya berubah", "bahan obat berubah jadi pewarna"], "a": 1, "e": "Sediaan steril rentan tercemar setelah segel dibuka."},
+  {"q": "Sirup kering (dry syrup) dilarutkan dengan air sebelum diserahkan karena...", "o": ["supaya lebih berat", "rasa terlalu manis", "agar murah", "bahan aktif tidak stabil dalam bentuk larutan jangka panjang"], "a": 3, "e": "Sediaan rekonstitusi tidak stabil lama dalam larutan."},
+  {"q": "Resep: obat 500 mg tiga kali sehari. Dosis total per hari...", "o": ["1000 mg", "500 mg", "1500 mg", "3000 mg"], "a": 2, "e": "3 x 500 mg = 1500 mg."},
+  {"q": "Seorang anak 15 kg memerlukan dosis 10 mg/kg berat badan. Dosis sekali pakai...", "o": ["150 mg", "15 mg", "1500 mg", "10 mg"], "a": 0, "e": "15 x 10 = 150 mg."},
+  {"q": "Sirup mengandung 125 mg per 5 mL. Dosis yang diminta 250 mg. Volume yang diberikan...", "o": ["20 mL", "10 mL", "2,5 mL", "5 mL"], "a": 1, "e": "250/125 x 5 = 10 mL."},
+  {"q": "Untuk membuat 100 mL larutan 5% dari larutan induk 20%, diperlukan larutan induk sebanyak...", "o": ["25 mL", "5 mL", "20 mL", "50 mL"], "a": 0, "e": "V1 x 20 = 100 x 5 sehingga V1 = 25 mL."},
+  {"q": "Sebanyak 2 gram serbuk dilarutkan hingga 50 mL. Konsentrasinya adalah...", "o": ["40% b/v", "25% b/v", "2% b/v", "4% b/v"], "a": 3, "e": "2 g/50 mL = 0,04 g/mL = 4%."},
+  {"q": "Satu sendok teh (5 mL) dipakai tiga kali sehari selama 5 hari. Total volume obat yang diperlukan...", "o": ["150 mL", "25 mL", "75 mL", "15 mL"], "a": 2, "e": "5 mL x 3 x 5 = 75 mL."},
+  {"q": "1 gram setara dengan...", "o": ["10 mg", "10.000 mg", "100 mg", "1000 mg"], "a": 3, "e": "1 g = 1000 mg."},
+  {"q": "Tahap pertama saat apoteker menerima resep adalah...", "o": ["langsung menyerahkan obat", "menjual obat pengganti", "skrining administratif, farmasetik, dan klinis", "membuang resep"], "a": 2, "e": "Resep dikaji kelengkapan, kesesuaian sediaan, dan pertimbangan klinisnya."},
+  {"q": "Etiket untuk obat luar umumnya berwarna...", "o": ["putih", "biru", "merah", "hijau"], "a": 1, "e": "Etiket biru dipakai untuk obat luar, putih untuk obat dalam."},
+  {"q": "Etiket obat dalam umumnya berwarna...", "o": ["putih", "hitam", "kuning", "biru"], "a": 0, "e": "Putih untuk obat dalam atau obat yang diminum."},
+  {"q": "Yang wajib ada pada etiket obat, di antaranya...", "o": ["nama pasien, tanggal, dan aturan pakai", "harga modal", "jumlah stok gudang", "nama pemasok"], "a": 0, "e": "Etiket memuat identitas pasien, aturan pakai, dan tanggal."},
+  {"q": "Penulisan 3 x 1 sehari pada resep artinya...", "o": ["sehari satu kali tiga satuan", "tiga hari sekali", "setiap tiga jam", "tiga kali sehari satu satuan setiap kali pakai"], "a": 3, "e": "3 x 1 berarti tiga kali pemakaian, masing-masing satu satuan."},
+  {"q": "Singkatan p.c. pada resep berarti obat diminum...", "o": ["saat tidur", "sesudah makan", "jika perlu", "sebelum makan"], "a": 1, "e": "p.c. adalah post cibum, sesudah makan."},
+  {"q": "Singkatan a.c. pada resep berarti obat diminum...", "o": ["setiap pagi", "bersama makan saja", "sebelum makan", "sesudah makan"], "a": 2, "e": "a.c. adalah ante cibum, sebelum makan."},
+  {"q": "Metode pengeluaran barang yang mendahulukan yang kedaluwarsanya lebih dekat adalah...", "o": ["FIFO tanpa tanggal", "FEFO", "random", "LIFO"], "a": 1, "e": "First Expired First Out mendahulukan yang segera kedaluwarsa."},
+  {"q": "Obat yang harus disimpan di lemari pendingin dengan suhu...", "o": ["2 sampai 8 derajat Celsius", "di atas 40 derajat Celsius", "di bawah minus 20 derajat Celsius", "15 sampai 30 derajat Celsius"], "a": 0, "e": "Sediaan tertentu seperti vaksin dan insulin disimpan pada suhu 2 sampai 8 derajat."},
+  {"q": "Kartu yang mencatat keluar masuk dan sisa persediaan obat disebut...", "o": ["kartu undangan", "struk kasir", "kartu stok", "kartu identitas"], "a": 2, "e": "Kartu stok menunjukkan mutasi barang."},
+  {"q": "Obat yang sudah kedaluwarsa harus...", "o": ["dijual dengan diskon", "disimpan di lemari es", "dikembalikan ke rak", "dipisahkan dan dimusnahkan sesuai ketentuan"], "a": 3, "e": "Obat kedaluwarsa tidak boleh digunakan."},
+  {"q": "Penyimpanan obat sebaiknya terhindar dari...", "o": ["cahaya, panas, dan kelembapan berlebih", "label yang jelas", "rak yang bersih", "ruangan yang rapi"], "a": 0, "e": "Panas, cahaya, dan lembap menurunkan mutu obat."},
+  {"q": "Pengadaan obat di apotek sebaiknya berasal dari...", "o": ["toko kelontong", "pedagang besar farmasi resmi", "orang tak dikenal", "situs tidak jelas"], "a": 1, "e": "Sumber resmi menjamin mutu dan legalitas."},
+  {"q": "Narkotika dan psikotropika harus disimpan dalam...", "o": ["rak terbuka", "etalase depan", "lemari khusus terkunci", "kotak plastik bebas"], "a": 2, "e": "Zat terkontrol disimpan di tempat aman."},
+  {"q": "Rute pemberian obat melalui mulut disebut...", "o": ["sublingual", "topikal", "intravena", "oral"], "a": 3, "e": "Oral berarti diminum lewat mulut."},
+  {"q": "Rute pemberian yang paling cepat memasukkan obat ke aliran darah adalah...", "o": ["topikal", "oral", "rektal", "intravena"], "a": 3, "e": "Obat langsung masuk pembuluh darah."},
+  {"q": "Antibiotik yang diresepkan sebaiknya...", "o": ["dihentikan saat sembuh", "diminum saat sakit saja", "dihabiskan sesuai aturan walau gejala sudah reda", "dibagi ke orang lain"], "a": 2, "e": "Penghentian dini memicu resistensi."},
+  {"q": "Efek yang tidak diinginkan dari obat pada dosis lazim disebut...", "o": ["efek samping", "efek terapi", "interaksi positif", "dosis letal"], "a": 0, "e": "Efek samping adalah reaksi tidak dikehendaki."},
+  {"q": "Swamedikasi adalah...", "o": ["pengobatan di rumah sakit", "pengobatan sendiri untuk keluhan ringan memakai obat bebas atau bebas terbatas", "pemeriksaan laboratorium", "operasi mandiri"], "a": 1, "e": "Swamedikasi hanya untuk keluhan ringan dengan obat yang boleh dibeli bebas."},
+  {"q": "Pelayanan Informasi Obat (PIO) bertujuan untuk...", "o": ["menyimpan obat", "menarik pelanggan", "memberi informasi obat yang benar kepada pasien atau tenaga kesehatan", "memasarkan obat tertentu"], "a": 2, "e": "PIO membantu penggunaan obat yang rasional."},
+  {"q": "Kebersihan tangan sebelum meracik obat dilakukan dengan...", "o": ["mencuci tangan memakai sabun atau antiseptik", "membiarkan tangan", "menyeka dengan kain", "mengenakan perhiasan"], "a": 0, "e": "Higiene tangan mencegah kontaminasi sediaan."}
+ ]
+}

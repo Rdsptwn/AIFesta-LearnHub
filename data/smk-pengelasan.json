@@ -1,0 +1,87 @@
+{
+ "id": "smk-pengelasan",
+ "title": "SMK Teknik Pengelasan (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Teknologi Manufaktur dan Rekayasa"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Teknik Pengelasan: K3 las, las busur listrik SMAW, elektroda, las gas dan potong, GMAW dan GTAW, serta cacat las, simbol, dan inspeksi. Soal latihan orisinal: K3 dan peralatan las, Las busur listrik (SMAW), Elektroda dan parameter pengelasan, Las gas (oksi-asetilen) dan pemotongan, Las GMAW/GTAW dan proses lain, Cacat las, simbol, dan inspeksi.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "K3 dan peralatan las",
+   0
+  ],
+  [
+   "Las busur listrik (SMAW)",
+   7
+  ],
+  [
+   "Elektroda dan parameter pengelasan",
+   14
+  ],
+  [
+   "Las gas (oksi-asetilen) dan pemotongan",
+   21
+  ],
+  [
+   "Las GMAW/GTAW dan proses lain",
+   28
+  ],
+  [
+   "Cacat las, simbol, dan inspeksi",
+   35
+  ]
+ ],
+ "questions": [
+  {"q": "Pelindung wajah yang dipakai saat las busur listrik harus dilengkapi kaca filter karena busur las memancarkan...", "o": ["sinar ultraviolet dan inframerah yang merusak mata", "bunyi bising yang kencang", "medan magnet", "gas beracun saja"], "a": 0, "e": "Radiasi UV dan inframerah dapat melukai mata dan kulit."},
+  {"q": "Gas yang dipakai sebagai pelindung pada las TIG untuk baja tahan karat umumnya adalah...", "o": ["hidrogen", "oksigen murni", "argon", "nitrogen"], "a": 2, "e": "Argon adalah gas mulia yang tidak bereaksi dan melindungi kolam las."},
+  {"q": "Pakaian kerja untuk pekerjaan las sebaiknya terbuat dari bahan...", "o": ["poliester ringan", "kulit atau katun tebal yang tahan api", "nilon tipis", "plastik"], "a": 1, "e": "Bahan tahan api melindungi dari percikan dan panas."},
+  {"q": "Sebelum menyalakan las asetilen di ruang tertutup, hal yang harus dipastikan adalah...", "o": ["jendela tertutup rapat", "botol gas diletakkan rebah", "tabung dilas ke lantai", "ventilasi cukup dan tidak ada kebocoran gas"], "a": 3, "e": "Gas yang bocor di ruang tertutup dapat meledak atau meracuni."},
+  {"q": "Tabung oksigen dan asetilen sebaiknya disimpan dan digunakan...", "o": ["dalam posisi tegak dan terikat agar tidak jatuh", "rebah sembarang di lantai", "di dekat sumber api", "di bawah sinar matahari langsung sepanjang hari"], "a": 0, "e": "Tabung bertekanan tinggi harus tegak dan terikat supaya tidak terguling."},
+  {"q": "Cara yang aman untuk memeriksa kebocoran pada sambungan selang gas las adalah...", "o": ["memukul sambungan dengan palu", "mencium sambil menghirup dalam-dalam", "mendekatkan korek api menyala", "mengolesi sambungan dengan air sabun dan melihat gelembung"], "a": 3, "e": "Gelembung sabun menunjukkan titik bocor tanpa risiko api."},
+  {"q": "Sebelum mengelas benda yang pernah berisi bahan mudah terbakar seperti bensin, tindakan yang benar adalah...", "o": ["dilas sambil dipanaskan", "dilas dengan arus tinggi", "membersihkan dan menetralkan wadah dari uap sebelum dilas", "langsung dilas dengan hati-hati"], "a": 2, "e": "Sisa uap bahan bakar dapat meledak saat kena panas las."},
+  {"q": "SMAW adalah singkatan dari...", "o": ["Semi Metal Arc Welding", "Shielded Metal Arc Welding", "Shielded Metal Argon Welding", "Solid Metal Alloy Welding"], "a": 1, "e": "SMAW memakai elektroda terbungkus fluks dan busur listrik."},
+  {"q": "Fungsi utama selimut (fluks) pada elektroda terbungkus adalah...", "o": ["melindungi cairan las dari udara dan membentuk terak", "menambah panjang elektroda", "mendinginkan mesin las", "menaikkan arus listrik"], "a": 0, "e": "Fluks terbakar menghasilkan gas pelindung dan terak yang menutup las."},
+  {"q": "Setelah pengelasan SMAW selesai, lapisan terak yang menutupi manik las dibersihkan menggunakan...", "o": ["air dingin", "amplas halus saja", "kuas cat", "palu terak dan sikat kawat"], "a": 3, "e": "Terak dilepas dengan palu terak lalu disikat."},
+  {"q": "Jarak yang lazim antara ujung elektroda dan benda kerja saat mengelas (panjang busur) kurang lebih...", "o": ["lima kali diameter", "sepuluh sentimeter", "sama dengan diameter inti elektroda", "nol sehingga menempel"], "a": 2, "e": "Panjang busur ideal sekitar satu kali diameter inti elektroda."},
+  {"q": "Elektroda menempel pada benda kerja saat dinyalakan, penyebab yang paling mungkin adalah...", "o": ["arus terlalu besar", "arus terlalu kecil atau gerakan menyentuh terlalu lama", "kabel massa terlalu panjang", "elektroda terlalu baru"], "a": 1, "e": "Arus rendah dan penyalaan lambat membuat elektroda lengket."},
+  {"q": "Mesin las busur yang menghasilkan arus searah (DC) dari arus bolak-balik menggunakan komponen...", "o": ["kondensator mica", "penyearah (rectifier)", "relay termal", "pembagi tegangan"], "a": 1, "e": "Rectifier mengubah AC menjadi DC."},
+  {"q": "Pada polaritas DCEP (reverse polarity), elektroda dihubungkan ke...", "o": ["kutub negatif mesin las", "tanah saja", "kutub positif mesin las", "kabel netral PLN"], "a": 2, "e": "DCEP berarti elektroda positif, benda kerja negatif."},
+  {"q": "Pada kode elektroda AWS E6013, angka 60 menunjukkan...", "o": ["kekuatan tarik minimum 60 ksi (sekitar 60.000 psi)", "diameter 6,0 mm", "panjang 60 cm", "arus 60 ampere"], "a": 0, "e": "Dua digit pertama pada E60xx menyatakan kekuatan tarik dalam ribuan psi."},
+  {"q": "Pada kode elektroda E6013, digit ketiga yaitu 1 menunjukkan...", "o": ["hanya posisi datar", "tidak boleh dipakai di arus DC", "hanya posisi di bawah tangan", "elektroda dapat dipakai pada semua posisi pengelasan"], "a": 3, "e": "Angka 1 berarti semua posisi; angka 2 berarti posisi datar dan horizontal."},
+  {"q": "Elektroda yang lembap sebelum dipakai sebaiknya...", "o": ["dikeringkan dalam oven elektroda", "disemprot minyak", "diperkecil diameternya", "dipakai tanpa pengeringan"], "a": 0, "e": "Kelembapan menimbulkan porositas dan retak hidrogen."},
+  {"q": "Elektroda dengan kadar hidrogen rendah (low hydrogen) misalnya E7018 sebaiknya disimpan...", "o": ["di dalam air", "di rak terbuka", "di luar ruangan", "dalam oven penyimpan yang hangat dan kering"], "a": 3, "e": "Jenis ini sangat menyerap kelembapan sehingga perlu penyimpanan khusus."},
+  {"q": "Arus las yang terlalu besar pada elektroda kecil dapat menyebabkan...", "o": ["tidak ada busur sama sekali", "elektroda memerah dan percikan banyak serta cacat undercut", "manik las terlalu kecil dan lengket", "penetrasi terlalu rendah saja"], "a": 1, "e": "Arus berlebih memanaskan elektroda dan membuat cairan las tidak terkendali."},
+  {"q": "Dua plat baja tebal 5 mm disambung las V. Celah akar (root gap) dibuat agar...", "o": ["elektroda lebih awet", "terak mudah terlepas", "las menembus sampai akar sambungan", "plat mudah dibengkokkan"], "a": 2, "e": "Celah akar memberi ruang agar penetrasi mencapai bagian dasar sambungan."},
+  {"q": "Heat input pengelasan dihitung dengan V x I x 60 / (1000 x kecepatan mm/menit) dalam kJ/mm. Pada 24 V, 200 A, dan kecepatan 240 mm/menit nilainya...", "o": ["0,5 kJ/mm", "1,2 kJ/mm", "4,8 kJ/mm", "2,4 kJ/mm"], "a": 1, "e": "24 x 200 x 60 = 288.000; dibagi (1000 x 240) = 1,2."},
+  {"q": "Nyala netral pada las oksi-asetilen memiliki ciri...", "o": ["inti nyala sangat panjang berwarna putih kabur", "oksigen jauh lebih banyak sehingga berdesis", "nyala berwarna hitam berasap", "campuran oksigen dan asetilen seimbang dengan inti nyala jelas"], "a": 3, "e": "Nyala netral dipakai untuk mengelas baja karbon."},
+  {"q": "Nyala oksidasi pada las gas terjadi apabila...", "o": ["tekanan nol", "gas tidak dialirkan", "oksigen terlalu banyak", "asetilen terlalu banyak"], "a": 2, "e": "Kelebihan oksigen membuat nyala pendek dan dapat membakar logam las."},
+  {"q": "Nyala karburasi (reduksi) dihasilkan ketika...", "o": ["asetilen berlebih dibanding oksigen", "hanya udara yang dialirkan", "kedua gas berhenti", "oksigen berlebih"], "a": 0, "e": "Kelebihan asetilen memberi inti nyala berbulu panjang."},
+  {"q": "Alat yang menurunkan dan menjaga tekanan gas dari tabung ke tekanan kerja disebut...", "o": ["katup duri", "selang saja", "regulator", "manometer saja"], "a": 2, "e": "Regulator mengatur tekanan keluaran dari tabung."},
+  {"q": "Pada pemotongan baja dengan gas, bagian baja dipanaskan hingga merah lalu dipotong dengan semburan...", "o": ["argon", "nitrogen", "karbon dioksida", "oksigen murni bertekanan"], "a": 3, "e": "Oksigen murni membakar (mengoksidasi) baja panas sehingga terpotong."},
+  {"q": "Alat pengaman yang mencegah nyala api merambat balik dari torch ke tabung dan regulator adalah...", "o": ["flashback arrestor", "pelampung", "pemantik", "pengatur kecepatan"], "a": 0, "e": "Flashback arrestor menahan nyala balik yang berbahaya."},
+  {"q": "Pemotongan baja dengan oksi-asetilen tidak dapat dipakai langsung untuk memotong baja tahan karat karena...", "o": ["baja tahan karat tidak bisa panas", "oksida kromium titik lelehnya jauh lebih tinggi dan menghalangi pembakaran", "asetilen tidak sampai", "oksigen bereaksi dengan karat saja"], "a": 1, "e": "Lapisan oksida kromium menghambat pemotongan oksi-asetilen biasa."},
+  {"q": "GMAW sering disebut juga las...", "o": ["resistansi titik", "TIG", "MIG/MAG", "busur terendam"], "a": 2, "e": "GMAW memakai kawat las pengisi terumpan dan gas pelindung (MIG/MAG)."},
+  {"q": "GTAW (las TIG) memakai elektroda yang tidak ikut mencair, yaitu elektroda...", "o": ["tungsten", "aluminium", "tembaga murni", "kawat besi gulungan"], "a": 0, "e": "Tungsten tahan panas sehingga tidak meleleh sebagai pengisi."},
+  {"q": "Proses las yang memerlukan kawat pengisi diumpankan terus-menerus melalui torch oleh mesin adalah...", "o": ["las oksi-asetilen", "GMAW", "GTAW dengan tangan", "SMAW"], "a": 1, "e": "GMAW memakai gulungan kawat yang diumpankan otomatis."},
+  {"q": "Gas pelindung CO2 sering dipakai pada las MAG untuk baja karena...", "o": ["tidak perlu regulator", "menghasilkan nyala bening tanpa percikan", "tidak bereaksi sama sekali", "murah dan memberi penetrasi baik"], "a": 3, "e": "CO2 ekonomis dan penetrasi dalam, meski percikan lebih banyak."},
+  {"q": "Keunggulan las TIG dibanding SMAW pada plat tipis stainless adalah...", "o": ["lebih cepat pada plat sangat tebal", "hasil bersih tanpa terak dan terkendali", "tidak perlu gas pelindung", "tidak butuh keterampilan"], "a": 1, "e": "TIG menghasilkan las rapi untuk plat tipis dan logam khusus."},
+  {"q": "Las titik (spot welding) menyambung dua plat tipis dengan memanfaatkan...", "o": ["panas dari hambatan listrik dan tekanan elektroda", "nyala asetilen", "gas argon bertekanan", "busur terbuka"], "a": 0, "e": "Prinsipnya las resistansi: arus besar dan tekanan membuat titik lebur."},
+  {"q": "Pada las MIG aluminium, gas pelindung yang paling umum adalah...", "o": ["hidrogen", "CO2 murni", "argon", "oksigen"], "a": 2, "e": "Aluminium dilas dengan argon atau campurannya untuk mencegah oksidasi."},
+  {"q": "Rongga gas kecil di dalam atau permukaan manik las disebut...", "o": ["overlap", "undercut", "spatter", "porositas"], "a": 3, "e": "Porositas terjadi akibat gas terperangkap saat logam las membeku."},
+  {"q": "Alur pada tepi manik las yang melekuk ke logam induk akibat arus berlebih disebut...", "o": ["undercut", "slag inclusion", "penetrasi penuh", "crater"], "a": 0, "e": "Undercut adalah alur di sepanjang kaki las."},
+  {"q": "Terak yang terjebak di dalam logam las karena pembersihan antar-lapis kurang baik disebut...", "o": ["undercut", "distorsi", "slag inclusion", "porositas dalam"], "a": 2, "e": "Terak tidak dibersihkan sehingga terperangkap pada lapis berikutnya."},
+  {"q": "Cacat paling berbahaya yang dapat memicu patah getas pada sambungan las adalah...", "o": ["manik tidak rata sedikit", "retak (crack)", "warna manik gelap", "percikan di permukaan"], "a": 1, "e": "Retak merupakan pemusat tegangan yang cepat merambat."},
+  {"q": "Pengujian dengan memakai cairan penetran dan pengembang untuk menemukan retak halus di permukaan disebut...", "o": ["uji kekerasan", "uji radiografi", "uji tarik", "uji penetran (DPT/PT)"], "a": 3, "e": "Penetran meresap ke retakan lalu muncul pada lapisan pengembang."},
+  {"q": "Pengujian tak merusak yang melihat cacat di dalam las memakai sinar X atau gamma adalah...", "o": ["radiografi", "uji lekuk", "inspeksi visual", "uji bengkok"], "a": 0, "e": "Radiografi menampilkan cacat internal pada film atau detektor."},
+  {"q": "Pada gambar kerja, simbol las yang berada di bawah garis referensi menunjukkan las dilakukan pada...", "o": ["bagian belakang saja", "kedua ujung", "sisi lain (seberang panah)", "sisi panah"], "a": 3, "e": "Simbol di bawah garis referensi artinya las pada sisi panah."}
+ ]
+}

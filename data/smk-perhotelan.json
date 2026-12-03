@@ -1,0 +1,87 @@
+{
+ "id": "smk-perhotelan",
+ "title": "SMK Perhotelan (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Pariwisata"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Perhotelan: departemen hotel, front office, housekeeping, layanan makanan dan minuman, etika dan komunikasi pelayanan, serta keselamatan dan perhitungan kinerja hotel. Soal latihan orisinal: Dasar industri perhotelan dan departemen hotel, Front office dan reservasi, Housekeeping, Layanan makanan dan minuman (F&B service), Komunikasi, etika, dan keselamatan, Kinerja dan keuangan hotel.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Dasar industri perhotelan dan departemen hotel",
+   0
+  ],
+  [
+   "Front office dan reservasi",
+   7
+  ],
+  [
+   "Housekeeping",
+   14
+  ],
+  [
+   "Layanan makanan dan minuman (F&B service)",
+   21
+  ],
+  [
+   "Komunikasi, etika, dan keselamatan",
+   28
+  ],
+  [
+   "Kinerja dan keuangan hotel",
+   35
+  ]
+ ],
+ "questions": [
+  {"q": "Departemen hotel yang menjadi kontak pertama dan terakhir bagi tamu adalah...", "o": ["accounting", "front office", "engineering", "purchasing"], "a": 1, "e": "Front office menyambut tamu saat tiba dan melepas saat pergi."},
+  {"q": "Departemen yang bertanggung jawab atas kebersihan dan kerapian kamar serta area umum adalah...", "o": ["security", "sales", "kitchen", "housekeeping"], "a": 3, "e": "Housekeeping menjaga kebersihan kamar dan area umum."},
+  {"q": "Departemen yang menangani perbaikan listrik, AC, dan peralatan hotel adalah...", "o": ["laundry saja", "front office", "engineering", "room service"], "a": 2, "e": "Engineering memelihara fasilitas teknis hotel."},
+  {"q": "Hotel bintang lima dibedakan dari bintang di bawahnya terutama oleh...", "o": ["kelengkapan fasilitas dan standar pelayanan", "jumlah pohon di halaman", "warna cat", "jumlah kendaraan parkir"], "a": 0, "e": "Klasifikasi bintang berdasar fasilitas dan mutu layanan."},
+  {"q": "Hotel yang berlokasi di dekat bandara dan melayani penumpang transit disebut hotel...", "o": ["resort", "losmen", "motel", "airport hotel"], "a": 3, "e": "Airport hotel melayani tamu yang melakukan perjalanan udara."},
+  {"q": "Tamu yang datang langsung ke hotel tanpa pemesanan sebelumnya disebut...", "o": ["walk-in guest", "FIT terjadwal", "group tour", "no show"], "a": 0, "e": "Walk-in adalah tamu tanpa reservasi."},
+  {"q": "Tamu yang sudah memesan namun tidak datang dan tidak membatalkan disebut...", "o": ["stay over", "walk-in", "no show", "check out"], "a": 2, "e": "No show berarti reservasi tidak digunakan."},
+  {"q": "Proses pencatatan data tamu saat tiba dan pemberian kunci kamar disebut...", "o": ["check-out", "check-in", "turn down", "house keeping"], "a": 1, "e": "Check-in adalah registrasi tamu ketika tiba."},
+  {"q": "Proses penyelesaian pembayaran dan penyerahan kunci saat tamu meninggalkan hotel disebut...", "o": ["up-selling", "check-in", "walk-in", "check-out"], "a": 3, "e": "Check-out menutup rekening tamu dan mengakhiri masa menginap."},
+  {"q": "Catatan transaksi tamu selama menginap seperti kamar dan makan disebut...", "o": ["buku tamu", "guest folio", "PO", "BEO"], "a": 1, "e": "Folio memuat tagihan tamu."},
+  {"q": "Pesan kamar sebelum tamu datang melalui telepon atau daring disebut...", "o": ["walk-in", "registrasi", "reservasi", "upgrade paksa"], "a": 2, "e": "Reservasi adalah pemesanan sebelum kedatangan."},
+  {"q": "Kamar untuk satu tamu dengan satu tempat tidur ukuran single biasa disebut...", "o": ["single room", "connecting room", "suite", "twin room"], "a": 0, "e": "Single room diperuntukkan satu tamu."},
+  {"q": "Kamar dengan dua tempat tidur terpisah disebut...", "o": ["studio saja", "single room", "double room", "twin room"], "a": 3, "e": "Twin berarti dua ranjang terpisah."},
+  {"q": "Hotel memiliki 80 kamar dan 60 kamar terjual dalam satu malam. Tingkat hunian (occupancy)...", "o": ["75%", "60%", "25%", "80%"], "a": 0, "e": "60 / 80 x 100 = 75%."},
+  {"q": "Status kamar yang kosong dan sudah bersih serta siap dijual adalah...", "o": ["VD (vacant dirty)", "VC (vacant clean)", "OOO (out of order)", "OC (occupied clean)"], "a": 1, "e": "VC berarti kosong dan bersih."},
+  {"q": "Status kamar yang kosong tetapi belum dibersihkan adalah...", "o": ["OC", "VC", "VD (vacant dirty)", "OOO"], "a": 2, "e": "VD berarti kosong dan kotor."},
+  {"q": "Tanda gantung Do Not Disturb di pintu kamar berarti...", "o": ["kamar siap dijual", "tamu tidak ingin diganggu", "kamar rusak", "tamu memerlukan handuk"], "a": 1, "e": "DND menandakan tamu tidak ingin ada yang masuk."},
+  {"q": "Perlengkapan pembersih dan linen pada lantai hotel biasanya dibawa dengan...", "o": ["housekeeping trolley", "meja saji", "kereta belanja", "troli bagasi"], "a": 0, "e": "Trolley housekeeping memuat linen dan bahan pembersih."},
+  {"q": "Perlengkapan tempat tidur yang diganti setiap hari pada kamar tamu menginap adalah...", "o": ["rangka tempat tidur", "kasur seluruhnya", "karpet tebal", "sprei dan sarung bantal bila perlu sesuai kebijakan"], "a": 3, "e": "Linen diganti sesuai standar hotel."},
+  {"q": "Pemberian layanan menyiapkan tempat tidur pada malam hari disebut...", "o": ["make up room", "pest control", "turn down service", "deep cleaning"], "a": 2, "e": "Turn down service menyiapkan kamar menjelang tidur."},
+  {"q": "Pembersihan menyeluruh dan berkala di luar rutinitas harian disebut...", "o": ["vacuuming", "deep cleaning", "dusting saja", "spot cleaning"], "a": 1, "e": "Deep cleaning dilakukan terjadwal pada bagian yang sulit dijangkau."},
+  {"q": "Persiapan perlengkapan, meja, dan bahan sebelum layanan dimulai disebut...", "o": ["mise en place", "plating", "a la carte", "walk-in"], "a": 0, "e": "Mise en place berarti segala sesuatu pada tempatnya."},
+  {"q": "Penyajian di mana tamu mengambil makanan sendiri dari meja prasmanan disebut...", "o": ["room service", "Russian service", "buffet", "French service"], "a": 2, "e": "Buffet atau prasmanan melayani diri sendiri."},
+  {"q": "Pelayanan makanan yang diantarkan ke kamar tamu disebut...", "o": ["catering", "take away", "buffet", "room service"], "a": 3, "e": "Room service mengantar pesanan ke kamar."},
+  {"q": "Garpu yang dipakai pada sisi kiri piring umumnya diletakkan dengan urutan...", "o": ["acak", "di atas piring", "dari luar ke dalam sesuai urutan hidangan", "dari dalam ke luar"], "a": 2, "e": "Tamu memakai alat dari bagian luar sesuai urutan menu."},
+  {"q": "Sarapan yang terdiri atas roti, kopi, dan jus saja disebut sarapan...", "o": ["Buffet campuran", "English", "American", "continental"], "a": 3, "e": "Continental breakfast ringan."},
+  {"q": "Dalam pelayanan, gelas minuman diletakkan di sebelah...", "o": ["bawah garpu", "kanan atas pisau", "kiri piring roti", "tengah piring"], "a": 1, "e": "Gelas diletakkan di kanan atas pisau pada table setting standar."},
+  {"q": "Menu yang tamu pesan per jenis hidangan dengan harga masing-masing disebut...", "o": ["a la carte", "buffet", "set menu", "degustation"], "a": 0, "e": "A la carte dipilih per hidangan."},
+  {"q": "Sikap standar 3S dalam pelayanan hotel adalah...", "o": ["selamat, sehat, senang", "senyum, sapa, salam", "santai, sopan, sabar saja", "siap, sigap, sibuk"], "a": 1, "e": "3S adalah senyum, sapa, salam."},
+  {"q": "Kebersihan, kerapian, dan penampilan petugas hotel disebut...", "o": ["grooming", "branding", "marketing", "packaging"], "a": 0, "e": "Grooming menyangkut penampilan profesional."},
+  {"q": "Menghadapi keluhan tamu, sikap awal yang tepat adalah...", "o": ["menyalahkan tamu", "mengabaikan", "mendengarkan, meminta maaf, lalu mencari solusi", "berdebat"], "a": 2, "e": "Empati dan solusi meredakan keluhan."},
+  {"q": "Kode darurat kebakaran di hotel mengharuskan petugas...", "o": ["menggunakan lift", "mengambil barang berharga", "menunggu di kamar", "mengarahkan tamu keluar lewat tangga darurat"], "a": 3, "e": "Lift tidak digunakan saat kebakaran."},
+  {"q": "Barang tamu yang tertinggal di kamar dicatat dan disimpan sebagai...", "o": ["souvenir hotel", "milik petugas", "aset hotel", "lost and found"], "a": 3, "e": "Barang temuan disimpan dan dicatat untuk dikembalikan."},
+  {"q": "Prinsip menjaga privasi tamu berarti petugas tidak boleh...", "o": ["tersenyum", "memberi tahu nomor kamar tamu kepada orang tidak dikenal", "menawarkan bantuan", "menyapa tamu"], "a": 1, "e": "Informasi tamu bersifat rahasia."},
+  {"q": "Bahasa Inggris untuk menyapa tamu pada sore hari adalah...", "o": ["Good afternoon", "Good morning", "Good bye", "Good night"], "a": 0, "e": "Good afternoon dipakai sore."},
+  {"q": "Pendapatan kamar Rp24.000.000 dari 80 kamar terjual. Average Room Rate...", "o": ["Rp2.400.000", "Rp192.000", "Rp300.000", "Rp80.000"], "a": 2, "e": "24.000.000 / 80 = 300.000."},
+  {"q": "Hotel dengan 100 kamar tersedia dan 70 kamar terjual per malam, tingkat hunian...", "o": ["70%", "30%", "100%", "170%"], "a": 0, "e": "70/100 x 100 = 70%."},
+  {"q": "Rumus ARR (Average Room Rate) adalah...", "o": ["biaya dibagi kamar", "laba dibagi tamu", "pendapatan kamar dibagi jumlah kamar terjual", "pendapatan dibagi kamar tersedia"], "a": 2, "e": "ARR membagi pendapatan kamar dengan kamar terjual."},
+  {"q": "Pendapatan hotel yang berasal dari penjualan kamar disebut pendapatan...", "o": ["F&B revenue", "rooms revenue", "laundry revenue", "other income semua"], "a": 1, "e": "Penjualan kamar membentuk rooms revenue."},
+  {"q": "Upaya menawarkan kamar atau layanan lebih tinggi nilainya kepada tamu disebut...", "o": ["cross-check", "no show", "walk-in", "up-selling"], "a": 3, "e": "Up-selling menaikkan nilai pembelian tamu."},
+  {"q": "Alasan hotel melakukan overbooking dalam jumlah terbatas adalah...", "o": ["mengantisipasi pembatalan dan no show", "mengurangi tamu", "menurunkan citra", "menambah biaya"], "a": 0, "e": "Overbooking terukur menutup kemungkinan kamar kosong."},
+  {"q": "Hotel dengan tarif lebih tinggi pada musim liburan menerapkan...", "o": ["walk-in rate", "peak season rate", "rack rate rendah", "corporate rate"], "a": 1, "e": "Musim ramai menaikkan harga karena permintaan tinggi."}
+ ]
+}

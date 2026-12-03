@@ -1,0 +1,91 @@
+{
+ "id": "smk-nautika",
+ "title": "SMK Nautika Kapal Niaga (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Kemaritiman"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Nautika Kapal Niaga: istilah kapal, navigasi dasar, peraturan pencegahan tubrukan di laut, stabilitas dan muatan, meteorologi, keselamatan dan komunikasi, serta dinas jaga dan penanganan kapal. Soal latihan orisinal: Istilah dan bagian kapal, Navigasi dasar, Peraturan pencegahan tubrukan di laut (P2TL/COLREG), Stabilitas kapal dan penanganan muatan, Meteorologi dan oseanografi pelayaran, Keselamatan dan komunikasi di kapal, Dinas jaga, tambat, dan penanganan kapal.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Istilah dan bagian kapal",
+   0
+  ],
+  [
+   "Navigasi dasar",
+   6
+  ],
+  [
+   "Peraturan pencegahan tubrukan di laut (P2TL/COLREG)",
+   12
+  ],
+  [
+   "Stabilitas kapal dan penanganan muatan",
+   18
+  ],
+  [
+   "Meteorologi dan oseanografi pelayaran",
+   24
+  ],
+  [
+   "Keselamatan dan komunikasi di kapal",
+   30
+  ],
+  [
+   "Dinas jaga, tambat, dan penanganan kapal",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Bagian depan kapal disebut...", "o": ["lunas", "buritan (stern)", "haluan (bow)", "lambung kiri"], "a": 2, "e": "Haluan adalah ujung depan kapal; ujung belakang disebut buritan."},
+  {"q": "Pada kapal yang menghadap ke haluan, sisi kanan kapal disebut...", "o": ["starboard", "port", "bow", "stern"], "a": 0, "e": "Sisi kanan disebut starboard dan sisi kiri disebut port."},
+  {"q": "Sarat kapal (draft) adalah...", "o": ["panjang kapal dari haluan ke buritan", "tinggi tiang kapal", "jarak dari garis air ke geladak utama", "jarak vertikal dari garis air sampai bagian terbawah lunas"], "a": 3, "e": "Sarat menunjukkan seberapa dalam badan kapal tenggelam di air."},
+  {"q": "Lambung timbul (freeboard) adalah...", "o": ["lebar kapal terbesar", "jarak vertikal dari garis air ke geladak utama", "jarak dari lunas ke garis air", "tinggi anjungan"], "a": 1, "e": "Lambung timbul menunjukkan cadangan daya apung kapal di atas air."},
+  {"q": "Tanda Plimsoll pada lambung kapal menunjukkan...", "o": ["jumlah awak kapal", "kecepatan kapal", "nama pelabuhan tujuan", "batas sarat maksimum yang diizinkan untuk muatan pada kondisi air tertentu"], "a": 3, "e": "Garis Plimsoll mencegah kapal dimuati melebihi batas aman."},
+  {"q": "Perintah kemudi 'Port 10' berarti...", "o": ["kemudi dibelokkan 10 derajat ke kiri", "jangkar dijatuhkan 10 depa", "kecepatan dinaikkan 10 knot", "kemudi dibelokkan 10 derajat ke kanan"], "a": 0, "e": "Port adalah kiri sehingga haluan akan berbelok ke kiri."},
+  {"q": "Satu mil laut sama dengan...", "o": ["1.000 meter", "1.609 meter", "1.852 meter", "2.000 meter"], "a": 2, "e": "Satu mil laut internasional ditetapkan 1.852 meter."},
+  {"q": "Kapal berlayar dengan kecepatan 12 knot selama 5 jam. Jarak yang ditempuh adalah...", "o": ["17 mil laut", "60 mil laut", "120 mil laut", "2,4 mil laut"], "a": 1, "e": "Jarak = kecepatan x waktu = 12 x 5 = 60 mil laut."},
+  {"q": "Jarak 90 mil laut ditempuh dengan kecepatan 15 knot. Waktu yang dibutuhkan adalah...", "o": ["105 jam", "6 jam", "13,5 jam", "1,5 jam"], "a": 1, "e": "Waktu = jarak / kecepatan = 90 / 15 = 6 jam."},
+  {"q": "Garis lintang pada bola bumi adalah...", "o": ["garis sejajar khatulistiwa yang diukur 0 sampai 90 derajat utara atau selatan", "garis tanggal internasional saja", "garis dari kutub ke kutub", "garis yang diukur 0 sampai 180 derajat timur atau barat"], "a": 0, "e": "Lintang mengukur posisi utara-selatan terhadap khatulistiwa."},
+  {"q": "Variasi magnetik adalah...", "o": ["selisih arah antara haluan dan arus", "kesalahan kompas akibat besi di kapal", "perbedaan skala peta", "selisih arah antara utara sejati dan utara magnetik bumi"], "a": 3, "e": "Deviasi adalah kesalahan akibat medan magnet kapal, sedangkan variasi berasal dari bumi."},
+  {"q": "Kompas giro (gyro compass) menunjuk ke arah...", "o": ["selatan magnetik", "tergantung kapal", "utara sejati", "utara magnetik"], "a": 2, "e": "Kompas giro bekerja berdasarkan rotasi bumi sehingga menunjuk utara sejati."},
+  {"q": "Kapal bertenaga yang sedang berlayar memperlihatkan lampu sisi...", "o": ["hijau di sisi kanan dan merah di sisi kiri", "kuning di kedua sisi", "merah di sisi kanan dan hijau di sisi kiri", "putih di kedua sisi"], "a": 0, "e": "Sisi kanan (starboard) berlampu hijau, sisi kiri (port) berlampu merah."},
+  {"q": "Lampu sisi kapal memancarkan cahaya pada sektor busur sebesar...", "o": ["360 derajat", "225 derajat", "112,5 derajat", "135 derajat"], "a": 2, "e": "Setiap lampu sisi menutupi sektor 112,5 derajat dari arah haluan ke belakang balok."},
+  {"q": "Lampu buritan berwarna putih memancarkan cahaya pada sektor...", "o": ["360 derajat", "135 derajat", "225 derajat", "112,5 derajat"], "a": 1, "e": "Lampu buritan menutupi 135 derajat ke arah belakang."},
+  {"q": "Dua kapal bertenaga berhadapan langsung dengan risiko tubrukan, maka masing-masing harus...", "o": ["berhenti total tanpa tanda", "mengubah haluan ke kiri", "menambah kecepatan", "mengubah haluan ke kanan"], "a": 3, "e": "Aturan berhadapan: kedua kapal menyimpang ke kanan agar saling berpapasan di sisi kiri."},
+  {"q": "Pada situasi bersilangan antara dua kapal bertenaga, kapal yang wajib menyimpang adalah kapal yang...", "o": ["lebih lambat", "lebih besar ukurannya", "melihat kapal lain berada di sisi kirinya", "melihat kapal lain berada di sisi kanannya"], "a": 3, "e": "Kapal dengan kapal lain di sisi kanannya adalah give-way vessel."},
+  {"q": "Satu tiupan pendek peluit kapal berarti...", "o": ["saya sedang mengubah haluan ke kanan", "saya sedang mundur", "saya dalam bahaya", "saya sedang mengubah haluan ke kiri"], "a": 0, "e": "Satu tiupan pendek = kanan, dua tiupan pendek = kiri, tiga tiupan pendek = mesin mundur."},
+  {"q": "Kapal dikatakan memiliki stabilitas awal yang baik bila...", "o": ["kapal tidak punya muatan", "tinggi metasenter (GM) bernilai positif", "titik berat berada di atas metasenter", "GM bernilai negatif"], "a": 1, "e": "GM positif menghasilkan momen pengembali yang menegakkan kapal."},
+  {"q": "Memuat barang berat di dek atas (jauh dari lunas) akan...", "o": ["menurunkan titik berat dan memperbesar GM", "menambah daya apung", "menaikkan titik berat dan memperkecil GM", "tidak memengaruhi stabilitas"], "a": 2, "e": "Titik berat yang naik memperkecil tinggi metasenter."},
+  {"q": "Berat kapal (displacement) sama dengan...", "o": ["berat air yang dipindahkan oleh bagian kapal yang tercelup", "berat muatan saja", "berat bahan bakar saja", "volume ruang muat"], "a": 0, "e": "Menurut Archimedes, gaya apung sama dengan berat air yang dipindahkan."},
+  {"q": "Efek permukaan bebas (free surface effect) dari cairan dalam tangki yang tidak penuh mengakibatkan...", "o": ["daya apung naik", "stabilitas kapal bertambah", "stabilitas kapal berkurang karena titik berat efektif naik", "kapal bergerak lebih cepat"], "a": 2, "e": "Cairan yang bergeser ke satu sisi menggeser momen sehingga kapal mudah miring."},
+  {"q": "Deadweight (DWT) kapal adalah...", "o": ["volume tangki saja", "berat kapal kosong saja", "jumlah awak kapal", "kemampuan angkut berupa muatan, bahan bakar, air tawar, perbekalan, dan awak"], "a": 3, "e": "DWT adalah selisih displacement penuh dan berat kapal kosong."},
+  {"q": "Dunnage dalam penataan muatan adalah...", "o": ["alat bantu navigasi", "bahan pengganjal atau alas untuk melindungi dan mengamankan muatan", "bagian lunas kapal", "jenis muatan berbahaya"], "a": 1, "e": "Dunnage seperti kayu atau tikar mencegah muatan bergeser dan basah."},
+  {"q": "Skala Beaufort dipakai untuk menyatakan...", "o": ["kecepatan arus", "kekuatan angin", "kedalaman laut", "tinggi pasang"], "a": 1, "e": "Skala Beaufort mengelompokkan angin dari tenang hingga badai."},
+  {"q": "Penurunan tekanan udara yang cepat pada barometer biasanya menandakan...", "o": ["cuaca buruk atau badai akan mendekat", "cuaca akan makin cerah", "air pasang akan datang", "arus laut berbalik"], "a": 0, "e": "Turunnya tekanan udara yang tajam menandakan sistem tekanan rendah mendekat."},
+  {"q": "Angin muson barat di wilayah Indonesia pada umumnya membawa...", "o": ["musim kemarau panjang", "udara kering", "badai salju", "musim hujan"], "a": 3, "e": "Angin dari barat membawa banyak uap air dari Samudra Hindia dan Asia."},
+  {"q": "Pasang surut air laut terutama disebabkan oleh...", "o": ["gempa bumi saja", "arus sungai", "gaya tarik bulan dan matahari", "angin muson"], "a": 2, "e": "Gaya gravitasi bulan dan matahari menimbulkan naik turunnya muka laut."},
+  {"q": "Pasang purnama (spring tide) terjadi ketika...", "o": ["bulan, bumi, dan matahari berada segaris saat bulan baru atau purnama", "bulan berada pada kuartal pertama", "matahari terbenam", "angin bertiup paling kencang"], "a": 0, "e": "Gaya tarik bulan dan matahari saling memperkuat sehingga rentang pasang maksimum."},
+  {"q": "Saat berlayar dalam kabut tebal, kapal sebaiknya...", "o": ["mematikan semua lampu", "berlabuh di alur pelayaran sempit tanpa isyarat", "menambah kecepatan", "mengurangi kecepatan dan membunyikan isyarat kabut"], "a": 3, "e": "Jarak pandang yang berkurang menuntut kecepatan aman dan isyarat suara."},
+  {"q": "SOLAS adalah konvensi internasional tentang...", "o": ["pembagian hasil ikan", "keselamatan jiwa di laut", "batas wilayah laut", "pencemaran laut"], "a": 1, "e": "SOLAS = Safety of Life at Sea."},
+  {"q": "MARPOL adalah konvensi internasional yang mengatur...", "o": ["keselamatan awak kapal", "pengangkutan penumpang", "pencegahan pencemaran laut dari kapal", "standar pelatihan pelaut"], "a": 2, "e": "MARPOL mencegah pencemaran minyak, bahan kimia, sampah, dan lainnya dari kapal."},
+  {"q": "Panggilan marabahaya (distress) melalui radiotelepon diawali dengan kata...", "o": ["PAN-PAN", "SECURITE", "HELLO", "MAYDAY"], "a": 3, "e": "Mayday diucapkan tiga kali untuk bahaya yang mengancam jiwa."},
+  {"q": "Panggilan PAN-PAN digunakan untuk...", "o": ["keadaan darurat mendesak yang belum mengancam jiwa secara langsung", "bahaya yang mengancam kapal tenggelam seketika", "percakapan awak kapal", "berita cuaca rutin"], "a": 0, "e": "Pan-Pan adalah isyarat urgensi di bawah tingkat marabahaya."},
+  {"q": "Kanal VHF 16 dipakai untuk...", "o": ["informasi harga barang", "panggilan dan marabahaya", "percakapan pribadi", "hiburan musik"], "a": 1, "e": "Kanal 16 adalah frekuensi panggilan, marabahaya, dan keselamatan internasional."},
+  {"q": "Alarm darurat umum di kapal berupa...", "o": ["tiupan terus-menerus tanpa jeda", "dua tiupan pendek", "tujuh tiupan pendek diikuti satu tiupan panjang", "satu tiupan panjang saja"], "a": 2, "e": "Isyarat tersebut memanggil seluruh awak dan penumpang ke posisi darurat."},
+  {"q": "Sistem dinas jaga laut yang umum di anjungan adalah...", "o": ["jaga hanya malam hari", "4 jam jaga dan 8 jam istirahat", "1 jam jaga dan 1 jam istirahat", "12 jam jaga terus-menerus"], "a": 1, "e": "Pola ini membagi hari menjadi enam periode jaga bergilir."},
+  {"q": "Anjungan (bridge) kapal adalah...", "o": ["ruang penyimpanan jangkar", "ruang kargo", "tempat pengendalian navigasi dan kemudi kapal", "ruang mesin"], "a": 2, "e": "Dari anjungan perwira jaga mengendalikan olah gerak kapal."},
+  {"q": "Bolder pada dermaga atau di geladak kapal berfungsi sebagai...", "o": ["alat penerangan", "pintu muat barang", "alat pengukur kedalaman", "tempat mengikat tali tambat"], "a": 3, "e": "Tali tambat diikatkan pada bolder agar kapal tertahan di tempat sandar."},
+  {"q": "Satu depa (fathom) sama dengan...", "o": ["6 kaki", "3 kaki", "10 kaki", "1 meter tepat"], "a": 0, "e": "Satu fathom = 6 kaki, sekitar 1,83 meter."},
+  {"q": "Bilga (bilge) pada kapal adalah...", "o": ["tiang radar", "ruang kemudi", "geladak utama", "bagian dasar dalam lambung tempat air dan cairan sisa berkumpul"], "a": 3, "e": "Air di bilga dipompa keluar agar tidak mengganggu stabilitas dan mesin."},
+  {"q": "Buku harian kapal (logbook) digunakan untuk...", "o": ["mencatat kejadian dan data penting pelayaran secara berurutan", "menggambar peta", "mencatat gaji awak saja", "menyimpan daftar belanja"], "a": 0, "e": "Logbook menjadi catatan resmi yang dipakai untuk pertanggungjawaban pelayaran."}
+ ]
+}

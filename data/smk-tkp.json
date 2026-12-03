@@ -1,0 +1,91 @@
+{
+ "id": "smk-tkp",
+ "title": "SMK Teknik Konstruksi dan Perumahan (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Teknologi Konstruksi dan Bangunan"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Teknik Konstruksi dan Perumahan: K3 proyek, gambar dan ukur tanah, bahan bangunan, pondasi, struktur beton, dinding dan atap, serta estimasi biaya dan manajemen proyek. Soal latihan orisinal: K3 dan keselamatan di proyek konstruksi, Gambar teknik dan ilmu ukur tanah, Bahan bangunan dan campuran beton, Pekerjaan tanah dan pondasi, Struktur beton bertulang, Dinding, atap, dan finishing bangunan, Estimasi biaya dan manajemen proyek.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "K3 dan keselamatan di proyek konstruksi",
+   0
+  ],
+  [
+   "Gambar teknik dan ilmu ukur tanah",
+   6
+  ],
+  [
+   "Bahan bangunan dan campuran beton",
+   12
+  ],
+  [
+   "Pekerjaan tanah dan pondasi",
+   18
+  ],
+  [
+   "Struktur beton bertulang",
+   24
+  ],
+  [
+   "Dinding, atap, dan finishing bangunan",
+   30
+  ],
+  [
+   "Estimasi biaya dan manajemen proyek",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Perlengkapan pelindung diri yang wajib dipakai semua orang yang berada di area proyek untuk melindungi kepala dari benda jatuh adalah...", "o": ["kacamata las", "masker kain", "helm pengaman (safety helmet)", "topi kain"], "a": 2, "e": "Helm pengaman dirancang menahan benturan benda jatuh dari atas."},
+  {"q": "Seorang tukang memasang rangka atap di ketinggian tanpa pagar pengaman. Perlengkapan yang paling tepat agar ia tidak jatuh adalah...", "o": ["full body harness yang dikaitkan ke titik jangkar kuat", "tali rafia yang diikat ke pinggang", "sabuk celana kulit", "sarung tangan karet"], "a": 0, "e": "Harness yang terhubung ke titik jangkar menahan tubuh bila pekerja terpeleset."},
+  {"q": "Rambu K3 berbentuk segitiga dengan dasar kuning dan tepi hitam menunjukkan...", "o": ["kewajiban memakai APD", "peringatan adanya bahaya", "petunjuk jalur evakuasi", "larangan melakukan sesuatu"], "a": 1, "e": "Rambu peringatan berbentuk segitiga kuning; larangan berwarna merah dan wajib berwarna biru."},
+  {"q": "Syarat utama perancah (scaffolding) agar aman dipakai bekerja adalah...", "o": ["boleh miring asal pekerja berhati-hati", "dibangun dari bambu muda yang masih lentur", "tidak perlu diikat ke bangunan", "berdiri di atas landasan datar dan kokoh serta dilengkapi pagar pengaman"], "a": 3, "e": "Landasan yang kokoh dan pagar pengaman mencegah perancah roboh dan pekerja jatuh."},
+  {"q": "Dalam hierarki pengendalian risiko, tindakan yang paling efektif adalah...", "o": ["eliminasi sumber bahaya", "memakai APD", "memasang rambu peringatan", "memberi pelatihan saja"], "a": 0, "e": "Menghilangkan bahaya sama sekali lebih efektif daripada hanya melindungi pekerja dari bahaya itu."},
+  {"q": "Pekerja yang lama mengaduk semen basah tanpa pelindung berisiko mengalami iritasi dan luka kulit. APD yang paling tepat adalah...", "o": ["sarung tangan kain tipis", "sandal jepit", "topi lebar", "sarung tangan dan sepatu bot karet"], "a": 3, "e": "Semen basah bersifat basa sehingga kulit harus dilindungi bahan kedap air seperti karet."},
+  {"q": "Pada gambar berskala 1 : 100, panjang 5 cm pada gambar mewakili panjang sebenarnya...", "o": ["0,5 m", "500 m", "5 m", "50 m"], "a": 2, "e": "5 cm x 100 = 500 cm = 5 m."},
+  {"q": "Dinding sepanjang 8 m digambar dengan skala 1 : 50. Panjang dinding pada gambar adalah...", "o": ["8 cm", "16 cm", "1,6 cm", "40 cm"], "a": 1, "e": "800 cm / 50 = 16 cm."},
+  {"q": "Alat ukur yang dipakai untuk memeriksa apakah permukaan bidang sudah datar (horizontal) adalah...", "o": ["meteran gulung", "jangka sorong", "roll tali", "waterpass"], "a": 3, "e": "Waterpass memiliki gelembung udara yang menunjukkan kedataran bidang."},
+  {"q": "Pada gambar kerja, garis putus-putus biasanya digunakan untuk menunjukkan...", "o": ["bagian benda yang tersembunyi atau tidak terlihat", "garis ukuran", "garis sumbu pada kolom", "garis tepi benda yang terlihat"], "a": 0, "e": "Garis putus-putus merepresentasikan bagian yang terhalang dan tidak tampak dari arah pandang."},
+  {"q": "Gambar yang memperlihatkan irisan bangunan secara vertikal sehingga tampak konstruksi bagian dalamnya disebut...", "o": ["gambar denah", "gambar potongan", "gambar tampak", "gambar situasi"], "a": 1, "e": "Gambar potongan memperlihatkan bangunan seolah dipotong secara vertikal."},
+  {"q": "Tukang membuat sudut siku di lapangan dengan tali yang sisinya 3 m, 4 m, dan 5 m. Dasar cara tersebut adalah...", "o": ["rumus luas segitiga", "hukum Pascal", "teorema Pythagoras sehingga sudut di antara sisi 3 m dan 4 m menjadi 90 derajat", "aturan sinus"], "a": 2, "e": "3² + 4² = 5², sehingga segitiga tersebut siku-siku."},
+  {"q": "Campuran beton terdiri atas...", "o": ["semen, gypsum, dan cat", "semen, kapur, dan tanah liat", "semen, pasir, kerikil (split), dan air", "pasir, air, dan aspal"], "a": 2, "e": "Beton adalah campuran semen, agregat halus (pasir), agregat kasar, dan air."},
+  {"q": "Fungsi semen yang dicampur dengan air dalam beton adalah...", "o": ["membuat beton lebih ringan", "menjadi pengisi saja", "menyerap panas matahari", "bereaksi (hidrasi) dan menjadi perekat yang mengikat agregat"], "a": 3, "e": "Hidrasi semen menghasilkan pasta pengikat yang mengeras."},
+  {"q": "Jika faktor air semen (FAS) dibuat terlalu tinggi, akibatnya pada beton adalah...", "o": ["kekuatan beton menurun dan berpori", "beton lebih cepat kering tanpa dampak", "kekuatan beton meningkat", "beton menjadi tahan api"], "a": 0, "e": "Kelebihan air meninggalkan rongga setelah menguap sehingga beton lemah."},
+  {"q": "Baja tulangan ulir lebih disukai daripada baja polos pada struktur beton karena...", "o": ["harganya selalu lebih murah", "lekatan dengan beton lebih baik berkat sirip permukaannya", "tidak bisa berkarat", "bobotnya lebih ringan"], "a": 1, "e": "Sirip pada tulangan ulir meningkatkan kuat lekat terhadap beton."},
+  {"q": "Pasir untuk plesteran sebaiknya bersih dari lumpur karena...", "o": ["lumpur mengurangi daya lekat sehingga plesteran mudah retak atau lepas", "lumpur menambah kekuatan tekan", "lumpur membuat warna lebih terang", "lumpur mempercepat pengerasan"], "a": 0, "e": "Lapisan lumpur menghalangi semen merekat pada butir pasir."},
+  {"q": "Adukan mortar 1 PC : 4 pasir berarti...", "o": ["perbandingan berat 4 semen dengan 1 pasir", "perbandingan volume 1 bagian semen dengan 4 bagian pasir", "1 sak semen untuk 4 truk pasir", "1 liter air untuk 4 kg semen"], "a": 1, "e": "Perbandingan adukan lazim dinyatakan dalam volume: semen berbanding pasir."},
+  {"q": "Fungsi utama pondasi pada bangunan adalah...", "o": ["menambah luas lantai", "menahan air hujan", "menghias bagian bawah bangunan", "menyalurkan beban bangunan ke tanah dasar secara merata"], "a": 3, "e": "Pondasi meneruskan beban struktur ke tanah pendukung agar tidak turun berlebihan."},
+  {"q": "Pondasi batu kali menerus umum dipakai untuk rumah sederhana karena...", "o": ["tidak memerlukan galian", "harus dipancang dengan alat berat", "cocok untuk beban ringan pada tanah keras yang relatif dangkal", "hanya bisa dipakai di laut"], "a": 2, "e": "Rumah satu lantai berbeban ringan sering cukup ditopang pondasi dangkal dari pasangan batu."},
+  {"q": "Bouwplank (papan duga) dipasang di sekeliling lokasi bangunan untuk...", "o": ["menjadi pagar permanen", "menyimpan material", "menahan beban atap", "menentukan as, batas, dan ketinggian (elevasi) bangunan"], "a": 3, "e": "Bouwplank menjadi acuan pengukuran letak dan tinggi saat pelaksanaan."},
+  {"q": "Galian pondasi menerus sepanjang 20 m, lebar 0,6 m, dan dalam 0,8 m. Volume galiannya adalah...", "o": ["16 m³", "9,6 m³", "0,96 m³", "12 m³"], "a": 1, "e": "V = 20 x 0,6 x 0,8 = 9,6 m³."},
+  {"q": "Pondasi tiang pancang digunakan bila...", "o": ["tidak ada beban vertikal", "tanah dasar sangat keras di permukaan", "tanah keras berada jauh di bawah permukaan sehingga beban perlu disalurkan ke kedalaman", "bangunan hanya berupa pagar kecil"], "a": 2, "e": "Tiang menyalurkan beban ke lapisan tanah keras yang dalam."},
+  {"q": "Sloof pada bangunan berfungsi untuk...", "o": ["mengikat pondasi dan menahan dinding di atasnya", "menyalurkan air hujan", "menopang atap secara langsung", "menutup lubang ventilasi"], "a": 0, "e": "Sloof adalah balok beton di atas pondasi yang mengikat dan meratakan beban dinding."},
+  {"q": "Fungsi kolom pada struktur bangunan adalah...", "o": ["menahan angin pada atap saja", "menyalurkan beban dari balok dan lantai ke pondasi", "menutup ruangan", "menahan air tanah"], "a": 1, "e": "Kolom adalah elemen vertikal penerus beban tekan ke pondasi."},
+  {"q": "Pada balok sederhana di atas dua tumpuan yang menerima beban ke bawah, tulangan tarik utama di daerah lapangan diletakkan di bagian...", "o": ["bawah penampang", "tengah penampang tanpa batas", "atas penampang", "samping saja"], "a": 0, "e": "Serat bawah balok mengalami tarik sehingga diberi tulangan tarik, karena beton lemah terhadap tarik."},
+  {"q": "Alasan beton dipadukan dengan baja tulangan adalah...", "o": ["baja hanya sebagai hiasan", "keduanya sama-sama lemah terhadap tekan", "beton tidak dapat mengeras tanpa baja", "beton kuat terhadap tekan sedangkan baja kuat terhadap tarik"], "a": 3, "e": "Beton bertulang memanfaatkan kelebihan kedua bahan."},
+  {"q": "Bekisting pada pekerjaan beton berfungsi sebagai...", "o": ["bahan pengikat beton", "tulangan tambahan", "cetakan sementara yang menahan beton segar sampai mengeras", "pelapis tahan api permanen"], "a": 2, "e": "Beton segar bersifat cair sehingga perlu cetakan sampai cukup kuat."},
+  {"q": "Perawatan beton (curing) dengan membasahi atau menutup permukaan dilakukan agar...", "o": ["beton menjadi lebih ringan", "reaksi hidrasi tetap berlangsung dan tidak retak akibat kering terlalu cepat", "beton lebih cepat berkarat", "warna beton lebih gelap"], "a": 1, "e": "Kelembaban yang cukup memungkinkan beton mencapai kekuatan rencana."},
+  {"q": "Selimut beton (concrete cover) adalah...", "o": ["lapisan plastik di bawah pondasi", "cat pelindung pada beton", "jarak antar sengkang", "lapisan beton antara permukaan luar dan tulangan yang melindungi baja dari korosi"], "a": 3, "e": "Selimut menjaga tulangan agar tidak mudah berkarat dan terlindung dari api."},
+  {"q": "Dinding berukuran panjang 6 m dan tinggi 3 m memiliki satu pintu 1 m x 2 m dan satu jendela seluas 1,5 m². Luas bidang dinding yang akan diplester adalah...", "o": ["12,5 m²", "18 m²", "14,5 m²", "16 m²"], "a": 2, "e": "18 - 2 - 1,5 = 14,5 m²."},
+  {"q": "Kuda-kuda pada konstruksi atap berfungsi sebagai...", "o": ["rangka penopang penutup atap yang menyalurkan beban ke dinding atau kolom", "penutup plafon", "pengikat pondasi", "penahan air tanah"], "a": 0, "e": "Kuda-kuda menahan beban atap dan menyalurkannya ke struktur di bawahnya."},
+  {"q": "Gording pada rangka atap adalah...", "o": ["balok memanjang di atas kuda-kuda yang menumpu usuk atau reng", "balok dasar di atas pondasi", "penutup bubungan", "tiang utama bangunan"], "a": 0, "e": "Gording dipasang melintang di atas kuda-kuda sebagai tumpuan komponen penutup atap."},
+  {"q": "Urutan finishing dinding yang benar adalah...", "o": ["cat akhir, plamir, acian, plesteran", "plesteran, acian, plamir, cat dasar, cat akhir", "plamir, plesteran, cat akhir, acian", "acian, cat akhir, plesteran, plamir"], "a": 1, "e": "Permukaan disiapkan dari kasar ke halus baru dicat dari dasar hingga akhir."},
+  {"q": "Lapisan waterproofing pada lantai kamar mandi dipasang untuk...", "o": ["mengurangi suhu ruangan", "menghias lantai", "menambah kekuatan tekan beton", "mencegah rembesan air ke lantai atau dinding di bawahnya"], "a": 3, "e": "Lapisan kedap air melindungi struktur dan ruang di bawahnya dari kebocoran."},
+  {"q": "Kusen pada pintu dan jendela adalah...", "o": ["daun pintu itu sendiri", "kaca jendela", "rangka tetap tempat daun pintu atau jendela dipasang", "kunci pintu"], "a": 2, "e": "Kusen tertanam pada dinding sebagai bingkai tempat daun dipasang dengan engsel."},
+  {"q": "RAB dalam proyek konstruksi adalah singkatan dari...", "o": ["Rencana Anggaran Bahan", "Rencana Alur Bangunan", "Rekap Anggaran Bangunan", "Rencana Anggaran Biaya"], "a": 3, "e": "RAB memuat perkiraan biaya yang diperlukan untuk menyelesaikan proyek."},
+  {"q": "Biaya satu jenis pekerjaan dalam RAB dihitung dengan...", "o": ["durasi dikalikan jumlah bahan", "volume pekerjaan dikalikan harga satuan pekerjaan", "harga satuan ditambah jumlah pekerja", "volume dibagi harga satuan"], "a": 1, "e": "Biaya = volume x harga satuan."},
+  {"q": "Lantai ruangan 5 m x 4 m dipasang ubin dengan harga satuan pekerjaan Rp200.000 per m². Biaya pekerjaannya adalah...", "o": ["Rp4.000.000", "Rp2.000.000", "Rp400.000", "Rp40.000.000"], "a": 0, "e": "Luas 20 m² x Rp200.000 = Rp4.000.000."},
+  {"q": "Kurva S dalam manajemen proyek digunakan untuk...", "o": ["menggambar denah", "menghitung luas lahan", "menggambarkan kemajuan kumulatif pekerjaan terhadap waktu", "menentukan jenis pondasi"], "a": 2, "e": "Kurva S membandingkan rencana dengan realisasi kemajuan pekerjaan sepanjang waktu."},
+  {"q": "Jalur kritis dalam jaringan kerja proyek adalah...", "o": ["kegiatan yang paling murah", "kegiatan yang boleh terlambat tanpa batas", "kegiatan paling terakhir saja", "rangkaian kegiatan dengan total durasi terpanjang yang menentukan waktu penyelesaian proyek"], "a": 3, "e": "Keterlambatan pada jalur kritis langsung menunda seluruh proyek."},
+  {"q": "Dokumen yang memuat spesifikasi bahan dan syarat pelaksanaan pekerjaan sebagai pelengkap gambar kerja disebut...", "o": ["buku harian saja", "daftar hadir pekerja", "RKS (Rencana Kerja dan Syarat-syarat)", "Kurva S"], "a": 2, "e": "RKS menguraikan mutu bahan, cara kerja, dan syarat administrasi proyek."}
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "smk-perikanan",
+ "title": "SMK Agribisnis Perikanan (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Agribisnis dan Agriteknologi"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Agribisnis Perikanan: kualitas air, pembenihan, pembesaran ikan, pakan, hama dan penyakit ikan, panen dan penanganan hasil, serta analisis usaha perikanan. Soal latihan orisinal: Kualitas air budidaya, Pembenihan ikan, Pembesaran ikan, Pakan dan nutrisi ikan, Hama dan penyakit ikan, Panen dan penanganan hasil, Analisis usaha perikanan.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Kualitas air budidaya",
+   0
+  ],
+  [
+   "Pembenihan ikan",
+   6
+  ],
+  [
+   "Pembesaran ikan",
+   12
+  ],
+  [
+   "Pakan dan nutrisi ikan",
+   18
+  ],
+  [
+   "Hama dan penyakit ikan",
+   24
+  ],
+  [
+   "Panen dan penanganan hasil",
+   30
+  ],
+  [
+   "Analisis usaha perikanan",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Ikan terlihat megap-megap di permukaan kolam pada dini hari. Penyebab yang paling mungkin adalah...", "o": ["suhu air terlalu dingin sekali", "kecerahan air tinggi", "pH air sempurna", "oksigen terlarut (DO) rendah"], "a": 3, "e": "Pada dini hari tanaman air tidak berfotosintesis sehingga oksigen terlarut turun."},
+  {"q": "Kisaran pH air kolam yang umumnya baik untuk budidaya ikan air tawar adalah...", "o": ["1 sampai 3", "4 sampai 5", "6,5 sampai 8,5", "10 sampai 12"], "a": 2, "e": "Kisaran mendekati netral hingga sedikit basa mendukung kesehatan dan pertumbuhan ikan."},
+  {"q": "Kecerahan air kolam diukur dengan alat yang disebut...", "o": ["secchi disk", "termometer", "refraktometer", "pH meter"], "a": 0, "e": "Secchi disk diturunkan ke air hingga tidak terlihat untuk menilai kecerahan."},
+  {"q": "Semakin tinggi suhu air, kelarutan oksigen di dalamnya akan...", "o": ["tetap", "menurun", "meningkat", "menjadi nol selalu"], "a": 1, "e": "Gas lebih sulit larut pada air yang hangat."},
+  {"q": "Amonia pada kolam ikan terutama berasal dari...", "o": ["sisa pakan dan kotoran ikan yang terurai", "pupuk kalium", "air hujan murni", "batu kapur"], "a": 0, "e": "Penguraian bahan organik menghasilkan amonia yang beracun bagi ikan."},
+  {"q": "Alat yang dipakai untuk mengukur salinitas air adalah...", "o": ["kompas", "secchi disk", "termometer saja", "refraktometer atau salinometer"], "a": 3, "e": "Salinometer atau refraktometer menunjukkan kadar garam terlarut."},
+  {"q": "Pemijahan adalah proses...", "o": ["ikan berpindah ke perairan lain untuk makan", "ikan betina mengeluarkan telur dan ikan jantan mengeluarkan sperma untuk pembuahan", "ikan memangsa ikan lain", "ikan berganti kulit"], "a": 1, "e": "Pemijahan menghasilkan telur terbuahi yang akan menetas menjadi larva."},
+  {"q": "Ciri induk betina yang telah matang gonad adalah...", "o": ["perut kempis dan kaku", "tubuh berlendir tebal berwarna pucat", "perut membesar dan lembek serta lubang kelamin kemerahan", "sisik rontok"], "a": 2, "e": "Gonad penuh telur membuat perut membesar dan lubang genital tampak merah."},
+  {"q": "Penyuntikan hormon seperti ovaprim pada induk dilakukan untuk...", "o": ["merangsang pemijahan buatan dan ovulasi", "mengurangi nafsu makan", "membuat ikan lebih gemuk", "mengobati penyakit"], "a": 0, "e": "Hormon memicu kematangan akhir dan pelepasan telur pada pemijahan buatan."},
+  {"q": "Dari 500 butir telur, sebanyak 450 butir terbuahi. Derajat pembuahan (fertilization rate) adalah...", "o": ["111%", "90%", "10%", "45%"], "a": 1, "e": "450 / 500 x 100% = 90%."},
+  {"q": "Larva ikan yang baru menetas belum perlu diberi pakan dari luar karena...", "o": ["hanya hidup dari cahaya", "sudah bisa memangsa ikan kecil", "tidak membutuhkan energi", "masih memiliki cadangan kuning telur"], "a": 3, "e": "Kuning telur menjadi sumber nutrisi awal sampai larva mulai makan."},
+  {"q": "Pakan alami yang cocok untuk larva ikan setelah kuning telur habis adalah...", "o": ["biji jagung utuh", "pelet berukuran besar", "Artemia, Daphnia, atau cacing sutra", "dedak kasar"], "a": 2, "e": "Pakan alami berukuran kecil dan mudah dicerna larva."},
+  {"q": "Padat tebar yang terlalu tinggi dalam kolam dapat menyebabkan...", "o": ["kualitas air membaik", "pertumbuhan ikan lebih cepat tanpa risiko", "jumlah pakan berkurang", "persaingan oksigen dan pakan, stres, serta mudah terserang penyakit"], "a": 3, "e": "Kepadatan berlebih menurunkan kualitas air dan daya tahan ikan."},
+  {"q": "Persiapan kolam tanah sebelum penebaran benih biasanya meliputi...", "o": ["pembuatan jalan", "penanaman padi", "pengeringan, pengapuran, pemupukan, lalu pengisian air", "pengisian air lalu langsung penebaran tanpa persiapan"], "a": 2, "e": "Tahapan ini memperbaiki dasar kolam, mematikan hama, dan menumbuhkan pakan alami."},
+  {"q": "Aklimatisasi benih sebelum ditebar bertujuan untuk...", "o": ["menyesuaikan suhu dan kualitas air agar benih tidak stres atau mati", "menghilangkan seluruh sisik", "mengurangi harga benih", "membuat benih tumbuh lebih besar"], "a": 0, "e": "Perubahan lingkungan yang mendadak dapat membuat benih syok."},
+  {"q": "Sistem bioflok memanfaatkan...", "o": ["air laut", "bakteri yang membentuk flok untuk menguraikan limbah dan menjadi pakan tambahan", "filter pasir saja", "cahaya buatan"], "a": 1, "e": "Mikroorganisme mengubah limbah nitrogen menjadi biomassa yang dapat dimakan ikan."},
+  {"q": "Dari 1.000 ekor benih yang ditebar, sebanyak 850 ekor hidup saat panen. Tingkat kelangsungan hidup (SR) adalah...", "o": ["15%", "850%", "8,5%", "85%"], "a": 3, "e": "SR = 850 / 1000 x 100% = 85%."},
+  {"q": "Sampling pertumbuhan ikan dilakukan dengan menimbang sebagian ikan untuk...", "o": ["menghitung harga pasar", "mengetahui bobot rata-rata dan menyesuaikan jumlah pakan", "mengganti seluruh air", "mengurangi populasi"], "a": 1, "e": "Bobot rata-rata menentukan estimasi biomassa dan dosis pakan."},
+  {"q": "Bahan baku sumber protein hewani yang umum dipakai dalam pakan ikan adalah...", "o": ["dedak padi", "sekam", "tepung ikan", "pasir"], "a": 2, "e": "Tepung ikan kaya protein dan asam amino esensial."},
+  {"q": "FCR (Feed Conversion Ratio) dihitung dengan membandingkan...", "o": ["jumlah pakan yang diberikan dengan pertambahan bobot ikan", "suhu dengan kadar oksigen", "harga pakan dengan harga ikan", "jumlah ikan dengan luas kolam"], "a": 0, "e": "FCR = pakan / pertambahan bobot; makin kecil makin efisien."},
+  {"q": "Pakan yang diberikan 150 kg menghasilkan pertambahan bobot ikan 100 kg. Nilai FCR-nya adalah...", "o": ["1,5", "0,67", "250", "15"], "a": 0, "e": "FCR = 150 / 100 = 1,5."},
+  {"q": "Pakan harian ditentukan 3% dari bobot biomassa. Biomassa ikan di kolam 200 kg, sehingga pakan per hari adalah...", "o": ["0,6 kg", "3 kg", "60 kg", "6 kg"], "a": 3, "e": "200 x 3% = 6 kg."},
+  {"q": "Kelebihan pakan yang tidak termakan dapat menyebabkan...", "o": ["ikan bertambah gemuk drastis", "penurunan kualitas air karena pembusukan sisa pakan", "oksigen air meningkat", "pH air menjadi sempurna"], "a": 1, "e": "Sisa pakan membusuk dan menghasilkan amonia serta mengurangi oksigen."},
+  {"q": "Pelet apung lebih memudahkan pembudidaya karena...", "o": ["pelet tidak mengandung nutrisi", "tidak perlu pakan lagi", "nafsu makan ikan dapat diamati langsung di permukaan", "pelet langsung tenggelam ke dasar"], "a": 2, "e": "Pelet yang melayang di permukaan memudahkan pengaturan jumlah pakan."},
+  {"q": "Penyakit bintik putih (white spot) pada ikan disebabkan oleh parasit...", "o": ["Aeromonas hydrophila", "virus herpes tanaman", "Ichthyophthirius multifiliis", "Rhizobium"], "a": 2, "e": "Parasit protozoa ini membentuk bintik putih pada kulit dan sirip."},
+  {"q": "Aeromonas hydrophila termasuk penyebab penyakit ikan dari golongan...", "o": ["cacing pita", "bakteri", "jamur", "virus"], "a": 1, "e": "Aeromonas adalah bakteri yang dapat menimbulkan luka dan pendarahan pada ikan."},
+  {"q": "Karantina ikan baru sebelum dicampur dengan ikan lama bertujuan untuk...", "o": ["mencegah penularan penyakit dari ikan baru", "mengurangi pakan", "mengubah warna ikan", "menambah bobot ikan baru"], "a": 0, "e": "Ikan baru bisa membawa patogen sehingga perlu diamati terpisah."},
+  {"q": "Tindakan biosekuriti yang benar di kolam budidaya adalah...", "o": ["membiarkan burung masuk bebas", "membuang ikan sakit ke kolam lain", "memakai satu jaring untuk semua kolam tanpa dibersihkan", "mendesinfeksi peralatan dan mencuci tangan sebelum berpindah kolam"], "a": 3, "e": "Alat dan tangan dapat menjadi perantara penyebaran penyakit antarkolam."},
+  {"q": "Tanda ikan sakit yang sering terlihat adalah...", "o": ["berenang lincah dan makan lahap", "sirip tegak dan sehat", "nafsu makan turun dan berenang tidak normal di permukaan", "warna cerah dan gerak aktif"], "a": 2, "e": "Perubahan perilaku merupakan tanda awal gangguan kesehatan."},
+  {"q": "Munculnya penyakit ikan merupakan hasil interaksi antara...", "o": ["ukuran kolam saja", "inang yang lemah, patogen, dan lingkungan yang buruk", "pakan dan harga ikan", "musim dan hari libur"], "a": 1, "e": "Penyakit terjadi bila ketiga faktor ini bertemu."},
+  {"q": "Ikan segar yang bermutu baik memiliki ciri...", "o": ["mata cembung dan jernih, insang merah segar, serta daging elastis", "sisik mudah lepas dan lendir keruh pekat", "daging lunak dan berbau menyengat", "mata cekung keruh dan insang kecokelatan"], "a": 0, "e": "Ciri-ciri itu menandakan ikan belum mengalami pembusukan."},
+  {"q": "Tujuan pendinginan ikan dengan es setelah panen adalah...", "o": ["mengubah rasa ikan", "membuat ikan lebih berat", "menambah lendir", "menghambat aktivitas bakteri dan enzim pembusuk"], "a": 3, "e": "Suhu mendekati 0 derajat Celsius memperlambat pembusukan."},
+  {"q": "Ikan biasanya dipuasakan sebelum dipanen dan diangkut agar...", "o": ["berat ikan bertambah", "ikan tidak bisa berenang", "ikan menjadi gemuk", "isi saluran cerna berkurang sehingga air tidak cepat kotor dan ikan tidak stres"], "a": 3, "e": "Kotoran yang berkurang menjaga mutu air selama transportasi."},
+  {"q": "Pengeringan dan pengasinan dapat mengawetkan ikan karena...", "o": ["menurunkan kadar air sehingga mikroba sulit berkembang", "mengubah ikan menjadi sayur", "memakai bahan pewarna", "menambah kadar air"], "a": 0, "e": "Aktivitas air yang rendah menghambat pertumbuhan mikroba pembusuk."},
+  {"q": "Panen selektif berarti...", "o": ["seluruh ikan diambil sekaligus", "ikan dipanen sebelum ditebar", "hanya ikan yang telah mencapai ukuran pasar yang diambil", "kolam dikeringkan seluruhnya"], "a": 2, "e": "Ikan yang belum cukup ukuran dibiarkan terus tumbuh."},
+  {"q": "Filet ikan adalah...", "o": ["ikan yang dikeringkan", "irisan daging ikan tanpa tulang utama dan kepala", "tepung dari tulang", "ikan utuh"], "a": 1, "e": "Fillet diperoleh dengan memisahkan daging dari tulang belakang."},
+  {"q": "Budidaya perikanan berbeda dengan perikanan tangkap karena budidaya...", "o": ["tidak memerlukan air", "mengambil ikan dari alam secara langsung", "memelihara organisme perairan dalam lingkungan yang dikendalikan", "tidak memerlukan modal"], "a": 2, "e": "Budidaya melibatkan pemeliharaan, pemberian pakan, dan pengelolaan lingkungan."},
+  {"q": "Biaya tetap sebuah usaha kolam Rp6.000.000, harga jual ikan Rp20.000 per kg, dan biaya variabel Rp14.000 per kg. BEP dalam satuan kg adalah...", "o": ["300 kg", "1.000 kg", "3.000 kg", "428 kg"], "a": 1, "e": "BEP = 6.000.000 / (20.000 - 14.000) = 1.000 kg."},
+  {"q": "Panen 2.000 kg dijual Rp22.000 per kg dan total biaya Rp35.000.000. Keuntungannya adalah...", "o": ["Rp9.000.000", "Rp79.000.000", "Rp44.000.000", "Rp35.000.000"], "a": 0, "e": "Penerimaan 2.000 x 22.000 = 44.000.000; dikurangi biaya 35.000.000."},
+  {"q": "Mencatat biaya dan hasil secara rutin dalam usaha perikanan bermanfaat untuk...", "o": ["menghilangkan risiko", "mengganti pakan", "menambah beban pajak otomatis", "menilai keuntungan dan mengambil keputusan usaha"], "a": 3, "e": "Catatan usaha menjadi dasar evaluasi dan perencanaan."},
+  {"q": "Sertifikasi CBIB (Cara Budidaya Ikan yang Baik) bertujuan untuk...", "o": ["menaikkan harga ikan secara otomatis", "menjamin budidaya dilakukan dengan cara yang aman, bermutu, dan terkendali", "menggantikan izin usaha", "melarang penjualan ikan"], "a": 1, "e": "CBIB menerapkan standar teknis agar produk aman dan berkelanjutan."},
+  {"q": "Saluran pemasaran ikan dari pembudidaya hingga konsumen yang lebih pendek umumnya...", "o": ["selalu merugikan pembudidaya", "membuat ikan lebih mahal bagi semua pihak", "menaikkan jumlah perantara", "memberi pembudidaya bagian harga yang lebih besar"], "a": 3, "e": "Berkurangnya perantara memperkecil margin yang diambil di antara produsen dan konsumen."}
+ ]
+}

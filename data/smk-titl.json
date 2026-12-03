@@ -1,0 +1,87 @@
+{
+ "id": "smk-titl",
+ "title": "SMK Teknik Instalasi Tenaga Listrik (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Energi dan Pertambangan"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Teknik Instalasi Tenaga Listrik: dasar kelistrikan, K3 listrik, komponen dan instalasi penerangan, pengaman dan pembumian, motor listrik dan kendali, serta pengukuran dan transformator. Soal latihan orisinal: Dasar kelistrikan dan hitungan listrik, K3 listrik dan peralatan kerja, Komponen dan instalasi penerangan, Pengaman, pembumian, dan sistem proteksi, Motor listrik dan kendali, Pengukuran dan transformator.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Dasar kelistrikan dan hitungan listrik",
+   0
+  ],
+  [
+   "K3 listrik dan peralatan kerja",
+   7
+  ],
+  [
+   "Komponen dan instalasi penerangan",
+   14
+  ],
+  [
+   "Pengaman, pembumian, dan sistem proteksi",
+   21
+  ],
+  [
+   "Motor listrik dan kendali",
+   28
+  ],
+  [
+   "Pengukuran dan transformator",
+   35
+  ]
+ ],
+ "questions": [
+  {"q": "Sebuah resistor 20 ohm dialiri arus 3 A. Tegangan pada resistor tersebut adalah...", "o": ["23 V", "6,7 V", "17 V", "60 V"], "a": 3, "e": "V = I x R = 3 x 20 = 60 V."},
+  {"q": "Tiga resistor 10 ohm, 20 ohm, dan 30 ohm dirangkai seri. Hambatan totalnya...", "o": ["60 ohm", "20 ohm", "600 ohm", "5,45 ohm"], "a": 0, "e": "Rangkaian seri dijumlahkan: 10 + 20 + 30 = 60 ohm."},
+  {"q": "Dua resistor 6 ohm dirangkai paralel. Hambatan penggantinya...", "o": ["12 ohm", "3 ohm", "6 ohm", "1,5 ohm"], "a": 1, "e": "R = (6 x 6)/(6 + 6) = 3 ohm."},
+  {"q": "Sebuah heater 2000 W menyala 5 jam. Energi yang dipakai adalah...", "o": ["2 kWh", "10 Wh", "10 kWh", "400 kWh"], "a": 2, "e": "Energi = 2 kW x 5 jam = 10 kWh."},
+  {"q": "Pada rangkaian paralel, besaran yang sama untuk setiap cabang adalah...", "o": ["tegangan", "arus", "daya", "hambatan"], "a": 0, "e": "Setiap cabang paralel mendapat tegangan sumber yang sama."},
+  {"q": "Satuan daya semu pada sistem listrik AC adalah...", "o": ["kWh", "VAR hanya", "VA (volt-ampere)", "W (watt)"], "a": 2, "e": "Daya semu S dinyatakan dalam volt-ampere."},
+  {"q": "Beban motor 3 fasa memiliki tegangan jala-jala 380 V, arus 10 A, dan faktor daya 0,8. Daya aktifnya kira-kira...", "o": ["3,8 kW", "5,27 kW", "6,58 kW", "8,0 kW"], "a": 1, "e": "P = akar 3 x 380 x 10 x 0,8 = sekitar 5265 W."},
+  {"q": "Sebelum memperbaiki instalasi listrik, langkah awal yang paling penting adalah...", "o": ["bekerja dalam keadaan basah", "memakai sandal biasa", "membiarkan MCB menyala", "mematikan dan memastikan jaringan tidak bertegangan"], "a": 3, "e": "Memutus sumber dan memastikan bebas tegangan mencegah sengatan."},
+  {"q": "Alat yang dipakai untuk memeriksa ada atau tidaknya tegangan pada kabel adalah...", "o": ["test pen atau voltage detector", "palu karet", "gergaji", "obeng minus biasa"], "a": 0, "e": "Tester tegangan menunjukkan keberadaan tegangan secara aman."},
+  {"q": "Alat pelindung diri yang tepat saat bekerja pada panel listrik adalah...", "o": ["kacamata renang saja", "sarung tangan kain biasa", "sarung tangan isolasi dan sepatu safety isolator", "sandal karet tipis"], "a": 2, "e": "Bahan isolasi melindungi dari sengatan listrik."},
+  {"q": "Kebakaran akibat hubung singkat pada panel sebaiknya dipadamkan dengan...", "o": ["kain basah", "APAR CO2 atau serbuk kimia setelah listrik diputus", "busa tanpa memutus listrik", "air dari ember"], "a": 1, "e": "Air menghantarkan listrik dan berbahaya pada peralatan bertegangan."},
+  {"q": "Prosedur mengunci dan memasang tanda peringatan pada sakelar saat perawatan agar tidak dinyalakan orang lain disebut...", "o": ["stand by", "overload", "short circuit", "lockout tagout"], "a": 3, "e": "Lockout tagout mencegah energi dialirkan kembali tanpa sengaja."},
+  {"q": "Korban tersengat listrik masih menempel pada kabel bertegangan. Tindakan pertama yang aman adalah...", "o": ["memeluk korban", "menyiram air", "memutus sumber listrik terlebih dahulu", "langsung menarik dengan tangan"], "a": 2, "e": "Menarik dengan tangan membuat penolong ikut tersengat."},
+  {"q": "Tangga yang paling aman dipakai saat bekerja dekat instalasi listrik adalah tangga berbahan...", "o": ["besi polos", "fiberglass atau kayu kering", "aluminium", "logam apa saja"], "a": 1, "e": "Bahan isolator mengurangi risiko tersengat."},
+  {"q": "Kabel NYM umumnya dipakai untuk...", "o": ["instalasi listrik rumah dan gedung dalam ruangan", "kabel bawah laut", "kabel telepon luar", "kabel udara antar-tiang jalan"], "a": 0, "e": "NYM berinti tembaga berisolasi PVC dan berselubung untuk instalasi dalam bangunan."},
+  {"q": "Warna isolasi kabel yang menurut PUIL dipakai untuk penghantar pembumian (PE) adalah...", "o": ["merah", "hitam", "biru muda", "kuning-hijau"], "a": 3, "e": "Kabel pembumian ditandai kuning-hijau."},
+  {"q": "Warna isolasi yang lazim dipakai untuk penghantar netral pada instalasi listrik adalah...", "o": ["biru", "hijau polos", "merah", "kuning-hijau"], "a": 0, "e": "Netral dengan warna biru menurut PUIL."},
+  {"q": "Fungsi MCB pada panel listrik adalah...", "o": ["menyimpan energi", "menaikkan tegangan", "mengubah AC jadi DC", "memutus arus otomatis saat arus lebih atau hubung singkat"], "a": 3, "e": "MCB melindungi instalasi dari beban lebih dan hubung singkat."},
+  {"q": "Saklar yang dipakai untuk menyalakan satu lampu dari dua tempat berbeda (misalnya tangga) adalah saklar...", "o": ["push button", "tukar (hotel)", "seri", "tunggal"], "a": 1, "e": "Dua saklar tukar menyalakan lampu dari dua lokasi."},
+  {"q": "Lampu 18 W dinyalakan di 220 V. Arus yang mengalir kira-kira...", "o": ["0,8 A", "12 A", "0,08 A", "3,9 A"], "a": 2, "e": "I = P/V = 18/220 = 0,082 A."},
+  {"q": "Kegunaan kotak sambung (junction box) dalam instalasi adalah...", "o": ["pendingin kabel", "penyimpan baterai", "penguat sinyal", "tempat penyambungan dan percabangan kabel yang aman"], "a": 3, "e": "Sambungan kabel dilindungi di dalam kotak tertutup."},
+  {"q": "Tahanan pentanahan (pembumian) yang baik harus bernilai...", "o": ["tidak perlu diukur", "nol tak terhingga", "serendah mungkin", "setinggi mungkin"], "a": 2, "e": "Hambatan kecil memudahkan arus bocor mengalir ke tanah."},
+  {"q": "ELCB atau RCD berfungsi untuk memutus rangkaian ketika...", "o": ["kabel terlalu panjang", "ada arus bocor ke tanah atau ke tubuh manusia", "tegangan rendah", "beban sedikit"], "a": 1, "e": "RCD mendeteksi selisih arus fasa dan netral akibat kebocoran."},
+  {"q": "Peralatan listrik berkerangka logam harus dibumikan supaya...", "o": ["arus bocor mengalir ke tanah sehingga tidak menyengat pengguna", "beban lebih besar", "tegangan naik", "lampu lebih terang"], "a": 0, "e": "Pembumian menjaga bodi peralatan tetap aman."},
+  {"q": "Arus lebih akibat dua penghantar bertegangan saling bersentuhan disebut...", "o": ["induksi", "beban nol", "resonansi", "hubung singkat"], "a": 3, "e": "Hubung singkat menyebabkan arus sangat besar."},
+  {"q": "Alat yang memakai elemen bimetal untuk memutus saat motor mengalami beban lebih berkepanjangan adalah...", "o": ["transformator", "push button NO", "thermal overload relay", "lampu indikator"], "a": 2, "e": "Bimetal melengkung saat panas dan memutus rangkaian kontrol."},
+  {"q": "Penangkal petir sebaiknya dihubungkan ke tanah dengan penghantar yang...", "o": ["pendek, lurus, dan tahanan pembumiannya kecil", "bersambung dengan antena TV saja", "terbuat dari isolator", "panjang dan berbelok-belok"], "a": 0, "e": "Jalur pendek dan tahanan kecil mengalirkan arus petir dengan cepat."},
+  {"q": "Pengaman lebur (sekring) bekerja dengan cara...", "o": ["memutar saklar otomatis", "kawat lebur meleleh ketika arus melebihi batas", "menyimpan listrik", "memperkuat arus"], "a": 1, "e": "Panas arus berlebih melelehkan kawat sehingga rangkaian terbuka."},
+  {"q": "Kontaktor magnet dipakai untuk...", "o": ["menurunkan tegangan", "menghubungkan dan memutus arus beban besar dengan sinyal kontrol kecil", "mengukur arus", "menyaring harmonik"], "a": 1, "e": "Kontaktor adalah saklar elektromagnetik untuk beban daya besar."},
+  {"q": "Rangkaian kendali yang membuat kontaktor tetap aktif setelah tombol start dilepas memakai...", "o": ["kontak bantu NO paralel dengan tombol start (self holding)", "tanpa kontak sama sekali", "dua tombol stop", "kontak NC seri dengan start"], "a": 0, "e": "Kontak bantu mengunci rangkaian sehingga tetap menyala."},
+  {"q": "Pada rangkaian star-delta (bintang-segitiga) motor 3 fasa, tujuan utama menyalakan awal dengan hubungan bintang adalah...", "o": ["menaikkan faktor daya", "membalik arah putaran", "menaikkan putaran maksimum", "mengurangi arus start motor"], "a": 3, "e": "Hubungan bintang menurunkan tegangan belitan sehingga arus start lebih kecil."},
+  {"q": "Untuk membalik arah putaran motor 3 fasa, caranya adalah...", "o": ["menukar netral dan PE", "menambah kapasitor", "menukar dua dari tiga penghantar fasa", "menurunkan tegangan"], "a": 2, "e": "Menukar dua fasa membalik urutan fasa dan arah putaran."},
+  {"q": "Motor induksi 4 kutub berfrekuensi 50 Hz memiliki kecepatan sinkron...", "o": ["3000 rpm", "1500 rpm", "750 rpm", "1000 rpm"], "a": 1, "e": "ns = 120 x f / p = 120 x 50 / 4 = 1500 rpm."},
+  {"q": "Tombol tekan (push button) berwarna merah pada panel kontrol umumnya dipakai sebagai tombol...", "o": ["stop atau darurat", "start", "indikator normal", "jog kanan"], "a": 0, "e": "Merah lazim dipakai untuk fungsi berhenti."},
+  {"q": "Pada kontaktor, kontak NC (normally closed) dalam keadaan koil tidak aktif berada pada kondisi...", "o": ["terbuka", "rusak", "tertutup (menghantar)", "terhubung ke tanah"], "a": 2, "e": "NC tertutup saat tidak diberi energi."},
+  {"q": "Alat ukur untuk mengukur tahanan isolasi kabel dan belitan motor adalah...", "o": ["osiloskop", "amperemeter", "wattmeter", "megger (insulation tester)"], "a": 3, "e": "Megger memberi tegangan tinggi untuk mengukur tahanan isolasi."},
+  {"q": "Alat ukur tahanan pentanahan (earth tester) bekerja dengan menyuntikkan arus ke tanah melalui...", "o": ["kontaktor", "saklar tukar", "kabel NYM", "elektroda bantu"], "a": 3, "e": "Earth tester memakai elektroda bantu untuk mengukur tahanan tanah."},
+  {"q": "Tang ampere (clamp meter) dipakai untuk mengukur arus tanpa...", "o": ["memakai kabel", "memakai baterai", "memutus rangkaian", "membaca nilai"], "a": 2, "e": "Tang dijepitkan pada penghantar sehingga rangkaian tidak perlu dibuka."},
+  {"q": "Voltmeter dipasang pada rangkaian secara...", "o": ["paralel dengan beban", "seri dengan beban", "terbalik terhadap sumber saja", "tidak dipasang"], "a": 0, "e": "Voltmeter diukur antar dua titik sehingga dipasang paralel."},
+  {"q": "Transformator mengubah tegangan AC dengan prinsip...", "o": ["piezoelektrik", "induksi elektromagnetik", "efek fotolistrik", "reaksi kimia"], "a": 1, "e": "Perubahan fluks magnet pada kumparan menimbulkan tegangan induksi."},
+  {"q": "Transformator ideal dengan 1000 lilitan primer dan 100 lilitan sekunder diberi 220 V pada primer. Tegangan sekunder...", "o": ["2200 V", "220 V", "22 V", "110 V"], "a": 2, "e": "Vs = Vp x Ns/Np = 220 x 100/1000 = 22 V."},
+  {"q": "Transformator step-up memiliki ciri...", "o": ["lilitan sama banyak", "tidak punya inti besi", "lilitan primer lebih banyak", "lilitan sekunder lebih banyak daripada primer"], "a": 3, "e": "Lilitan sekunder lebih banyak menaikkan tegangan."}
+ ]
+}

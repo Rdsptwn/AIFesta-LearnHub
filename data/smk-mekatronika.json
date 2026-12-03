@@ -1,0 +1,91 @@
+{
+ "id": "smk-mekatronika",
+ "title": "SMK Teknik Mekatronika (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Teknologi Manufaktur dan Rekayasa"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Teknik Mekatronika: K3 dan pengukuran, dasar listrik, elektronika dan sensor, pneumatik dan hidrolik, PLC, motor listrik, serta pemesinan dasar dan CNC. Soal latihan orisinal: K3, pengukuran, dan gambar kerja mekanik, Dasar kelistrikan, Elektronika dan sensor, Sistem pneumatik dan hidrolik, PLC dan sistem kontrol, Aktuator dan motor listrik, Pemesinan dasar dan CNC.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "K3, pengukuran, dan gambar kerja mekanik",
+   0
+  ],
+  [
+   "Dasar kelistrikan",
+   6
+  ],
+  [
+   "Elektronika dan sensor",
+   12
+  ],
+  [
+   "Sistem pneumatik dan hidrolik",
+   18
+  ],
+  [
+   "PLC dan sistem kontrol",
+   24
+  ],
+  [
+   "Aktuator dan motor listrik",
+   30
+  ],
+  [
+   "Pemesinan dasar dan CNC",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Pada jangka sorong berketelitian 0,05 mm, skala utama menunjukkan 12 mm dan garis ke-6 skala nonius berimpit dengan salah satu garis skala utama. Hasil pengukurannya adalah...", "o": ["12,60 mm", "12,30 mm", "18,05 mm", "12,06 mm"], "a": 1, "e": "12 + (6 x 0,05) = 12,30 mm."},
+  {"q": "Mikrometer sekrup menunjukkan skala utama 5,5 mm dan skala putar (nonius) 28. Hasil pengukurannya adalah...", "o": ["5,55 mm", "5,28 mm", "5,78 mm", "8,30 mm"], "a": 2, "e": "5,5 + (28 x 0,01) = 5,78 mm."},
+  {"q": "Prosedur lockout/tagout sebelum memperbaiki mesin dilakukan untuk...", "o": ["mengunci dan menandai sumber energi agar mesin tidak menyala tiba-tiba", "mempercepat produksi", "mengganti oli mesin", "mengukur kecepatan putar"], "a": 0, "e": "Sumber energi yang terkunci mencegah mesin hidup saat teknisi sedang bekerja."},
+  {"q": "Tombol darurat (emergency stop) pada mesin umumnya berwarna...", "o": ["biru", "hijau", "putih", "merah, berlatar kuning"], "a": 3, "e": "Warna merah dengan latar kuning adalah standar tombol henti darurat agar mudah terlihat."},
+  {"q": "Saat mengoperasikan mesin bubut, operator tidak boleh memakai sarung tangan kain karena...", "o": ["membuat tangan lebih dingin", "menyerap oli berlebihan", "dapat tertarik oleh bagian yang berputar", "mengurangi ketelitian ukur saja"], "a": 2, "e": "Kain dapat tersangkut pada benda kerja yang berputar sehingga menarik tangan operator."},
+  {"q": "Pada gambar kerja tertulis ukuran poros 25 ± 0,05 mm. Ukuran terkecil yang masih diterima adalah...", "o": ["25,05 mm", "24,05 mm", "24,50 mm", "24,95 mm"], "a": 3, "e": "25 - 0,05 = 24,95 mm."},
+  {"q": "Sebuah resistor 4 ohm dihubungkan ke sumber 12 V. Arus yang mengalir adalah...", "o": ["0,33 A", "3 A", "48 A", "8 A"], "a": 1, "e": "I = V / R = 12 / 4 = 3 A."},
+  {"q": "Tiga resistor 10, 20, dan 30 ohm dirangkai seri. Hambatan totalnya adalah...", "o": ["60 ohm", "6000 ohm", "20 ohm", "5,45 ohm"], "a": 0, "e": "Pada rangkaian seri hambatan dijumlahkan: 10 + 20 + 30 = 60 ohm."},
+  {"q": "Resistor 6 ohm dan 3 ohm dirangkai paralel. Hambatan penggantinya adalah...", "o": ["9 ohm", "18 ohm", "2 ohm", "4,5 ohm"], "a": 2, "e": "(6 x 3) / (6 + 3) = 18 / 9 = 2 ohm."},
+  {"q": "Alat dengan tegangan 220 V menarik arus 2 A. Daya listriknya adalah...", "o": ["110 W", "222 W", "4,4 W", "440 W"], "a": 3, "e": "P = V x I = 220 x 2 = 440 W."},
+  {"q": "Pemanas 500 W dipakai selama 4 jam. Energi listrik yang dipakai adalah...", "o": ["2 kWh", "0,5 kWh", "125 kWh", "20 kWh"], "a": 0, "e": "Energi = 0,5 kW x 4 jam = 2 kWh."},
+  {"q": "Untuk mengukur tegangan pada suatu komponen, voltmeter harus dipasang secara...", "o": ["diparalel dengan sumber terbalik polaritas", "paralel dengan komponen tersebut", "seri dengan komponen tersebut", "terbalik pada sumber"], "a": 1, "e": "Voltmeter mengukur beda potensial sehingga dihubungkan paralel dengan komponen."},
+  {"q": "Dioda penyearah pada umumnya berfungsi untuk...", "o": ["menaikkan tegangan searah", "melewatkan arus listrik hanya pada satu arah", "menyimpan muatan listrik", "mengubah arus searah menjadi bolak-balik"], "a": 1, "e": "Dioda menghantarkan pada bias maju dan menahan pada bias mundur."},
+  {"q": "Transistor yang bekerja sebagai saklar elektronik berada pada keadaan...", "o": ["selalu setengah menyala", "hanya pada tegangan bolak-balik", "jenuh (hidup) dan cut-off (mati)", "selalu tanpa arus basis"], "a": 2, "e": "Saklar elektronik memakai dua keadaan: jenuh (on) dan cut-off (off)."},
+  {"q": "Resistor dengan gelang warna merah, ungu, cokelat, dan emas bernilai...", "o": ["720 ohm toleransi 5%", "27 ohm toleransi 10%", "2,7 kilo ohm toleransi 5%", "270 ohm toleransi 5%"], "a": 3, "e": "Merah = 2, ungu = 7, cokelat = pengali 10, jadi 270 ohm; emas = 5%."},
+  {"q": "Sensor proximity induktif dipakai untuk mendeteksi...", "o": ["objek logam tanpa menyentuhnya", "objek kaca bening", "cairan di tangki", "suhu ruangan"], "a": 0, "e": "Sensor induktif mendeteksi perubahan medan elektromagnetik akibat benda logam."},
+  {"q": "Pada LDR (Light Dependent Resistor), saat cahaya yang mengenainya makin terang maka...", "o": ["hambatannya menurun", "arus selalu nol", "tegangan sumber naik", "hambatannya naik"], "a": 0, "e": "Bahan fotokonduktif makin konduktif jika disinari."},
+  {"q": "Pada rangkaian catu daya, kapasitor besar sesudah dioda penyearah berfungsi untuk...", "o": ["menyearahkan arus", "memutus arus lebih", "menaikkan frekuensi", "meratakan (menyaring) tegangan keluaran"], "a": 3, "e": "Kapasitor mengisi dan melepas muatan sehingga riak tegangan berkurang."},
+  {"q": "Silinder kerja ganda (double acting) berbeda dari silinder kerja tunggal karena...", "o": ["hanya memakai pegas untuk kedua langkah", "tidak memakai piston", "udara bertekanan mendorong langkah maju dan langkah mundur", "memakai listrik untuk maju"], "a": 2, "e": "Kedua sisi piston dapat diberi tekanan sehingga gerak maju dan mundur ditenagai udara."},
+  {"q": "Katup 5/2 dalam simbol pneumatik berarti...", "o": ["5 silinder dan 2 katup", "5 lubang dan 2 posisi", "5 bar dan 2 liter", "5 posisi dan 2 lubang"], "a": 1, "e": "Angka pertama adalah jumlah lubang (port), angka kedua jumlah posisi."},
+  {"q": "Unit pelayanan udara (service unit) pada sistem pneumatik terdiri atas...", "o": ["kompresor, tangki, dan motor", "filter, regulator tekanan, dan pelumas (lubricator)", "katup 3/2, silinder, dan sensor", "pompa, reservoir, dan akumulator"], "a": 1, "e": "Unit ini menyiapkan udara bersih, bertekanan stabil, dan terlumasi."},
+  {"q": "Silinder pneumatik berdiameter piston 50 mm menerima tekanan 6 bar (0,6 N/mm²). Gaya dorong teoritisnya sekitar...", "o": ["589 N", "4712 N", "1178 N", "300 N"], "a": 2, "e": "A = π/4 x 50² = 1963 mm²; F = 0,6 x 1963 = sekitar 1178 N."},
+  {"q": "Sistem hidrolik bekerja berdasarkan prinsip Pascal, yaitu...", "o": ["gaya sama dengan massa dikali percepatan gravitasi saja", "tekanan hanya ada di dasar wadah", "fluida selalu mengalir ke atas", "tekanan pada fluida dalam ruang tertutup diteruskan sama besar ke segala arah"], "a": 3, "e": "Prinsip Pascal memungkinkan gaya kecil di piston kecil menghasilkan gaya besar di piston besar."},
+  {"q": "Katup pembatas tekanan (relief valve) pada sistem hidrolik berfungsi untuk...", "o": ["melindungi sistem dari tekanan berlebih dengan mengalirkan oli kembali ke tangki", "mengubah arah gerak silinder", "menambah tekanan kerja", "menyaring oli"], "a": 0, "e": "Bila tekanan melebihi setelan, katup terbuka sehingga komponen tidak rusak."},
+  {"q": "PLC adalah singkatan dari...", "o": ["Programmable Logic Controller", "Primary Loop Circuit", "Parallel Logic Capacitor", "Power Line Converter"], "a": 0, "e": "PLC adalah pengendali logika yang dapat diprogram untuk otomasi industri."},
+  {"q": "Bahasa pemrograman PLC yang menyerupai diagram rangkaian relai disebut...", "o": ["assembly diagram", "pascal block", "flowchart basic", "ladder diagram"], "a": 3, "e": "Ladder diagram berbentuk anak tangga dengan kontak dan koil seperti rangkaian relai."},
+  {"q": "Di antara perangkat berikut, yang termasuk perangkat output PLC adalah...", "o": ["push button dan sensor proximity", "lampu indikator, kontaktor, dan solenoid valve", "limit switch dan sensor cahaya", "selektor dan saklar batas"], "a": 1, "e": "Output menggerakkan beban, sedangkan sensor dan tombol adalah input."},
+  {"q": "Dua kontak NO yang dirangkai seri dalam satu baris ladder membentuk fungsi logika...", "o": ["NOT", "XOR", "AND", "OR"], "a": 2, "e": "Output aktif hanya jika kedua kontak tertutup bersamaan."},
+  {"q": "Kontak NC (normally closed) berarti...", "o": ["kontak yang selalu terbuka", "kontak terbuka pada keadaan normal", "kontak yang tidak dapat diaktifkan", "kontak tertutup pada keadaan normal dan terbuka saat diaktifkan"], "a": 3, "e": "NC menghantarkan saat tidak aktif dan memutus saat dioperasikan."},
+  {"q": "Rangkaian pengunci (self-holding) pada kontrol motor berfungsi agar...", "o": ["motor langsung mati saat start ditekan", "output tetap aktif setelah tombol start dilepas", "motor berputar mundur", "tombol stop tidak berfungsi"], "a": 1, "e": "Kontak bantu paralel dengan tombol start menjaga aliran ke koil sampai tombol stop ditekan."},
+  {"q": "Putaran motor induksi 3 fasa terjadi karena...", "o": ["rotor diberi arus searah dari baterai", "rotor memakai sikat arang saja", "stator menghasilkan medan magnet putar yang menginduksi rotor", "poros digerakkan oleh kompresor"], "a": 2, "e": "Medan putar dari tiga fasa menginduksi arus pada rotor sehingga timbul torsi."},
+  {"q": "Cara membalik arah putar motor induksi 3 fasa adalah...", "o": ["menukar dua dari tiga kabel fasa", "menaikkan tegangan", "menukar kabel netral dan ground", "memperbesar kapasitor"], "a": 0, "e": "Menukar dua fasa membalik urutan fasa sehingga medan putar berbalik."},
+  {"q": "Kontaktor magnetik pada rangkaian kontrol motor berfungsi sebagai...", "o": ["penyimpan energi", "sensor suhu", "saklar elektromagnetik untuk menghubungkan beban berarus besar", "pengubah tegangan"], "a": 2, "e": "Kumparan kecil mengendalikan kontak daya yang dilalui arus besar."},
+  {"q": "Thermal overload relay (TOR) melindungi motor dari...", "o": ["kebocoran oli", "arus beban lebih yang berlangsung lama", "petir langsung", "getaran lantai"], "a": 1, "e": "Pemanasan elemen bimetal akibat arus berlebih membuka kontak pengaman."},
+  {"q": "Kecepatan sinkron motor induksi dengan frekuensi 50 Hz dan 4 kutub adalah...", "o": ["1000 rpm", "3000 rpm", "750 rpm", "1500 rpm"], "a": 3, "e": "ns = 120 x f / p = 120 x 50 / 4 = 1500 rpm."},
+  {"q": "Motor stepper memiliki sudut langkah 1,8 derajat. Jumlah langkah untuk satu putaran penuh adalah...", "o": ["200 langkah", "360 langkah", "180 langkah", "20 langkah"], "a": 0, "e": "360 / 1,8 = 200 langkah."},
+  {"q": "Pada mesin bubut, gerakan utama pemotongan dilakukan oleh...", "o": ["benda kerja yang berputar sementara pahat bergerak lurus", "pahat yang berputar dan benda kerja diam", "kedua-duanya hanya bergetar", "benda kerja diam dan pahat diam"], "a": 0, "e": "Bubut memutar benda kerja dan pahat diumpankan secara linear."},
+  {"q": "Pada mesin frais, pemotongan terjadi karena...", "o": ["mesin hanya mengebor lubang", "pahat tidak berputar", "benda kerja berputar di cekam", "pisau frais berputar dan benda kerja dijepit pada meja yang bergerak"], "a": 3, "e": "Cutter berputar sementara meja membawa benda kerja ke arah cutter."},
+  {"q": "Kecepatan potong 30 m/menit dipakai pada benda kerja berdiameter 40 mm. Putaran spindel yang dibutuhkan (n = Vc x 1000 / (π x d)) sekitar...", "o": ["477 rpm", "955 rpm", "239 rpm", "75 rpm"], "a": 2, "e": "n = 30 x 1000 / (3,14 x 40) = sekitar 239 rpm."},
+  {"q": "Pada pemrograman CNC, kode G01 digunakan untuk...", "o": ["gerakan cepat tanpa pemotongan", "gerakan lurus dengan kecepatan pemakanan (feed) terprogram", "berhenti sementara", "memutar spindel"], "a": 1, "e": "G01 adalah interpolasi linier berumpan; G00 adalah gerak cepat."},
+  {"q": "Cairan pendingin (coolant) saat pemotongan logam berfungsi untuk...", "o": ["menahan benda kerja", "mengurangi panas dan gesekan sehingga umur pahat lebih panjang", "menambah putaran spindel", "mengukur diameter benda"], "a": 1, "e": "Panas berlebih mempercepat aus pahat dan merusak permukaan benda kerja."},
+  {"q": "Kode M03 pada program CNC berarti...", "o": ["spindel berhenti", "pendingin mati", "program selesai", "spindel berputar searah jarum jam"], "a": 3, "e": "M03 menghidupkan spindel searah jarum jam; M05 menghentikannya."}
+ ]
+}

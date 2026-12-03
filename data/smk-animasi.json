@@ -1,0 +1,91 @@
+{
+ "id": "smk-animasi",
+ "title": "SMK Animasi (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Seni dan Ekonomi Kreatif"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Animasi: prinsip animasi, pra-produksi, teknik animasi 2D, desain visual, dasar animasi 3D, pascaproduksi, serta industri kreatif dan hak cipta. Soal latihan orisinal: Prinsip dasar animasi, Pra-produksi, Teknik animasi 2D, Desain visual dan gambar, Dasar animasi 3D, Pascaproduksi dan audio, Industri kreatif dan hak cipta.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Prinsip dasar animasi",
+   0
+  ],
+  [
+   "Pra-produksi",
+   6
+  ],
+  [
+   "Teknik animasi 2D",
+   12
+  ],
+  [
+   "Desain visual dan gambar",
+   18
+  ],
+  [
+   "Dasar animasi 3D",
+   24
+  ],
+  [
+   "Pascaproduksi dan audio",
+   30
+  ],
+  [
+   "Industri kreatif dan hak cipta",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Prinsip squash and stretch dalam animasi digunakan untuk...", "o": ["menambah jumlah karakter", "memberi kesan elastis, bobot, dan kelenturan pada objek", "membuat gambar menjadi hitam putih", "menghilangkan gerakan"], "a": 1, "e": "Perubahan bentuk saat bergerak menimbulkan kesan hidup dan bermassa."},
+  {"q": "Anticipation dalam animasi adalah...", "o": ["suara latar", "gerakan setelah aksi selesai", "gerakan persiapan sebelum aksi utama dimulai", "perubahan warna latar"], "a": 2, "e": "Contoh: tubuh merunduk sebelum melompat."},
+  {"q": "Follow through dan overlapping action menjelaskan bahwa...", "o": ["semua bagian berhenti bersamaan", "gerakan harus kaku", "karakter hanya boleh bergerak lurus", "bagian tubuh atau benda lepas seperti rambut dan ekor tetap bergerak setelah tubuh berhenti"], "a": 3, "e": "Benda lembut menyusul dengan jeda sehingga gerakan tampak alami."},
+  {"q": "Prinsip slow in and slow out berarti...", "o": ["lebih banyak gambar di awal dan akhir gerakan sehingga gerak terasa halus", "gerakan selalu cepat sepanjang waktu", "gambar yang sama di tengah gerakan", "tidak ada gambar di awal gerakan"], "a": 0, "e": "Gerakan melambat saat mulai dan berhenti seperti gerak nyata."},
+  {"q": "Prinsip arcs menyatakan bahwa gerakan alami makhluk hidup umumnya...", "o": ["berupa lompatan tanpa jalur", "berpindah secara acak", "mengikuti garis lurus kaku", "mengikuti lintasan melengkung"], "a": 3, "e": "Sendi berputar pada poros sehingga lintasan gerak membentuk busur."},
+  {"q": "Timing dan spacing dalam animasi mengatur...", "o": ["kecepatan dan jarak antar-gambar yang menentukan kesan berat dan tempo gerakan", "merek perangkat lunak", "ukuran kertas", "jenis cat yang dipakai"], "a": 0, "e": "Jarak antar-gambar yang rapat terasa lambat, yang renggang terasa cepat."},
+  {"q": "Urutan tahap produksi animasi yang benar adalah...", "o": ["produksi, pra-produksi, pascaproduksi", "produksi, pascaproduksi, pra-produksi", "pra-produksi, produksi, pascaproduksi", "pascaproduksi, produksi, pra-produksi"], "a": 2, "e": "Perencanaan dilakukan lebih dulu, lalu pembuatan, lalu penyempurnaan."},
+  {"q": "Storyboard adalah...", "o": ["hasil akhir animasi", "rangkaian sketsa adegan berurutan yang merencanakan alur visual cerita", "naskah dialog tanpa gambar", "daftar harga alat"], "a": 1, "e": "Storyboard seperti komik rencana untuk setiap adegan dan sudut kamera."},
+  {"q": "Animatic adalah...", "o": ["desain latar saja", "storyboard yang disusun berurutan dengan pengaturan durasi dan suara sementara", "animasi final yang sudah diwarnai", "model 3D lengkap"], "a": 1, "e": "Animatic menguji tempo adegan sebelum animasi mahal dibuat."},
+  {"q": "Model sheet atau character sheet berguna untuk...", "o": ["menghitung anggaran", "merekam gerakan kamera", "menyimpan suara karakter", "acuan tampilan karakter dari berbagai sudut dan ekspresi agar konsisten antaranimator"], "a": 3, "e": "Semua animator memakai acuan yang sama agar karakter tidak berubah-ubah."},
+  {"q": "Logline dalam penulisan cerita adalah...", "o": ["ringkasan inti cerita dalam satu atau dua kalimat", "seluruh dialog film", "daftar adegan lengkap", "judul bab"], "a": 0, "e": "Logline menyampaikan tokoh, konflik, dan tujuan secara singkat."},
+  {"q": "Naskah atau skenario animasi memuat...", "o": ["hanya kode warna", "hanya nama peralatan", "deskripsi adegan dan dialog antartokoh", "hanya jadwal kerja"], "a": 2, "e": "Skenario adalah dasar penulisan storyboard dan produksi."},
+  {"q": "Frame rate standar film sinema yang umum dipakai adalah...", "o": ["24 frame per detik", "2 frame per detik", "240 frame per detik", "1 frame per detik"], "a": 0, "e": "24 fps adalah standar film yang menghasilkan gerak halus."},
+  {"q": "Animasi berdurasi 3 detik pada 24 fps dengan satu gambar per frame (on ones) memerlukan...", "o": ["24 gambar", "72 gambar", "36 gambar", "8 gambar"], "a": 1, "e": "3 x 24 = 72 gambar."},
+  {"q": "Dalam proses animasi tradisional, keyframe dan inbetween masing-masing adalah...", "o": ["latar dan suara", "kamera dan lampu", "pose kunci dan gambar perantara di antaranya", "warna dan garis tepi"], "a": 2, "e": "Animator utama membuat pose kunci, asisten melengkapi gambar antara."},
+  {"q": "Animasi 5 detik pada 24 fps dengan teknik on twos (satu gambar untuk dua frame) memerlukan...", "o": ["10 gambar", "120 gambar", "24 gambar", "60 gambar"], "a": 3, "e": "24 / 2 = 12 gambar per detik, sehingga 5 x 12 = 60 gambar."},
+  {"q": "Fitur onion skin pada perangkat lunak animasi 2D berguna untuk...", "o": ["mewarnai otomatis", "mengubah ukuran kanvas", "menghapus semua gambar", "menampilkan frame sebelum dan sesudahnya secara transparan sebagai acuan"], "a": 3, "e": "Animator dapat membandingkan posisi gambar berurutan saat menggambar."},
+  {"q": "Lip-sync dalam animasi karakter adalah...", "o": ["penyelarasan gerak mulut karakter dengan dialog", "pemilihan font teks", "penyelarasan warna dengan musik", "pengaturan lampu panggung"], "a": 0, "e": "Bentuk mulut disesuaikan dengan bunyi yang diucapkan."},
+  {"q": "Model warna yang dipakai untuk tampilan layar dan berbasis cahaya adalah...", "o": ["CMYK untuk cetak", "RGB (merah, hijau, biru)", "monokrom hitam putih", "HSB hanya untuk cat air"], "a": 1, "e": "Layar menghasilkan warna dengan memadukan cahaya merah, hijau, dan biru."},
+  {"q": "Pasangan warna komplementer pada roda warna adalah...", "o": ["merah dan jingga", "biru dan ungu", "merah dan hijau", "kuning dan hijau muda"], "a": 2, "e": "Warna komplementer berada saling berseberangan pada roda warna."},
+  {"q": "Aturan sepertiga (rule of thirds) dalam komposisi adalah...", "o": ["membagi gambar menjadi tiga warna", "membagi bidang gambar menjadi 3 x 3 dan menempatkan objek penting di garis atau titik pertemuannya", "memakai tiga karakter saja", "menggunakan tiga lampu"], "a": 1, "e": "Penempatan di titik pertemuan menghasilkan komposisi yang seimbang dan menarik."},
+  {"q": "Siluet karakter yang kuat berarti...", "o": ["karakter selalu berwarna gelap", "karakter tidak punya wajah", "karakter hanya berbentuk persegi", "bentuk dasar karakter mudah dikenali walau hanya terlihat sebagai bayangan hitam"], "a": 3, "e": "Siluet yang khas memudahkan penonton mengenali tokoh."},
+  {"q": "Perbedaan utama gambar vektor dan raster adalah...", "o": ["vektor dibentuk oleh rumus matematika sehingga tidak pecah saat diperbesar sedangkan raster tersusun dari piksel", "vektor hanya untuk foto", "keduanya identik", "vektor tersusun dari piksel sedangkan raster dari rumus"], "a": 0, "e": "Raster kehilangan ketajaman saat diperbesar, vektor tetap tajam."},
+  {"q": "Perspektif satu titik hilang (one-point perspective) digunakan saat...", "o": ["tidak ada garis horizon", "objek dilihat dari tiga sisi sekaligus", "garis-garis kedalaman menuju satu titik di horizon seperti pada lorong lurus", "gambar sepenuhnya datar"], "a": 2, "e": "Garis sejajar yang menjauh bertemu pada satu titik hilang."},
+  {"q": "Modeling dalam animasi 3D adalah tahap...", "o": ["menulis naskah", "membuat bentuk objek atau karakter tiga dimensi", "menyusun suara", "mengedit warna video"], "a": 1, "e": "Model dibuat dari mesh berupa titik, garis, dan permukaan."},
+  {"q": "Rigging adalah proses...", "o": ["membuat latar belakang", "memberi warna pada model", "membuat kerangka dan kontrol agar model dapat digerakkan", "memotong video"], "a": 2, "e": "Rig memuat tulang dan pengontrol yang digerakkan animator."},
+  {"q": "UV unwrapping dilakukan untuk...", "o": ["membuka permukaan model 3D menjadi bidang 2D agar tekstur dapat dipasang dengan tepat", "menghapus model", "menggerakkan kamera", "menambah suara"], "a": 0, "e": "Koordinat UV menentukan letak gambar tekstur pada permukaan 3D."},
+  {"q": "Rendering adalah proses...", "o": ["merekam suara", "membuat sketsa awal", "menulis skenario", "menghasilkan gambar atau video akhir dari adegan 3D berdasarkan model, material, dan cahaya"], "a": 3, "e": "Komputer menghitung cahaya dan bayangan untuk menghasilkan gambar jadi."},
+  {"q": "Perangkat lunak 3D sumber terbuka (open source) yang banyak dipakai adalah...", "o": ["Notepad", "Microsoft Word", "Blender", "Windows Media Player"], "a": 2, "e": "Blender gratis dan mendukung modeling, animasi, dan rendering."},
+  {"q": "Pada pencahayaan tiga titik (three-point lighting), tiga lampu tersebut adalah...", "o": ["lampu atas, bawah, dan samping tanpa fungsi khusus", "lampu malam, siang, dan sore", "lampu merah, hijau, dan biru", "key light, fill light, dan back light"], "a": 3, "e": "Key sebagai cahaya utama, fill melunakkan bayangan, back memisahkan objek dari latar."},
+  {"q": "Compositing dalam pascaproduksi adalah...", "o": ["menggambar storyboard", "menggabungkan beberapa lapisan visual menjadi satu gambar akhir", "menulis dialog", "merancang karakter"], "a": 1, "e": "Lapisan karakter, latar, dan efek digabung agar tampak menyatu."},
+  {"q": "Foley dalam desain suara adalah...", "o": ["efek suara yang dibuat dan direkam secara manual seperti suara langkah kaki", "gambar latar", "musik orkestra latar", "naskah dialog"], "a": 0, "e": "Foley dibuat artis suara dan disinkronkan dengan gambar."},
+  {"q": "Sound mixing bertujuan untuk...", "o": ["menggambar ulang karakter", "menghapus semua suara", "menyeimbangkan dialog, musik, dan efek suara menjadi satu trek akhir", "mengubah warna video"], "a": 2, "e": "Setiap elemen suara diatur volumenya agar jelas dan harmonis."},
+  {"q": "Resolusi Full HD dengan rasio 16:9 adalah...", "o": ["1920 x 1080 piksel", "800 x 800 piksel", "1024 x 1024 piksel", "640 x 480 piksel"], "a": 0, "e": "Full HD berukuran 1920 piksel lebar dan 1080 piksel tinggi."},
+  {"q": "Color grading dalam pascaproduksi dilakukan untuk...", "o": ["membuat storyboard", "merekam dubbing", "memotong durasi video", "mengatur warna dan nuansa visual agar sesuai suasana cerita"], "a": 3, "e": "Pengaturan warna membangun suasana emosional adegan."},
+  {"q": "Format video yang umum dipakai untuk distribusi akhir karena ukurannya efisien adalah...", "o": ["OBJ", "MP4 dengan kompresi H.264", "PSD", "TXT"], "a": 1, "e": "MP4 H.264 didukung luas oleh perangkat dan platform."},
+  {"q": "Menurut hukum hak cipta di Indonesia, hak cipta timbul...", "o": ["hanya setelah membayar pajak", "hanya setelah 10 tahun", "secara otomatis setelah ciptaan diwujudkan dalam bentuk nyata", "hanya bila diumumkan di televisi"], "a": 2, "e": "Prinsip deklaratif: perlindungan lahir saat ciptaan diwujudkan, pendaftaran hanya bukti tambahan."},
+  {"q": "Portofolio bagi animator berfungsi sebagai...", "o": ["daftar harga bahan", "kumpulan karya terbaik untuk menunjukkan kemampuan kepada klien atau perusahaan", "kartu keluarga", "buku pelajaran"], "a": 1, "e": "Portofolio membuktikan keahlian secara nyata."},
+  {"q": "Memakai musik berhak cipta dalam animasi yang akan dipublikasikan sebaiknya dilakukan dengan...", "o": ["izin atau lisensi dari pemegang hak", "mengunduh bebas tanpa memeriksa", "mengganti nama file saja", "menyembunyikan sumbernya"], "a": 0, "e": "Penggunaan karya orang lain membutuhkan lisensi yang sah."},
+  {"q": "Pitching dalam industri kreatif adalah...", "o": ["merender video", "mengunggah file", "mewarnai gambar", "presentasi ide proyek kepada produser atau klien untuk meyakinkan mereka"], "a": 3, "e": "Pitching menyampaikan konsep, cerita, dan nilai jual karya."},
+  {"q": "Brief dari klien berisi...", "o": ["nama-nama pegawai", "kebutuhan, tujuan, target audiens, dan batasan proyek", "hasil akhir animasi", "hanya warna favorit"], "a": 1, "e": "Brief menjadi acuan awal bagi tim kreatif."},
+  {"q": "Pipeline produksi animasi adalah...", "o": ["alur kerja terstruktur yang menghubungkan tahap dan tim dari ide sampai hasil akhir", "jadwal libur", "jenis pensil", "nama perangkat keras"], "a": 0, "e": "Pipeline memastikan pekerjaan antartim berjalan teratur dan efisien."}
+ ]
+}

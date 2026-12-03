@@ -1,0 +1,91 @@
+{
+ "id": "smk-agribisnis-tanaman",
+ "title": "SMK Agribisnis Tanaman Pangan dan Hortikultura (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Agribisnis dan Agriteknologi"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Agribisnis Tanaman Pangan dan Hortikultura: tanah dan pemupukan, budidaya tanaman pangan, hortikultura, perbenihan, pengendalian hama terpadu, pascapanen, dan analisis usahatani. Soal latihan orisinal: Tanah dan pemupukan, Budidaya tanaman pangan, Budidaya hortikultura, Perbenihan dan pembibitan, Pengendalian hama dan penyakit tanaman, Panen dan pascapanen, Agribisnis dan analisis usahatani.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Tanah dan pemupukan",
+   0
+  ],
+  [
+   "Budidaya tanaman pangan",
+   6
+  ],
+  [
+   "Budidaya hortikultura",
+   12
+  ],
+  [
+   "Perbenihan dan pembibitan",
+   18
+  ],
+  [
+   "Pengendalian hama dan penyakit tanaman",
+   24
+  ],
+  [
+   "Panen dan pascapanen",
+   30
+  ],
+  [
+   "Agribisnis dan analisis usahatani",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Unsur hara makro primer yang paling banyak dibutuhkan tanaman adalah...", "o": ["tembaga, boron, dan molibdenum", "besi, mangan, dan seng", "kalsium, magnesium, dan sulfur", "nitrogen, fosfor, dan kalium"], "a": 3, "e": "N, P, dan K dibutuhkan dalam jumlah terbesar sehingga disebut makro primer."},
+  {"q": "Pupuk urea umumnya mengandung unsur hara dominan berupa...", "o": ["kalium (sekitar 46%)", "fosfor (sekitar 46%)", "nitrogen (sekitar 46%)", "kalsium (sekitar 46%)"], "a": 2, "e": "Urea adalah pupuk nitrogen berkadar tinggi."},
+  {"q": "Tanah yang terlalu masam sebaiknya diperbaiki dengan pemberian...", "o": ["belerang", "kapur pertanian atau dolomit", "pupuk urea berlebih", "air garam"], "a": 1, "e": "Kapur menaikkan pH tanah dan mengurangi keracunan aluminium."},
+  {"q": "Pemberian kompos atau pupuk kandang ke lahan bermanfaat terutama untuk...", "o": ["memperbaiki struktur tanah dan menambah bahan organik", "mematikan semua gulma", "menggantikan seluruh pupuk kimia pada lahan miskin hara", "menurunkan kadar air tanah secara drastis"], "a": 0, "e": "Bahan organik membuat tanah gembur dan meningkatkan daya simpan air serta hara."},
+  {"q": "Rekomendasi pupuk urea adalah 250 kg per hektar. Untuk lahan seluas 0,4 hektar dibutuhkan urea sebanyak...", "o": ["10 kg", "100 kg", "625 kg", "1000 kg"], "a": 1, "e": "250 x 0,4 = 100 kg."},
+  {"q": "Daun tanaman menguning merata, terutama pada daun yang lebih tua, merupakan gejala awal kekurangan...", "o": ["besi pada daun muda", "kalsium pada buah", "nitrogen", "boron"], "a": 2, "e": "Nitrogen mudah berpindah ke bagian muda sehingga daun tua yang pertama menguning."},
+  {"q": "Persiapan lahan sawah sebelum tanam padi umumnya dilakukan dengan...", "o": ["penimbunan dengan pasir", "pengeringan total tanpa pengolahan", "penanaman langsung di tanah keras kering", "pembajakan, penggaruan, dan pelumpuran tanah"], "a": 3, "e": "Pengolahan basah membuat lumpur siap tanam dan menekan gulma."},
+  {"q": "Sistem tanam jajar legowo 2 : 1 pada padi bermanfaat untuk...", "o": ["menambah populasi tanaman pinggir dan memudahkan perawatan", "menghilangkan kebutuhan air", "menggantikan pemupukan", "mengurangi jumlah rumpun total tanpa dampak"], "a": 0, "e": "Tanaman pinggir mendapat sinar dan sirkulasi udara lebih baik sehingga hasil naik."},
+  {"q": "Bibit padi pada persemaian umumnya dipindahkan ke lahan pada umur sekitar...", "o": ["3 hari setelah semai", "90 hari setelah semai", "15 sampai 21 hari setelah semai", "60 hari setelah semai"], "a": 2, "e": "Bibit muda lebih cepat pulih dan beranak banyak setelah dipindah tanam."},
+  {"q": "Pembumbunan pada tanaman jagung bertujuan untuk...", "o": ["menambah air hujan", "menguatkan batang dan merangsang akar agar tidak mudah rebah", "menurunkan jumlah daun", "menghentikan pertumbuhan"], "a": 1, "e": "Tanah yang ditimbun ke pangkal batang menopang tanaman dan menutupi akar penyangga."},
+  {"q": "Tanaman kedelai dapat menyuburkan tanah karena akarnya bersimbiosis dengan...", "o": ["alga biru-hijau di daun", "cacing tanah saja", "jamur penyebab karat", "bakteri Rhizobium yang mengikat nitrogen udara"], "a": 3, "e": "Bintil akar pada tanaman legum mengikat nitrogen udara dan menyediakannya bagi tanaman."},
+  {"q": "Menanam dua atau lebih jenis tanaman secara bersamaan pada lahan yang sama disebut...", "o": ["tumpang sari", "pergiliran tanaman", "monokultur", "tumpang gilir pada waktu berbeda saja"], "a": 0, "e": "Tumpang sari memanfaatkan lahan dan sumber daya lebih efisien."},
+  {"q": "Cakupan hortikultura adalah...", "o": ["hasil hutan kayu saja", "kelapa sawit dan karet", "padi, jagung, dan kedelai", "sayuran, buah, tanaman hias, dan tanaman biofarmaka"], "a": 3, "e": "Hortikultura meliputi sayur, buah, tanaman hias, dan tanaman obat."},
+  {"q": "Cabai merah termasuk kelompok sayuran...", "o": ["bunga", "buah", "umbi", "daun"], "a": 1, "e": "Bagian yang dikonsumsi dari cabai adalah buahnya."},
+  {"q": "Pemasangan mulsa plastik hitam perak pada bedengan bermanfaat untuk...", "o": ["mengeringkan tanah", "menaikkan jumlah gulma", "menekan gulma dan menjaga kelembaban serta suhu tanah", "menghalangi akar"], "a": 2, "e": "Mulsa menutup permukaan tanah sehingga gulma sulit tumbuh dan penguapan berkurang."},
+  {"q": "Hidroponik adalah teknik budidaya yang...", "o": ["menanam tanaman tanpa tanah dengan larutan nutrisi", "menanam hanya di dalam tanah subur", "memakai pupuk kandang saja", "tidak membutuhkan air"], "a": 0, "e": "Akar tanaman mendapat hara langsung dari larutan nutrisi."},
+  {"q": "Pemasangan ajir (turus) pada tanaman tomat bertujuan untuk...", "o": ["menopang batang agar tidak rebah dan buah tidak menyentuh tanah", "mencegah tanaman berbunga", "menambah suhu tanah", "menyimpan air hujan"], "a": 0, "e": "Ajir menjaga posisi tegak sehingga buah lebih bersih dan sehat."},
+  {"q": "Pemangkasan tunas air (wiwilan) pada tomat dilakukan untuk...", "o": ["menurunkan produksi", "mengarahkan nutrisi ke batang utama dan buah", "memperlambat panen", "menambah jumlah daun sebanyak mungkin"], "a": 1, "e": "Tunas samping yang tidak produktif menyerap hara dari bagian yang berbuah."},
+  {"q": "Perbanyakan tanaman secara vegetatif dapat dilakukan dengan...", "o": ["biji saja", "spora saja", "stek, cangkok, dan okulasi", "penyerbukan silang saja"], "a": 2, "e": "Perbanyakan vegetatif memakai bagian tubuh tanaman seperti batang atau tunas."},
+  {"q": "Okulasi adalah teknik perbanyakan dengan cara...", "o": ["mengerat kulit batang lalu dibungkus media", "menanam biji pada polybag", "membelah umbi", "menempelkan mata tunas dari batang atas pada batang bawah"], "a": 3, "e": "Okulasi menggabungkan mata tunas varietas unggul dengan batang bawah yang kuat."},
+  {"q": "Dari 100 biji yang dikecambahkan, 88 biji tumbuh normal. Daya kecambah benih tersebut adalah...", "o": ["100%", "88%", "8,8%", "12%"], "a": 1, "e": "88 / 100 x 100% = 88%."},
+  {"q": "Dormansi pada benih adalah keadaan ketika...", "o": ["benih hidup tetapi belum berkecambah meski kondisi lingkungan mendukung", "benih sudah mati", "benih berkecambah terlalu cepat", "benih berubah menjadi tunas"], "a": 0, "e": "Dormansi dapat dipatahkan antara lain dengan perendaman air hangat atau skarifikasi."},
+  {"q": "Media semai yang baik memiliki sifat...", "o": ["berbatu besar", "padat dan sangat liat", "tergenang air terus-menerus", "gembur, porous, dan kaya bahan organik"], "a": 3, "e": "Media gembur memudahkan perkecambahan dan perkembangan akar."},
+  {"q": "Pada cangkok, bagian batang yang dikerat dibungkus media lembap agar...", "o": ["tunas daun rontok", "batang memanjang tanpa akar", "tumbuh akar pada batang yang masih menempel pada pohon induk", "batang menjadi kering"], "a": 2, "e": "Pembungkus lembap merangsang pembentukan akar sebelum cabang dipotong."},
+  {"q": "Prinsip pengendalian hama terpadu (PHT) adalah...", "o": ["membiarkan hama sampai habis sendiri", "memadukan berbagai cara pengendalian dan menyemprot pestisida bila populasi hama melewati ambang ekonomi", "menyemprot pestisida terjadwal tanpa memantau", "memakai satu jenis pestisida sepanjang musim"], "a": 1, "e": "PHT menekan kerugian secara ekonomis dan ramah lingkungan."},
+  {"q": "Hama utama pada tanaman padi yang mengisap cairan batang dan dapat menyebabkan hopperburn adalah...", "o": ["lalat buah pada mangga", "ulat grayak pada jagung saja", "wereng coklat", "kutu daun pada cabai"], "a": 2, "e": "Wereng coklat mengisap cairan batang padi hingga rumpun mengering."},
+  {"q": "Pestisida nabati dapat dibuat dari...", "o": ["ekstrak tumbuhan seperti daun mimba", "oli bekas", "limbah plastik", "garam industri"], "a": 0, "e": "Bahan nabati mudah terurai dan relatif aman bagi lingkungan."},
+  {"q": "Laba-laba dan kumbang predator di sawah termasuk...", "o": ["gulma", "penyakit padi", "hama penting", "musuh alami yang memangsa hama"], "a": 3, "e": "Musuh alami menjaga populasi hama tetap seimbang."},
+  {"q": "Penyakit blas pada padi disebabkan oleh...", "o": ["jamur Pyricularia oryzae", "virus mozaik daun tembakau", "nematoda bintil akar", "bakteri Rhizobium"], "a": 0, "e": "Blas adalah penyakit jamur yang menimbulkan bercak berbentuk belah ketupat pada daun."},
+  {"q": "Gulma perlu dikendalikan karena...", "o": ["menghasilkan pupuk", "tidak berpengaruh pada tanaman", "bersaing dengan tanaman budidaya memperebutkan hara, air, dan cahaya", "selalu menambah hasil panen"], "a": 2, "e": "Persaingan dengan gulma menurunkan pertumbuhan dan hasil tanaman."},
+  {"q": "Padi sebaiknya dipanen ketika...", "o": ["daun baru muncul", "semua bulir masih hijau", "tanaman baru berbunga", "sekitar 90 sampai 95% bulir sudah menguning"], "a": 3, "e": "Panen terlalu awal menyebabkan banyak gabah hijau, terlalu lambat menambah kehilangan hasil."},
+  {"q": "Gabah yang akan disimpan sebaiknya dikeringkan hingga kadar air sekitar...", "o": ["30%", "14%", "5%", "40%"], "a": 1, "e": "Kadar air sekitar 14% aman untuk penyimpanan dan mencegah jamur."},
+  {"q": "Tujuan pengeringan gabah sebelum digiling adalah...", "o": ["menambah kandungan air", "menurunkan kadar air agar tidak berjamur dan mudah digiling", "mengubah rasa beras", "menambah bobot"], "a": 1, "e": "Kadar air rendah menghambat pertumbuhan jamur dan mengurangi beras patah."},
+  {"q": "Dari 100 kg gabah kering giling dihasilkan 62 kg beras. Rendemen gilingnya adalah...", "o": ["6,2%", "162%", "62%", "38%"], "a": 2, "e": "62 / 100 x 100% = 62%."},
+  {"q": "Sayuran daun sebaiknya dipanen pada pagi hari karena...", "o": ["suhu masih rendah sehingga lebih segar dan tidak cepat layu", "hasil panen lebih berat jika dipanen siang", "tidak ada hama pada pagi hari", "daun paling kering saat itu"], "a": 0, "e": "Suhu rendah memperlambat penguapan dan penurunan mutu."},
+  {"q": "Hormon tumbuhan yang mempercepat pematangan buah seperti pisang dan mangga adalah...", "o": ["giberelin penumbuh batang", "auksin yang menghambat akar", "sitokinin penunda penuaan", "etilen"], "a": 3, "e": "Etilen memicu pematangan buah klimakterik."},
+  {"q": "Contoh biaya tetap dalam usahatani adalah...", "o": ["pembelian pupuk", "sewa lahan dan penyusutan alat", "pembelian benih", "upah panen harian"], "a": 1, "e": "Biaya tetap tidak berubah mengikuti besar kecilnya produksi."},
+  {"q": "Produksi gabah 3.000 kg dijual dengan harga Rp5.000 per kg. Penerimaannya adalah...", "o": ["Rp150.000.000", "Rp1.500.000", "Rp15.000.000", "Rp600.000"], "a": 2, "e": "3.000 x 5.000 = Rp15.000.000."},
+  {"q": "Penerimaan Rp15.000.000 dan total biaya Rp9.000.000, maka keuntungan usahatani adalah...", "o": ["Rp6.000.000", "Rp24.000.000", "Rp135.000.000", "Rp1.666.667"], "a": 0, "e": "Keuntungan = penerimaan - total biaya = 15.000.000 - 9.000.000."},
+  {"q": "Penerimaan Rp15.000.000 dan total biaya Rp10.000.000. Nilai R/C ratio-nya adalah...", "o": ["0,67 sehingga usahatani layak", "1,5 sehingga usahatani rugi", "5 sehingga usahatani rugi", "1,5 sehingga usahatani layak"], "a": 3, "e": "R/C = 15 / 10 = 1,5; nilai lebih dari 1 berarti menguntungkan."},
+  {"q": "Subsistem agribisnis hulu meliputi kegiatan...", "o": ["penyuluhan konsumen", "penyediaan benih, pupuk, dan alat pertanian", "pengolahan hasil panen", "pemasaran hasil olahan"], "a": 1, "e": "Hulu menyediakan sarana produksi bagi usahatani."},
+  {"q": "Pengolahan gabah menjadi beras dan pemasarannya termasuk subsistem agribisnis...", "o": ["hilir", "usahatani saja", "hulu", "penunjang saja"], "a": 0, "e": "Pengolahan dan pemasaran hasil adalah subsistem hilir."}
+ ]
+}

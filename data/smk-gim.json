@@ -1,0 +1,87 @@
+{
+ "id": "smk-gim",
+ "title": "SMK Pengembangan Gim (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Teknologi Informasi"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Pengembangan Gim: dasar industri gim, desain gim, pemrograman logika gim, grafik dan animasi, audio, fisika dan AI sederhana, serta pengujian dan publikasi. Soal latihan orisinal: Dasar pengembangan gim dan game engine, Desain gim: mekanik, level, dan narasi, Pemrograman logika gim, Grafik 2D/3D dan animasi, Audio, fisika, dan kecerdasan buatan gim, Pengujian, publikasi, dan etika.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Dasar pengembangan gim dan game engine",
+   0
+  ],
+  [
+   "Desain gim: mekanik, level, dan narasi",
+   7
+  ],
+  [
+   "Pemrograman logika gim",
+   14
+  ],
+  [
+   "Grafik 2D/3D dan animasi",
+   21
+  ],
+  [
+   "Audio, fisika, dan kecerdasan buatan gim",
+   28
+  ],
+  [
+   "Pengujian, publikasi, dan etika",
+   35
+  ]
+ ],
+ "questions": [
+  {"q": "Perangkat lunak yang menyediakan kerangka kerja untuk render grafik, fisika, input, dan audio sehingga pengembang tidak perlu membuat semuanya dari nol disebut...", "o": ["basis data", "sistem operasi", "kompilator", "game engine"], "a": 3, "e": "Game engine adalah kerangka kerja terpadu untuk membangun gim."},
+  {"q": "Contoh game engine yang banyak dipakai pengembang gim, termasuk pelajar, adalah...", "o": ["Photoshop dan Illustrator", "Wireshark dan Nmap", "Unity dan Godot", "Microsoft Excel dan Word"], "a": 2, "e": "Unity dan Godot adalah engine gim; lainnya aplikasi perkantoran, desain, atau jaringan."},
+  {"q": "Tahap awal dalam siklus pengembangan gim, saat ide dasar, genre, dan target pemain ditentukan, disebut...", "o": ["pra-produksi (konsep)", "pasca-rilis", "pengujian beta", "pemasaran ulang"], "a": 0, "e": "Pra-produksi memuat konsep, riset, dan perencanaan sebelum produksi."},
+  {"q": "Dokumen yang memuat uraian lengkap tentang konsep, aturan, karakter, level, dan mekanik sebuah gim disebut...", "o": ["Surat Perintah Kerja", "Game Design Document (GDD)", "Laporan keuangan", "Kartu stok"], "a": 1, "e": "GDD menjadi acuan seluruh tim selama pengembangan."},
+  {"q": "Gim yang dimainkan di ponsel pintar termasuk platform...", "o": ["web 3D saja", "arkade", "mobile", "konsol rumah"], "a": 2, "e": "Gim di ponsel dan tablet dikelompokkan sebagai platform mobile."},
+  {"q": "Bahasa pemrograman yang menjadi bahasa skrip utama pada Unity adalah...", "o": ["COBOL", "Assembly", "Pascal", "C#"], "a": 3, "e": "Skrip Unity ditulis dengan C#."},
+  {"q": "Gim bergenre platformer, seperti karakter yang berlari dan melompat antar-pijakan, merupakan contoh pengelompokan gim berdasarkan...", "o": ["bahasa pemrograman", "genre", "jenis lisensi", "jumlah polygon"], "a": 1, "e": "Genre mengelompokkan gim berdasarkan gaya dan mekanik permainan."},
+  {"q": "Aturan dan tindakan dasar yang dilakukan pemain untuk berinteraksi dengan gim, seperti melompat atau menembak, disebut...", "o": ["mekanik gim (game mechanics)", "resolusi layar", "bitrate", "frame buffer"], "a": 0, "e": "Mekanik adalah aksi dan aturan inti yang membentuk permainan."},
+  {"q": "Rangkaian tindakan utama yang diulang-ulang pemain selama bermain, misalnya bertarung, mengumpulkan sumber daya, lalu meningkatkan senjata, disebut...", "o": ["memory leak", "core loop", "garbage collection", "render loop saja"], "a": 1, "e": "Core loop adalah siklus aksi inti yang membuat pemain terus bermain."},
+  {"q": "Level gim yang baik umumnya menaikkan kesulitan secara bertahap supaya pemain...", "o": ["belajar mekanik baru tanpa merasa frustrasi", "tidak perlu belajar apa pun", "selalu menang tanpa usaha", "langsung dihadapkan pada tantangan tersulit"], "a": 0, "e": "Kurva kesulitan yang landai menjaga keseimbangan antara tantangan dan kemampuan pemain."},
+  {"q": "Cerita yang diceritakan lewat latar, dialog, dan peristiwa dalam gim disebut...", "o": ["debugging", "optimasi", "narasi (naratif)", "kompresi tekstur"], "a": 2, "e": "Narasi adalah unsur cerita yang melatarbelakangi permainan."},
+  {"q": "Papan sketsa berurutan yang dipakai merancang alur adegan atau cutscene sebelum dibuat sungguhan disebut...", "o": ["flowchart basis data", "wireframe jaringan", "sprite sheet", "storyboard"], "a": 3, "e": "Storyboard menggambarkan urutan visual adegan secara kasar."},
+  {"q": "Gim sederhana dengan aturan mudah dipelajari tetapi sulit dikuasai biasanya dinilai punya desain...", "o": ["terlalu rumit", "membosankan", "tidak punya tujuan", "mudah dimainkan namun punya kedalaman"], "a": 3, "e": "Mudah dipelajari dan sulit dikuasai adalah ciri desain yang baik."},
+  {"q": "Elemen antarmuka yang menampilkan nyawa, skor, dan peta mini di layar saat bermain disebut...", "o": ["HUD (Heads-Up Display)", "BIOS", "kernel", "firewall"], "a": 0, "e": "HUD menampilkan informasi permainan secara langsung kepada pemain."},
+  {"q": "Pada gim, fungsi yang dipanggil di setiap frame untuk memperbarui logika, seperti pergerakan, umumnya disebut...", "o": ["Install", "Update (game loop)", "Setup saja", "Destroy"], "a": 1, "e": "Update dijalankan tiap frame sehingga gerak dan logika diperbarui terus-menerus."},
+  {"q": "Gim berjalan pada 60 FPS. Waktu yang tersedia untuk memproses satu frame kira-kira...", "o": ["60 milidetik", "1 detik", "16,7 milidetik", "100 milidetik"], "a": 2, "e": "Satu detik dibagi 60 frame sehingga sekitar 16,7 ms per frame."},
+  {"q": "Karakter bergerak dengan kecepatan 4 satuan per detik. Posisi awal x = 3. Setelah 0,5 detik, posisi x menjadi...", "o": ["11", "3,5", "7", "5"], "a": 3, "e": "x = 3 + 4 x 0,5 = 5."},
+  {"q": "Agar kecepatan gerak karakter sama pada komputer yang FPS-nya berbeda, perpindahan sebaiknya dikalikan dengan...", "o": ["delta time", "nomor frame", "volume suara", "jumlah piksel layar"], "a": 0, "e": "Delta time adalah selang waktu antar-frame sehingga gerak tidak bergantung FPS."},
+  {"q": "Variabel bertipe boolean pada gim, misalnya isGameOver, paling tepat berisi nilai...", "o": ["gambar sprite", "nama pemain saja", "true atau false", "angka desimal"], "a": 2, "e": "Boolean hanya bernilai benar atau salah."},
+  {"q": "Kode berikut: jika nyawa kurang dari atau sama dengan 0 maka tampilkan layar Game Over. Struktur yang dipakai adalah...", "o": ["perulangan for", "percabangan if", "rekursi tak hingga", "array dua dimensi"], "a": 1, "e": "Percabangan if menjalankan perintah bila kondisi terpenuhi."},
+  {"q": "Skor awal 0. Setiap koin menambah 10 poin dan pemain mengambil 7 koin, lalu terkena penalti 15 poin. Skor akhirnya...", "o": ["85", "55", "70", "40"], "a": 1, "e": "7 x 10 = 70; 70 - 15 = 55."},
+  {"q": "Gambar 2D yang menggambarkan karakter atau objek dan digerakkan di layar pada gim 2D disebut...", "o": ["shader program", "bytecode", "mesh 3D", "sprite"], "a": 3, "e": "Sprite adalah gambar 2D untuk karakter atau objek gim."},
+  {"q": "Kumpulan frame animasi karakter yang digabung menjadi satu gambar besar disebut...", "o": ["height map", "navmesh", "sprite sheet", "heap"], "a": 2, "e": "Sprite sheet memuat banyak frame dalam satu berkas gambar."},
+  {"q": "Layar beresolusi 1920 x 1080 memiliki jumlah piksel total...", "o": ["2.073.600", "1.080.000", "3.000.000", "1.920.000"], "a": 0, "e": "1920 x 1080 = 2.073.600 piksel."},
+  {"q": "Model 3D tersusun dari titik (vertex), garis, dan bidang segitiga yang bersama-sama membentuk...", "o": ["bitmap saja", "mesh (jaring poligon)", "waveform", "texture atlas saja"], "a": 1, "e": "Mesh adalah kumpulan vertex dan poligon pembentuk objek 3D."},
+  {"q": "Gambar yang ditempelkan pada permukaan model 3D untuk memberi warna dan detail disebut...", "o": ["rigging", "collider", "trigger", "tekstur"], "a": 3, "e": "Tekstur membungkus permukaan model dengan gambar."},
+  {"q": "Pada animasi 3D karakter, kerangka tulang yang dipasang agar model dapat digerakkan disebut...", "o": ["rig (skeleton)", "asset bundle", "script", "prefab"], "a": 0, "e": "Rigging memasang tulang virtual yang menggerakkan mesh."},
+  {"q": "Format gambar yang mendukung transparansi sehingga cocok untuk sprite adalah...", "o": ["BMP polos tanpa alfa", "DOC", "PNG", "JPG"], "a": 2, "e": "PNG mendukung kanal alfa untuk latar transparan."},
+  {"q": "Pengaturan yang membuat suara terdengar lebih keras ketika pemain mendekati sumber suara dalam dunia 3D disebut...", "o": ["kompresi gambar", "tweening warna", "anti-aliasing", "audio spasial (3D sound)"], "a": 3, "e": "Audio spasial memperhitungkan jarak dan arah sumber suara."},
+  {"q": "Komponen yang mendefinisikan bentuk benda untuk mendeteksi tabrakan dalam gim disebut...", "o": ["collider", "sprite", "prefab", "animator"], "a": 0, "e": "Collider menentukan area tabrakan benda dalam mesin fisika."},
+  {"q": "Komponen fisika yang membuat benda dipengaruhi gravitasi dan gaya, seperti pada Unity, adalah...", "o": ["Audio Listener", "Rigidbody", "Canvas", "Light"], "a": 1, "e": "Rigidbody mengaktifkan simulasi fisika pada objek."},
+  {"q": "Karakter musuh yang berpatroli lalu mengejar pemain ketika terlihat termasuk penerapan...", "o": ["enkripsi data", "kompresi video", "AI (kecerdasan buatan) gim", "pengalamatan IP"], "a": 2, "e": "AI gim mengatur perilaku karakter non-pemain."},
+  {"q": "Model AI sederhana dengan keadaan seperti patroli, mengejar, dan menyerang, yang berpindah berdasarkan kondisi, disebut...", "o": ["hash table", "finite state machine", "bubble sort", "pipeline render"], "a": 1, "e": "Finite state machine mengatur perpindahan antar-keadaan perilaku."},
+  {"q": "Efek suara tombol atau ledakan pendek umumnya diberi istilah...", "o": ["SFX (sound effect)", "BGM", "midi", "voice-over"], "a": 0, "e": "SFX adalah efek suara pendek, sedangkan BGM adalah musik latar."},
+  {"q": "Musik yang diputar terus-menerus sebagai latar suasana gim disebut...", "o": ["patch", "SFX", "foley", "BGM (background music)"], "a": 3, "e": "BGM mendukung suasana tanpa mengikuti aksi tertentu."},
+  {"q": "Pengujian gim untuk menemukan kesalahan atau bug sebelum dirilis disebut...", "o": ["optimasi SEO", "rendering ulang", "QA (quality assurance) testing", "rigging"], "a": 2, "e": "QA memeriksa gim agar bug ditemukan dan diperbaiki sebelum rilis."},
+  {"q": "Versi gim yang diuji sejumlah kecil pemain terpilih sebelum rilis resmi sering disebut...", "o": ["gold master pasca-rilis", "beta test", "alpha final", "patch note"], "a": 1, "e": "Beta test melibatkan pemain luar untuk mendapat umpan balik."},
+  {"q": "Pembaruan kecil yang dirilis setelah gim rilis untuk memperbaiki bug disebut...", "o": ["concept art", "storyboard", "patch", "prototype"], "a": 2, "e": "Patch berisi perbaikan atau penyesuaian setelah rilis."},
+  {"q": "Gim yang membuat tampilan lambat dan patah-patah pada ponsel lama sebaiknya diperbaiki dengan...", "o": ["menaikkan resolusi semua tekstur", "menambah jumlah efek partikel", "menambah banyak objek di layar", "optimasi performa seperti mengurangi poligon dan ukuran tekstur"], "a": 3, "e": "Mengurangi beban render menaikkan FPS pada perangkat terbatas."},
+  {"q": "Mengambil karakter dan musik milik pihak lain untuk gim sendiri tanpa izin merupakan pelanggaran...", "o": ["hak cipta", "aturan lalu lintas", "pajak penghasilan", "standar K3"], "a": 0, "e": "Karya orisinal dilindungi hak cipta dan memerlukan izin atau lisensi."},
+  {"q": "Pemberian label usia pada gim bertujuan untuk...", "o": ["mempercepat render", "menyesuaikan konten dengan kelompok usia pemain", "menaikkan harga gim", "mengurangi ukuran berkas"], "a": 1, "e": "Klasifikasi usia membantu orang tua dan pemain memilih gim sesuai kedewasaan."},
+  {"q": "Platform distribusi gim digital tempat pengembang mengunggah dan menjual gim, misalnya...", "o": ["Notepad", "Microsoft Visio", "Steam atau Google Play", "WhatsApp Web"], "a": 2, "e": "Steam dan Google Play adalah toko distribusi gim."}
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "smk-kuliner",
+ "title": "SMK Kuliner (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Pariwisata"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Kuliner: K3 dan sanitasi dapur, alat dan teknik potong, metode memasak, stock dan saus, pastry dan bakery, serta costing, menu, dan penyajian. Soal latihan orisinal: K3, higiene, dan sanitasi dapur, Alat dapur dan teknik potong, Metode memasak, Stock, saus, dan sup, Pastry, bakery, dan penyajian, Costing, menu, dan kewirausahaan kuliner.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "K3, higiene, dan sanitasi dapur",
+   0
+  ],
+  [
+   "Alat dapur dan teknik potong",
+   7
+  ],
+  [
+   "Metode memasak",
+   14
+  ],
+  [
+   "Stock, saus, dan sup",
+   21
+  ],
+  [
+   "Pastry, bakery, dan penyajian",
+   28
+  ],
+  [
+   "Costing, menu, dan kewirausahaan kuliner",
+   35
+  ]
+ ],
+ "questions": [
+  {"q": "Rentang suhu yang disebut danger zone, tempat bakteri berkembang pesat pada makanan, adalah kira-kira...", "o": ["minus 20 sampai minus 5 derajat Celsius", "0 sampai minus 10 derajat Celsius", "5 sampai 60 derajat Celsius", "70 sampai 100 derajat Celsius"], "a": 2, "e": "Bakteri paling cepat berkembang pada suhu sekitar 5 sampai 60 derajat."},
+  {"q": "Pemindahan bakteri dari bahan mentah ke makanan matang lewat talenan atau pisau yang sama disebut...", "o": ["pasteurisasi", "karamelisasi", "fermentasi", "kontaminasi silang"], "a": 3, "e": "Alat yang tidak dipisah menyebarkan kuman."},
+  {"q": "Sistem pengendalian bahaya pangan yang menetapkan titik kendali kritis disebut...", "o": ["FIFO", "HACCP", "SOP", "FEFO"], "a": 1, "e": "HACCP adalah Hazard Analysis and Critical Control Points."},
+  {"q": "Koki wajib mencuci tangan dengan sabun selama minimal sekitar...", "o": ["20 detik", "5 detik", "2 detik", "1 detik"], "a": 0, "e": "Waktu 20 detik cukup menghilangkan kuman dengan sabun."},
+  {"q": "Pada penyimpanan bahan, prinsip FIFO artinya...", "o": ["bahan dipakai sesuka hati", "bahan baru dipakai lebih dulu", "bahan mahal dipakai dahulu", "bahan yang masuk lebih dulu dipakai lebih dulu"], "a": 3, "e": "First In First Out mengurangi bahan terbuang."},
+  {"q": "Daging mentah di kulkas sebaiknya diletakkan di rak paling bawah agar...", "o": ["lebih mudah dilihat", "cepat basi", "cairannya tidak menetes ke makanan lain", "lebih dingin saja"], "a": 2, "e": "Cairan daging mentah dapat mencemari bahan di bawahnya."},
+  {"q": "Warna talenan yang lazim untuk daging mentah adalah...", "o": ["hijau", "merah", "kuning untuk sayur", "putih untuk semua"], "a": 1, "e": "Kode warna merah dipakai untuk daging mentah agar tidak tertukar."},
+  {"q": "Potongan sayur berbentuk batang korek api dengan ukuran sekitar 3 x 3 x 50 mm disebut...", "o": ["julienne", "mirepoix", "brunoise", "chiffonade"], "a": 0, "e": "Julienne berbentuk batang tipis panjang."},
+  {"q": "Potongan dadu sangat kecil sekitar 3 mm disebut...", "o": ["brunoise", "paysanne", "batonnet", "julienne"], "a": 0, "e": "Brunoise berupa kubus kecil sekitar 3 mm."},
+  {"q": "Potongan daun seperti basil atau selada menjadi irisan tipis memanjang disebut...", "o": ["dicing besar", "julienne", "chiffonade", "mincing"], "a": 2, "e": "Chiffonade dilakukan dengan menggulung daun lalu mengiris tipis."},
+  {"q": "Pisau yang paling serbaguna di dapur untuk memotong dan mencincang adalah...", "o": ["butter knife", "bread knife", "boning knife", "chef's knife"], "a": 3, "e": "Chef's knife berbilah lebar dan serbaguna."},
+  {"q": "Pisau yang tumpul justru lebih berbahaya karena...", "o": ["lebih berat", "memerlukan tekanan lebih sehingga mudah tergelincir", "lebih mahal", "bilahnya lebih panjang"], "a": 1, "e": "Tekanan besar menambah risiko tergelincir."},
+  {"q": "Alat yang dipakai untuk mengasah bilah pisau agar tajam kembali adalah...", "o": ["sharpening stone atau honing steel", "spatula", "colander", "whisk"], "a": 0, "e": "Batu asah atau honing steel menajamkan bilah."},
+  {"q": "Alat dapur untuk mengocok telur, krim, atau adonan cair supaya mengembang adalah...", "o": ["tongs", "whisk", "zester", "ladle"], "a": 1, "e": "Whisk memasukkan udara ke adonan."},
+  {"q": "Memasak sayuran sebentar dalam air mendidih lalu segera direndam air es disebut...", "o": ["braising", "grilling", "poaching", "blanching"], "a": 3, "e": "Blanching mempertahankan warna dan kerenyahan."},
+  {"q": "Memasak bahan dengan sedikit lemak dengan api besar dan cepat sambil diaduk disebut...", "o": ["baking", "boiling", "sauteing", "steaming"], "a": 2, "e": "Sauteing menggunakan sedikit minyak dengan api tinggi."},
+  {"q": "Metode memasak daging yang disear dulu lalu dimasak lambat dalam cairan tertutup disebut...", "o": ["deep frying", "poaching", "braising", "broiling"], "a": 2, "e": "Braising mengempukkan daging berserat kasar."},
+  {"q": "Memasak bahan dengan cairan di bawah titik didih (sekitar 70 sampai 85 derajat) disebut...", "o": ["deep frying", "roasting", "searing", "poaching"], "a": 3, "e": "Poaching dilakukan dalam cairan hangat, tidak mendidih."},
+  {"q": "Memasak bahan dengan uap air panas disebut...", "o": ["steaming", "grilling", "roasting", "frying"], "a": 0, "e": "Steaming memasak dengan uap tanpa merendam bahan."},
+  {"q": "Reaksi pencoklatan pada permukaan daging yang membentuk rasa gurih disebut reaksi...", "o": ["fermentasi", "Maillard", "hidrolisis", "oksidasi lemak"], "a": 1, "e": "Reaksi Maillard terjadi antara gula dan asam amino pada suhu tinggi."},
+  {"q": "Metode memasak dengan panas kering dari oven pada permukaan bahan disebut...", "o": ["poaching", "steaming", "blanching", "roasting atau baking"], "a": 3, "e": "Panas kering oven mematangkan dan mencoklatkan."},
+  {"q": "Cairan hasil rebusan tulang dan sayuran yang menjadi dasar sup dan saus disebut...", "o": ["stock (kaldu)", "emulsi", "syrup", "coulis"], "a": 0, "e": "Stock adalah dasar rasa untuk banyak masakan."},
+  {"q": "Saus induk (mother sauce) yang berbahan dasar susu dan roux putih adalah...", "o": ["espagnole", "tomat", "bechamel", "hollandaise"], "a": 2, "e": "Bechamel dibuat dari susu dan roux putih."},
+  {"q": "Saus induk berbasis kaldu cokelat dan roux cokelat adalah...", "o": ["veloute", "espagnole", "bechamel", "hollandaise"], "a": 1, "e": "Espagnole memakai kaldu cokelat."},
+  {"q": "Campuran tepung dan lemak dalam jumlah sama yang dipakai untuk mengentalkan saus disebut...", "o": ["roux", "beurre manie dingin", "glaze", "slurry"], "a": 0, "e": "Roux dimasak dari lemak dan tepung."},
+  {"q": "Saus hollandaise tergolong...", "o": ["reduksi anggur", "kaldu bening", "roux cokelat", "emulsi kuning telur dan mentega cair"], "a": 3, "e": "Hollandaise adalah emulsi hangat kuning telur dan mentega."},
+  {"q": "Pengentalan dengan campuran tepung maizena dan air dingin disebut...", "o": ["roux", "slurry", "reduction", "infusion"], "a": 1, "e": "Slurry ditambahkan ke cairan panas untuk mengentalkan."},
+  {"q": "Sup bening yang dibuat dengan mengendapkan kotoran memakai putih telur disebut...", "o": ["veloute", "bisque", "consomme", "chowder"], "a": 2, "e": "Consomme jernih setelah proses klarifikasi."},
+  {"q": "Fungsi ragi (yeast) pada adonan roti adalah...", "o": ["menghasilkan gas CO2 sehingga adonan mengembang", "memberi rasa asam saja", "menurunkan suhu", "mengeraskan adonan"], "a": 0, "e": "Fermentasi ragi menghasilkan gas yang menaikkan adonan."},
+  {"q": "Pengocokan mentega dan gula hingga lembut dan pucat dalam pembuatan kue disebut...", "o": ["proofing", "folding", "creaming", "kneading"], "a": 2, "e": "Creaming memasukkan udara ke campuran lemak dan gula."},
+  {"q": "Gluten terbentuk dari...", "o": ["ragi dan garam", "protein tepung terigu dan air yang diuleni", "lemak dan susu", "gula dan telur"], "a": 1, "e": "Gluten memberi elastisitas adonan."},
+  {"q": "Pengembangan adonan roti pada tahap akhir sebelum dipanggang disebut...", "o": ["glazing", "piping", "blanching", "proofing"], "a": 3, "e": "Proofing memberi waktu adonan mengembang."},
+  {"q": "Pembuatan adonan dengan melipat pelan-pelan agar udara tidak hilang disebut...", "o": ["beating", "pounding", "mashing", "folding"], "a": 3, "e": "Folding menjaga adonan tetap ringan."},
+  {"q": "Hidangan pembuka dalam urutan sajian menu Eropa disebut...", "o": ["main course", "petit four", "appetizer", "dessert"], "a": 2, "e": "Appetizer disajikan di awal sebelum hidangan utama."},
+  {"q": "Prinsip penyajian makanan yang menarik antara lain...", "o": ["warna seimbang, porsi tepat, dan rapi", "piring sangat kotor", "porsi selalu sangat besar", "garnish menutupi makanan"], "a": 0, "e": "Tata sajian menekankan kerapian dan keseimbangan visual."},
+  {"q": "Resep 4 porsi memerlukan 200 g daging. Untuk 10 porsi diperlukan daging sebanyak...", "o": ["2000 g", "500 g", "800 g", "400 g"], "a": 1, "e": "200 g / 4 x 10 = 500 g."},
+  {"q": "Biaya bahan satu porsi Rp12.000 dan harga jual Rp40.000. Persentase food cost...", "o": ["40%", "12%", "30%", "70%"], "a": 2, "e": "12.000 / 40.000 x 100 = 30%."},
+  {"q": "Biaya bahan satu porsi Rp9.000 dengan food cost target 30%. Harga jual yang ditetapkan...", "o": ["Rp3.000", "Rp18.000", "Rp27.000", "Rp30.000"], "a": 3, "e": "9.000 / 0,30 = 30.000."},
+  {"q": "Perbandingan berat bahan matang terhadap bahan mentah disebut...", "o": ["yield", "overhead", "margin", "break even"], "a": 0, "e": "Yield menunjukkan hasil siap pakai dari bahan baku."},
+  {"q": "Dokumen yang memuat bahan, takaran, dan langkah memasak yang dibakukan untuk menjaga mutu disebut...", "o": ["struk", "standard recipe", "invoice", "kuitansi"], "a": 1, "e": "Resep standar menjaga konsistensi rasa dan biaya."},
+  {"q": "Menu yang disusun dan dijual dengan harga tetap per paket disebut...", "o": ["a la carte", "buffet tanpa harga", "menu rahasia", "set menu (table d'hote)"], "a": 3, "e": "Set menu menyajikan beberapa hidangan dengan satu harga."},
+  {"q": "Dalam usaha kuliner, titik impas (break even point) adalah kondisi saat...", "o": ["tidak ada penjualan", "keuntungan sangat besar", "pendapatan sama dengan total biaya", "rugi terus"], "a": 2, "e": "BEP berarti tidak untung dan tidak rugi."}
+ ]
+}
