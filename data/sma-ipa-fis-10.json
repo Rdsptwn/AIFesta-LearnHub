@@ -1,0 +1,71 @@
+{
+ "id": "sma-ipa-fis-10",
+ "title": "SMA Fisika kelas 10 (32 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA"
+ ],
+ "kelas": [
+  10
+ ],
+ "desc": "Fisika untuk jurusan IPA: mekanika, fluida, termodinamika, gelombang, listrik, magnet, dan fisika modern dasar. Soal latihan orisinal: Besaran, satuan, dan pengukuran, Vektor, Kinematika gerak lurus dan melingkar, Hukum Newton, Usaha dan energi.",
+ "minutes": 42,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Besaran, satuan, dan pengukuran",
+   0
+  ],
+  [
+   "Vektor",
+   6
+  ],
+  [
+   "Kinematika gerak lurus dan melingkar",
+   11
+  ],
+  [
+   "Hukum Newton",
+   20
+  ],
+  [
+   "Usaha dan energi",
+   27
+  ]
+ ],
+ "questions": [
+  {"q": "Satuan SI untuk besaran massa adalah...", "o": ["newton", "ton", "kilogram", "gram"], "a": 2, "e": "Dalam sistem SI satuan massa adalah kilogram (kg)."},
+  {"q": "Berikut ini yang termasuk besaran pokok adalah...", "o": ["Panjang", "Luas", "Gaya", "Kecepatan"], "a": 0, "e": "Panjang adalah besaran pokok; kecepatan, gaya, dan luas adalah besaran turunan."},
+  {"q": "Dimensi dari kecepatan adalah...", "o": ["ML⁻¹T", "LT⁻¹", "LT⁻²", "MLT⁻¹"], "a": 1, "e": "Kecepatan = panjang / waktu, sehingga dimensinya L T⁻¹."},
+  {"q": "Pada pengukuran dengan jangka sorong, skala utama menunjukkan 2,3 cm dan skala nonius yang berimpit adalah skala ke-7 (ketelitian 0,1 mm). Hasil pengukurannya adalah...", "o": ["2,77 cm", "2,30 cm", "2,73 cm", "2,37 cm"], "a": 3, "e": "2,3 cm + 7 x 0,01 cm = 2,37 cm."},
+  {"q": "Banyaknya angka penting pada bilangan 0,00250 adalah...", "o": ["2", "3", "6", "5"], "a": 1, "e": "Nol di depan tidak dihitung, nol di belakang angka 5 dihitung: 2, 5, 0 sehingga 3 angka penting."},
+  {"q": "Satuan newton (N) jika dinyatakan dalam satuan pokok SI adalah...", "o": ["kg m/s", "kg/(m s²)", "kg m²/s²", "kg m/s²"], "a": 3, "e": "F = m a sehingga satuannya kg x m/s²."},
+  {"q": "Dua gaya masing-masing 3 N dan 4 N saling tegak lurus. Besar resultan keduanya adalah...", "o": ["12 N", "7 N", "5 N", "1 N"], "a": 2, "e": "R = √(3² + 4²) = 5 N."},
+  {"q": "Dua gaya 8 N dan 6 N bekerja pada satu titik dengan arah berlawanan. Resultannya adalah...", "o": ["2 N", "10 N", "14 N", "48 N"], "a": 0, "e": "Arah berlawanan dikurangkan: 8 - 6 = 2 N."},
+  {"q": "Vektor gaya 10 N membentuk sudut 30° terhadap sumbu x positif. Komponen vektor pada sumbu x adalah...", "o": ["10√3 N", "5 N", "5√3 N", "10 N"], "a": 2, "e": "Fx = 10 cos 30° = 10 x ½√3 = 5√3 N."},
+  {"q": "Dua vektor sama besar 5 N membentuk sudut 60°. Besar resultannya adalah...", "o": ["5 N", "10 N", "5√2 N", "5√3 N"], "a": 3, "e": "R = √(25 + 25 + 2 x 25 x cos 60°) = √75 = 5√3 N."},
+  {"q": "Dua gaya 5 N dan 12 N bekerja pada satu titik. Besar resultan yang TIDAK mungkin adalah...", "o": ["17 N", "20 N", "7 N", "10 N"], "a": 1, "e": "Resultan berada di antara 12 - 5 = 7 N dan 12 + 5 = 17 N, sehingga 20 N tidak mungkin."},
+  {"q": "Kecepatan 72 km/jam jika dinyatakan dalam m/s sama dengan...", "o": ["20 m/s", "7,2 m/s", "72 m/s", "259 m/s"], "a": 0, "e": "72 x 1000 / 3600 = 20 m/s."},
+  {"q": "Sebuah mobil mula-mula diam lalu dipercepat 2 m/s² selama 5 s. Kecepatan akhirnya adalah...", "o": ["2,5 m/s", "7 m/s", "25 m/s", "10 m/s"], "a": 3, "e": "v = v0 + at = 0 + 2 x 5 = 10 m/s."},
+  {"q": "Benda bergerak dengan kecepatan awal 4 m/s dan percepatan tetap 2 m/s². Jarak yang ditempuh dalam 3 s pertama adalah...", "o": ["12 m", "18 m", "21 m", "10 m"], "a": 2, "e": "s = v0 t + ½ a t² = 4 x 3 + ½ x 2 x 9 = 21 m."},
+  {"q": "Sebuah batu dijatuhkan bebas dari ketinggian 45 m (g = 10 m/s²). Waktu yang diperlukan untuk mencapai tanah adalah...", "o": ["3 s", "2 s", "4,5 s", "9 s"], "a": 0, "e": "h = ½ g t² sehingga t = √(2 x 45 / 10) = 3 s."},
+  {"q": "Bola dilempar vertikal ke atas dengan kecepatan awal 20 m/s (g = 10 m/s²). Tinggi maksimum yang dicapai adalah...", "o": ["30 m", "20 m", "10 m", "40 m"], "a": 1, "e": "h = v0² / 2g = 400 / 20 = 20 m."},
+  {"q": "Sebuah sepeda motor bergerak 20 m/s lalu direm dengan perlambatan tetap 5 m/s² hingga berhenti. Jarak pengereman adalah...", "o": ["80 m", "20 m", "100 m", "40 m"], "a": 3, "e": "s = v0² / 2a = 400 / 10 = 40 m."},
+  {"q": "Mobil A bergerak 20 m/s mengejar mobil B yang bergerak 10 m/s pada lintasan lurus yang sama. Mula-mula A berada 50 m di belakang B. A akan menyusul B setelah...", "o": ["10 s", "5 s", "50 s", "2,5 s"], "a": 1, "e": "Kecepatan relatif 10 m/s, jarak 50 m, sehingga t = 50 / 10 = 5 s."},
+  {"q": "Pada grafik kecepatan terhadap waktu (v-t), perpindahan benda sama dengan...", "o": ["panjang garis grafik", "titik potong sumbu v", "luas daerah di bawah grafik", "kemiringan grafik"], "a": 2, "e": "Integral kecepatan terhadap waktu adalah perpindahan, yaitu luas di bawah grafik v-t."},
+  {"q": "Sebuah benda bergerak melingkar beraturan dengan jari-jari 0,5 m dan frekuensi 2 Hz. Kelajuan linearnya adalah...", "o": ["2π m/s", "4π m/s", "π m/s", "π/2 m/s"], "a": 0, "e": "v = 2π f R = 2π x 2 x 0,5 = 2π m/s."},
+  {"q": "Penumpang bus terdorong ke depan ketika bus mengerem mendadak. Peristiwa ini dijelaskan oleh...", "o": ["Hukum Gravitasi Newton", "Hukum I Newton (kelembaman)", "Hukum III Newton", "Hukum II Newton"], "a": 1, "e": "Tubuh cenderung mempertahankan keadaan geraknya, yaitu kelembaman."},
+  {"q": "Gaya 20 N bekerja pada benda bermassa 5 kg di bidang datar licin. Percepatan benda adalah...", "o": ["15 m/s²", "100 m/s²", "4 m/s²", "0,25 m/s²"], "a": 2, "e": "a = F/m = 20 / 5 = 4 m/s²."},
+  {"q": "Sebuah buku diam di atas meja. Pasangan gaya aksi-reaksi menurut Hukum III Newton adalah...", "o": ["gaya buku menekan meja dan gaya meja menahan buku", "berat buku dan gaya normal pada buku", "gaya normal dan gaya gesek", "berat buku dan gaya gravitasi bumi pada meja"], "a": 0, "e": "Aksi-reaksi bekerja pada dua benda berbeda: buku pada meja dan meja pada buku."},
+  {"q": "Seseorang bermassa 50 kg berada dalam lift yang bergerak naik dengan percepatan 2 m/s² (g = 10 m/s²). Gaya normal lantai lift pada orang tersebut adalah...", "o": ["100 N", "400 N", "500 N", "600 N"], "a": 3, "e": "N - mg = ma sehingga N = 50 x (10 + 2) = 600 N."},
+  {"q": "Balok 10 kg di lantai datar kasar (koefisien gesek kinetik 0,2) ditarik gaya mendatar 50 N (g = 10 m/s²). Percepatan balok adalah...", "o": ["3 m/s²", "4 m/s²", "5 m/s²", "2 m/s²"], "a": 0, "e": "Gaya gesek = 0,2 x 100 = 20 N; a = (50 - 20) / 10 = 3 m/s²."},
+  {"q": "Balok meluncur pada bidang miring licin dengan sudut 30° terhadap horizontal (g = 10 m/s²). Percepatan balok adalah...", "o": ["10 m/s²", "2,5 m/s²", "5√3 m/s²", "5 m/s²"], "a": 3, "e": "a = g sin 30° = 10 x ½ = 5 m/s²."},
+  {"q": "Dua beban bermassa 3 kg dan 2 kg digantung pada ujung-ujung tali yang melewati katrol licin (g = 10 m/s²). Tegangan tali adalah...", "o": ["20 N", "30 N", "24 N", "50 N"], "a": 2, "e": "a = (3 - 2) x 10 / 5 = 2 m/s²; T = 3 x (10 - 2) = 24 N."},
+  {"q": "Gaya 20 N menarik benda sejauh 5 m dengan arah gaya membentuk sudut 60° terhadap perpindahan. Usaha yang dilakukan adalah...", "o": ["86,6 J", "50 J", "100 J", "10 J"], "a": 1, "e": "W = F s cos 60° = 20 x 5 x ½ = 50 J."},
+  {"q": "Energi kinetik benda bermassa 2 kg yang bergerak dengan kecepatan 10 m/s adalah...", "o": ["50 J", "200 J", "100 J", "20 J"], "a": 2, "e": "Ek = ½ m v² = ½ x 2 x 100 = 100 J."},
+  {"q": "Sebuah mesin melakukan usaha 3000 J selama 1 menit. Daya mesin tersebut adalah...", "o": ["180 W", "3000 W", "500 W", "50 W"], "a": 3, "e": "P = W/t = 3000 / 60 = 50 W."},
+  {"q": "Bola dijatuhkan tanpa kecepatan awal dari ketinggian 20 m (g = 10 m/s², hambatan udara diabaikan). Kecepatan bola saat tiba di tanah adalah...", "o": ["40 m/s", "20 m/s", "200 m/s", "10 m/s"], "a": 1, "e": "Ep berubah menjadi Ek: v = √(2gh) = √400 = 20 m/s."},
+  {"q": "Benda 4 kg mengalami penambahan kecepatan dari 2 m/s menjadi 6 m/s. Usaha total yang bekerja pada benda adalah...", "o": ["64 J", "16 J", "128 J", "32 J"], "a": 0, "e": "W = ΔEk = ½ x 4 x (36 - 4) = 64 J."}
+ ]
+}

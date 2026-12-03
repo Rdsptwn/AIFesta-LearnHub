@@ -1,0 +1,75 @@
+{
+ "id": "sma-ipa-kim-12",
+ "title": "SMA Kimia kelas 12 (32 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA"
+ ],
+ "kelas": [
+  12
+ ],
+ "desc": "Kimia untuk jurusan IPA: struktur atom, ikatan, stoikiometri, termokimia, kesetimbangan, asam basa, elektrokimia, dan kimia organik. Soal latihan orisinal: Sifat koligatif larutan, Elektrokimia, Kimia unsur, Polimer, Biomolekul, Benzena dan turunannya.",
+ "minutes": 42,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Sifat koligatif larutan",
+   0
+  ],
+  [
+   "Elektrokimia",
+   5
+  ],
+  [
+   "Kimia unsur",
+   12
+  ],
+  [
+   "Polimer",
+   17
+  ],
+  [
+   "Biomolekul",
+   21
+  ],
+  [
+   "Benzena dan turunannya",
+   27
+  ]
+ ],
+ "questions": [
+  {"q": "Sebanyak 18 g glukosa (Mr = 180) dilarutkan dalam 100 g air (Kb air = 0,52 °C/m). Titik didih larutan adalah...", "o": ["100,52°C", "100,05°C", "99,48°C", "101,04°C"], "a": 0, "e": "m = 0,1 mol / 0,1 kg = 1 molal; ΔTb = 0,52 sehingga Tb = 100,52°C."},
+  {"q": "Sebanyak 11,7 g NaCl (Mr = 58,5) dilarutkan dalam 200 g air (Kf air = 1,86 °C/m; NaCl terionisasi sempurna). Titik beku larutan adalah...", "o": ["-7,44°C", "-0,93°C", "-3,72°C", "-1,86°C"], "a": 2, "e": "m = 0,2 mol / 0,2 kg = 1; ΔTf = 1 x 1,86 x 2 = 3,72 sehingga Tf = -3,72°C."},
+  {"q": "Tekanan osmotik larutan nonelektrolit 0,1 M pada suhu 300 K (R = 0,082 L atm/mol K) adalah...", "o": ["0,246 atm", "2,46 atm", "0,82 atm", "24,6 atm"], "a": 1, "e": "π = M R T = 0,1 x 0,082 x 300 = 2,46 atm."},
+  {"q": "Tekanan uap pelarut murni pada suhu tertentu 30 mmHg. Jika fraksi mol pelarut dalam larutan 0,9, tekanan uap larutan adalah...", "o": ["3 mmHg", "30 mmHg", "33,3 mmHg", "27 mmHg"], "a": 3, "e": "P = Xpelarut x P° = 0,9 x 30 = 27 mmHg."},
+  {"q": "Larutan dengan konsentrasi 0,1 M yang memiliki titik didih paling tinggi adalah...", "o": ["glukosa", "NaCl", "urea", "Al₂(SO₄)₃"], "a": 3, "e": "Al₂(SO₄)₃ terionisasi menjadi 5 ion (i = 5), paling banyak dibanding yang lain."},
+  {"q": "Pada sel Volta, reaksi reduksi terjadi di...", "o": ["jembatan garam", "anoda", "katoda", "larutan elektrolit saja"], "a": 2, "e": "Katoda adalah elektrode tempat terjadinya reduksi."},
+  {"q": "Diketahui E° Zn²⁺/Zn = -0,76 V dan E° Cu²⁺/Cu = +0,34 V. Potensial sel Volta Zn|Zn²⁺||Cu²⁺|Cu adalah...", "o": ["+1,10 V", "-0,42 V", "+0,42 V", "-1,10 V"], "a": 0, "e": "E° sel = E° katoda - E° anoda = 0,34 - (-0,76) = 1,10 V."},
+  {"q": "Arus 2 A dialirkan selama 4825 detik ke dalam larutan AgNO₃ (Ar Ag = 108, 1 F = 96500 C). Massa perak yang mengendap di katoda adalah...", "o": ["1,08 g", "10,8 g", "21,6 g", "5,4 g"], "a": 1, "e": "Muatan = 9650 C = 0,1 F = 0,1 mol elektron sehingga 0,1 x 108 = 10,8 g."},
+  {"q": "Pada elektrolisis larutan Na₂SO₄ dengan elektrode inert, zat yang terbentuk di katoda adalah...", "o": ["gas SO₂", "gas O₂", "logam Na", "gas H₂"], "a": 3, "e": "Ion Na⁺ sulit direduksi dalam larutan sehingga air yang tereduksi menghasilkan H₂."},
+  {"q": "Pada elektrolisis lelehan NaCl dengan elektrode inert, zat yang terbentuk di anoda adalah...", "o": ["logam Na", "gas H₂", "gas Cl₂", "gas O₂"], "a": 2, "e": "Ion Cl⁻ dioksidasi di anoda menjadi gas Cl₂."},
+  {"q": "Korosi besi memerlukan kehadiran...", "o": ["oksigen dan air", "gas nitrogen", "hanya air bebas oksigen", "hanya oksigen kering"], "a": 0, "e": "Besi berkarat melalui oksidasi oleh O₂ dengan bantuan air."},
+  {"q": "Besi dapat dilindungi dari korosi dengan menghubungkannya ke logam magnesium karena...", "o": ["magnesium menutupi permukaan besi dari air", "E° Mg lebih negatif sehingga Mg lebih mudah teroksidasi", "magnesium bersifat katalis korosi", "E° Mg lebih positif sehingga Mg lebih mudah direduksi"], "a": 1, "e": "Mg sebagai anoda korban lebih mudah teroksidasi daripada Fe."},
+  {"q": "Gas mulia sukar bereaksi karena...", "o": ["energi ionisasinya sangat kecil", "konfigurasi elektron valensinya sudah stabil", "jari-jari atomnya sangat besar", "keelektronegatifannya sangat besar"], "a": 1, "e": "Kulit terluarnya penuh (oktet atau duplet) sehingga tidak cenderung melepas atau menerima elektron."},
+  {"q": "Kereaktifan logam alkali dari Li ke Cs...", "o": ["semakin bertambah", "naik lalu turun", "tetap sama", "semakin berkurang"], "a": 0, "e": "Energi ionisasi berkurang ke bawah sehingga elektron valensi makin mudah dilepas."},
+  {"q": "Proses Haber-Bosch digunakan untuk membuat...", "o": ["aluminium", "asam sulfat", "natrium hidroksida", "amonia"], "a": 3, "e": "Proses Haber-Bosch menyintesis NH₃ dari N₂ dan H₂ dengan katalis besi."},
+  {"q": "Katalis yang digunakan dalam pembuatan asam sulfat melalui proses kontak adalah...", "o": ["Pt-Rh", "Ni", "V₂O₅", "Fe"], "a": 2, "e": "Proses kontak mengoksidasi SO₂ menjadi SO₃ dengan katalis vanadium(V) oksida."},
+  {"q": "Garam natrium memberikan warna nyala...", "o": ["kuning", "hijau", "ungu", "merah bata"], "a": 0, "e": "Uji nyala natrium menghasilkan warna kuning yang khas."},
+  {"q": "Polietena (polietilena) dibuat dari monomer etena melalui reaksi polimerisasi...", "o": ["eliminasi", "kondensasi", "substitusi", "adisi"], "a": 3, "e": "Ikatan rangkap monomer terbuka dan saling bergabung tanpa melepas molekul kecil."},
+  {"q": "Nilon termasuk polimer yang dibuat melalui polimerisasi kondensasi karena...", "o": ["tidak ada hasil samping", "pembentukannya melepaskan molekul kecil seperti air", "monomernya memiliki ikatan rangkap", "monomernya hanya satu jenis"], "a": 1, "e": "Gugus amina dan asam karboksilat bereaksi sambil melepas H₂O."},
+  {"q": "Monomer penyusun karet alam adalah...", "o": ["vinil klorida", "etena", "isoprena", "stirena"], "a": 2, "e": "Karet alam adalah poliisoprena."},
+  {"q": "Monomer penyusun polivinil klorida (PVC) adalah...", "o": ["vinil klorida", "propena", "tetrafluoroetena", "etena"], "a": 0, "e": "PVC adalah polimer dari vinil klorida (kloroetena)."},
+  {"q": "Hidrolisis sukrosa menghasilkan...", "o": ["fruktosa dan maltosa", "glukosa dan galaktosa", "glukosa dan fruktosa", "dua molekul glukosa"], "a": 2, "e": "Sukrosa adalah disakarida dari satu glukosa dan satu fruktosa."},
+  {"q": "Larutan glukosa dipanaskan dengan pereaksi Benedict. Hasil positif ditandai dengan...", "o": ["endapan putih", "endapan merah bata", "warna biru kehitaman", "warna ungu"], "a": 1, "e": "Glukosa adalah gula pereduksi yang membentuk endapan Cu₂O berwarna merah bata."},
+  {"q": "Uji biuret positif terhadap protein ditandai dengan terbentuknya warna...", "o": ["kuning jingga", "biru kehitaman", "merah bata", "ungu"], "a": 3, "e": "Ikatan peptida membentuk kompleks ungu dengan ion Cu²⁺ dalam suasana basa."},
+  {"q": "Ikatan yang menghubungkan dua asam amino dalam protein disebut ikatan...", "o": ["glikosida", "ester", "hidrogen", "peptida"], "a": 3, "e": "Ikatan peptida (-CO-NH-) terbentuk antara gugus karboksil dan gugus amina."},
+  {"q": "Amilum memberikan warna biru kehitaman jika ditetesi larutan...", "o": ["Molisch", "biuret", "iodium", "Fehling"], "a": 2, "e": "Iodium membentuk kompleks berwarna biru kehitaman dengan amilum."},
+  {"q": "Lemak dan minyak merupakan ester yang terbentuk dari...", "o": ["gliserol dan asam amino", "gliserol dan asam lemak", "glukosa dan asam amino", "etanol dan gliserol"], "a": 1, "e": "Satu molekul gliserol mengikat tiga asam lemak melalui ikatan ester."},
+  {"q": "Struktur benzena (C₆H₆) yang stabil dijelaskan oleh adanya...", "o": ["delokalisasi elektron pi (resonansi)", "gugus hidroksil", "ikatan tunggal saja", "tiga ikatan rangkap tiga"], "a": 0, "e": "Elektron pi tersebar merata pada cincin sehingga benzena sangat stabil."},
+  {"q": "Nitrasi benzena menjadi nitrobenzena menggunakan pereaksi...", "o": ["HNO₃ pekat dan H₂SO₄ pekat", "HCl pekat", "Br₂ dalam air", "NaOH encer"], "a": 0, "e": "Campuran asam nitrat dan asam sulfat pekat menghasilkan ion NO₂⁺ yang menyerang cincin."},
+  {"q": "Benzena yang mengikat satu gugus metil dinamai...", "o": ["fenol", "anilina", "stirena", "toluena"], "a": 3, "e": "Metilbenzena dikenal dengan nama toluena."},
+  {"q": "Fenol (C₆H₅OH) berbeda dengan alkohol alifatik karena fenol...", "o": ["tidak memiliki gugus hidroksil", "bersifat asam lemah", "bersifat basa kuat", "tidak larut sama sekali dalam NaOH"], "a": 1, "e": "Gugus OH yang terikat pada cincin benzena dapat melepas H⁺ dan bereaksi dengan NaOH."},
+  {"q": "Jumlah isomer posisi dimetilbenzena (xilena) adalah...", "o": ["6", "4", "3", "2"], "a": 2, "e": "Posisi dua metil dapat orto, meta, atau para."}
+ ]
+}

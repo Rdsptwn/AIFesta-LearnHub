@@ -1,0 +1,71 @@
+{
+ "id": "sma-ipa-kim-10",
+ "title": "SMA Kimia kelas 10 (32 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA"
+ ],
+ "kelas": [
+  10
+ ],
+ "desc": "Kimia untuk jurusan IPA: struktur atom, ikatan, stoikiometri, termokimia, kesetimbangan, asam basa, elektrokimia, dan kimia organik. Soal latihan orisinal: Hakikat kimia dan struktur atom, Tabel periodik dan ikatan kimia, Tata nama senyawa, Stoikiometri, Redoks sederhana dan larutan elektrolit.",
+ "minutes": 42,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Hakikat kimia dan struktur atom",
+   0
+  ],
+  [
+   "Tabel periodik dan ikatan kimia",
+   7
+  ],
+  [
+   "Tata nama senyawa",
+   16
+  ],
+  [
+   "Stoikiometri",
+   20
+  ],
+  [
+   "Redoks sederhana dan larutan elektrolit",
+   26
+  ]
+ ],
+ "questions": [
+  {"q": "Peristiwa berikut yang termasuk perubahan kimia adalah...", "o": ["air menguap", "kayu terbakar menjadi arang dan abu", "gula larut dalam air", "es mencair"], "a": 1, "e": "Pembakaran kayu menghasilkan zat baru sehingga merupakan perubahan kimia."},
+  {"q": "Dua cairan bercampur homogen dengan titik didih berbeda dapat dipisahkan dengan cara...", "o": ["distilasi", "dekantasi", "sublimasi", "filtrasi"], "a": 0, "e": "Distilasi memisahkan zat berdasarkan perbedaan titik didih."},
+  {"q": "Berikut ini yang merupakan campuran homogen adalah...", "o": ["pasir dan air", "tanah dan kerikil", "larutan garam dalam air", "minyak dan air"], "a": 2, "e": "Larutan garam bercampur merata sehingga hanya terlihat satu fase."},
+  {"q": "Atom natrium memiliki nomor atom 11 dan nomor massa 23. Jumlah neutronnya adalah...", "o": ["11", "23", "34", "12"], "a": 3, "e": "Neutron = nomor massa - nomor atom = 23 - 11 = 12."},
+  {"q": "Atom klorin (nomor atom 17) memiliki konfigurasi elektron 2 8 7. Jumlah elektron valensinya adalah...", "o": ["2", "7", "8", "17"], "a": 1, "e": "Elektron valensi adalah elektron pada kulit terluar, yaitu 7."},
+  {"q": "Ion Mg²⁺ berasal dari atom Mg dengan nomor atom 12. Jumlah elektron pada ion tersebut adalah...", "o": ["14", "12", "10", "2"], "a": 2, "e": "Mg melepas 2 elektron sehingga elektronnya 12 - 2 = 10."},
+  {"q": "Konfigurasi elektron atom ₂₀Ca yang benar adalah...", "o": ["1s² 2s² 2p⁶ 3s² 3p⁶ 4s²", "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d¹", "1s² 2s² 2p⁶ 3s² 3p⁶ 3d²", "1s² 2s² 2p⁶ 3s² 3p⁴ 4s²"], "a": 0, "e": "Orbital diisi berurutan hingga 20 elektron, dan 4s terisi sebelum 3d."},
+  {"q": "Unsur ₁₇Cl terletak pada...", "o": ["golongan VIIA, periode 2", "golongan VIIIA, periode 3", "golongan VA, periode 3", "golongan VIIA, periode 3"], "a": 3, "e": "Konfigurasi 2 8 7: tiga kulit berarti periode 3 dan tujuh elektron valensi berarti golongan VIIA."},
+  {"q": "Dalam satu periode dari kiri ke kanan, jari-jari atom umumnya...", "o": ["berubah tak beraturan", "semakin kecil", "tetap", "semakin besar"], "a": 1, "e": "Muatan inti bertambah sedangkan jumlah kulit tetap sehingga elektron tertarik lebih kuat."},
+  {"q": "Dalam satu golongan dari atas ke bawah, energi ionisasi pertama umumnya...", "o": ["semakin kecil", "semakin besar", "tetap", "naik lalu turun"], "a": 0, "e": "Jari-jari atom bertambah sehingga elektron terluar lebih mudah dilepas."},
+  {"q": "Unsur dengan keelektronegatifan terbesar adalah...", "o": ["helium", "oksigen", "klorin", "fluor"], "a": 3, "e": "Fluor adalah unsur paling elektronegatif dalam tabel periodik."},
+  {"q": "Senyawa NaCl terbentuk melalui ikatan...", "o": ["kovalen, karena Na dan Cl berbagi pasangan elektron", "hidrogen, karena ada atom H", "ionik, karena Na melepas elektron dan Cl menerimanya", "logam, karena elektron bebas bergerak"], "a": 2, "e": "Na (logam) menyerahkan elektron kepada Cl (nonlogam) sehingga terbentuk ion Na⁺ dan Cl⁻."},
+  {"q": "Molekul H₂O bersifat polar karena...", "o": ["bentuknya bengkok dan oksigen lebih elektronegatif daripada hidrogen", "bentuknya linear dan simetris", "atom H dan O memiliki keelektronegatifan sama", "tidak memiliki pasangan elektron bebas"], "a": 0, "e": "Bentuk V dan perbedaan keelektronegatifan membuat momen dipol tidak saling menghapus."},
+  {"q": "Jumlah ikatan rangkap dua pada molekul CO₂ (O=C=O) adalah...", "o": ["1", "4", "3", "2"], "a": 3, "e": "Atom karbon mengikat dua atom oksigen masing-masing dengan ikatan rangkap dua."},
+  {"q": "Ikatan kovalen koordinasi terdapat pada ion...", "o": ["Na⁺", "Cl⁻", "NH₄⁺", "OH⁻ saja tanpa ikatan lain"], "a": 2, "e": "Pada NH₄⁺ pasangan elektron bebas N digunakan bersama dengan H⁺ pada ikatan keempat."},
+  {"q": "Titik didih air jauh lebih tinggi daripada H₂S karena antarmolekul air terdapat...", "o": ["ikatan ionik", "ikatan hidrogen", "gaya London saja", "ikatan logam"], "a": 1, "e": "Ikatan hidrogen antarmolekul H₂O sangat kuat sehingga memerlukan energi lebih besar untuk mendidih."},
+  {"q": "Nama senyawa NaCl adalah...", "o": ["sodium klorin", "natrium klorat", "natrium hipoklorit", "natrium klorida"], "a": 3, "e": "Logam diikuti nonlogam berakhiran -ida."},
+  {"q": "Nama yang tepat untuk Fe₂O₃ adalah...", "o": ["besi(III) oksida", "besi(II) oksida", "dibesi trioksida", "besi oksida(III)"], "a": 0, "e": "Dua atom Fe dan tiga O menunjukkan biloks Fe = +3."},
+  {"q": "Nama senyawa N₂O₅ adalah...", "o": ["nitrogen(V) dioksida", "dinitrogen pentaoksida", "nitrogen oksida", "dinitrogen tetraoksida"], "a": 1, "e": "Senyawa kovalen biner dinamai dengan awalan jumlah atom."},
+  {"q": "Nama senyawa H₂SO₄ adalah...", "o": ["hidrogen sulfida", "asam sulfit", "asam sulfat", "asam sulfida"], "a": 2, "e": "H₂SO₄ adalah asam oksi dari ion sulfat."},
+  {"q": "Massa 5,85 g NaCl (Mr = 58,5) setara dengan... mol.", "o": ["1", "10", "0,1", "0,01"], "a": 2, "e": "n = massa / Mr = 5,85 / 58,5 = 0,1 mol."},
+  {"q": "Volume 8,8 g gas CO₂ (Mr = 44) pada keadaan STP adalah...", "o": ["8,8 L", "4,48 L", "22,4 L", "2,24 L"], "a": 1, "e": "n = 8,8 / 44 = 0,2 mol; V = 0,2 x 22,4 = 4,48 L."},
+  {"q": "Jumlah partikel dalam 0,2 mol zat (bilangan Avogadro 6,02 x 10²³) adalah...", "o": ["6,02 x 10²²", "3,01 x 10²³", "1,204 x 10²⁴", "1,204 x 10²³"], "a": 3, "e": "N = n x L = 0,2 x 6,02 x 10²³ = 1,204 x 10²³."},
+  {"q": "Suatu senyawa mengandung 40% C, 6,7% H, dan 53,3% O (Ar C = 12, H = 1, O = 16). Rumus empirisnya adalah...", "o": ["CH₂O", "CH₄O", "C₂H₂O", "CHO"], "a": 0, "e": "Perbandingan mol C : H : O = 3,33 : 6,7 : 3,33 = 1 : 2 : 1."},
+  {"q": "Persentase massa nitrogen dalam urea CO(NH₂)₂ (Ar C = 12, O = 16, N = 14, H = 1) adalah...", "o": ["46,7%", "28%", "60%", "23,3%"], "a": 0, "e": "Mr urea = 60 dan massa N = 28 sehingga 28/60 x 100% = 46,7%."},
+  {"q": "Sebanyak 4 mol H₂ direaksikan dengan 1 mol O₂ menurut 2H₂ + O₂ → 2H₂O. Mol H₂O yang terbentuk adalah...", "o": ["5 mol", "1 mol", "4 mol", "2 mol"], "a": 3, "e": "O₂ adalah pereaksi pembatas: 1 mol O₂ menghasilkan 2 mol H₂O."},
+  {"q": "Bilangan oksidasi Mn dalam KMnO₄ adalah...", "o": ["+4", "+6", "+7", "+2"], "a": 2, "e": "K = +1, O = -2 x 4 = -8, sehingga Mn = +7."},
+  {"q": "Pada reaksi Zn + Cu²⁺ → Zn²⁺ + Cu, zat yang bertindak sebagai reduktor adalah...", "o": ["Cu", "Zn", "Cu²⁺", "Zn²⁺"], "a": 1, "e": "Zn teroksidasi (biloks 0 menjadi +2) sehingga ia mereduksi Cu²⁺."},
+  {"q": "Pada reaksi 2Mg + O₂ → 2MgO, zat yang mengalami reduksi adalah...", "o": ["Mg dan O₂", "O₂", "MgO", "Mg"], "a": 1, "e": "Biloks O turun dari 0 menjadi -2."},
+  {"q": "Larutan yang termasuk elektrolit kuat adalah...", "o": ["NaCl", "gula (sukrosa)", "etanol", "urea"], "a": 0, "e": "NaCl terionisasi sempurna menghasilkan ion-ion yang menghantarkan listrik."},
+  {"q": "Pada uji daya hantar, sebuah larutan menyebabkan lampu menyala redup dan timbul sedikit gelembung gas. Larutan tersebut kemungkinan adalah...", "o": ["pelarut murni", "elektrolit kuat", "nonelektrolit", "elektrolit lemah"], "a": 3, "e": "Ion yang sedikit menandakan larutan terionisasi sebagian."},
+  {"q": "Larutan yang tidak menghantarkan arus listrik adalah...", "o": ["larutan KNO₃", "larutan HCl", "larutan glukosa", "larutan NaOH"], "a": 2, "e": "Glukosa adalah senyawa kovalen nonelektrolit yang tidak menghasilkan ion dalam air."}
+ ]
+}

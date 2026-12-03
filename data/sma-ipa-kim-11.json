@@ -1,0 +1,73 @@
+{
+ "id": "sma-ipa-kim-11",
+ "title": "SMA Kimia kelas 11 (34 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA"
+ ],
+ "kelas": [
+  11
+ ],
+ "desc": "Kimia untuk jurusan IPA: struktur atom, ikatan, stoikiometri, termokimia, kesetimbangan, asam basa, elektrokimia, dan kimia organik. Soal latihan orisinal: Termokimia, Laju reaksi dan kesetimbangan kimia, Asam basa dan larutan penyangga, Hidrolisis garam dan kelarutan, Hidrokarbon.",
+ "minutes": 44,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Termokimia",
+   0
+  ],
+  [
+   "Laju reaksi dan kesetimbangan kimia",
+   5
+  ],
+  [
+   "Asam basa dan larutan penyangga",
+   14
+  ],
+  [
+   "Hidrolisis garam dan kelarutan",
+   22
+  ],
+  [
+   "Hidrokarbon",
+   28
+  ]
+ ],
+ "questions": [
+  {"q": "Pada reaksi eksoterm...", "o": ["kalor dilepas ke lingkungan dan ΔH bernilai negatif", "kalor diserap dari lingkungan dan ΔH bernilai negatif", "tidak ada perpindahan kalor", "kalor dilepas ke lingkungan dan ΔH bernilai positif"], "a": 0, "e": "Eksoterm melepaskan kalor sehingga entalpi sistem turun (ΔH negatif)."},
+  {"q": "Sebanyak 100 g air dipanaskan sehingga suhunya naik 5°C (kalor jenis air 4,2 J/g°C). Kalor yang diserap air adalah...", "o": ["21.000 J", "420 J", "2100 J", "210 J"], "a": 2, "e": "Q = m c ΔT = 100 x 4,2 x 5 = 2100 J."},
+  {"q": "Diketahui C + O₂ → CO₂ ΔH = -394 kJ dan CO + ½O₂ → CO₂ ΔH = -283 kJ. Nilai ΔH untuk C + ½O₂ → CO adalah...", "o": ["+677 kJ", "+111 kJ", "-677 kJ", "-111 kJ"], "a": 3, "e": "Hukum Hess: -394 - (-283) = -111 kJ."},
+  {"q": "Diketahui ΔHf CH₄ = -75, CO₂ = -394, dan H₂O = -286 kJ/mol. ΔH reaksi CH₄ + 2O₂ → CO₂ + 2H₂O adalah...", "o": ["-755 kJ", "-891 kJ", "+891 kJ", "-605 kJ"], "a": 1, "e": "ΔH = [-394 + 2(-286)] - (-75) = -966 + 75 = -891 kJ."},
+  {"q": "Energi ikatan H-H = 436, Cl-Cl = 243, dan H-Cl = 431 kJ/mol. ΔH reaksi H₂ + Cl₂ → 2HCl adalah...", "o": ["-183 kJ", "-862 kJ", "+679 kJ", "+183 kJ"], "a": 0, "e": "ΔH = (436 + 243) - 2(431) = 679 - 862 = -183 kJ."},
+  {"q": "Serbuk seng bereaksi dengan asam lebih cepat daripada keping seng dengan massa sama. Faktor yang berpengaruh adalah...", "o": ["konsentrasi", "suhu", "luas permukaan bidang sentuh", "katalis"], "a": 2, "e": "Serbuk memiliki luas permukaan yang lebih besar sehingga tumbukan lebih sering."},
+  {"q": "Jika [A] dilipatduakan laju reaksi menjadi 4 kali, dan jika [B] dilipattigakan laju menjadi 3 kali, maka persamaan lajunya adalah...", "o": ["v = k [A][B]²", "v = k [A]²[B]²", "v = k [A][B]", "v = k [A]²[B]"], "a": 3, "e": "Orde terhadap A: 2² = 4 sehingga 2; orde terhadap B: 3¹ = 3 sehingga 1."},
+  {"q": "Laju suatu reaksi v = k [A]²[B]. Jika [A] dilipattigakan dan [B] dilipatduakan, laju reaksi menjadi... kali.", "o": ["12", "18", "6", "9"], "a": 1, "e": "Laju berubah 3² x 2 = 18 kali."},
+  {"q": "Setiap kenaikan suhu 10°C laju reaksi menjadi dua kali. Jika suhu dinaikkan dari 20°C menjadi 40°C, laju reaksi menjadi... kali semula.", "o": ["2", "4", "8", "16"], "a": 1, "e": "Kenaikan 20°C berarti dua kali kenaikan 10°C: 2² = 4."},
+  {"q": "Katalis mempercepat reaksi dengan cara...", "o": ["mengubah entalpi reaksi", "menaikkan suhu reaksi", "menurunkan energi aktivasi", "menaikkan energi aktivasi"], "a": 2, "e": "Katalis menyediakan jalur reaksi dengan energi aktivasi lebih rendah."},
+  {"q": "Tetapan kesetimbangan Kc untuk reaksi N₂(g) + 3H₂(g) ⇌ 2NH₃(g) dinyatakan sebagai...", "o": ["[NH₃]² / ([N₂][H₂]³)", "[NH₃]² / ([N₂][H₂])", "[NH₃] / ([N₂][H₂])", "[N₂][H₂]³ / [NH₃]²"], "a": 0, "e": "Konsentrasi produk dipangkatkan koefisiennya dibagi konsentrasi pereaksi dipangkatkan koefisiennya."},
+  {"q": "Pada kesetimbangan N₂(g) + 3H₂(g) ⇌ 2NH₃(g), tekanan sistem dinaikkan dengan memperkecil volume. Kesetimbangan akan bergeser ke...", "o": ["kiri, karena jumlah mol gas lebih banyak", "tidak bergeser", "kanan, karena jumlah mol gas lebih banyak", "kanan, karena jumlah mol gas lebih sedikit"], "a": 3, "e": "Tekanan naik menggeser kesetimbangan ke arah jumlah mol gas yang lebih kecil (2 mol dibanding 4 mol)."},
+  {"q": "Pada kesetimbangan 2SO₂ + O₂ ⇌ 2SO₃ konsentrasi SO₂ = 0,2 M, O₂ = 0,1 M, dan SO₃ = 0,4 M. Nilai Kc adalah...", "o": ["80", "40", "8", "20"], "a": 1, "e": "Kc = (0,4)² / ((0,2)² x 0,1) = 0,16 / 0,004 = 40."},
+  {"q": "Penambahan katalis pada sistem yang telah setimbang akan...", "o": ["menggeser kesetimbangan ke kanan", "menggeser kesetimbangan ke kiri", "tidak menggeser kesetimbangan", "mengubah nilai Kc"], "a": 2, "e": "Katalis mempercepat reaksi maju dan balik sama besar sehingga posisi kesetimbangan tidak berubah."},
+  {"q": "pH larutan HCl 0,01 M adalah...", "o": ["2", "1", "0,01", "12"], "a": 0, "e": "[H⁺] = 10⁻² sehingga pH = 2."},
+  {"q": "pH larutan NaOH 0,001 M adalah...", "o": ["3", "10", "12", "11"], "a": 3, "e": "[OH⁻] = 10⁻³; pOH = 3; pH = 14 - 3 = 11."},
+  {"q": "Larutan CH₃COOH 0,1 M dengan Ka = 10⁻⁵ memiliki pH sebesar...", "o": ["3", "5", "4", "1"], "a": 0, "e": "[H⁺] = √(Ka x M) = √10⁻⁶ = 10⁻³ sehingga pH = 3."},
+  {"q": "Larutan NH₃ 0,1 M dengan Kb = 10⁻⁵ memiliki pH sebesar...", "o": ["3", "13", "9", "11"], "a": 3, "e": "[OH⁻] = √(10⁻⁵ x 0,1) = 10⁻³; pOH = 3; pH = 11."},
+  {"q": "Pada reaksi NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, menurut teori Bronsted-Lowry, H₂O berperan sebagai...", "o": ["basa, karena memberikan proton", "asam, karena memberikan proton", "asam, karena menerima proton", "basa, karena menerima proton"], "a": 1, "e": "H₂O melepas H⁺ kepada NH₃ sehingga bertindak sebagai asam."},
+  {"q": "Sebanyak 20 mL larutan HCl 0,1 M tepat dinetralkan oleh 40 mL larutan NaOH. Konsentrasi larutan NaOH adalah...", "o": ["0,1 M", "0,2 M", "0,05 M", "0,5 M"], "a": 2, "e": "Mol HCl = 2 mmol = mol NaOH; M = 2 mmol / 40 mL = 0,05 M."},
+  {"q": "Larutan penyangga dibuat dari 0,1 mol CH₃COOH (Ka = 10⁻⁵) dan 0,01 mol CH₃COONa. pH larutan tersebut adalah...", "o": ["5", "6", "4", "3"], "a": 2, "e": "pH = pKa + log (garam/asam) = 5 + log 0,1 = 4."},
+  {"q": "Sebanyak 50 mL NH₃ 0,2 M dicampur dengan 50 mL NH₄Cl 0,2 M (Kb NH₃ = 10⁻⁵). pH campuran adalah...", "o": ["9", "11", "5", "7"], "a": 0, "e": "Mol basa = mol garam sehingga [OH⁻] = Kb = 10⁻⁵; pOH = 5; pH = 9."},
+  {"q": "Garam yang jika dilarutkan dalam air bersifat basa adalah...", "o": ["NaCl", "NH₄Cl", "KNO₃", "CH₃COONa"], "a": 3, "e": "Ion asetat dari asam lemah terhidrolisis menghasilkan OH⁻."},
+  {"q": "Larutan CH₃COONa 0,1 M (Ka CH₃COOH = 10⁻⁵, Kw = 10⁻¹⁴) memiliki pH sebesar...", "o": ["5", "9", "10", "8"], "a": 1, "e": "[OH⁻] = √(Kw/Ka x M) = √10⁻¹⁰ = 10⁻⁵; pOH = 5; pH = 9."},
+  {"q": "Kelarutan AgCl dalam air murni adalah 10⁻⁵ M. Nilai Ksp AgCl adalah...", "o": ["10⁻¹⁰", "2 x 10⁻⁵", "10⁻⁵", "10⁻¹⁵"], "a": 0, "e": "Ksp = [Ag⁺][Cl⁻] = s x s = 10⁻¹⁰."},
+  {"q": "Kelarutan Ag₂CrO₄ dalam air adalah 10⁻⁴ M. Nilai Ksp Ag₂CrO₄ adalah...", "o": ["4 x 10⁻⁸", "2 x 10⁻¹²", "10⁻¹²", "4 x 10⁻¹²"], "a": 3, "e": "Ksp = (2s)² x s = 4s³ = 4 x 10⁻¹²."},
+  {"q": "Kelarutan suatu garam sukar larut menjadi lebih kecil dalam larutan yang mengandung ion senama karena...", "o": ["garam bereaksi dengan ion senama", "kesetimbangan bergeser ke arah padatan", "suhu larutan turun", "Ksp garam berubah menjadi lebih kecil"], "a": 1, "e": "Penambahan ion senama menggeser kesetimbangan pelarutan ke arah endapan."},
+  {"q": "Suatu larutan akan membentuk endapan jika...", "o": ["Q lebih kecil daripada Ksp", "Ksp lebih besar daripada Q", "hasil kali konsentrasi ion (Q) lebih besar daripada Ksp", "Q sama dengan nol"], "a": 2, "e": "Larutan lewat jenuh (Q > Ksp) mengendapkan kelebihan zat terlarut."},
+  {"q": "Rumus umum alkena adalah...", "o": ["CₙH₂ₙ", "CₙHₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂"], "a": 0, "e": "Alkena memiliki satu ikatan rangkap dua dengan rumus CₙH₂ₙ."},
+  {"q": "Senyawa CH₃-CH=CH-CH₃ bernama...", "o": ["butana", "1-butena", "2-butena", "2-butuna"], "a": 2, "e": "Rantai empat karbon dengan ikatan rangkap dua di karbon nomor 2."},
+  {"q": "Banyaknya isomer struktur alkana dengan rumus C₅H₁₂ adalah...", "o": ["5", "3", "4", "2"], "a": 1, "e": "Isomernya adalah pentana, 2-metilbutana, dan 2,2-dimetilpropana."},
+  {"q": "Pembakaran sempurna senyawa hidrokarbon menghasilkan...", "o": ["CO dan H₂O", "CO₂ dan H₂", "C dan H₂O", "CO₂ dan H₂O"], "a": 3, "e": "Karbon menjadi CO₂ dan hidrogen menjadi H₂O jika oksigen cukup."},
+  {"q": "Etena bereaksi dengan Br₂ menghasilkan 1,2-dibromoetana. Reaksi ini tergolong...", "o": ["eliminasi", "kondensasi", "adisi", "substitusi"], "a": 2, "e": "Ikatan rangkap terputus dan atom Br ditambahkan pada kedua karbon."},
+  {"q": "Senyawa CH₃-CH(CH₃)-CH₂-CH₃ memiliki nama IUPAC...", "o": ["2-metilbutana", "2-etilpropana", "pentana", "3-metilbutana"], "a": 0, "e": "Rantai utama empat karbon dengan cabang metil pada karbon nomor 2."}
+ ]
+}

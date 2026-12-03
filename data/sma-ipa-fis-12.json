@@ -1,0 +1,76 @@
+{
+ "id": "sma-ipa-fis-12",
+ "title": "SMA Fisika kelas 12 (33 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA"
+ ],
+ "kelas": [
+  12
+ ],
+ "desc": "Fisika untuk jurusan IPA: mekanika, fluida, termodinamika, gelombang, listrik, magnet, dan fisika modern dasar. Soal latihan orisinal: Gelombang dan bunyi, Cahaya dan optik, Listrik statis dan dinamis, Medan magnet dan induksi elektromagnetik, Arus bolak-balik, Fisika modern dasar.",
+ "minutes": 43,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Gelombang dan bunyi",
+   0
+  ],
+  [
+   "Cahaya dan optik",
+   6
+  ],
+  [
+   "Listrik statis dan dinamis",
+   11
+  ],
+  [
+   "Medan magnet dan induksi elektromagnetik",
+   19
+  ],
+  [
+   "Arus bolak-balik",
+   25
+  ],
+  [
+   "Fisika modern dasar",
+   28
+  ]
+ ],
+ "questions": [
+  {"q": "Sebuah gelombang memiliki frekuensi 50 Hz dan panjang gelombang 4 m. Cepat rambat gelombang adalah...", "o": ["54 m/s", "200 m/s", "46 m/s", "12,5 m/s"], "a": 1, "e": "v = λ f = 4 x 50 = 200 m/s."},
+  {"q": "Gelombang berjalan memenuhi persamaan y = 0,1 sin (10πt - 2πx) dengan x dan y dalam meter dan t dalam sekon. Cepat rambat gelombang adalah...", "o": ["20π m/s", "2 m/s", "10 m/s", "5 m/s"], "a": 3, "e": "ω = 10π berarti f = 5 Hz; k = 2π berarti λ = 1 m; v = λ f = 5 m/s."},
+  {"q": "Berikut ini yang merupakan gelombang longitudinal adalah...", "o": ["gelombang cahaya", "gelombang pada permukaan air", "bunyi di udara", "gelombang pada tali"], "a": 2, "e": "Bunyi di udara merambat sebagai rapatan dan renggangan searah rambatan, yaitu longitudinal."},
+  {"q": "Intensitas bunyi pada suatu titik adalah 10⁻⁶ W/m² (intensitas ambang 10⁻¹² W/m²). Taraf intensitasnya adalah...", "o": ["60 dB", "6 dB", "120 dB", "12 dB"], "a": 0, "e": "TI = 10 log (10⁻⁶ / 10⁻¹²) = 10 log 10⁶ = 60 dB."},
+  {"q": "Sumber bunyi berfrekuensi 640 Hz mendekati pendengar yang diam dengan kecepatan 20 m/s. Cepat rambat bunyi 340 m/s. Frekuensi yang didengar pendengar adalah...", "o": ["720 Hz", "680 Hz", "604 Hz", "640 Hz"], "a": 1, "e": "fp = fs x v / (v - vs) = 640 x 340 / 320 = 680 Hz."},
+  {"q": "Pipa organa tertutup panjangnya 0,25 m dan cepat rambat bunyi 340 m/s. Frekuensi nada dasarnya adalah...", "o": ["340 Hz", "1360 Hz", "170 Hz", "680 Hz"], "a": 0, "e": "f = v / 4L = 340 / 1 = 340 Hz."},
+  {"q": "Sebuah benda berada 15 cm di depan cermin cekung yang berjarak fokus 10 cm. Jarak bayangan adalah...", "o": ["25 cm", "-30 cm", "30 cm", "6 cm"], "a": 2, "e": "1/s' = 1/10 - 1/15 = 1/30 sehingga s' = 30 cm."},
+  {"q": "Benda berada 30 cm di depan lensa cembung berfokus 20 cm. Jarak bayangan dan sifat bayangannya adalah...", "o": ["12 cm, nyata, terbalik", "60 cm, maya, tegak", "12 cm, maya, tegak", "60 cm, nyata, terbalik"], "a": 3, "e": "1/s' = 1/20 - 1/30 = 1/60; s' positif berarti bayangan nyata dan terbalik."},
+  {"q": "Pada percobaan celah ganda Young, jarak antar celah 0,2 mm, jarak layar 1 m, dan panjang gelombang cahaya 500 nm. Jarak terang pusat ke terang pertama adalah...", "o": ["0,25 mm", "25 mm", "5 mm", "2,5 mm"], "a": 3, "e": "y = λ L / d = 5 x 10⁻⁷ x 1 / 2 x 10⁻⁴ = 2,5 x 10⁻³ m."},
+  {"q": "Peristiwa polarisasi cahaya membuktikan bahwa cahaya merupakan gelombang...", "o": ["stasioner", "longitudinal", "transversal", "mekanik"], "a": 2, "e": "Hanya gelombang transversal yang dapat terpolarisasi."},
+  {"q": "Indeks bias kaca 1,5 dan cepat rambat cahaya di ruang hampa 3 x 10⁸ m/s. Cepat rambat cahaya dalam kaca adalah...", "o": ["2 x 10⁸ m/s", "1,5 x 10⁸ m/s", "3 x 10⁸ m/s", "4,5 x 10⁸ m/s"], "a": 0, "e": "v = c / n = 3 x 10⁸ / 1,5 = 2 x 10⁸ m/s."},
+  {"q": "Dua muatan masing-masing 2 μC terpisah 3 cm di udara (k = 9 x 10⁹ N m²/C²). Besar gaya Coulomb antara keduanya adalah...", "o": ["120 N", "40 N", "4 N", "13,3 N"], "a": 1, "e": "F = k q1 q2 / r² = 9 x 10⁹ x 4 x 10⁻¹² / 9 x 10⁻⁴ = 40 N."},
+  {"q": "Muatan uji 4 x 10⁻⁶ C mengalami gaya 0,2 N pada suatu titik. Kuat medan listrik di titik tersebut adalah...", "o": ["0,2 N/C", "8 x 10⁻⁷ N/C", "5 x 10⁻⁴ N/C", "5 x 10⁴ N/C"], "a": 3, "e": "E = F / q = 0,2 / 4 x 10⁻⁶ = 5 x 10⁴ N/C."},
+  {"q": "Muatan 2 nC berada di udara. Potensial listrik pada jarak 18 cm dari muatan tersebut adalah... (k = 9 x 10⁹ N m²/C²)", "o": ["1000 V", "10 V", "100 V", "50 V"], "a": 2, "e": "V = k q / r = 9 x 10⁹ x 2 x 10⁻⁹ / 0,18 = 100 V."},
+  {"q": "Dua kapasitor masing-masing 6 μF dirangkai seri. Kapasitas pengganti rangkaian adalah...", "o": ["12 μF", "3 μF", "6 μF", "36 μF"], "a": 1, "e": "Seri: 1/C = 1/6 + 1/6 = 1/3 sehingga C = 3 μF."},
+  {"q": "Dua resistor 6 Ω dan 3 Ω dirangkai paralel. Hambatan penggantinya adalah...", "o": ["2 Ω", "18 Ω", "4,5 Ω", "9 Ω"], "a": 0, "e": "1/R = 1/6 + 1/3 = 1/2 sehingga R = 2 Ω."},
+  {"q": "Baterai bergaya gerak listrik 12 V dengan hambatan dalam 1 Ω dihubungkan ke resistor 5 Ω. Tegangan jepit baterai adalah...", "o": ["6 V", "2 V", "12 V", "10 V"], "a": 3, "e": "I = 12 / (5 + 1) = 2 A; V = I R = 2 x 5 = 10 V."},
+  {"q": "Lampu bertuliskan 220 V / 440 Ω dipasang pada tegangan 220 V. Daya lampu adalah...", "o": ["440 W", "220 W", "110 W", "2 W"], "a": 2, "e": "P = V² / R = 48400 / 440 = 110 W."},
+  {"q": "Sebuah alat listrik berdaya 100 W dipakai selama 5 jam. Energi listrik yang terpakai adalah...", "o": ["0,5 kWh", "5 kWh", "0,05 kWh", "500 kWh"], "a": 0, "e": "W = P t = 0,1 kW x 5 jam = 0,5 kWh."},
+  {"q": "Kawat lurus panjang dialiri arus 5 A di udara. Induksi magnetik pada jarak 10 cm dari kawat adalah... (μ0 = 4π x 10⁻⁷ Wb/A m)", "o": ["1 x 10⁻⁴ T", "1 x 10⁻⁵ T", "2 x 10⁻⁶ T", "5 x 10⁻⁷ T"], "a": 1, "e": "B = μ0 I / 2πa = 2 x 10⁻⁷ x 5 / 0,1 = 1 x 10⁻⁵ T."},
+  {"q": "Kawat sepanjang 0,5 m dialiri arus 3 A tegak lurus medan magnet 0,2 T. Besar gaya Lorentz pada kawat adalah...", "o": ["0,3 N", "0,03 N", "1,2 N", "3 N"], "a": 0, "e": "F = B I L = 0,2 x 3 x 0,5 = 0,3 N."},
+  {"q": "Elektron bermuatan 1,6 x 10⁻¹⁹ C bergerak dengan kecepatan 2 x 10⁶ m/s tegak lurus medan magnet 0,5 T. Gaya magnetik pada elektron adalah...", "o": ["3,2 x 10⁻¹³ N", "6,4 x 10⁻¹³ N", "1,6 x 10⁻²⁵ N", "1,6 x 10⁻¹³ N"], "a": 3, "e": "F = q v B = 1,6 x 10⁻¹⁹ x 2 x 10⁶ x 0,5 = 1,6 x 10⁻¹³ N."},
+  {"q": "Kumparan 100 lilitan mengalami perubahan fluks magnetik 0,02 Wb dalam waktu 0,1 s. GGL induksi yang timbul adalah...", "o": ["200 V", "2 V", "20 V", "0,2 V"], "a": 2, "e": "ε = N ΔΦ / Δt = 100 x 0,02 / 0,1 = 20 V."},
+  {"q": "Menurut hukum Lenz, arah arus induksi selalu...", "o": ["searah dengan perubahan fluks penyebabnya", "menimbulkan medan magnet yang melawan perubahan fluks penyebabnya", "tegak lurus arah medan magnet luar", "tidak bergantung pada perubahan fluks"], "a": 1, "e": "Hukum Lenz menyatakan arus induksi melawan perubahan fluks yang menimbulkannya."},
+  {"q": "Transformator ideal memiliki 100 lilitan primer dan 500 lilitan sekunder. Jika tegangan primer 20 V, tegangan sekundernya adalah...", "o": ["4 V", "2500 V", "10 V", "100 V"], "a": 3, "e": "Vs = Vp x Ns/Np = 20 x 500/100 = 100 V."},
+  {"q": "Tegangan bolak-balik memiliki nilai maksimum 200 V. Tegangan efektifnya adalah...", "o": ["200 V", "100 V", "100√2 V", "200√2 V"], "a": 2, "e": "Vef = Vm / √2 = 200 / √2 = 100√2 V."},
+  {"q": "Rangkaian seri R-L-C memiliki R = 30 Ω, XL = 60 Ω, dan XC = 20 Ω. Impedansi rangkaian adalah...", "o": ["40 Ω", "50 Ω", "70 Ω", "110 Ω"], "a": 1, "e": "Z = √(R² + (XL - XC)²) = √(900 + 1600) = 50 Ω."},
+  {"q": "Pada rangkaian seri R-L-C yang berada dalam keadaan resonansi...", "o": ["reaktansi induktif sama dengan reaktansi kapasitif", "arus bernilai nol", "impedansi bernilai maksimum", "reaktansi induktif nol"], "a": 0, "e": "Resonansi terjadi saat XL = XC sehingga impedansi minimum (sama dengan R)."},
+  {"q": "Cahaya dengan panjang gelombang 600 nm memiliki energi foton sekitar... (h = 6,63 x 10⁻³⁴ J s, c = 3 x 10⁸ m/s)", "o": ["3,3 x 10⁻¹⁹ J", "3,3 x 10⁻²⁸ J", "1,1 x 10⁻¹⁹ J", "6,6 x 10⁻¹⁹ J"], "a": 0, "e": "E = h c / λ = 6,63 x 10⁻³⁴ x 3 x 10⁸ / 6 x 10⁻⁷ = 3,3 x 10⁻¹⁹ J."},
+  {"q": "Logam memiliki fungsi kerja 2 eV disinari foton berenergi 5 eV. Energi kinetik maksimum fotoelektron adalah...", "o": ["7 eV", "10 eV", "2,5 eV", "3 eV"], "a": 3, "e": "Ek maks = E foton - W0 = 5 - 2 = 3 eV."},
+  {"q": "Pada efek fotolistrik, jika logam disinari cahaya berfrekuensi di bawah frekuensi ambang dengan intensitas yang diperbesar, maka...", "o": ["energi kinetik elektron bertambah", "jumlah elektron terlepas bertambah", "tetap tidak ada elektron yang terlepas", "elektron terlepas dengan energi nol"], "a": 2, "e": "Elektron hanya terlepas jika energi satu foton melebihi fungsi kerja, apa pun intensitasnya."},
+  {"q": "Unsur radioaktif bermassa 80 g memiliki waktu paruh 4 hari. Massa yang tersisa setelah 12 hari adalah...", "o": ["40 g", "10 g", "20 g", "5 g"], "a": 1, "e": "12 hari = 3 waktu paruh: 80 x (½)³ = 10 g."},
+  {"q": "Massa 1 mg (10⁻⁶ kg) diubah seluruhnya menjadi energi dengan c = 3 x 10⁸ m/s. Energi yang dihasilkan adalah...", "o": ["9 x 10¹⁰ J", "9 x 10⁻²² J", "3 x 10² J", "9 x 10¹⁴ J"], "a": 0, "e": "E = m c² = 10⁻⁶ x 9 x 10¹⁶ = 9 x 10¹⁰ J."}
+ ]
+}
