@@ -1,0 +1,91 @@
+{
+ "id": "smk-perbankan",
+ "title": "SMK Layanan Perbankan (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Bisnis dan Manajemen"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Layanan Perbankan: dasar perbankan, produk simpanan dan kredit, hitungan bunga, layanan teller dan CS, KYC, dan bank syariah. Soal latihan orisinal: Dasar perbankan dan lembaga keuangan, Produk simpanan dan kredit, Hitungan bunga dan angsuran, Layanan teller dan customer service, Prinsip mengenal nasabah dan keamanan, Perbankan syariah, Sistem pembayaran dan administrasi bank.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Dasar perbankan dan lembaga keuangan",
+   0
+  ],
+  [
+   "Produk simpanan dan kredit",
+   6
+  ],
+  [
+   "Hitungan bunga dan angsuran",
+   13
+  ],
+  [
+   "Layanan teller dan customer service",
+   19
+  ],
+  [
+   "Prinsip mengenal nasabah dan keamanan",
+   25
+  ],
+  [
+   "Perbankan syariah",
+   31
+  ],
+  [
+   "Sistem pembayaran dan administrasi bank",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Menurut undang-undang perbankan, bank adalah badan usaha yang menghimpun dana dari masyarakat dalam bentuk simpanan dan menyalurkannya dalam bentuk...", "o": ["subsidi pemerintah", "saham perusahaan sendiri", "kredit atau bentuk lain untuk meningkatkan taraf hidup rakyat", "hadiah undian"], "a": 2, "e": "Fungsi intermediasi bank adalah menghimpun dan menyalurkan dana."},
+  {"q": "Lembaga yang berwenang mengatur dan mengawasi sektor jasa keuangan termasuk perbankan di Indonesia adalah...", "o": ["Otoritas Jasa Keuangan", "Mahkamah Konstitusi", "Komisi Yudisial", "Badan Pusat Statistik"], "a": 0, "e": "OJK mengatur dan mengawasi lembaga jasa keuangan."},
+  {"q": "Bank yang bertugas menjaga stabilitas nilai rupiah dan menetapkan kebijakan moneter adalah...", "o": ["koperasi simpan pinjam", "bank umum swasta", "Bank Perkreditan Rakyat", "Bank Indonesia"], "a": 3, "e": "Bank Indonesia adalah bank sentral."},
+  {"q": "Perbedaan utama bank umum dan Bank Perkreditan Rakyat (BPR) adalah...", "o": ["BPR boleh menerbitkan uang", "BPR tidak melayani giro dan tidak ikut lalu lintas pembayaran", "BPR hanya milik asing", "bank umum tidak memberi kredit"], "a": 1, "e": "BPR tidak menerima simpanan giro dan tidak terlibat langsung dalam lalu lintas pembayaran."},
+  {"q": "Lembaga yang menjamin simpanan nasabah bank jika bank dicabut izinnya adalah...", "o": ["Badan Usaha Milik Desa", "Bursa Efek Indonesia", "Lembaga Penjamin Simpanan", "Kantor Pajak"], "a": 2, "e": "LPS menjamin simpanan nasabah sampai batas tertentu."},
+  {"q": "Bank memperoleh keuntungan utama dari selisih antara...", "o": ["pajak dan subsidi", "harga beli dan harga jual saham", "gaji dan tunjangan", "bunga kredit yang diterima dan bunga simpanan yang dibayarkan"], "a": 3, "e": "Selisih bunga (spread) adalah sumber pendapatan utama bank konvensional."},
+  {"q": "Simpanan yang penarikannya dapat dilakukan setiap saat melalui kartu ATM atau buku tabungan adalah...", "o": ["deposito berjangka", "tabungan", "obligasi", "reksa dana"], "a": 1, "e": "Tabungan dapat ditarik kapan saja sesuai ketentuan bank."},
+  {"q": "Simpanan yang penarikannya dapat dilakukan dengan cek atau bilyet giro disebut...", "o": ["giro", "tabungan", "deposito", "kredit"], "a": 0, "e": "Giro dipakai untuk transaksi bisnis dengan sarana cek atau bilyet giro."},
+  {"q": "Simpanan berjangka yang hanya dapat dicairkan pada waktu tertentu sesuai perjanjian adalah...", "o": ["giro", "rekening koran", "deposito", "tabungan harian"], "a": 2, "e": "Deposito memiliki jangka waktu tertentu seperti 1, 3, 6, atau 12 bulan."},
+  {"q": "Pinjaman yang membutuhkan agunan berupa tanah, kendaraan, atau barang berharga termasuk kredit...", "o": ["mikro tanpa syarat", "tanpa agunan", "kartu kredit", "berjaminan"], "a": 3, "e": "Kredit berjaminan mensyaratkan jaminan fisik atau surat berharga."},
+  {"q": "Dalam analisis 5C pemberian kredit, 'Character' berarti...", "o": ["kemampuan membayar", "watak dan itikad baik calon debitur", "jaminan", "kondisi ekonomi"], "a": 1, "e": "Character menilai kejujuran dan rekam jejak calon debitur."},
+  {"q": "Dalam analisis 5C, kemampuan debitur melunasi pinjaman dari penghasilan usahanya dinilai pada unsur...", "o": ["Capacity", "Capital", "Condition", "Collateral"], "a": 0, "e": "Capacity berkaitan dengan kemampuan membayar angsuran dari pendapatan."},
+  {"q": "Dalam analisis 5C, nilai tanah yang dijadikan agunan termasuk unsur...", "o": ["Condition", "Character", "Capacity", "Collateral"], "a": 3, "e": "Collateral adalah jaminan atas kredit."},
+  {"q": "Uang Rp5.000.000 disimpan dengan bunga tunggal 6% per tahun selama 8 bulan. Besar bunganya adalah...", "o": ["Rp240.000", "Rp400.000", "Rp200.000", "Rp300.000"], "a": 2, "e": "5.000.000 x 6% x 8/12 = 200.000."},
+  {"q": "Modal Rp10.000.000 dibungakan majemuk 10% per tahun. Setelah 2 tahun jumlahnya...", "o": ["Rp12.000.000", "Rp12.100.000", "Rp12.200.000", "Rp11.000.000"], "a": 1, "e": "10.000.000 x 1,1 x 1,1 = 12.100.000."},
+  {"q": "Pinjaman Rp12.000.000 dengan bunga flat 12% per tahun, jangka 1 tahun. Total bunga adalah...", "o": ["Rp1.440.000", "Rp720.000", "Rp12.000.000", "Rp144.000"], "a": 0, "e": "12% x 12.000.000 = 1.440.000."},
+  {"q": "Pada pinjaman Rp12.000.000, bunga flat 12% per tahun, 12 bulan, angsuran per bulan adalah...", "o": ["Rp1.012.000", "Rp1.000.000", "Rp1.120.000", "Rp1.440.000"], "a": 2, "e": "(12.000.000 + 1.440.000) / 12 = 1.120.000."},
+  {"q": "Misalkan pajak bunga deposito 20% dan bunga yang diterima Rp200.000. Bunga bersih yang diterima nasabah adalah...", "o": ["Rp160.000", "Rp220.000", "Rp180.000", "Rp40.000"], "a": 0, "e": "Pajak 20% x 200.000 = 40.000 sehingga bersih 160.000."},
+  {"q": "Bunga tunggal 8% per tahun atas pokok Rp2.500.000 selama 1,5 tahun adalah...", "o": ["Rp250.000", "Rp200.000", "Rp3.000.000", "Rp300.000"], "a": 3, "e": "2.500.000 x 8% x 1,5 = 300.000."},
+  {"q": "Tugas utama teller bank adalah...", "o": ["menganalisis kelayakan kredit korporasi", "melayani transaksi tunai seperti setoran dan penarikan", "mengaudit laporan keuangan", "memutuskan kebijakan moneter"], "a": 1, "e": "Teller menangani transaksi uang tunai di kantor cabang."},
+  {"q": "Tugas customer service (CS) bank antara lain...", "o": ["menyusun APBN", "membuka rekening dan menangani keluhan nasabah", "menghitung uang tunai di brankas", "mengaudit cabang"], "a": 1, "e": "CS melayani pembukaan rekening, informasi produk, dan pengaduan."},
+  {"q": "Cara memeriksa keaslian uang kertas rupiah yang dikenal dengan 3D adalah...", "o": ["dibeli, dijual, ditukar", "dibaca, dihitung, dicatat", "dilipat, disobek, dibasahi", "dilihat, diraba, diterawang"], "a": 3, "e": "Metode 3D memeriksa ciri keaslian uang tanpa alat khusus."},
+  {"q": "Teller menerima setoran tunai Rp5.000.000 dari nasabah. Langkah yang benar sebelum mencatat adalah...", "o": ["meminta nasabah menghitung ulang di luar", "langsung memproses tanpa dihitung", "menghitung uang di hadapan nasabah dan mencocokkan dengan slip setoran", "menolak jika uang berlipat"], "a": 2, "e": "Uang harus dihitung dan dicocokkan dengan jumlah pada slip."},
+  {"q": "Nasabah mengeluh kartu ATM tertelan mesin. Sikap CS yang tepat adalah...", "o": ["meminta maaf, memverifikasi identitas, dan memproses pemblokiran atau penggantian kartu", "menyuruh datang bulan depan", "memberikan PIN nasabah lewat telepon", "menyalahkan nasabah"], "a": 0, "e": "Verifikasi identitas dan pelayanan ramah adalah standar CS."},
+  {"q": "Etika pelayanan yang baik kepada nasabah di bank antara lain...", "o": ["mengobrol pribadi saat melayani", "menghindari kontak mata", "memakai ponsel saat nasabah bicara", "menyapa ramah, menggunakan bahasa sopan, dan mendengarkan dengan baik"], "a": 3, "e": "Sikap profesional meningkatkan kepuasan nasabah."},
+  {"q": "Prinsip Mengenal Nasabah (Know Your Customer) bertujuan untuk...", "o": ["menambah antrean", "mengurangi jumlah nasabah", "memastikan identitas nasabah dan mencegah penyalahgunaan bank", "menaikkan bunga tabungan"], "a": 2, "e": "KYC menjaga bank dari pencucian uang dan pemalsuan identitas."},
+  {"q": "Dokumen identitas yang lazim diminta saat membuka rekening perorangan di Indonesia adalah...", "o": ["kartu perpustakaan", "KTP", "SIM kendaraan roda empat saja", "kartu pelajar"], "a": 1, "e": "KTP elektronik adalah identitas utama untuk pembukaan rekening."},
+  {"q": "Usaha menyamarkan asal-usul uang hasil kejahatan agar tampak sah disebut...", "o": ["pencucian uang", "inflasi", "devaluasi", "arbitrase"], "a": 0, "e": "Pencucian uang menyembunyikan sumber dana hasil tindak pidana."},
+  {"q": "Nasabah menerima telepon dari orang mengaku petugas bank yang meminta PIN dan kode OTP. Tindakan yang benar adalah...", "o": ["memberikan sebagian saja", "memberikan karena petugas bank", "meneruskan ke teman", "menolak memberikan dan melaporkan ke bank resmi"], "a": 3, "e": "Bank resmi tidak pernah meminta PIN atau OTP."},
+  {"q": "Alat keamanan pada ATM berupa nomor rahasia yang hanya diketahui nasabah disebut...", "o": ["IBAN", "PIN", "NIK", "NPWP"], "a": 1, "e": "Personal Identification Number membuktikan nasabah sah."},
+  {"q": "Pencurian data kartu dengan alat yang dipasang pada mesin ATM disebut...", "o": ["skimming", "clearing", "streaming", "phishing"], "a": 0, "e": "Skimming menyalin data pita magnet kartu secara ilegal."},
+  {"q": "Larangan utama dalam transaksi perbankan syariah adalah...", "o": ["sewa menyewa", "bagi hasil", "riba (bunga) dan ketidakpastian berlebihan", "jual beli"], "a": 2, "e": "Bank syariah menghindari riba, gharar, dan maysir."},
+  {"q": "Akad simpanan syariah dengan prinsip titipan yang boleh digunakan bank dan dikembalikan utuh adalah...", "o": ["musyarakah", "wadiah", "murabahah", "ijarah"], "a": 1, "e": "Wadiah adalah akad titipan."},
+  {"q": "Akad kerja sama ketika satu pihak menyediakan seluruh modal dan pihak lain mengelola usaha dengan bagi hasil disebut...", "o": ["qardh", "ijarah", "mudharabah", "wadiah"], "a": 2, "e": "Pada mudharabah pemilik dana dan pengelola berbagi hasil sesuai nisbah."},
+  {"q": "Bank syariah membeli barang seharga Rp80 juta lalu menjualnya kepada nasabah seharga Rp92 juta dengan angsuran. Akad ini adalah...", "o": ["murabahah", "wadiah", "mudharabah", "hawalah"], "a": 0, "e": "Murabahah adalah jual beli dengan margin yang disepakati terbuka."},
+  {"q": "Pada pembiayaan murabahah, harga jual Rp92 juta diangsur 24 bulan dengan angsuran tetap. Angsuran per bulan adalah...", "o": ["Rp3.333.333", "Rp5.000.000", "sekitar Rp4.600.000", "sekitar Rp3.833.333"], "a": 3, "e": "92.000.000 dibagi 24 = 3.833.333."},
+  {"q": "Transfer antarbank dalam jumlah besar yang diselesaikan secara real time dikenal dengan...", "o": ["wesel", "giro pos", "BI-RTGS", "kliring biasa"], "a": 2, "e": "RTGS menyelesaikan transfer bernilai besar seketika."},
+  {"q": "Proses penyelesaian warkat antarbank dalam periode tertentu disebut...", "o": ["konsolidasi", "kliring", "rekonsiliasi pajak", "likuidasi"], "a": 1, "e": "Kliring adalah pertukaran warkat antarbank untuk diperhitungkan."},
+  {"q": "Bukti tertulis yang menunjukkan mutasi dan saldo rekening nasabah disebut...", "o": ["rekening koran", "nota kredit pajak", "akta pendirian", "surat kuasa"], "a": 0, "e": "Rekening koran memuat catatan transaksi dan saldo."},
+  {"q": "Nasabah menyetor tunai Rp2.000.000 ke tabungan. Jurnal bank yang benar adalah...", "o": ["debit Beban, kredit Tabungan", "debit Tabungan, kredit Kas", "debit Kredit, kredit Kas", "debit Kas, kredit Tabungan"], "a": 3, "e": "Kas bank bertambah dan kewajiban kepada nasabah bertambah."},
+  {"q": "Kredit yang diberikan Rp80 miliar dan dana pihak ketiga Rp100 miliar. Loan to Deposit Ratio (LDR) adalah...", "o": ["8%", "20%", "80%", "125%"], "a": 2, "e": "80 / 100 x 100% = 80%."},
+  {"q": "Kredit bermasalah Rp3 miliar dari total kredit Rp100 miliar. Rasio kredit bermasalah (NPL) adalah...", "o": ["3%", "33%", "0,3%", "97%"], "a": 0, "e": "3 / 100 x 100% = 3%."}
+ ]
+}

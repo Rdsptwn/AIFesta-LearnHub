@@ -1,0 +1,91 @@
+{
+ "id": "smk-logistik",
+ "title": "SMK Manajemen Logistik (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Bisnis dan Manajemen"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Manajemen Logistik: rantai pasok, pergudangan, persediaan, transportasi, dokumen pengiriman, K3, dan hitungan logistik. Soal latihan orisinal: Dasar logistik dan rantai pasok, Pergudangan, Pengelolaan persediaan, Transportasi dan moda angkutan, Dokumen pengiriman dan perdagangan, Keselamatan dan alat angkut gudang, Hitungan logistik.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Dasar logistik dan rantai pasok",
+   0
+  ],
+  [
+   "Pergudangan",
+   6
+  ],
+  [
+   "Pengelolaan persediaan",
+   13
+  ],
+  [
+   "Transportasi dan moda angkutan",
+   20
+  ],
+  [
+   "Dokumen pengiriman dan perdagangan",
+   26
+  ],
+  [
+   "Keselamatan dan alat angkut gudang",
+   32
+  ],
+  [
+   "Hitungan logistik",
+   37
+  ]
+ ],
+ "questions": [
+  {"q": "Pengelolaan aliran barang, informasi, dan biaya dari titik asal ke titik konsumsi disebut...", "o": ["logistik", "audit internal", "pemasaran massal", "akuntansi biaya"], "a": 0, "e": "Logistik mengelola pergerakan dan penyimpanan barang secara efisien."},
+  {"q": "Urutan rantai pasok yang paling tepat adalah...", "o": ["produsen, konsumen, pemasok, pengecer", "pemasok, produsen, distributor, pengecer, konsumen", "konsumen, pengecer, distributor, produsen", "distributor, pemasok, konsumen, produsen"], "a": 1, "e": "Barang mengalir dari hulu (pemasok) ke hilir (konsumen)."},
+  {"q": "Tujuan utama manajemen logistik adalah menyampaikan barang yang tepat dalam jumlah, kondisi, tempat, dan waktu yang tepat dengan...", "o": ["stok sebanyak-banyaknya", "jalur terpanjang", "biaya yang efisien", "harga setinggi-tingginya"], "a": 2, "e": "Prinsip 7 tepat dicapai dengan biaya efisien."},
+  {"q": "Perusahaan yang mengelola kegiatan pergudangan dan pengiriman atas nama perusahaan lain disebut...", "o": ["biro iklan", "bank", "pemasok bahan baku", "penyedia logistik pihak ketiga (3PL)"], "a": 3, "e": "3PL adalah penyedia jasa logistik yang dialihdayakan."},
+  {"q": "Tahap pengiriman terakhir barang dari pusat distribusi ke tangan pelanggan disebut...", "o": ["first mile", "cross docking", "last mile delivery", "putaway"], "a": 2, "e": "Last mile adalah tahap terakhir sampai ke penerima."},
+  {"q": "Dampak pengelolaan logistik yang buruk bagi perusahaan antara lain...", "o": ["laba otomatis naik", "keterlambatan kirim, stok menumpuk, dan biaya membengkak", "stok selalu pas", "pelanggan makin puas"], "a": 1, "e": "Logistik yang tidak efisien meningkatkan biaya dan menurunkan layanan."},
+  {"q": "Fungsi utama gudang adalah...", "o": ["memproduksi barang", "mengeluarkan uang", "menentukan upah", "menyimpan, melindungi, dan menyiapkan barang untuk distribusi"], "a": 3, "e": "Gudang menyimpan barang sampai dibutuhkan dan menjaga kualitasnya."},
+  {"q": "Kegiatan menurunkan, memeriksa, dan mencatat barang yang datang di gudang disebut...", "o": ["penerimaan barang (receiving)", "penyortiran akhir", "stock out", "pengiriman"], "a": 0, "e": "Receiving adalah tahap awal arus barang di gudang."},
+  {"q": "Kegiatan memindahkan barang yang telah diterima ke lokasi simpan di rak disebut...", "o": ["packing", "picking", "putaway", "loading"], "a": 2, "e": "Putaway menempatkan barang pada lokasi penyimpanan yang ditetapkan."},
+  {"q": "Pengambilan barang dari rak sesuai daftar pesanan pelanggan disebut...", "o": ["receiving", "putaway", "replenishment", "picking"], "a": 3, "e": "Picking adalah mengambil barang untuk memenuhi pesanan."},
+  {"q": "Tempat menyimpan barang berbentuk palet bertingkat sehingga memanfaatkan ruang vertikal gudang dikenal sebagai...", "o": ["rak palet (pallet racking)", "etalase", "lemari arsip", "laci kasir"], "a": 0, "e": "Rak palet menyimpan palet pada beberapa tingkat."},
+  {"q": "Sistem komputer untuk mengelola lokasi, penerimaan, dan pengeluaran barang di gudang disebut...", "o": ["CMS blog", "WMS (warehouse management system)", "CRM media sosial", "HRIS"], "a": 1, "e": "WMS mencatat dan mengatur operasi gudang."},
+  {"q": "Gudang menyediakan 800 slot palet dan 600 slot sudah terisi. Utilisasi kapasitas gudang adalah...", "o": ["60%", "133%", "75%", "25%"], "a": 2, "e": "600 / 800 x 100% = 75%."},
+  {"q": "Dalam metode FIFO, barang yang dikeluarkan lebih dulu adalah...", "o": ["yang paling awal masuk", "yang paling berat", "yang paling akhir masuk", "yang paling mahal"], "a": 0, "e": "First In First Out mendahulukan stok paling lama."},
+  {"q": "Pembelian 100 unit @Rp10.000 lalu 100 unit @Rp12.000. Dijual 150 unit. HPP dengan FIFO adalah...", "o": ["Rp1.800.000", "Rp1.500.000", "Rp1.650.000", "Rp1.600.000"], "a": 3, "e": "100 x 10.000 + 50 x 12.000 = 1.600.000."},
+  {"q": "Analisis ABC mengelompokkan persediaan berdasarkan...", "o": ["urutan abjad", "nilai penggunaan sehingga kelas A bernilai tinggi dan jumlah jenis sedikit", "nama pemasok", "warna kemasan"], "a": 1, "e": "Kelas A memerlukan pengawasan paling ketat karena nilainya besar."},
+  {"q": "Persediaan cadangan untuk menghadapi lonjakan permintaan atau keterlambatan pasokan disebut...", "o": ["stok pengaman (safety stock)", "stok rusak", "stok mati", "stok kosong"], "a": 0, "e": "Safety stock melindungi dari ketidakpastian."},
+  {"q": "Permintaan harian 20 unit, waktu tunggu 7 hari, stok pengaman 30 unit. Titik pemesanan ulang (ROP) adalah...", "o": ["140 unit", "30 unit", "210 unit", "170 unit"], "a": 3, "e": "20 x 7 + 30 = 170."},
+  {"q": "Permintaan tahunan 1.600 unit, biaya pesan Rp100.000 per pesanan, biaya simpan Rp2.000 per unit per tahun. EOQ adalah...", "o": ["160 unit", "800 unit", "400 unit", "200 unit"], "a": 2, "e": "EOQ = akar (2 x 1.600 x 100.000 / 2.000) = akar 160.000 = 400."},
+  {"q": "Stok fisik yang tidak bergerak lama dan tidak lagi dibutuhkan disebut...", "o": ["buffer stock", "dead stock", "safety stock", "cycle stock"], "a": 1, "e": "Dead stock adalah barang yang tidak terjual atau terpakai dalam waktu lama."},
+  {"q": "Moda angkutan yang paling cocok untuk barang massal berat jarak jauh antarpulau dengan biaya per ton rendah adalah...", "o": ["gerobak", "sepeda motor", "kapal laut", "pesawat kargo"], "a": 2, "e": "Kapal memiliki kapasitas besar dengan biaya per unit rendah."},
+  {"q": "Moda angkutan paling cepat tetapi biaya relatif mahal adalah...", "o": ["kereta api", "udara", "laut", "sungai"], "a": 1, "e": "Pesawat cocok untuk barang bernilai tinggi atau mendesak."},
+  {"q": "Keunggulan angkutan truk dibanding moda lain adalah...", "o": ["fleksibel dapat melayani pengiriman dari pintu ke pintu", "kapasitas terbesar", "biaya paling murah untuk jarak jauh", "tidak terpengaruh kemacetan"], "a": 0, "e": "Truk menjangkau lokasi yang tidak dilayani rel atau pelabuhan."},
+  {"q": "Kereta api sesuai untuk pengangkutan barang karena...", "o": ["bisa berhenti di mana saja", "selalu lebih cepat dari pesawat", "tidak butuh rel", "mampu mengangkut volume besar secara terjadwal dan relatif efisien"], "a": 3, "e": "Kereta barang andal untuk volume besar di rute tetap."},
+  {"q": "Penggabungan beberapa moda angkutan, misalnya truk dan kapal, dalam satu pengiriman disebut...", "o": ["konsolidasi gudang", "unimoda", "konsinyasi", "multimoda"], "a": 3, "e": "Angkutan multimoda memadukan lebih dari satu moda."},
+  {"q": "Memuat barang dari berbagai pengirim ke satu truk supaya penuh dan biaya lebih hemat disebut...", "o": ["dumping", "konsolidasi pengiriman", "desentralisasi", "backorder"], "a": 1, "e": "Konsolidasi meningkatkan muatan dan menekan biaya per unit."},
+  {"q": "Dokumen yang menyertai pengiriman barang darat dan menjadi bukti serah terima kepada penerima adalah...", "o": ["surat jalan", "rekening koran", "akta notaris", "neraca"], "a": 0, "e": "Surat jalan menyertai barang dan ditandatangani penerima."},
+  {"q": "Dokumen pengangkutan laut yang berfungsi sebagai tanda terima barang dan bukti kontrak angkut adalah...", "o": ["faktur pajak", "cek", "Bill of Lading", "rekening koran"], "a": 2, "e": "B/L diterbitkan pengangkut sebagai bukti penerimaan barang di kapal."},
+  {"q": "Dokumen yang merinci isi, jumlah, dan berat tiap kemasan dalam pengiriman disebut...", "o": ["surat izin mengemudi", "slip gaji", "packing list", "nota kredit"], "a": 2, "e": "Packing list mencatat isi setiap kemasan."},
+  {"q": "Dokumen tagihan penjual kepada pembeli yang memuat harga barang disebut...", "o": ["kartu stok", "faktur (invoice)", "surat jalan", "packing list"], "a": 1, "e": "Invoice memuat harga dan total tagihan."},
+  {"q": "Dalam istilah perdagangan internasional Incoterms, EXW (Ex Works) berarti...", "o": ["penjual menyerahkan barang di tempatnya dan pembeli menanggung biaya dan risiko selanjutnya", "pembeli tidak menanggung risiko", "penjual menanggung semua sampai tujuan", "penjual membayar asuransi laut"], "a": 0, "e": "Pada EXW kewajiban penjual minimal."},
+  {"q": "Pada syarat CIF, penjual menanggung...", "o": ["hanya biaya barang", "seluruh pajak impor pembeli", "hanya biaya di gudang penjual", "biaya barang, asuransi, dan pengangkutan sampai pelabuhan tujuan"], "a": 3, "e": "CIF mencakup Cost, Insurance, dan Freight."},
+  {"q": "Alat pengangkat dan pemindah palet di gudang adalah...", "o": ["sepeda", "ekskavator", "derek apung", "forklift"], "a": 3, "e": "Forklift memindahkan palet berisi barang."},
+  {"q": "Alat pelindung diri (APD) yang wajib dipakai pekerja gudang saat memindahkan barang berat antara lain...", "o": ["sandal jepit", "sepatu keselamatan dan sarung tangan", "topi pantai", "kacamata renang"], "a": 1, "e": "Sepatu dan sarung tangan melindungi dari benda jatuh dan tergores."},
+  {"q": "Cara mengangkat barang berat secara manual yang benar adalah...", "o": ["menekuk lutut, punggung tegak, dan beban dekat tubuh", "mengangkat dengan satu tangan", "memutar badan saat mengangkat", "membungkuk dengan lutut lurus"], "a": 0, "e": "Postur ini mengurangi risiko cedera punggung."},
+  {"q": "Barang pada rak gudang sebaiknya ditumpuk dengan prinsip...", "o": ["barang berat di paling atas", "menutup jalur lorong", "barang berat di bagian bawah", "acak tanpa aturan"], "a": 2, "e": "Beban berat di bawah menjaga stabilitas rak."},
+  {"q": "Tanda pada kemasan berupa gelas anggur untuk barang mudah pecah menunjukkan...", "o": ["barang harus ditangani dengan hati-hati", "barang basah", "barang dikirim kembali", "barang berbahaya"], "a": 0, "e": "Simbol gelas menandai barang rapuh."},
+  {"q": "Peti berukuran 120 cm x 100 cm x 80 cm. Volumenya adalah...", "o": ["0,096 m³", "0,96 m³", "9,6 m³", "96 m³"], "a": 1, "e": "1,2 x 1,0 x 0,8 = 0,96 m³."},
+  {"q": "Paket udara berukuran 60 cm x 50 cm x 40 cm. Berat volumetrik dengan pembagi 6.000 adalah...", "o": ["200 kg", "120 kg", "20 kg", "12 kg"], "a": 2, "e": "60 x 50 x 40 = 120.000 lalu dibagi 6.000 = 20 kg."},
+  {"q": "Truk berkapasitas 8 ton mengangkut 6 ton. Tingkat pemanfaatan muatannya adalah...", "o": ["25%", "133%", "60%", "75%"], "a": 3, "e": "6 / 8 x 100% = 75%."},
+  {"q": "Biaya angkut Rp2.400.000 untuk 3.000 kg barang. Biaya angkut per kg adalah...", "o": ["Rp1.250", "Rp80", "Rp8.000", "Rp800"], "a": 3, "e": "2.400.000 dibagi 3.000 = 800."},
+  {"q": "Jarak 360 km ditempuh dengan kecepatan rata-rata 60 km/jam. Waktu tempuh adalah...", "o": ["21,6 jam", "5 jam", "6 jam", "7 jam"], "a": 2, "e": "t = s / v = 360 / 60 = 6 jam."}
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "smk-retail",
+ "title": "SMK Bisnis Retail (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Bisnis dan Manajemen"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Bisnis Retail: jenis ritel, merchandising, pengelolaan stok, kasir, hitungan harga dan margin, pelayanan, dan pencegahan kehilangan. Soal latihan orisinal: Dasar bisnis ritel, Merchandising dan display, Pengelolaan stok dan gudang toko, Kasir dan transaksi penjualan, Harga, diskon, dan margin, Pelayanan dan penjualan, Keselamatan toko dan pencegahan kehilangan.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Dasar bisnis ritel",
+   0
+  ],
+  [
+   "Merchandising dan display",
+   6
+  ],
+  [
+   "Pengelolaan stok dan gudang toko",
+   13
+  ],
+  [
+   "Kasir dan transaksi penjualan",
+   19
+  ],
+  [
+   "Harga, diskon, dan margin",
+   25
+  ],
+  [
+   "Pelayanan dan penjualan",
+   32
+  ],
+  [
+   "Keselamatan toko dan pencegahan kehilangan",
+   37
+  ]
+ ],
+ "questions": [
+  {"q": "Kegiatan menjual barang atau jasa langsung kepada konsumen akhir untuk keperluan pribadi disebut...", "o": ["distribusi pabrik", "ekspor", "ritel (eceran)", "grosir"], "a": 2, "e": "Ritel menjual dalam jumlah kecil kepada konsumen akhir."},
+  {"q": "Gerai ritel modern dengan luas kecil, buka lama, dan menjual kebutuhan harian disebut...", "o": ["toko grosir besar", "hipermarket", "pasar induk", "minimarket"], "a": 3, "e": "Minimarket berukuran kecil dengan barang kebutuhan sehari-hari."},
+  {"q": "Ritel yang menjual aneka barang dalam satu gedung bertingkat dibagi per departemen, misalnya pakaian, perabot, dan kosmetik, disebut...", "o": ["toko spesialis", "toko serba ada (department store)", "warung kelontong", "kios kaki lima"], "a": 1, "e": "Department store terbagi dalam departemen yang berbeda."},
+  {"q": "Ritel yang hanya menjual satu jenis lini produk, seperti toko sepatu atau toko buku, disebut...", "o": ["toko khusus (specialty store)", "hipermarket", "pedagang keliling", "minimarket"], "a": 0, "e": "Specialty store berfokus pada satu kategori."},
+  {"q": "Perbedaan pokok pedagang grosir dan pengecer adalah...", "o": ["pengecer memproduksi barang", "grosir menjual dalam jumlah besar kepada pengecer, pengecer menjual ke konsumen akhir", "grosir menjual ke konsumen akhir", "keduanya sama"], "a": 1, "e": "Grosir berada di rantai distribusi sebelum pengecer."},
+  {"q": "Fungsi ritel dalam rantai distribusi adalah...", "o": ["menetapkan harga pokok pabrik", "membuat bahan baku", "mencetak uang", "menyediakan barang dalam jumlah kecil di lokasi yang dekat dengan konsumen"], "a": 3, "e": "Peritel memecah barang dalam partai besar menjadi satuan kecil."},
+  {"q": "Penataan barang di rak agar tampak menarik dan mudah ditemukan disebut...", "o": ["konsinyasi", "stock opname", "display (penataan)", "retur"], "a": 2, "e": "Display adalah cara mempertunjukkan barang kepada pengunjung."},
+  {"q": "Denah penempatan barang di rak berdasarkan kategori dan posisi disebut...", "o": ["planogram", "neraca", "inventaris", "jurnal"], "a": 0, "e": "Planogram adalah gambar atau skema penataan produk di rak."},
+  {"q": "Rak bagian yang sejajar dengan pandangan mata pembeli dewasa dianggap strategis, sehingga cocok untuk produk...", "o": ["alat kebersihan gudang", "yang tidak laku", "yang ingin cepat terjual atau berlaba tinggi", "yang kedaluwarsa"], "a": 2, "e": "Posisi sejajar mata paling mudah dilihat dan diraih."},
+  {"q": "Menyusun barang dengan label menghadap ke depan dan rapi di rak disebut...", "o": ["picking", "receiving", "dumping", "facing"], "a": 3, "e": "Facing membuat tampilan produk jelas bagi pembeli."},
+  {"q": "Produk lama dengan tanggal kedaluwarsa lebih dekat sebaiknya ditempatkan di...", "o": ["bagian paling belakang rak", "bagian depan agar diambil lebih dahulu", "etalase kaca", "gudang tutup"], "a": 1, "e": "Prinsip FEFO menempatkan yang lebih cepat kedaluwarsa di depan."},
+  {"q": "Penempatan barang kebutuhan impulsif seperti permen dan cokelat di dekat kasir bertujuan untuk...", "o": ["memancing pembelian tidak terencana", "mengurangi antrean", "menjaga suhu barang", "menghemat tempat gudang"], "a": 0, "e": "Pembeli yang mengantre mudah tergoda membeli barang kecil."},
+  {"q": "Barang dengan perputaran cepat dan kebutuhan pokok sering diletakkan di bagian belakang toko agar...", "o": ["harga lebih mahal", "pembeli melewati banyak rak lain sehingga berpeluang membeli barang lain", "stok tidak cepat habis", "barang tidak terlihat"], "a": 1, "e": "Pola tata letak mengarahkan pengunjung menjelajahi gerai."},
+  {"q": "Penghitungan fisik barang di toko lalu mencocokkannya dengan catatan disebut...", "o": ["display", "retur", "markdown", "stock opname"], "a": 3, "e": "Stock opname adalah pemeriksaan jumlah persediaan sebenarnya."},
+  {"q": "Metode pengeluaran barang yang pertama masuk dikeluarkan pertama adalah...", "o": ["FIFO", "SKU", "LIFO", "FEFO tanpa tanggal"], "a": 0, "e": "First In First Out mengeluarkan stok paling lama lebih dulu."},
+  {"q": "Metode yang mendahulukan barang yang tanggal kedaluwarsanya paling dekat adalah...", "o": ["ABC", "EOQ", "FEFO", "LIFO"], "a": 2, "e": "First Expired First Out cocok untuk makanan dan obat."},
+  {"q": "Kode unik untuk mengidentifikasi tiap jenis barang dalam sistem stok disebut...", "o": ["NPWP", "OTP", "PIN", "SKU (stock keeping unit)"], "a": 3, "e": "SKU membedakan setiap varian produk."},
+  {"q": "Pemakaian rata-rata 10 unit per hari, waktu tunggu pemasok 5 hari, stok pengaman 20 unit. Titik pemesanan ulang adalah...", "o": ["20 unit", "100 unit", "70 unit", "50 unit"], "a": 2, "e": "10 x 5 + 20 = 70."},
+  {"q": "Stok catatan 120 unit, hasil hitung fisik 114 unit. Selisihnya menunjukkan...", "o": ["kekurangan stok 6 unit", "stok sesuai", "retur 6 unit", "kelebihan stok 6 unit"], "a": 0, "e": "Fisik lebih sedikit dari catatan sehingga kurang 6 unit."},
+  {"q": "Alat yang membaca kode garis (barcode) pada kemasan saat kasir menghitung belanja adalah...", "o": ["server hosting", "pemindai (scanner)", "mikrofon", "printer fotokopi"], "a": 1, "e": "Scanner membaca barcode untuk memasukkan harga ke sistem."},
+  {"q": "Belanja total Rp87.500 dibayar pelanggan dengan uang Rp100.000. Kembaliannya adalah...", "o": ["Rp12.500", "Rp13.500", "Rp7.500", "Rp22.500"], "a": 0, "e": "100.000 - 87.500 = 12.500."},
+  {"q": "Langkah yang benar saat menerima uang dari pelanggan adalah...", "o": ["tidak memberi struk", "menyimpan uang sebelum dihitung", "menyebutkan jumlah uang diterima, menghitung, lalu memberikan kembalian dan struk", "langsung memasukkan laci tanpa menyebut"], "a": 2, "e": "Menyebut jumlah menghindari salah paham dengan pelanggan."},
+  {"q": "Struk penjualan berguna bagi pelanggan sebagai...", "o": ["hadiah", "bukti pembelian untuk penukaran atau garansi", "jaminan diskon abadi", "alat pembayaran"], "a": 1, "e": "Struk menjadi bukti transaksi yang sah."},
+  {"q": "Pembayaran nontunai yang memakai kartu debit pada mesin EDC memotong saldo...", "o": ["dari tagihan akhir bulan", "dari rekening toko lain", "dari stok toko", "langsung dari rekening pelanggan"], "a": 3, "e": "Kartu debit mengurangi saldo tabungan atau giro seketika."},
+  {"q": "Selisih antara uang di laci kasir dan catatan penjualan pada akhir shift disebut...", "o": ["selisih kas (cash over/short)", "retur", "diskon", "margin"], "a": 0, "e": "Selisih kas muncul jika uang tidak sesuai laporan penjualan."},
+  {"q": "Harga pokok Rp40.000 dengan mark-up 25% dari harga pokok. Harga jual adalah...", "o": ["Rp65.000", "Rp45.000", "Rp53.333", "Rp50.000"], "a": 3, "e": "40.000 + 25% x 40.000 = 50.000."},
+  {"q": "Harga jual Rp80.000 dan harga pokok Rp60.000. Margin laba terhadap harga jual adalah...", "o": ["33,3%", "75%", "25%", "20%"], "a": 2, "e": "Laba 20.000 dibagi 80.000 = 25%."},
+  {"q": "Barang berharga Rp150.000 didiskon 20%. Harga setelah diskon adalah...", "o": ["Rp170.000", "Rp120.000", "Rp30.000", "Rp130.000"], "a": 1, "e": "150.000 x 80% = 120.000."},
+  {"q": "Harga Rp100.000 mendapat diskon bertingkat 20% lalu 10%. Harga akhirnya adalah...", "o": ["Rp70.000", "Rp75.000", "Rp72.000", "Rp80.000"], "a": 2, "e": "100.000 x 0,8 x 0,9 = 72.000."},
+  {"q": "Perputaran persediaan dihitung dengan membagi...", "o": ["beban dengan kas", "harga pokok penjualan dengan rata-rata persediaan", "laba dengan modal", "pendapatan dengan pajak"], "a": 1, "e": "Inventory turnover = HPP / persediaan rata-rata."},
+  {"q": "Harga pokok penjualan setahun Rp120 juta dan persediaan rata-rata Rp20 juta. Perputaran persediaannya adalah...", "o": ["6 kali", "0,17 kali", "12 kali", "100 kali"], "a": 0, "e": "120 / 20 = 6 kali."},
+  {"q": "Harga eceran dengan akhiran 99, misalnya Rp9.999, bertujuan untuk...", "o": ["menghindari pajak", "mengurangi stok", "menaikkan harga pokok", "memberi kesan harga lebih murah secara psikologis"], "a": 3, "e": "Strategi harga psikologis (odd pricing) menarik konsumen."},
+  {"q": "Menyapa pelanggan yang masuk dengan senyum dan salam termasuk standar...", "o": ["retur pabrik", "pengadaan barang", "pelayanan prima", "audit toko"], "a": 2, "e": "Sikap ramah menciptakan kesan pertama yang baik."},
+  {"q": "Menawarkan produk pelengkap, misalnya baterai saat pelanggan membeli senter, disebut...", "o": ["cross selling", "dumping", "markdown", "retur"], "a": 0, "e": "Cross selling menawarkan barang yang terkait dengan pembelian."},
+  {"q": "Menawarkan versi yang lebih mahal atau lebih lengkap dari produk yang dilihat pelanggan disebut...", "o": ["clearing", "stock opname", "facing", "up selling"], "a": 3, "e": "Up selling mendorong pelanggan memilih varian bernilai lebih tinggi."},
+  {"q": "Pelanggan marah karena barang yang dibeli tidak sesuai. Sikap pramuniaga yang tepat adalah...", "o": ["mengatakan itu salah pelanggan", "mendengarkan, meminta maaf, dan mencari solusi sesuai kebijakan toko", "pergi menghindar", "membalas dengan nada tinggi"], "a": 1, "e": "Empati dan solusi meredakan keluhan."},
+  {"q": "Program yang memberi poin atau diskon bagi pelanggan yang sering berbelanja disebut...", "o": ["stock opname", "kliring", "program loyalitas (member card)", "dropshipping"], "a": 2, "e": "Program loyalitas mempertahankan pelanggan."},
+  {"q": "Kehilangan barang di toko akibat pencurian, kerusakan, atau kesalahan administrasi disebut...", "o": ["shrinkage", "turnover", "facing", "markup"], "a": 0, "e": "Shrinkage adalah selisih persediaan catatan dengan fisik."},
+  {"q": "Kamera pengawas di area penjualan terutama berfungsi untuk...", "o": ["menaikkan harga", "menghitung pajak", "mengurangi stok", "mencegah dan mendeteksi pencurian serta kecurangan"], "a": 3, "e": "CCTV memberi efek jera dan menjadi bukti."},
+  {"q": "Lantai toko yang basah sebaiknya diberi...", "o": ["karpet kain basah", "tanda peringatan lantai licin", "jalur ramai", "pelumas tambahan"], "a": 1, "e": "Tanda peringatan mencegah pengunjung terpeleset."},
+  {"q": "Jalur evakuasi dan alat pemadam api ringan (APAR) di toko harus...", "o": ["disimpan di gudang terkunci", "mudah dijangkau dan tidak terhalang barang", "dilepas saat toko ramai", "ditutup kardus"], "a": 1, "e": "Akses darurat harus selalu bebas hambatan."},
+  {"q": "Barang kedaluwarsa yang masih tersisa di rak harus...", "o": ["dihias ulang", "dijual dengan harga normal", "diberi stiker baru", "ditarik dari rak dan dicatat sebagai barang rusak atau kedaluwarsa"], "a": 3, "e": "Menjual barang kedaluwarsa melanggar hak konsumen."}
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "smk-pemesinan",
+ "title": "SMK Teknik Pemesinan (43 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Teknologi Manufaktur dan Rekayasa"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Teknik Pemesinan: K3, gambar teknik, pengukuran, kerja bangku, mesin bubut, mesin frais, gerinda, dan dasar CNC. Soal latihan orisinal: K3 dan gambar teknik, Pengukuran dan alat ukur, Kerja bangku dan perkakas tangan, Mesin bubut, Mesin frais, Mesin gerinda dan pengerjaan akhir, Material, toleransi, dan dasar CNC.",
+ "minutes": 56,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "K3 dan gambar teknik",
+   0
+  ],
+  [
+   "Pengukuran dan alat ukur",
+   6
+  ],
+  [
+   "Kerja bangku dan perkakas tangan",
+   12
+  ],
+  [
+   "Mesin bubut",
+   18
+  ],
+  [
+   "Mesin frais",
+   25
+  ],
+  [
+   "Mesin gerinda dan pengerjaan akhir",
+   31
+  ],
+  [
+   "Material, toleransi, dan dasar CNC",
+   37
+  ]
+ ],
+ "questions": [
+  {"q": "Alat pelindung diri yang wajib dipakai operator saat mengoperasikan mesin bubut adalah...", "o": ["sarung tangan kain tebal yang longgar", "sandal santai", "kacamata pelindung dan pakaian kerja pas badan tanpa sarung tangan longgar", "kemeja berlengan lebar"], "a": 2, "e": "Benda berputar dapat menarik sarung tangan atau pakaian longgar sehingga harus dihindari."},
+  {"q": "Chuck key pada mesin bubut sebaiknya...", "o": ["dilempar ke meja", "dilepas dari chuck sebelum mesin dihidupkan", "dibiarkan terpasang agar mudah", "dipakai sebagai pemukul"], "a": 1, "e": "Kunci chuck yang terpasang dapat terlempar saat benda berputar."},
+  {"q": "Dalam gambar teknik, garis tipis panjang-pendek berselang (garis sumbu) dipakai untuk...", "o": ["menunjukkan sumbu atau garis pusat benda", "menunjukkan bagian tersembunyi", "menunjukkan arsiran", "menunjukkan tepi benda yang terlihat"], "a": 0, "e": "Garis sumbu berbentuk titik-garis dipakai pada benda silindris."},
+  {"q": "Garis putus-putus pada gambar proyeksi menunjukkan...", "o": ["garis patah", "garis ukuran", "garis potong", "bagian benda yang tidak terlihat dari arah pandang"], "a": 3, "e": "Garis putus-putus menggambarkan kontur tersembunyi."},
+  {"q": "Proyeksi yang menampilkan tampak depan, atas, dan samping pada bidang gambar disebut proyeksi...", "o": ["perspektif", "isometri", "ortogonal", "kabinet"], "a": 2, "e": "Proyeksi ortogonal menampilkan tampak-tampak benda secara tegak lurus."},
+  {"q": "Pada gambar kerja, toleransi ukuran 30 +0,02 / 0 mm berarti ukuran yang diizinkan adalah...", "o": ["30,00 sampai 30,02 mm", "29,98 sampai 30,02 mm", "29,98 sampai 30,00 mm", "30,02 sampai 30,04 mm"], "a": 0, "e": "Batas atas 30 + 0,02 = 30,02 dan batas bawah 30,00."},
+  {"q": "Ketelitian jangka sorong dengan skala nonius 50 bagian adalah...", "o": ["0,01 mm", "0,05 mm", "0,1 mm", "0,02 mm"], "a": 3, "e": "Nonius 50 bagian membagi 1 mm menjadi 50 sehingga ketelitian 0,02 mm."},
+  {"q": "Pada jangka sorong berketelitian 0,02 mm, skala utama menunjukkan 24 mm dan garis nonius ke-13 berimpit dengan skala utama. Hasil ukur adalah...", "o": ["25,30 mm", "24,26 mm", "24,65 mm", "24,13 mm"], "a": 1, "e": "24 + 13 x 0,02 = 24,26 mm."},
+  {"q": "Mikrometer sekrup berketelitian umum sebesar...", "o": ["0,5 mm", "1 mm", "0,01 mm", "0,1 mm"], "a": 2, "e": "Satu putaran ubin berjarak 0,5 mm dengan 50 bagian sehingga 0,01 mm."},
+  {"q": "Pada mikrometer, skala selubung menunjukkan 7,5 mm dan skala ubin berimpit pada 28 (setiap bagian 0,01 mm). Hasil ukur adalah...", "o": ["8,28 mm", "7,78 mm", "7,53 mm", "7,28 mm"], "a": 1, "e": "7,5 + 28 x 0,01 = 7,78 mm."},
+  {"q": "Alat ukur yang paling tepat untuk memeriksa kerataan permukaan benda atau kesejajaran dengan indikator adalah...", "o": ["penggaris baja", "palu", "jangka tusuk", "dial indicator dengan dudukan magnetik"], "a": 3, "e": "Dial indicator membaca simpangan hingga 0,01 mm."},
+  {"q": "Kelurusan permukaan datar suatu plat diperiksa dengan alat...", "o": ["penggaris baja (straight edge) dan feeler gauge", "jangka sorong", "unting-unting", "mikrometer luar"], "a": 0, "e": "Celah di antara penggaris dan plat dapat diukur dengan feeler."},
+  {"q": "Gergaji tangan harus dipasang dengan mata gigi menghadap...", "o": ["ke depan sehingga memotong saat didorong", "ke bawah", "ke belakang", "ke atas"], "a": 0, "e": "Gergaji tangan memotong pada langkah dorong."},
+  {"q": "Kikir yang paling tepat untuk penyelesaian halus pada permukaan logam adalah kikir...", "o": ["gergaji", "halus (smooth)", "kasar (bastard)", "sedang (second cut)"], "a": 1, "e": "Kikir halus meninggalkan permukaan lebih rata dan halus."},
+  {"q": "Diameter mata bor untuk membuat lubang ulir tap M10 x 1,5 adalah...", "o": ["10 mm", "9,5 mm", "7,5 mm", "8,5 mm"], "a": 3, "e": "Diameter bor tap = diameter nominal - jarak ulir = 10 - 1,5 = 8,5 mm."},
+  {"q": "Ulir M10 x 1,5 berarti...", "o": ["panjang ulir 10 mm", "diameter 1,5 mm dan jarak 10 mm", "diameter nominal 10 mm dan jarak ulir 1,5 mm", "jumlah ulir 10 per 1,5 mm"], "a": 2, "e": "M10 adalah diameter luar dan 1,5 adalah pitch dalam mm."},
+  {"q": "Penitik (center punch) dipakai untuk...", "o": ["mengukur ketebalan", "membuat ulir", "membuat tanda titik awal pengeboran", "memotong plat"], "a": 2, "e": "Titik tanda mencegah mata bor meleset."},
+  {"q": "Penyebab utama mata bor cepat tumpul atau patah saat mengebor baja adalah...", "o": ["kecepatan terlalu tinggi dan tanpa pendingin", "kecepatan putar yang tepat", "penjepitan benda kerja yang kuat", "penggunaan cairan pendingin"], "a": 0, "e": "Panas berlebih tanpa pendingin menurunkan kekerasan mata bor."},
+  {"q": "Kecepatan potong (Vc) pada pembubutan dihitung dengan rumus...", "o": ["Vc = n / d", "Vc = pi x n / d", "Vc = d / n", "Vc = pi x d x n / 1000 (m/menit)"], "a": 3, "e": "Vc = pi.d.n/1000 dengan d dalam mm dan n dalam rpm."},
+  {"q": "Kecepatan potong Vc = 30 m/menit untuk benda berdiameter 40 mm. Putaran spindel kira-kira adalah...", "o": ["600 rpm", "239 rpm", "120 rpm", "75 rpm"], "a": 1, "e": "n = 1000 x 30 / (pi x 40) = sekitar 239 rpm."},
+  {"q": "Benda kerja diameter 50 mm dibubut dengan kecepatan potong 25 m/menit. Putaran spindel kira-kira...", "o": ["500 rpm", "159 rpm", "80 rpm", "250 rpm"], "a": 1, "e": "n = 1000 x 25 / (pi x 50) = sekitar 159 rpm."},
+  {"q": "Panjang pemakanan 120 mm, gerak makan 0,2 mm/putaran, putaran 300 rpm. Waktu satu kali pemakanan adalah...", "o": ["2 menit", "4 menit", "0,5 menit", "1 menit"], "a": 0, "e": "t = L / (f x n) = 120 / (0,2 x 300) = 2 menit."},
+  {"q": "Pada benda diameter 30 mm dan 20 mm sepanjang 50 mm, tirus yang diperoleh dengan menggeser eretan atas memiliki sudut kira-kira...", "o": ["2,9 derajat", "10 derajat", "11,3 derajat", "5,7 derajat"], "a": 3, "e": "tan a = (D - d) / (2L) = 10 / 100 = 0,1 sehingga a = sekitar 5,7 derajat."},
+  {"q": "Pahat bubut dipasang sedikit di atas atau tepat setinggi...", "o": ["bawah sumbu benda", "samping benda", "sumbu (senter) benda kerja", "dasar mesin"], "a": 2, "e": "Pahat setinggi sumbu mencegah sudut bebas menjadi salah dan hasil bubutan tak rata."},
+  {"q": "Proses facing pada mesin bubut adalah...", "o": ["menggerinda permukaan", "membuat ulir", "membuat lubang tembus", "membubut permukaan ujung benda agar rata"], "a": 3, "e": "Facing meratakan permukaan ujung benda kerja."},
+  {"q": "Pada mesin frais, gerak makan per menit dihitung dengan F = fz x z x n. Dengan fz = 0,1 mm/gigi, jumlah gigi 4, dan n = 500 rpm, F adalah...", "o": ["20 mm/menit", "200 mm/menit", "2.000 mm/menit", "50 mm/menit"], "a": 1, "e": "F = 0,1 x 4 x 500 = 200 mm/menit."},
+  {"q": "Pemotongan pada frais naik (up milling) dicirikan dengan...", "o": ["arah putaran cutter berlawanan dengan arah pemakanan benda", "arah putaran cutter searah dengan pemakanan", "tidak ada gaya potong", "cutter diam"], "a": 0, "e": "Up milling: arah gerak benda berlawanan dengan arah putaran cutter."},
+  {"q": "Kepala pembagi (dividing head) rasio 40 : 1 dipakai untuk membagi lingkaran menjadi 8 bagian. Engkol harus diputar...", "o": ["0,2 putaran", "40 putaran", "5 putaran", "8 putaran"], "a": 2, "e": "Putaran engkol = 40 / N = 40 / 8 = 5."},
+  {"q": "Pembagian lingkaran menjadi 20 bagian dengan kepala pembagi 40 : 1 memerlukan engkol diputar...", "o": ["20 putaran", "2 putaran", "8 putaran", "0,5 putaran"], "a": 1, "e": "40 / 20 = 2 putaran."},
+  {"q": "Cutter frais yang dipakai untuk membuat alur pasak (keyway) adalah...", "o": ["slitting saw", "face mill", "gear hob", "end mill"], "a": 3, "e": "End mill digunakan untuk membuat alur dan kantong."},
+  {"q": "Perataan permukaan datar benda yang besar paling efektif memakai...", "o": ["face milling cutter", "tap", "ball end mill", "reamer"], "a": 0, "e": "Face mill menghasilkan permukaan rata yang luas."},
+  {"q": "Sebelum memakai batu gerinda yang baru dipasang, hal yang wajib dilakukan adalah...", "o": ["langsung dipakai penuh", "dilumasi oli", "uji putar tanpa beban sebentar sambil berdiri di samping", "dipasang tanpa pelindung"], "a": 2, "e": "Uji putar memastikan batu tidak retak sebelum dipakai."},
+  {"q": "Batu gerinda yang retak atau gompal harus...", "o": ["direndam air", "dipakai terus sampai habis", "diganti", "ditempel lem"], "a": 2, "e": "Batu retak dapat pecah dan melukai operator."},
+  {"q": "Gerinda permukaan datar (surface grinder) umumnya dipakai untuk...", "o": ["membuat ulir kasar", "memotong plat tebal", "membuat lubang", "menghasilkan permukaan rata dan halus dengan ketelitian tinggi"], "a": 3, "e": "Surface grinder memberikan kerataan dan kehalusan tinggi."},
+  {"q": "Cairan pendingin (coolant) pada proses penggerindaan berfungsi...", "o": ["menambah suhu", "mendinginkan dan membersihkan serpihan", "membuat batu lebih keras", "mengikat serbuk gerinda"], "a": 1, "e": "Pendingin mencegah panas berlebih pada benda dan batu."},
+  {"q": "Nilai kekasaran permukaan Ra yang lebih kecil menunjukkan permukaan yang...", "o": ["lebih halus", "lebih keras", "lebih berat", "lebih kasar"], "a": 0, "e": "Ra adalah rata-rata penyimpangan profil; makin kecil makin halus."},
+  {"q": "Proses menghaluskan dan mengukur lubang dengan alat berpisau banyak untuk menghasilkan ukuran lubang yang teliti disebut...", "o": ["tapping", "reaming", "facing", "knurling"], "a": 1, "e": "Reamer memperhalus dan menyempurnakan ukuran lubang."},
+  {"q": "Baja karbon rendah (mild steel) memiliki kadar karbon sekitar...", "o": ["kurang dari 0,3 persen", "lebih dari 1,5 persen", "tepat 0 persen", "sekitar 4 persen"], "a": 0, "e": "Baja karbon rendah mengandung karbon kira-kira kurang dari 0,3 persen."},
+  {"q": "Pada suaian poros 30 mm dengan toleransi -0,01/-0,03 dan lubang 30 mm dengan toleransi +0,02/0, jenis suaian yang terjadi adalah...", "o": ["suaian pas transisi", "suaian paksa (interference fit)", "tidak ada suaian", "suaian longgar (clearance fit)"], "a": 3, "e": "Batas atas poros 29,99 lebih kecil dari batas bawah lubang 30,00 sehingga selalu longgar."},
+  {"q": "Pada mesin CNC, kode G01 digunakan untuk...", "o": ["gerak melingkar searah jarum jam", "gerak cepat tanpa pemakanan", "gerak lurus dengan kecepatan makan (interpolasi linear)", "mematikan spindel"], "a": 2, "e": "G01 adalah interpolasi linear dengan feedrate."},
+  {"q": "Kode G00 pada program CNC berarti...", "o": ["pemotongan lurus", "gerak melingkar berlawanan arah jarum jam", "pergantian pahat", "gerak cepat tanpa pemakanan (rapid traverse)"], "a": 3, "e": "G00 menggerakkan pahat dengan cepat ke titik tujuan."},
+  {"q": "Kode M03 pada program CNC berarti...", "o": ["pendingin hidup", "spindel berputar searah jarum jam", "spindel berhenti", "program selesai"], "a": 1, "e": "M03 menyalakan spindel searah jarum jam."},
+  {"q": "Kode M30 atau M02 pada akhir program CNC menandakan...", "o": ["spindel mulai", "pahat berganti", "program selesai", "pendingin hidup"], "a": 2, "e": "M30 dan M02 adalah kode akhir program."}
+ ]
+}

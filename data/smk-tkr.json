@@ -1,0 +1,93 @@
+{
+ "id": "smk-tkr",
+ "title": "SMK Teknik Kendaraan Ringan (44 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Teknologi Manufaktur dan Rekayasa"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Teknik Kendaraan Ringan: K3 bengkel, motor bensin dan diesel, pelumasan, pendinginan, bahan bakar, pemindah tenaga, chasis, dan kelistrikan mobil. Soal latihan orisinal: K3 dan perkakas bengkel otomotif, Dasar motor bakar bensin dan diesel, Sistem pelumasan dan pendinginan, Sistem bahan bakar dan pengapian, Pemindah tenaga (kopling, transmisi, diferensial), Chasis: rem, suspensi, kemudi, dan roda, Kelistrikan dan baterai kendaraan.",
+ "minutes": 57,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "K3 dan perkakas bengkel otomotif",
+   0
+  ],
+  [
+   "Dasar motor bakar bensin dan diesel",
+   6
+  ],
+  [
+   "Sistem pelumasan dan pendinginan",
+   13
+  ],
+  [
+   "Sistem bahan bakar dan pengapian",
+   19
+  ],
+  [
+   "Pemindah tenaga (kopling, transmisi, diferensial)",
+   25
+  ],
+  [
+   "Chasis: rem, suspensi, kemudi, dan roda",
+   31
+  ],
+  [
+   "Kelistrikan dan baterai kendaraan",
+   38
+  ]
+ ],
+ "questions": [
+  {"q": "Saat mengangkat mobil dengan dongkrak buaya (floor jack), langkah wajib sebelum mulai bekerja di bawah mobil adalah...", "o": ["membiarkan mobil hanya ditopang dongkrak", "menyalakan mesin agar mobil stabil", "mengganjal bodi dengan batu bata", "menopang bodi mobil dengan jack stand"], "a": 3, "e": "Dongkrak hanya untuk mengangkat; beban harus ditopang jack stand agar mobil tidak jatuh."},
+  {"q": "Alat pemadam api ringan yang paling tepat untuk kebakaran akibat hubungan singkat kelistrikan mobil adalah...", "o": ["air bertekanan", "kain basah dan air sabun", "APAR jenis CO2 atau serbuk kimia kering", "busa dari ember air"], "a": 2, "e": "Air menghantarkan listrik, sedangkan CO2 atau serbuk kering tidak menghantarkan."},
+  {"q": "Kunci yang paling tepat untuk mengencangkan baut roda sesuai momen yang ditentukan pabrikan adalah...", "o": ["tang kombinasi", "kunci momen (torque wrench)", "kunci inggris", "kunci pipa"], "a": 1, "e": "Kunci momen menunjukkan atau membatasi besar torsi pengencangan."},
+  {"q": "Kunci ring dan kunci pas lebih baik daripada kunci inggris untuk baut yang keras karena...", "o": ["bidang kontaknya lebih banyak sehingga kepala baut tidak mudah rusak", "ukurannya dapat diubah-ubah", "bentuknya lebih ringan", "harganya lebih murah"], "a": 0, "e": "Kunci ring memeluk seluruh sisi kepala baut sehingga tidak mudah membulatkan sudutnya."},
+  {"q": "Oli bekas hasil ganti oli di bengkel sebaiknya...", "o": ["dibuang ke selokan", "ditampung dalam wadah tertutup dan diserahkan ke pengelola limbah B3", "dibakar di halaman bengkel", "dituang ke tanah"], "a": 1, "e": "Oli bekas termasuk limbah berbahaya yang harus dikelola khusus."},
+  {"q": "Alat pelindung diri yang wajib dipakai saat menggerinda komponen kendaraan adalah...", "o": ["kacamata pelindung", "sarung tangan kain yang longgar", "topi kain", "sandal jepit"], "a": 0, "e": "Percikan dan serpihan logam dapat melukai mata sehingga kacamata pelindung wajib."},
+  {"q": "Urutan langkah kerja motor bensin empat langkah adalah...", "o": ["isap, usaha, kompresi, buang", "buang, isap, usaha, kompresi", "kompresi, isap, usaha, buang", "isap, kompresi, usaha, buang"], "a": 3, "e": "Siklus empat langkah berurutan: isap, kompresi, usaha (ekspansi), buang."},
+  {"q": "Dalam satu siklus kerja motor empat langkah, poros engkol berputar sebanyak...", "o": ["empat putaran", "satu putaran", "dua putaran", "setengah putaran"], "a": 2, "e": "Empat langkah piston memerlukan 720 derajat atau dua putaran poros engkol."},
+  {"q": "Pembakaran pada motor diesel dimulai oleh...", "o": ["panas udara hasil kompresi yang menyalakan bahan bakar kabut", "bunga api koil", "elemen pijar saja", "percikan busi"], "a": 0, "e": "Solar yang disemprotkan ke udara bersuhu tinggi hasil kompresi terbakar sendiri."},
+  {"q": "Volume langkah satu silinder 400 cc dan volume ruang bakar 50 cc. Perbandingan kompresinya adalah...", "o": ["10 : 1", "7 : 1", "9 : 1", "8 : 1"], "a": 2, "e": "Rasio kompresi = (400 + 50) / 50 = 9."},
+  {"q": "Titik mati atas (TMA) adalah...", "o": ["posisi katup tertutup penuh", "posisi piston paling atas dalam silinder", "posisi piston paling bawah", "posisi poros engkol berhenti"], "a": 1, "e": "TMA adalah posisi tertinggi piston saat bergerak naik."},
+  {"q": "Nilai oktan pada bensin menunjukkan...", "o": ["daya bakar solar", "kadar air dalam bahan bakar", "kemudahan bahan bakar menguap saja", "ketahanan bahan bakar terhadap detonasi (ketukan)"], "a": 3, "e": "Bilangan oktan makin tinggi, bahan bakar makin tahan terbakar sebelum waktunya."},
+  {"q": "Urutan penyalaan (firing order) umum pada motor empat silinder segaris adalah...", "o": ["1 - 3 - 4 - 2", "1 - 4 - 3 - 2", "1 - 3 - 2 - 4", "1 - 2 - 3 - 4"], "a": 0, "e": "Banyak motor empat silinder segaris memakai urutan 1-3-4-2 untuk keseimbangan getaran."},
+  {"q": "Pada kode oli SAE 10W-40, angka 10W menunjukkan...", "o": ["kadar aditif oli", "massa jenis oli", "kekentalan oli pada suhu tinggi", "kekentalan oli pada suhu dingin"], "a": 3, "e": "Angka sebelum W menunjukkan sifat kental pada suhu dingin (winter); angka sesudah menunjukkan suhu kerja."},
+  {"q": "Fungsi filter oli adalah...", "o": ["menaikkan tekanan oli", "menyaring kotoran dan partikel logam dari oli", "menambah kekentalan oli", "mendinginkan oli secara langsung"], "a": 1, "e": "Filter menjaga oli tetap bersih agar komponen tidak aus."},
+  {"q": "Lampu indikator oli menyala saat mesin hidup, tindakan yang benar adalah...", "o": ["menambah putaran mesin", "melanjutkan perjalanan sampai tujuan", "segera mematikan mesin dan memeriksa tekanan atau level oli", "mengganti busi"], "a": 2, "e": "Tekanan oli yang kurang dapat merusak mesin dalam waktu singkat."},
+  {"q": "Komponen yang mengatur aliran air pendingin menuju radiator berdasarkan suhu mesin adalah...", "o": ["pompa oli", "tutup tangki", "thermostat", "kipas listrik"], "a": 2, "e": "Thermostat menutup aliran ke radiator saat mesin dingin dan membuka saat mencapai suhu kerja."},
+  {"q": "Air pendingin radiator sebaiknya dicampur coolant karena coolant...", "o": ["membuat mesin lebih berat", "menaikkan titik didih dan mencegah korosi serta karat", "menggantikan fungsi oli", "menurunkan tekanan sistem"], "a": 1, "e": "Coolant melindungi dari pembekuan, pendidihan, dan korosi."},
+  {"q": "Tutup radiator bertekanan berfungsi untuk...", "o": ["menaikkan titik didih air pendingin dengan menahan tekanan", "mendinginkan air secara langsung", "menyaring kotoran air", "mengatur aliran oli"], "a": 0, "e": "Tekanan dalam sistem menaikkan titik didih sehingga air tidak mudah mendidih."},
+  {"q": "Pada sistem injeksi bahan bakar elektronik (EFI), jumlah bahan bakar yang disemprotkan diatur oleh...", "o": ["katup gas mekanis saja", "tekanan ban", "pelampung karburator", "ECU berdasarkan data sensor"], "a": 3, "e": "ECU membaca sensor lalu menentukan lama bukaan injektor."},
+  {"q": "Komponen yang mengubah tegangan baterai 12 V menjadi tegangan tinggi untuk busi adalah...", "o": ["dioda", "alternator", "regulator", "koil pengapian"], "a": 3, "e": "Koil menaikkan tegangan hingga puluhan ribu volt untuk loncatan busi."},
+  {"q": "Pada sistem EFI, sensor yang mengukur jumlah udara masuk ke mesin adalah...", "o": ["sensor MAF atau MAP", "sensor tekanan ban", "sensor kecepatan roda", "sensor level bensin"], "a": 0, "e": "MAF atau MAP memberi data beban udara untuk menentukan volume bahan bakar."},
+  {"q": "Campuran bahan bakar dan udara ideal (stoikiometri) pada motor bensin kira-kira...", "o": ["1 : 50", "1 : 14,7", "1 : 5", "1 : 30"], "a": 1, "e": "Rasio udara berbanding bensin sekitar 14,7 : 1 menurut massa."},
+  {"q": "Busi yang sangat basah dan berwarna hitam berminyak menandakan kemungkinan...", "o": ["suhu terlalu tinggi", "pengapian terlalu maju", "oli masuk ruang bakar", "campuran terlalu miskin"], "a": 2, "e": "Oli yang terbakar tidak sempurna meninggalkan endapan basah pada elektroda."},
+  {"q": "Fungsi pompa bensin elektrik pada mobil injeksi adalah...", "o": ["menyaring udara", "mengalirkan bensin bertekanan dari tangki ke rel injektor", "mengatur pengapian", "menurunkan tekanan oli"], "a": 1, "e": "Injektor memerlukan bahan bakar yang bertekanan konstan."},
+  {"q": "Fungsi utama kopling pada mobil transmisi manual adalah...", "o": ["mengubah arah putaran roda", "menambah tenaga mesin", "menghubungkan dan memutuskan tenaga dari mesin ke transmisi", "mendinginkan transmisi"], "a": 2, "e": "Kopling memungkinkan perpindahan gigi dan start tanpa mesin mati."},
+  {"q": "Sinkromesh pada transmisi manual berfungsi untuk...", "o": ["menyamakan putaran gigi sebelum bertaut agar perpindahan halus", "memutus tenaga mesin", "menahan oli", "menambah rasio gigi"], "a": 0, "e": "Sinkromesh menyamakan kecepatan putaran sehingga gigi tidak berbunyi saat dipindah."},
+  {"q": "Roda gigi penggerak 20 gigi memutar roda gigi digerakkan 40 gigi. Rasio gigi dan arah efeknya adalah...", "o": ["1 : 1, tanpa perubahan", "2 : 1, putaran naik", "1 : 2, putaran naik dan momen turun", "2 : 1, putaran turun dan momen naik"], "a": 3, "e": "Rasio = 40/20 = 2; putaran output separuh, momen menjadi dua kali (tanpa rugi gesek)."},
+  {"q": "Diferensial pada poros roda mobil diperlukan agar...", "o": ["mesin lebih dingin", "roda kiri dan kanan dapat berputar dengan kecepatan berbeda saat menikung", "mobil lebih ringan", "rem lebih pakem"], "a": 1, "e": "Roda sisi luar menempuh jarak lebih jauh sehingga perlu putaran lebih cepat."},
+  {"q": "Jarak bebas pedal kopling yang terlalu kecil dapat menyebabkan...", "o": ["rem blong", "gigi selalu masuk dengan mudah", "kopling slip dan cepat aus", "pedal terasa keras sekali di semua kondisi"], "a": 2, "e": "Kopling tidak terlepas sempurna dari plat sehingga selip terus-menerus."},
+  {"q": "Oli transmisi manual berfungsi untuk...", "o": ["menghasilkan tenaga", "membersihkan bahan bakar", "mengisi sistem rem", "melumasi dan mendinginkan roda gigi serta bantalan"], "a": 3, "e": "Roda gigi yang bergesekan memerlukan pelumasan dan pendinginan."},
+  {"q": "Sistem rem hidrolik bekerja berdasarkan hukum...", "o": ["Pascal", "Boyle", "Ohm", "Newton tentang gravitasi"], "a": 0, "e": "Tekanan pada fluida diteruskan merata ke semua arah di dalam sistem tertutup."},
+  {"q": "Minyak rem sebaiknya diganti berkala karena...", "o": ["mengandung bensin", "berubah menjadi oli", "bersifat higroskopis sehingga menyerap air dan menurunkan titik didih", "menjadi encer karena panas saja"], "a": 2, "e": "Air dalam minyak rem menurunkan titik didih dan berisiko membentuk gelembung uap."},
+  {"q": "Pada ban berkode 185/65 R15, angka 65 menunjukkan...", "o": ["lebar ban 65 mm", "tinggi dinding ban sebesar 65% dari lebar ban", "indeks beban ban", "diameter velg 65 inci"], "a": 1, "e": "Angka kedua adalah aspek rasio yaitu tinggi dinding dibanding lebar telapak."},
+  {"q": "Pada ban berkode 185/65 R15, huruf R menunjukkan konstruksi ban...", "o": ["radial", "reflektif", "reguler", "reinforced"], "a": 0, "e": "R adalah singkatan radial."},
+  {"q": "Fungsi peredam kejut (shock absorber) adalah...", "o": ["menambah daya cengkeram rem", "menahan oli rem", "mengurangi putaran mesin", "meredam getaran pegas agar mobil tidak terus berayun"], "a": 3, "e": "Peredam mengubah energi getaran menjadi panas sehingga ayunan cepat berhenti."},
+  {"q": "Sudut roda depan yang jika tidak sesuai menyebabkan keausan ban tidak merata dan setir tidak stabil adalah...", "o": ["sudut busi", "sudut engkol", "sudut toe, camber, dan caster", "sudut kopling"], "a": 2, "e": "Geometri roda (spooring) menentukan arah dan keausan ban."},
+  {"q": "Sistem ABS (Anti-lock Braking System) berguna untuk...", "o": ["mengurangi konsumsi bahan bakar", "menambah tenaga mesin", "memperbesar tekanan ban", "mencegah roda terkunci saat pengereman mendadak agar mobil tetap dapat dikemudikan"], "a": 3, "e": "ABS memompa rem cepat sehingga roda tetap berputar dan kendali setir terjaga."},
+  {"q": "Baterai (aki) mobil bertegangan 12 V terdiri atas sel yang masing-masing bertegangan sekitar 2 V sebanyak...", "o": ["6 sel", "4 sel", "8 sel", "12 sel"], "a": 0, "e": "6 sel x sekitar 2,1 V sehingga kira-kira 12,6 V."},
+  {"q": "Cairan elektrolit pada aki basah adalah...", "o": ["minyak rem", "larutan asam sulfat", "larutan garam", "air murni saja"], "a": 1, "e": "Elektrolit aki timbal-asam berupa larutan asam sulfat."},
+  {"q": "Komponen yang mengisi aki dan memasok listrik saat mesin hidup adalah...", "o": ["alternator", "motor starter", "koil", "relay"], "a": 0, "e": "Alternator mengubah gerak mesin menjadi listrik untuk mengisi aki."},
+  {"q": "Lampu 60 W dipasang pada tegangan 12 V. Arus yang mengalir adalah...", "o": ["720 A", "5 A", "48 A", "0,2 A"], "a": 1, "e": "I = P / V = 60 / 12 = 5 A."},
+  {"q": "Alat ukur arus listrik dipasang pada rangkaian secara...", "o": ["tidak perlu dipasang", "paralel dengan beban", "seri dengan beban", "terbalik pada massa"], "a": 2, "e": "Amperemeter dihubungkan seri agar arus beban mengalir melewatinya."},
+  {"q": "Fungsi sekring (fuse) dalam rangkaian kelistrikan mobil adalah...", "o": ["mengubah arus bolak-balik menjadi searah", "menaikkan tegangan", "menyimpan listrik", "memutus arus saat terjadi beban berlebih atau hubung singkat"], "a": 3, "e": "Kawat sekring meleleh sehingga rangkaian terlindungi dari kerusakan lebih lanjut."}
+ ]
+}

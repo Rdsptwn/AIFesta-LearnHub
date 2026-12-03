@@ -1,0 +1,91 @@
+{
+ "id": "smk-bisnis-digital",
+ "title": "SMK Bisnis Digital (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Bisnis dan Manajemen"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Bisnis Digital: e-commerce, pemasaran digital, marketplace, pembayaran daring, analitik, dan etika bisnis daring. Soal latihan orisinal: Konsep bisnis digital dan e-commerce, Pemasaran digital, Marketplace dan toko online, Pembayaran digital dan keamanan transaksi, Media sosial dan pembuatan konten, Analitik dan hitungan bisnis daring, Logistik e-commerce, layanan pelanggan, dan etika digital.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Konsep bisnis digital dan e-commerce",
+   0
+  ],
+  [
+   "Pemasaran digital",
+   6
+  ],
+  [
+   "Marketplace dan toko online",
+   12
+  ],
+  [
+   "Pembayaran digital dan keamanan transaksi",
+   18
+  ],
+  [
+   "Media sosial dan pembuatan konten",
+   24
+  ],
+  [
+   "Analitik dan hitungan bisnis daring",
+   30
+  ],
+  [
+   "Logistik e-commerce, layanan pelanggan, dan etika digital",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Perdagangan yang transaksinya dilakukan melalui internet disebut...", "o": ["waralaba", "e-commerce", "konsinyasi", "barter"], "a": 1, "e": "E-commerce adalah jual beli barang dan jasa melalui jaringan internet."},
+  {"q": "Transaksi antara perusahaan penjual dengan konsumen akhir di toko online disebut model bisnis...", "o": ["B2C", "C2C", "G2B", "B2B"], "a": 0, "e": "Business to Consumer menghubungkan bisnis langsung dengan konsumen akhir."},
+  {"q": "Pabrik kain menjual kain dalam jumlah besar kepada penjahit konveksi lewat platform daring. Model bisnisnya adalah...", "o": ["B2C", "C2C", "C2B", "B2B"], "a": 3, "e": "Penjual dan pembeli sama-sama pelaku usaha sehingga disebut Business to Business."},
+  {"q": "Seseorang menjual sepatu bekas miliknya kepada pengguna lain melalui lapak daring. Model transaksinya adalah...", "o": ["B2B", "G2C", "C2C", "B2G"], "a": 2, "e": "Consumer to Consumer terjadi antarindividu."},
+  {"q": "Salah satu keunggulan bisnis digital dibanding toko fisik adalah...", "o": ["jangkauan pasar luas dan dapat beroperasi selama 24 jam", "tidak memerlukan strategi pemasaran", "tidak ada pesaing", "pelanggan selalu bisa menyentuh barang langsung"], "a": 0, "e": "Toko daring tidak dibatasi lokasi dan jam buka sehingga jangkauan pasarnya lebih luas."},
+  {"q": "Rina menjual produk lewat Instagram tanpa memiliki gudang. Barang dikirim langsung dari pemasok ke pembeli atas namanya. Sistem ini disebut...", "o": ["leasing", "franchise", "dropshipping", "konsinyasi"], "a": 2, "e": "Pada dropshipping penjual tidak menyimpan stok, pemasok mengirim langsung ke pembeli."},
+  {"q": "Upaya mengoptimalkan situs agar tampil di urutan atas hasil pencarian secara organik disebut...", "o": ["SEM berbayar", "SEO", "CRM", "ERP"], "a": 1, "e": "Search Engine Optimization meningkatkan peringkat tanpa membayar per klik."},
+  {"q": "Iklan yang dibayar berdasarkan jumlah klik yang diterima disebut model...", "o": ["direct mail", "barter konten", "endorse gratis", "PPC (pay per click)"], "a": 3, "e": "Pada PPC pengiklan membayar setiap kali iklan diklik."},
+  {"q": "Iklan menampilkan 20.000 tayangan dan menerima 500 klik. Click Through Rate (CTR) iklan tersebut adalah...", "o": ["0,25%", "25%", "2,5%", "4%"], "a": 2, "e": "CTR = klik dibagi tayangan = 500 / 20.000 = 2,5%."},
+  {"q": "Dari 1.500 pengunjung toko online, 30 orang melakukan pembelian. Conversion rate-nya adalah...", "o": ["5%", "2%", "20%", "0,5%"], "a": 1, "e": "30 / 1.500 x 100% = 2%."},
+  {"q": "Mengirim promosi dan informasi produk kepada pelanggan lewat surat elektronik berlangganan disebut...", "o": ["door to door", "telemarketing", "billboard", "email marketing"], "a": 3, "e": "Email marketing memakai surel untuk menjangkau pelanggan terdaftar."},
+  {"q": "Kerja sama dengan tokoh media sosial yang memiliki banyak pengikut untuk mempromosikan produk disebut...", "o": ["influencer marketing", "sales promotion girl", "personal selling", "public relation internal"], "a": 0, "e": "Influencer dipakai karena pengikutnya mempercayai rekomendasinya."},
+  {"q": "Platform yang mempertemukan banyak penjual dan pembeli dalam satu tempat daring disebut...", "o": ["marketplace", "pasar tradisional", "grosir fisik", "warung kelontong"], "a": 0, "e": "Marketplace adalah wadah daring bagi banyak penjual untuk berjualan."},
+  {"q": "Foto produk yang baik untuk toko online sebaiknya...", "o": ["memakai foto milik toko lain", "dipasang kecil sekali", "tajam, pencahayaan cukup, dan menampilkan produk dari beberapa sudut", "diambil gelap agar misterius"], "a": 2, "e": "Foto jelas membantu pembeli menilai produk karena tidak bisa menyentuhnya langsung."},
+  {"q": "Deskripsi produk yang efektif memuat...", "o": ["hanya nama toko", "spesifikasi, ukuran, bahan, dan manfaat produk secara jujur", "hanya kata sanjungan berlebihan", "klaim yang tidak bisa dibuktikan"], "a": 1, "e": "Informasi jelas dan jujur mengurangi komplain dan retur."},
+  {"q": "Harga barang Rp80.000, harga pokok Rp56.000. Margin laba terhadap harga jual adalah...", "o": ["70%", "43%", "24%", "30%"], "a": 3, "e": "Laba 24.000 dibagi 80.000 x 100% = 30%."},
+  {"q": "Pengaturan jumlah stok yang tampil di toko online perlu diperbarui secara berkala agar...", "o": ["harga otomatis turun", "pembeli tidak bisa memberi ulasan", "biaya iklan menjadi nol", "tidak terjadi pesanan barang yang sebenarnya sudah habis"], "a": 3, "e": "Stok yang tidak sinkron memicu pembatalan pesanan dan menurunkan reputasi toko."},
+  {"q": "Ulasan dan rating pelanggan pada marketplace berfungsi sebagai...", "o": ["biaya pengiriman", "pengganti garansi resmi", "bukti sosial yang memengaruhi kepercayaan calon pembeli", "pajak toko"], "a": 2, "e": "Calon pembeli memakai ulasan sebagai pertimbangan karena tidak bisa mencoba barang."},
+  {"q": "Dompet digital seperti yang digunakan untuk pembayaran lewat ponsel termasuk jenis...", "o": ["uang elektronik", "surat utang negara", "cek perjalanan", "saham"], "a": 0, "e": "Dompet digital menyimpan nilai uang elektronik yang dapat dipakai bertransaksi."},
+  {"q": "Standar kode QR pembayaran nasional di Indonesia dikenal dengan nama...", "o": ["SWIFT", "QRIS", "BI-FAST", "SKNBI"], "a": 1, "e": "QRIS menyatukan berbagai kode QR penyedia pembayaran dalam satu standar."},
+  {"q": "Rekening bersama (escrow) pada marketplace berguna untuk...", "o": ["menahan dana pembeli sampai barang diterima agar kedua pihak terlindungi", "menghilangkan risiko barang rusak", "membebaskan penjual dari kewajiban kirim", "menambah biaya admin pembeli"], "a": 0, "e": "Dana baru diteruskan ke penjual setelah pembeli mengonfirmasi penerimaan barang."},
+  {"q": "Kode OTP yang dikirim ke ponsel saat bertransaksi sebaiknya...", "o": ["disimpan di catatan terbuka", "dipasang di media sosial", "dibagikan ke petugas yang menelepon", "dirahasiakan dan tidak diberikan kepada siapa pun"], "a": 3, "e": "OTP bersifat rahasia dan sekali pakai, pihak resmi tidak pernah memintanya."},
+  {"q": "Pesan berisi tautan palsu yang menyamar sebagai bank untuk mencuri data nasabah disebut...", "o": ["hosting", "phishing", "rendering", "streaming"], "a": 1, "e": "Phishing mengelabui korban agar memasukkan data sensitif ke situs palsu."},
+  {"q": "Tanda situs toko online memakai koneksi aman saat pembayaran adalah...", "o": ["alamat diawali ftp", "banyak iklan berkedip", "alamat diawali https dan ada ikon gembok", "tidak ada nama toko"], "a": 2, "e": "HTTPS menandakan data dienkripsi antara peramban dan situs."},
+  {"q": "Rencana jadwal dan tema unggahan media sosial dalam periode tertentu disebut...", "o": ["surat jalan", "jurnal umum", "neraca saldo", "kalender konten"], "a": 3, "e": "Kalender konten membantu mengatur konsistensi unggahan."},
+  {"q": "Ajakan bertindak seperti 'Klik tautan di bio untuk memesan' pada sebuah unggahan disebut...", "o": ["headline", "hashtag", "call to action", "watermark"], "a": 2, "e": "Call to action mengarahkan audiens melakukan tindakan tertentu."},
+  {"q": "Tanda pagar (hashtag) pada unggahan berfungsi untuk...", "o": ["mengelompokkan topik dan memudahkan konten ditemukan", "memblokir pengikut", "menghapus unggahan lama", "mengubah harga produk"], "a": 0, "e": "Hashtag membuat konten mudah dicari berdasarkan topik."},
+  {"q": "Konten yang berisi tips merawat sepatu yang diunggah toko sepatu untuk menarik pengikut termasuk konten...", "o": ["dokumen internal", "edukatif", "pengumuman laba", "hard selling"], "a": 1, "e": "Konten edukatif memberi manfaat sehingga membangun kepercayaan tanpa menjual langsung."},
+  {"q": "Rasio perbandingan lebar dan tinggi video pendek (reels atau shorts) pada ponsel yang umum dipakai adalah...", "o": ["21:9", "16:9 mendatar", "4:3 mendatar", "9:16"], "a": 3, "e": "Video vertikal layar penuh di ponsel memakai rasio 9:16."},
+  {"q": "Saat pelanggan mengomentari unggahan dengan keluhan, tindakan paling tepat admin adalah...", "o": ["menghapus komentar tanpa jawaban", "membalas dengan nada marah", "membalas sopan dan menawarkan penyelesaian lewat pesan pribadi", "mengabaikan sampai reda"], "a": 2, "e": "Respons cepat dan sopan menjaga reputasi merek."},
+  {"q": "Biaya iklan Rp3.000.000 menghasilkan 60 pelanggan baru. Biaya akuisisi pelanggan (CAC) adalah...", "o": ["Rp50.000", "Rp20.000", "Rp500.000", "Rp180.000"], "a": 0, "e": "3.000.000 dibagi 60 = 50.000."},
+  {"q": "Iklan senilai Rp3.000.000 menghasilkan penjualan Rp12.000.000. ROAS-nya adalah...", "o": ["36", "4", "9", "0,25"], "a": 1, "e": "ROAS = pendapatan iklan dibagi biaya iklan = 12 / 3 = 4."},
+  {"q": "Omzet satu hari Rp9.000.000 dari 60 pesanan. Nilai rata-rata pesanan (AOV) adalah...", "o": ["Rp150.000", "Rp15.000", "Rp90.000", "Rp540.000"], "a": 0, "e": "9.000.000 dibagi 60 = 150.000."},
+  {"q": "Dari 100 pengunjung yang memasukkan barang ke keranjang, 65 tidak menyelesaikan pembayaran. Tingkat keranjang ditinggalkan adalah...", "o": ["6,5%", "65%", "35%", "100%"], "a": 1, "e": "65 dari 100 = 65%."},
+  {"q": "Bounce rate yang tinggi pada sebuah halaman menandakan...", "o": ["iklan gratis", "banyak pengunjung membeli", "banyak pengunjung langsung pergi tanpa berinteraksi", "situs sangat cepat"], "a": 2, "e": "Bounce rate menghitung kunjungan satu halaman tanpa tindakan lanjutan."},
+  {"q": "Alat milik penyedia mesin pencari yang gratis untuk memantau jumlah pengunjung dan perilaku mereka di situs adalah...", "o": ["Notepad", "Paint", "Microsoft Word", "Google Analytics"], "a": 3, "e": "Analytics mencatat lalu lintas dan perilaku pengunjung situs."},
+  {"q": "Nomor yang diberikan jasa kurir agar pembeli dapat melacak posisi paket disebut...", "o": ["kode pos", "nomor induk", "nomor resi", "nomor rekening"], "a": 2, "e": "Nomor resi dipakai untuk melacak status pengiriman."},
+  {"q": "Pembeli menerima barang rusak dan meminta pengembalian. Langkah awal penjual yang baik adalah...", "o": ["meminta bukti foto atau video unboxing lalu memproses retur sesuai kebijakan", "menolak tanpa membaca", "memblokir pembeli", "menghapus produk"], "a": 0, "e": "Bukti membantu menilai klaim dan penyelesaian adil."},
+  {"q": "Memakai foto dan teks produk milik toko lain tanpa izin melanggar...", "o": ["hukum perpajakan saja", "hak cipta", "aturan lalu lintas", "hak asuh"], "a": 1, "e": "Karya foto dan tulisan dilindungi hak cipta."},
+  {"q": "Data pribadi pelanggan seperti alamat dan nomor ponsel yang dikumpulkan toko online harus...", "o": ["diunggah ke media sosial", "dibagikan ke semua kurir", "dijual ke pihak lain", "dijaga kerahasiaannya dan hanya dipakai sesuai keperluan transaksi"], "a": 3, "e": "Penjual wajib melindungi data pribadi pelanggan."},
+  {"q": "Pernyataan palsu bahwa barang bermerek asli padahal tiruan di toko online termasuk...", "o": ["diskon biasa", "strategi promosi sah", "persaingan sehat", "penipuan dan pelanggaran hak konsumen"], "a": 3, "e": "Menyesatkan konsumen tentang keaslian barang melanggar aturan perlindungan konsumen."},
+  {"q": "Waktu respons chat yang cepat dan ramah pada layanan pelanggan daring berdampak pada...", "o": ["naiknya pajak toko", "meningkatnya kepuasan dan peluang pembelian ulang", "turunnya rating tanpa sebab", "berkurangnya stok otomatis"], "a": 1, "e": "Pelayanan baik membangun loyalitas pelanggan."}
+ ]
+}

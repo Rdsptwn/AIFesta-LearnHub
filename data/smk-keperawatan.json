@@ -1,0 +1,91 @@
+{
+ "id": "smk-keperawatan",
+ "title": "SMK Keperawatan (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Kesehatan dan Pekerjaan Sosial"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Dasar keperawatan: anatomi fisiologi, tanda vital, pencegahan infeksi, kebutuhan dasar, pemberian obat, etika, dan pertolongan pertama. Soal latihan orisinal: Anatomi dan fisiologi dasar, Tanda vital dan pengukuran, Pencegahan dan pengendalian infeksi, Kebutuhan dasar dan prosedur keperawatan, Pemberian obat, Komunikasi, etika, dan hak pasien, Asuhan keperawatan, ibu-anak, dan pertolongan pertama.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Anatomi dan fisiologi dasar",
+   0
+  ],
+  [
+   "Tanda vital dan pengukuran",
+   6
+  ],
+  [
+   "Pencegahan dan pengendalian infeksi",
+   12
+  ],
+  [
+   "Kebutuhan dasar dan prosedur keperawatan",
+   18
+  ],
+  [
+   "Pemberian obat",
+   24
+  ],
+  [
+   "Komunikasi, etika, dan hak pasien",
+   30
+  ],
+  [
+   "Asuhan keperawatan, ibu-anak, dan pertolongan pertama",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Pertukaran oksigen dan karbon dioksida pada paru-paru terjadi di...", "o": ["bronkus", "alveolus", "laring", "trakea"], "a": 1, "e": "Alveolus adalah kantung udara tempat difusi gas dengan kapiler darah."},
+  {"q": "Bilik jantung yang memompa darah kaya oksigen ke seluruh tubuh adalah...", "o": ["atrium kiri", "ventrikel kanan", "atrium kanan", "ventrikel kiri"], "a": 3, "e": "Ventrikel kiri memompa darah melalui aorta ke seluruh tubuh."},
+  {"q": "Hormon insulin yang mengatur kadar gula darah dihasilkan oleh...", "o": ["hati", "ginjal", "pankreas", "kelenjar tiroid"], "a": 2, "e": "Sel beta pulau Langerhans di pankreas menghasilkan insulin."},
+  {"q": "Fungsi utama ginjal adalah...", "o": ["menyaring darah dan membentuk urine", "memproduksi sel darah putih", "mencerna protein", "menghasilkan empedu"], "a": 0, "e": "Nefron ginjal menyaring darah sehingga terbentuk urine."},
+  {"q": "Sel darah yang bertugas mengangkut oksigen karena mengandung hemoglobin adalah...", "o": ["limfosit", "trombosit", "eritrosit", "leukosit"], "a": 2, "e": "Hemoglobin pada eritrosit mengikat oksigen."},
+  {"q": "Tulang paha (femur) termasuk jenis tulang...", "o": ["pipih", "panjang", "tak beraturan", "pendek"], "a": 1, "e": "Femur berbentuk memanjang sehingga digolongkan tulang panjang."},
+  {"q": "Rentang suhu tubuh normal orang dewasa yang diukur di ketiak adalah sekitar...", "o": ["38 - 39 °C", "34 - 35 °C", "40 - 41 °C", "36,5 - 37,5 °C"], "a": 3, "e": "Suhu aksila normal dewasa kira-kira 36,5 sampai 37,5 °C."},
+  {"q": "Frekuensi nadi normal orang dewasa saat istirahat adalah...", "o": ["60 - 100 kali per menit", "150 - 180 kali per menit", "110 - 140 kali per menit", "30 - 50 kali per menit"], "a": 0, "e": "Nadi istirahat dewasa normal 60-100 x/menit."},
+  {"q": "Frekuensi pernapasan normal orang dewasa adalah...", "o": ["5 - 8 kali per menit", "40 - 50 kali per menit", "12 - 20 kali per menit", "25 - 35 kali per menit"], "a": 2, "e": "Rentang normal napas dewasa 12-20 x/menit."},
+  {"q": "Pada hasil tekanan darah 120/80 mmHg, angka 120 menunjukkan tekanan...", "o": ["sistolik", "nadi", "rata-rata arteri", "diastolik"], "a": 0, "e": "Angka atas adalah tekanan sistolik saat jantung berkontraksi."},
+  {"q": "Perawat mengukur tekanan darah pasien dan mendapat hasil 160/100 mmHg pada dua kali pengukuran. Hasil ini termasuk...", "o": ["syok hipovolemik", "tekanan darah tinggi (hipertensi)", "tekanan darah rendah (hipotensi)", "tekanan darah normal"], "a": 1, "e": "Nilai di atas 140/90 mmHg dikategorikan hipertensi."},
+  {"q": "Perawat menghitung nadi pasien selama 30 detik dan mendapat 40 denyut. Frekuensi nadinya adalah...", "o": ["20 kali per menit", "120 kali per menit", "40 kali per menit", "80 kali per menit"], "a": 3, "e": "40 x 2 = 80 kali per menit."},
+  {"q": "Mencuci tangan dengan sabun dan air mengalir menurut anjuran WHO sebaiknya dilakukan selama sekitar...", "o": ["3 menit", "5 sampai 10 detik", "10 menit", "40 sampai 60 detik"], "a": 3, "e": "Durasi 40-60 detik memberi kesempatan semua langkah cuci tangan terlaksana."},
+  {"q": "Salah satu dari lima momen kebersihan tangan adalah...", "o": ["sebelum menulis catatan pribadi", "sebelum menyentuh pasien", "setelah makan siang", "setelah menerima telepon"], "a": 1, "e": "Lima momen mencakup sebelum menyentuh pasien, sebelum tindakan aseptik, setelah terpapar cairan tubuh, setelah menyentuh pasien, dan setelah menyentuh lingkungan pasien."},
+  {"q": "Instrumen logam yang tahan panas disterilkan secara efektif dengan...", "o": ["autoklaf (uap bertekanan)", "direndam air biasa", "dijemur di bawah matahari", "dilap dengan kain basah"], "a": 0, "e": "Autoklaf memakai uap panas bertekanan sehingga mematikan semua mikroorganisme termasuk spora."},
+  {"q": "Kasa bekas luka berdarah termasuk limbah medis infeksius dan dibuang ke kantong plastik berwarna...", "o": ["putih", "biru", "kuning", "hitam"], "a": 2, "e": "Limbah medis infeksius ditempatkan pada kantong kuning."},
+  {"q": "Jarum suntik bekas pakai harus...", "o": ["dipakai lagi setelah dicuci", "langsung dibuang ke wadah benda tajam (safety box) tanpa ditutup kembali", "ditutup kembali dengan dua tangan lalu dibuang ke tempat sampah biasa", "dipatahkan dan dibuang ke bak sampah umum"], "a": 1, "e": "Menutup kembali jarum meningkatkan risiko tertusuk sehingga langsung dibuang ke safety box."},
+  {"q": "Saat melepas alat pelindung diri setelah merawat pasien menular, bagian yang paling dahulu dilepas adalah...", "o": ["sepatu", "masker", "sarung tangan", "penutup kepala"], "a": 2, "e": "Sarung tangan paling terkontaminasi sehingga dilepas lebih dulu."},
+  {"q": "Posisi semi-Fowler dilakukan dengan menaikkan kepala tempat tidur sekitar...", "o": ["30 sampai 45 derajat", "90 sampai 120 derajat", "180 derajat", "0 derajat"], "a": 0, "e": "Semi-Fowler memiliki sudut 30-45° sehingga memudahkan pernapasan."},
+  {"q": "Pasien tirah baring lama perlu diubah posisinya secara berkala, umumnya setiap...", "o": ["8 jam", "24 jam", "12 jam", "2 jam"], "a": 3, "e": "Alih baring tiap 2 jam mencegah tekanan lama yang memicu luka dekubitus."},
+  {"q": "Area tubuh yang paling rentan mengalami dekubitus pada pasien yang berbaring telentang adalah...", "o": ["perut", "bagian dalam lengan", "telapak tangan", "daerah tulang ekor (sakrum) dan tumit"], "a": 3, "e": "Tonjolan tulang menerima tekanan terbesar saat telentang."},
+  {"q": "Pasien diinfus 1.000 mL cairan dalam 10 jam dengan set infus faktor tetes 15 tetes/mL. Kecepatan tetesannya adalah...", "o": ["50 tetes per menit", "15 tetes per menit", "25 tetes per menit", "100 tetes per menit"], "a": 2, "e": "(1.000 x 15) / (10 x 60) = 15.000 / 600 = 25 tetes per menit."},
+  {"q": "Seorang pasien memiliki berat badan 50 kg dan tinggi badan 160 cm. Indeks massa tubuhnya adalah...", "o": ["19,5 (kategori normal)", "12,5 (sangat kurus)", "31,3 (obesitas)", "25 (kelebihan berat badan)"], "a": 0, "e": "IMT = 50 / (1,6)² = 50 / 2,56 = 19,5 yang termasuk normal."},
+  {"q": "Pemasangan kateter urine harus dilakukan dengan teknik steril karena...", "o": ["urine bersifat racun", "kandung kemih merupakan area steril sehingga rawan infeksi saluran kemih bila terkontaminasi", "kateter mudah patah", "pasien akan mengalami nyeri hebat"], "a": 1, "e": "Kuman yang terbawa kateter dapat naik ke saluran kemih."},
+  {"q": "Termasuk prinsip enam benar pemberian obat adalah benar...", "o": ["merek dagang", "warna kemasan", "harga", "dosis"], "a": 3, "e": "Enam benar: pasien, obat, dosis, waktu, rute, dan dokumentasi."},
+  {"q": "Obat yang diberikan secara sublingual diletakkan...", "o": ["di bawah kulit", "di dalam vena", "di bawah lidah", "di dalam rektum"], "a": 2, "e": "Sublingual berarti di bawah lidah dan diserap langsung ke pembuluh darah."},
+  {"q": "Singkatan p.o pada instruksi obat berarti diberikan...", "o": ["melalui mulut", "melalui suntikan otot", "melalui kulit", "melalui pembuluh darah"], "a": 0, "e": "p.o berasal dari per os yang berarti lewat mulut."},
+  {"q": "Dokter menginstruksikan 500 mg obat, sedangkan tablet yang tersedia 250 mg per tablet. Jumlah tablet yang diberikan adalah...", "o": ["1 tablet", "2 tablet", "4 tablet", "0,5 tablet"], "a": 1, "e": "500 / 250 = 2 tablet."},
+  {"q": "Dosis sirup yang diminta 250 mg, tersedia sirup 125 mg per 5 mL. Volume yang diberikan adalah...", "o": ["5 mL", "2,5 mL", "25 mL", "10 mL"], "a": 3, "e": "250 / 125 x 5 mL = 10 mL."},
+  {"q": "Insulin umumnya diberikan melalui jalur...", "o": ["per oral", "intravena langsung", "subkutan", "sublingual"], "a": 2, "e": "Insulin disuntikkan di jaringan bawah kulit agar penyerapannya stabil."},
+  {"q": "Komunikasi terapeutik adalah...", "o": ["obrolan bebas antarperawat", "komunikasi terencana yang bertujuan membantu kesembuhan pasien", "komunikasi tertulis antarinstansi", "penyampaian perintah satu arah"], "a": 1, "e": "Komunikasi terapeutik disengaja dan berfokus pada kebutuhan pasien."},
+  {"q": "Urutan fase komunikasi terapeutik yang benar adalah...", "o": ["pra-interaksi, orientasi, kerja, terminasi", "orientasi, terminasi, kerja, pra-interaksi", "kerja, orientasi, pra-interaksi, terminasi", "terminasi, kerja, orientasi, pra-interaksi"], "a": 0, "e": "Perawat menyiapkan diri (pra-interaksi) lebih dulu lalu berlanjut hingga terminasi."},
+  {"q": "Informed consent adalah...", "o": ["surat izin praktik perawat", "laporan hasil laboratorium", "persetujuan pasien terhadap tindakan setelah mendapat penjelasan yang cukup", "formulir pendaftaran rawat jalan"], "a": 2, "e": "Pasien berhak menyetujui atau menolak tindakan setelah memahami informasinya."},
+  {"q": "Seorang tetangga pasien bertanya kepada perawat tentang diagnosis pasien tersebut. Sikap perawat yang tepat adalah...", "o": ["menjelaskan karena tetangga peduli", "menolak dengan sopan karena data pasien bersifat rahasia", "menyuruh tetangga membaca rekam medis", "menjelaskan sebagian saja"], "a": 1, "e": "Kerahasiaan informasi pasien hanya boleh dibuka dengan izin pasien atau pihak berwenang."},
+  {"q": "Prinsip etik otonomi dalam keperawatan berarti...", "o": ["bersikap adil kepada semua pasien", "melakukan hal yang baik bagi pasien", "tidak merugikan pasien", "menghormati hak pasien menentukan keputusan tentang dirinya"], "a": 3, "e": "Otonomi adalah hak pasien mengambil keputusan sendiri."},
+  {"q": "Prinsip nonmaleficence berarti perawat...", "o": ["tidak melakukan tindakan yang membahayakan pasien", "bersikap jujur", "selalu melakukan yang terbaik", "membagi sumber daya secara adil"], "a": 0, "e": "Nonmaleficence adalah kewajiban tidak mencelakai."},
+  {"q": "Tahap pertama proses keperawatan adalah...", "o": ["evaluasi", "perencanaan", "implementasi", "pengkajian"], "a": 3, "e": "Urutannya pengkajian, diagnosis, perencanaan, implementasi, evaluasi."},
+  {"q": "ASI eksklusif diberikan kepada bayi selama...", "o": ["2 bulan pertama", "1 tahun penuh", "6 bulan pertama", "3 tahun"], "a": 2, "e": "ASI eksklusif berarti hanya ASI tanpa makanan lain selama 6 bulan pertama."},
+  {"q": "Imunisasi BCG pada bayi bertujuan mencegah penyakit...", "o": ["hepatitis A", "tuberkulosis", "tetanus", "campak"], "a": 1, "e": "BCG melindungi terutama dari TBC berat pada anak."},
+  {"q": "Rasio kompresi dada dan napas buatan pada resusitasi jantung paru (RJP) dewasa oleh satu penolong adalah...", "o": ["30 : 2", "15 : 2", "5 : 1", "2 : 30"], "a": 0, "e": "RJP dewasa dilakukan 30 kompresi diikuti 2 napas buatan."},
+  {"q": "Pertolongan pertama pada luka bakar ringan akibat air panas adalah...", "o": ["mengaliri area luka dengan air bersih mengalir", "mengoleskan mentega", "mengoleskan pasta gigi", "memecahkan lepuhan"], "a": 0, "e": "Air mengalir menurunkan suhu jaringan dan mengurangi kerusakan."},
+  {"q": "Pertolongan pertama pada perdarahan luar yang aktif adalah...", "o": ["membersihkan luka dengan alkohol tanpa menekan", "membiarkan darah keluar", "mengikat luka sangat longgar dengan kapas", "menekan langsung luka dengan kain bersih"], "a": 3, "e": "Tekanan langsung membantu menghentikan perdarahan."}
+ ]
+}

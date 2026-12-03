@@ -1,0 +1,94 @@
+{
+ "id": "smk-tsm",
+ "title": "SMK Teknik Sepeda Motor (45 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Teknologi Manufaktur dan Rekayasa"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Teknik Sepeda Motor: K3, mesin 2 dan 4 langkah, bahan bakar, kelistrikan, pemindah tenaga, chasis, dan perawatan berkala. Soal latihan orisinal: K3 dan alat kerja bengkel sepeda motor, Motor 4 langkah dan 2 langkah, Sistem bahan bakar karburator dan injeksi, Kelistrikan dan pengapian sepeda motor, Pemindah tenaga: kopling, transmisi, CVT, rantai, Chasis: rem, suspensi, dan roda, Perawatan berkala dan diagnosa kerusakan.",
+ "minutes": 58,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "K3 dan alat kerja bengkel sepeda motor",
+   0
+  ],
+  [
+   "Motor 4 langkah dan 2 langkah",
+   6
+  ],
+  [
+   "Sistem bahan bakar karburator dan injeksi",
+   13
+  ],
+  [
+   "Kelistrikan dan pengapian sepeda motor",
+   19
+  ],
+  [
+   "Pemindah tenaga: kopling, transmisi, CVT, rantai",
+   26
+  ],
+  [
+   "Chasis: rem, suspensi, dan roda",
+   32
+  ],
+  [
+   "Perawatan berkala dan diagnosa kerusakan",
+   38
+  ]
+ ],
+ "questions": [
+  {"q": "Sebelum membongkar sistem kelistrikan sepeda motor, langkah keselamatan yang tepat adalah...", "o": ["membiarkan aki terpasang", "melepas terminal negatif aki terlebih dahulu", "menyalakan mesin", "melepas terminal positif saja dengan tangan basah"], "a": 1, "e": "Memutus kutub negatif mencegah hubung singkat saat bekerja."},
+  {"q": "Sepeda motor yang sedang diservis di bengkel sebaiknya ditopang dengan...", "o": ["standar tengah atau dongkrak khusus motor yang stabil", "dibiarkan miring", "disandarkan pada dinding", "bata yang ditumpuk"], "a": 0, "e": "Penopang yang stabil mencegah motor jatuh dan melukai mekanik."},
+  {"q": "Bensin yang tumpah di lantai bengkel harus...", "o": ["dibiarkan menguap sendiri", "disiram air ke selokan", "ditutup dengan kertas saja", "segera dibersihkan dan dijauhkan dari sumber api"], "a": 3, "e": "Uap bensin mudah terbakar sehingga harus segera dibersihkan."},
+  {"q": "Alat untuk melepas dan memasang kunci pas busi sepeda motor adalah...", "o": ["obeng min", "kunci inggris", "kunci busi (box plug wrench)", "tang potong"], "a": 2, "e": "Kunci busi berbentuk tabung sehingga dapat menjangkau busi di dalam lubang kepala silinder."},
+  {"q": "Pakaian kerja yang tepat saat menservis motor adalah...", "o": ["celana pendek", "wearpack berlengan panjang dan sepatu keselamatan", "baju longgar yang menjuntai", "kaus tanpa lengan dan sandal"], "a": 1, "e": "Wearpack dan sepatu melindungi dari percikan, panas, dan benda berat."},
+  {"q": "Jangka sorong dipakai di bengkel motor untuk mengukur...", "o": ["kecepatan putar mesin", "suhu oli", "tekanan ban", "diameter luar piston atau tebal komponen"], "a": 3, "e": "Jangka sorong mengukur panjang, diameter luar, dan kedalaman."},
+  {"q": "Pada motor 4 langkah, katup masuk terbuka pada langkah...", "o": ["isap", "buang", "kompresi", "usaha"], "a": 0, "e": "Katup masuk terbuka agar campuran udara-bahan bakar masuk ke silinder."},
+  {"q": "Ciri utama motor 2 langkah dibanding 4 langkah adalah...", "o": ["tidak memakai piston", "memiliki katup yang banyak", "satu siklus dalam satu putaran poros engkol", "membutuhkan dua putaran per siklus"], "a": 2, "e": "Motor 2 langkah menyelesaikan siklus dalam dua langkah piston atau satu putaran."},
+  {"q": "Pelumasan motor 2 langkah klasik umumnya dilakukan dengan...", "o": ["oli yang tersimpan di bak engkol saja", "oli samping yang bercampur dalam bahan bakar atau terpisah", "air", "gemuk bantalan roda"], "a": 1, "e": "Oli dibakar bersama bahan bakar sehingga perlu dicampur atau diinjeksikan."},
+  {"q": "Diameter silinder (bore) 50 mm dan langkah (stroke) 50 mm. Volume langkahnya kira-kira...", "o": ["125 cc", "50 cc", "98 cc", "196 cc"], "a": 2, "e": "V = pi/4 x D² x L = 0,785 x 5² x 5 = sekitar 98 cm³."},
+  {"q": "Katup pada motor 4 langkah digerakkan oleh...", "o": ["koil", "piston", "poros engkol langsung", "poros bubungan (camshaft)"], "a": 3, "e": "Camshaft membuka katup sesuai waktu yang ditentukan."},
+  {"q": "Perbandingan putaran poros engkol dan poros bubungan pada motor 4 langkah adalah...", "o": ["2 : 1", "4 : 1", "1 : 1", "1 : 2"], "a": 0, "e": "Poros bubungan berputar sekali untuk dua putaran poros engkol."},
+  {"q": "Kompresi mesin yang rendah dapat disebabkan oleh...", "o": ["aki baru", "ring piston aus atau katup bocor", "busi baru", "oli bersih"], "a": 1, "e": "Kebocoran antara piston dan silinder atau katup menurunkan tekanan kompresi."},
+  {"q": "Fungsi utama karburator adalah...", "o": ["mencampur bensin dan udara dengan perbandingan sesuai kebutuhan mesin", "mendinginkan oli", "menyalakan busi", "mengisi aki"], "a": 0, "e": "Karburator mengatur campuran sebelum masuk ruang bakar."},
+  {"q": "Putaran langsam mesin yang terlalu tinggi pada karburator diatur dengan...", "o": ["kopling", "kampas rem", "sekering", "sekrup gas (stop screw)"], "a": 3, "e": "Sekrup gas mengatur bukaan katup gas minimum saat langsam."},
+  {"q": "Pada sepeda motor injeksi (PGM-FI atau EFI), sensor suhu mesin (ECT) berfungsi memberi data kepada...", "o": ["filter udara", "speedometer kabel", "ECU untuk mengatur campuran bahan bakar", "lampu rem"], "a": 2, "e": "ECU menambah bahan bakar saat mesin dingin berdasarkan data suhu."},
+  {"q": "Filter udara yang sangat kotor akan membuat campuran menjadi...", "o": ["ideal", "tanpa bahan bakar", "terlalu miskin", "terlalu kaya karena udara berkurang"], "a": 3, "e": "Aliran udara berkurang sedangkan bensin tetap sehingga campuran kaya."},
+  {"q": "Tanda campuran terlalu kaya pada knalpot adalah...", "o": ["asap hitam dan boros bahan bakar", "mesin lebih dingin", "suara lembut tanpa asap", "asap putih jernih tanpa bau"], "a": 0, "e": "Bahan bakar yang tak terbakar sempurna menghasilkan asap hitam."},
+  {"q": "Bensin yang cocok untuk motor dengan rasio kompresi tinggi sebaiknya memiliki...", "o": ["viskositas tinggi", "kandungan air tinggi", "angka oktan tinggi sesuai anjuran pabrik", "angka setana tinggi"], "a": 2, "e": "Oktan tinggi mencegah detonasi pada kompresi tinggi."},
+  {"q": "Sistem pengapian CDI menyimpan energi pada...", "o": ["baterai tanpa kapasitor", "kapasitor lalu melepasnya ke koil", "piston", "busi"], "a": 1, "e": "Capacitive Discharge Ignition mengisi kapasitor dan melepaskannya ke koil pada saat pengapian."},
+  {"q": "Kumparan pengisian (spul) pada magnet motor menghasilkan listrik berupa...", "o": ["tekanan", "arus bolak-balik (AC)", "panas", "arus searah langsung yang sudah stabil"], "a": 1, "e": "Magnet berputar menghasilkan AC yang kemudian disearahkan oleh kiprok."},
+  {"q": "Kiprok (regulator/rectifier) berfungsi...", "o": ["menaikkan tegangan busi", "menyalakan lampu rem", "menyimpan listrik", "menyearahkan arus AC dan menjaga tegangan pengisian tetap sekitar 13 sampai 14,5 V"], "a": 3, "e": "Regulator/rectifier menyearahkan dan menstabilkan tegangan pengisian ke aki."},
+  {"q": "Tegangan aki motor 12 V yang sedang diisi sistem pengisian normal berkisar...", "o": ["13 sampai 14,5 V", "20 sampai 30 V", "5 sampai 7 V", "0 sampai 2 V"], "a": 0, "e": "Tegangan pengisian harus lebih tinggi dari tegangan aki."},
+  {"q": "Bunyi klik tanpa putaran starter saat tombol starter ditekan, kemungkinan penyebab paling umum adalah...", "o": ["ban kempis", "busi baru", "aki lemah atau kontak buruk pada terminal", "oli terlalu banyak"], "a": 2, "e": "Arus starter besar sehingga aki lemah atau terminal longgar menyebabkan starter tidak berputar."},
+  {"q": "Pemilihan tipe busi (tingkat panas atau heat range) yang paling tepat untuk sebuah motor mengikuti...", "o": ["busi dengan elektroda paling banyak", "busi termurah di toko", "busi berukuran paling panjang", "spesifikasi yang dianjurkan pabrikan mesin tersebut"], "a": 3, "e": "Tingkat panas busi disesuaikan dengan karakter dan suhu kerja mesin sehingga mengikuti anjuran pabrikan."},
+  {"q": "Lampu kepala 35 W pada tegangan 12 V menarik arus sekitar...", "o": ["0,34 A", "35 A", "2,9 A", "420 A"], "a": 2, "e": "I = 35 / 12 = sekitar 2,9 A."},
+  {"q": "Kopling basah banyak plat pada motor bebek manual memakai pelumasan oleh...", "o": ["air", "oli mesin yang sama", "bensin", "gemuk khusus"], "a": 1, "e": "Kopling basah terendam oli mesin sehingga lebih awet dan halus."},
+  {"q": "Pada sepeda motor matik (CVT), tenaga ditransmisikan dari mesin ke roda melalui...", "o": ["puli variator, sabuk (V-belt), dan puli sekunder", "kabel gas", "rantai dua baris", "poros kardan saja"], "a": 0, "e": "CVT memakai sabuk karet yang diapit puli berdiameter variabel."},
+  {"q": "Rantai roda yang terlalu kendor dapat menyebabkan...", "o": ["lampu padam", "hentakan dan rantai bisa lepas atau cepat aus", "putaran mesin turun", "laju motor makin pelan tanpa suara"], "a": 1, "e": "Kekendoran berlebih membuat rantai melompat dan merusak gigi."},
+  {"q": "Rasio gigi sprocket depan 14 dan belakang 42. Rasio reduksinya adalah...", "o": ["3 : 1", "1 : 3", "4 : 1", "2 : 1"], "a": 0, "e": "42 / 14 = 3, putaran roda sepertiga putaran sprocket depan."},
+  {"q": "Pelumas rantai sebaiknya dilakukan...", "o": ["hanya saat rantai putus", "dengan air sabun", "setelah dipenuhi pasir", "setelah dibersihkan dari debu dan secara berkala"], "a": 3, "e": "Rantai yang bersih dan terlumasi lebih awet."},
+  {"q": "Gigi transmisi rendah (gigi 1) dipakai untuk...", "o": ["menghemat kampas rem", "menurunkan konsumsi di jalan datar", "start dan menanjak karena menghasilkan momen besar", "kecepatan tertinggi"], "a": 2, "e": "Rasio gigi 1 paling besar sehingga momen roda terbesar dan kecepatan rendah."},
+  {"q": "Pada rem cakram, minyak rem berfungsi untuk...", "o": ["melumasi cakram", "mendinginkan mesin", "meneruskan tekanan dari tuas ke kaliper", "mengisi ban"], "a": 2, "e": "Minyak rem meneruskan tekanan hidrolik."},
+  {"q": "Ketebalan kampas rem yang sudah mencapai batas aus harus...", "o": ["dibiarkan sampai habis", "diganti", "diberi oli", "dilap dengan bensin"], "a": 1, "e": "Kampas yang tipis mengurangi daya pengereman dan merusak cakram."},
+  {"q": "Tekanan ban motor yang terlalu rendah menyebabkan...", "o": ["akselerasi meningkat", "motor lebih ringan", "rem makin pakem tanpa batas", "ban cepat aus di sisi tepi, boros bahan bakar, dan motor berat dikendalikan"], "a": 3, "e": "Ban kurang angin meningkatkan hambatan gelinding dan keausan."},
+  {"q": "Pada ban berkode 80/90-14, angka 14 menunjukkan...", "o": ["diameter velg dalam inci", "lebar ban dalam inci", "tinggi dalam mm", "kecepatan maksimum"], "a": 0, "e": "Kode terakhir pada ban motor adalah diameter pelek dalam inci."},
+  {"q": "Suspensi depan teleskopik bekerja dengan komponen...", "o": ["pegas dan oli peredam di dalam tabung", "karburator", "rantai dan sprocket", "kopling dan transmisi"], "a": 0, "e": "Pegas menahan beban dan oli meredam gerak."},
+  {"q": "Kemungkinan penyebab rem belakang tromol terasa blong ringan adalah...", "o": ["oli mesin terlalu banyak", "busi aus", "kampas aus atau setelan jarak bebas terlalu lebar", "aki penuh"], "a": 2, "e": "Jarak bebas yang terlalu besar membuat tuas jauh sebelum rem bekerja."},
+  {"q": "Penggantian oli mesin berkala perlu dilakukan karena oli...", "o": ["bertukar menjadi air", "bertambah banyak sendiri", "tidak berubah selamanya", "terkontaminasi dan kekentalannya menurun seiring pemakaian"], "a": 3, "e": "Oli yang kotor dan aus tidak melindungi mesin secara efektif."},
+  {"q": "Langkah pertama diagnosa mesin tidak mau hidup adalah memeriksa...", "o": ["langsung membongkar piston", "ketersediaan bahan bakar, aki, dan busi secara sistematis", "mengecat motor", "mengganti seluruh kabel"], "a": 1, "e": "Diagnosa dimulai dari pemeriksaan sederhana sebelum pembongkaran."},
+  {"q": "Pengukuran tekanan kompresi silinder dilakukan dengan...", "o": ["termometer", "multimeter", "compression tester pada lubang busi", "jangka sorong"], "a": 2, "e": "Compression tester dipasang di lubang busi untuk mengukur tekanan kompresi."},
+  {"q": "Servis berkala biasanya dicatat pada...", "o": ["buku servis atau kartu perawatan", "kartu pelajar", "dompet", "kunci kontak"], "a": 0, "e": "Catatan servis menjaga riwayat perawatan kendaraan."},
+  {"q": "Mesin motor cepat panas (overheat) pada motor berpendingin udara dapat disebabkan oleh...", "o": ["lampu LED", "aki baru", "ban baru", "oli kurang atau campuran terlalu miskin"], "a": 3, "e": "Pelumasan dan pendinginan oli yang kurang serta campuran miskin menaikkan suhu mesin."},
+  {"q": "Setelah memasang rantai baru, sebaiknya dilakukan...", "o": ["pemasangan tanpa disetel", "penyetelan kekencangan dan pemeriksaan kelurusan roda", "pelumasan dengan lem", "pemotongan rantai lebih pendek lagi"], "a": 1, "e": "Kekencangan dan kelurusan rantai menentukan umur dan keamanan."},
+  {"q": "Cairan pendingin pada motor berpendingin cair memerlukan pengecekan...", "o": ["tekanan ban", "level dan kondisi coolant pada tangki cadangan", "panjang rantai", "tegangan aki saja"], "a": 1, "e": "Kehilangan coolant mengakibatkan mesin overheat."}
+ ]
+}

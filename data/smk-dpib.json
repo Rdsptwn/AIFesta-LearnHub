@@ -1,0 +1,91 @@
+{
+ "id": "smk-dpib",
+ "title": "SMK Desain Pemodelan dan Informasi Bangunan (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Teknologi Konstruksi dan Bangunan"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Dasar-dasar DPIB: K3 konstruksi, gambar teknik, bahan bangunan, ilmu ukur tanah, mekanika teknik, CAD/BIM, dan RAB. Soal latihan orisinal: K3 dan keselamatan di proyek konstruksi, Gambar teknik bangunan, Bahan bangunan, Ilmu ukur tanah dan pemetaan, Mekanika teknik, CAD dan BIM, Rencana anggaran biaya dan manajemen proyek.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "K3 dan keselamatan di proyek konstruksi",
+   0
+  ],
+  [
+   "Gambar teknik bangunan",
+   6
+  ],
+  [
+   "Bahan bangunan",
+   12
+  ],
+  [
+   "Ilmu ukur tanah dan pemetaan",
+   18
+  ],
+  [
+   "Mekanika teknik",
+   24
+  ],
+  [
+   "CAD dan BIM",
+   30
+  ],
+  [
+   "Rencana anggaran biaya dan manajemen proyek",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Alat pelindung diri (APD) yang wajib dipakai pekerja di area proyek untuk melindungi kepala dari benda jatuh adalah...", "o": ["sarung tangan kain", "sepatu karet biasa", "masker kain", "helm proyek (safety helmet)"], "a": 3, "e": "Helm proyek melindungi kepala dari benturan dan benda jatuh."},
+  {"q": "Pada rambu K3, warna biru dengan simbol putih umumnya menunjukkan...", "o": ["perintah atau kewajiban, misalnya wajib memakai helm", "peringatan bahaya", "larangan", "petunjuk jalan keluar darurat"], "a": 0, "e": "Rambu biru adalah rambu perintah (wajib), merah untuk larangan, kuning untuk peringatan, hijau untuk kondisi aman."},
+  {"q": "Pekerja yang bekerja di tepi lantai bangunan bertingkat tanpa pagar pengaman sebaiknya memakai...", "o": ["kacamata las", "penyumbat telinga", "sabuk pengaman seluruh badan (full body harness)", "apron kulit"], "a": 2, "e": "Harness mencegah pekerja jatuh dari ketinggian."},
+  {"q": "Tiga unsur yang harus ada agar terjadi api (segitiga api) adalah...", "o": ["air, udara, dan tanah", "panas, bahan bakar, dan oksigen", "panas, air, dan bahan bakar", "listrik, gas, dan angin"], "a": 1, "e": "Api muncul jika panas, bahan bakar, dan oksigen bertemu."},
+  {"q": "Alat pemadam api ringan yang paling cocok untuk kebakaran akibat hubungan arus pendek listrik adalah...", "o": ["karung basah berisi pasir lembap saja", "selang air bertekanan", "ember berisi air", "APAR jenis karbon dioksida atau serbuk kimia kering"], "a": 3, "e": "Air bersifat penghantar listrik sehingga berbahaya untuk kebakaran listrik."},
+  {"q": "Kejadian hampir celaka yang tidak menimbulkan cedera atau kerugian, misalnya palu terjatuh dari perancah dan tidak mengenai siapa pun, disebut...", "o": ["nyaris celaka (near miss)", "kecelakaan fatal", "penyakit akibat kerja", "kebakaran"], "a": 0, "e": "Near miss adalah insiden tanpa korban yang tetap harus dilaporkan untuk pencegahan."},
+  {"q": "Gambar denah dibuat dengan skala 1:100. Jika panjang ruangan pada gambar 5 cm, panjang sebenarnya adalah...", "o": ["50 cm", "50 m", "5 m", "500 m"], "a": 2, "e": "5 cm x 100 = 500 cm = 5 m."},
+  {"q": "Dalam gambar teknik, garis putus-putus pendek digunakan untuk menunjukkan...", "o": ["garis tepi yang terlihat", "bagian benda yang tersembunyi atau tidak terlihat", "garis batas potongan", "garis sumbu"], "a": 1, "e": "Garis putus-putus adalah garis tersembunyi, sedangkan garis sumbu berupa garis strip-titik."},
+  {"q": "Ukuran kertas gambar A3 adalah...", "o": ["297 mm x 420 mm", "210 mm x 297 mm", "420 mm x 594 mm", "594 mm x 841 mm"], "a": 0, "e": "A3 berukuran 297 x 420 mm, setengah dari A2."},
+  {"q": "Dinding sepanjang 12 m akan digambar dengan skala 1:50. Panjang garisnya pada kertas adalah...", "o": ["240 cm", "12 cm", "24 cm", "6 cm"], "a": 2, "e": "1.200 cm / 50 = 24 cm."},
+  {"q": "Luas kertas ukuran A0 adalah sekitar...", "o": ["2 m²", "1 m²", "0,5 m²", "0,25 m²"], "a": 1, "e": "Seri ukuran A dibuat dari A0 yang luasnya kira-kira 1 m²."},
+  {"q": "Gambar potongan pada dokumen gambar kerja berfungsi untuk menunjukkan...", "o": ["bentuk bangunan dari sisi luar tanpa ukuran", "letak dan ukuran ruangan dilihat dari atas", "letak titik lampu saja", "susunan tinggi, ketebalan, dan konstruksi bagian dalam bangunan"], "a": 3, "e": "Potongan memperlihatkan bagian dalam secara vertikal, misalnya tinggi lantai dan pondasi."},
+  {"q": "Semen Portland berfungsi dalam campuran beton sebagai...", "o": ["agregat kasar", "bahan pengisi inert", "bahan pengikat hidrolis", "bahan penguat tarik"], "a": 2, "e": "Semen bereaksi dengan air (hidrasi) lalu mengikat agregat menjadi massa padat."},
+  {"q": "Bahan penyusun beton yang benar adalah...", "o": ["semen, baja, dan kayu", "pasir, tanah liat, dan air", "semen, kapur, dan bata", "semen, air, agregat halus, dan agregat kasar"], "a": 3, "e": "Beton terdiri atas semen, air, pasir (agregat halus), dan kerikil atau split (agregat kasar)."},
+  {"q": "Pada campuran beton digunakan 40 kg semen dan 20 kg air. Faktor air semennya (FAS) adalah...", "o": ["0,5", "2", "0,2", "60"], "a": 0, "e": "FAS = berat air / berat semen = 20/40 = 0,5."},
+  {"q": "Uji slump pada beton segar bertujuan mengukur...", "o": ["suhu adonan", "kelecakan (workability) adonan", "kadar semen", "kuat tekan beton umur 28 hari"], "a": 1, "e": "Slump menunjukkan tingkat kekentalan dan kemudahan pengerjaan beton segar."},
+  {"q": "Kuat tekan beton secara standar umumnya diuji pada umur...", "o": ["28 hari", "7 hari saja", "3 hari", "90 hari"], "a": 0, "e": "Kuat tekan karakteristik beton dirujuk pada umur 28 hari."},
+  {"q": "Keunggulan baja tulangan ulir dibanding tulangan polos adalah...", "o": ["harganya selalu lebih murah", "tidak dapat dibengkokkan", "lebih mudah berkarat", "lekatan dengan beton lebih baik karena permukaannya bersirip"], "a": 3, "e": "Sirip pada tulangan ulir meningkatkan lekatan dengan beton."},
+  {"q": "Alat ukur yang digunakan untuk mengukur sudut horizontal dan vertikal di lapangan adalah...", "o": ["unting-unting", "rol meter", "theodolite", "waterpass"], "a": 2, "e": "Theodolite mengukur sudut horizontal dan vertikal, waterpass untuk beda tinggi."},
+  {"q": "Pada pengukuran sipat datar, bacaan benang tengah rambu belakang 1,50 m dan rambu muka 1,20 m. Titik belakang berketinggian +100,00 m. Tinggi titik muka adalah...", "o": ["+98,80 m", "+100,30 m", "+101,50 m", "+99,70 m"], "a": 1, "e": "Beda tinggi = 1,50 - 1,20 = 0,30 sehingga titik muka = 100,00 + 0,30."},
+  {"q": "Pada pengukuran jarak optis, bacaan benang atas 1,40 m dan benang bawah 1,20 m. Jarak datar dengan konstanta 100 adalah...", "o": ["20 m", "2 m", "260 m", "200 m"], "a": 0, "e": "Jarak = 100 x (1,40 - 1,20) = 20 m."},
+  {"q": "Garis kontur pada peta topografi adalah garis yang menghubungkan...", "o": ["titik-titik di tepi sungai", "titik-titik yang memiliki ketinggian sama", "titik-titik berkoordinat sama", "titik-titik yang jaraknya sama"], "a": 1, "e": "Kontur menghubungkan titik berelevasi sama."},
+  {"q": "Pada peta topografi, garis kontur yang saling berdekatan dan rapat menunjukkan daerah yang...", "o": ["berbentuk cekungan saja", "berair", "lereng curam", "datar"], "a": 2, "e": "Kontur rapat berarti perubahan tinggi besar dalam jarak pendek."},
+  {"q": "Jumlah sudut dalam poligon tertutup dengan 5 titik sudut adalah...", "o": ["360°", "900°", "720°", "540°"], "a": 3, "e": "(n - 2) x 180° = 3 x 180° = 540°."},
+  {"q": "Gaya 200 N bekerja tegak lurus pada jarak 3 m dari titik putar. Besar momennya adalah...", "o": ["203 N.m", "600 N.m", "1.200 N.m", "66,7 N.m"], "a": 1, "e": "Momen = gaya x jarak = 200 x 3 = 600 N.m."},
+  {"q": "Balok sederhana bentang 6 m di atas tumpuan sendi dan rol menerima beban terpusat 10 kN tepat di tengah. Reaksi tumpuan di sendi adalah...", "o": ["5 kN", "20 kN", "60 kN", "10 kN"], "a": 0, "e": "Beban simetris sehingga tiap tumpuan menahan setengahnya, 10/2 = 5 kN."},
+  {"q": "Pada balok yang sama (bentang 6 m, beban terpusat 10 kN di tengah), momen lentur maksimumnya adalah...", "o": ["7,5 kN.m", "30 kN.m", "15 kN.m", "60 kN.m"], "a": 2, "e": "M maks = PL/4 = 10 x 6 / 4 = 15 kN.m."},
+  {"q": "Balok sederhana bentang 5 m menerima beban merata 4 kN/m. Momen lentur maksimumnya adalah...", "o": ["25 kN.m", "20 kN.m", "10 kN.m", "12,5 kN.m"], "a": 3, "e": "M maks = qL²/8 = 4 x 25 / 8 = 12,5 kN.m."},
+  {"q": "Kolom beton berpenampang 20 cm x 25 cm menerima gaya tekan sentris 50 kN. Tegangan tekannya adalah...", "o": ["0,1 MPa", "1 MPa", "2,5 MPa", "10 MPa"], "a": 1, "e": "Luas = 200 x 250 = 50.000 mm² sehingga tegangan = 50.000 N / 50.000 mm² = 1 MPa."},
+  {"q": "Syarat keseimbangan statis pada struktur bidang adalah...", "o": ["hanya ΣM = 0", "ΣV = 1, ΣH = 1, dan ΣM = 1", "ΣV = 0, ΣH = 0, dan ΣM = 0", "ΣV = ΣH tetapi ΣM bebas"], "a": 2, "e": "Struktur seimbang bila jumlah gaya vertikal, horizontal, dan momen sama dengan nol."},
+  {"q": "BIM (Building Information Modeling) adalah...", "o": ["proses pemodelan digital bangunan yang memuat geometri dan informasi elemen", "metode menggambar tangan dengan skala", "alat ukur sudut", "program khusus untuk mengetik laporan proyek"], "a": 0, "e": "BIM menghasilkan model 3D yang kaya data bagi seluruh tahap proyek."},
+  {"q": "Contoh perangkat lunak yang berbasis BIM adalah...", "o": ["Microsoft Excel", "Notepad", "Adobe Photoshop", "Autodesk Revit"], "a": 3, "e": "Revit dan ArchiCAD adalah aplikasi BIM."},
+  {"q": "Ekstensi file gambar bawaan AutoCAD adalah...", "o": [".docx", ".xlsx", ".dwg", ".mp4"], "a": 2, "e": "AutoCAD menyimpan gambar dalam format .dwg."},
+  {"q": "Clash detection pada BIM berguna untuk...", "o": ["menghitung gaji pekerja", "menemukan bentrokan antar elemen, misalnya pipa yang menembus balok", "menentukan harga semen", "mengubah warna dinding otomatis"], "a": 1, "e": "Fitur ini mencegah konflik struktur, arsitektur, dan MEP sebelum pelaksanaan."},
+  {"q": "Dalam BIM, dimensi 4D menambahkan informasi...", "o": ["biaya", "pemeliharaan gedung", "energi", "waktu atau penjadwalan"], "a": 3, "e": "3D adalah model, 4D menambah waktu, dan 5D menambah biaya."},
+  {"q": "Di AutoCAD, memasukkan koordinat relatif @5,0 saat menggambar garis berarti titik berikutnya berjarak...", "o": ["5 satuan ke arah sumbu X dari titik terakhir", "5 satuan dari titik asal (0,0)", "5 satuan ke arah sumbu Y dari titik terakhir", "5 satuan dengan sudut 0° dari titik asal"], "a": 0, "e": "Tanda @ menandakan koordinat relatif terhadap titik terakhir."},
+  {"q": "Rencana Anggaran Biaya (RAB) adalah...", "o": ["daftar nama pekerja", "gambar detail tulangan", "perkiraan biaya pekerjaan konstruksi berdasarkan volume dan harga satuan", "jadwal waktu pelaksanaan"], "a": 2, "e": "RAB menghitung volume tiap pekerjaan dikalikan harga satuannya."},
+  {"q": "Galian tanah pondasi memanjang 20 m dengan lebar 0,6 m dan kedalaman 0,8 m. Volume galiannya adalah...", "o": ["9,6 m³", "0,96 m³", "16 m³", "12 m³"], "a": 0, "e": "20 x 0,6 x 0,8 = 9,6 m³."},
+  {"q": "Dinding bata panjang 10 m dan tinggi 3 m diplester dan diaci pada kedua sisinya. Luas bidang plesterannya adalah...", "o": ["90 m²", "30 m²", "45 m²", "60 m²"], "a": 3, "e": "Luas satu sisi 30 m² dikali dua sisi = 60 m²."},
+  {"q": "Beton 10 kolom, tiap kolom berpenampang 30 cm x 30 cm dengan tinggi 3 m. Volume total betonnya adalah...", "o": ["27 m³", "2,7 m³", "0,27 m³", "9 m³"], "a": 1, "e": "0,3 x 0,3 x 3 x 10 = 2,7 m³."},
+  {"q": "Analisis harga satuan pekerjaan terdiri atas komponen...", "o": ["volume, luas, dan tinggi", "pajak, laba, dan bunga bank saja", "bahan, upah tenaga kerja, dan peralatan", "gambar, spesifikasi, dan jadwal"], "a": 2, "e": "Harga satuan dihitung dari koefisien bahan, upah, dan alat."},
+  {"q": "Kurva S pada manajemen proyek menggambarkan...", "o": ["hubungan tegangan dan regangan baja", "kemajuan pekerjaan kumulatif terhadap waktu", "beda tinggi lahan", "distribusi beban pada balok"], "a": 1, "e": "Kurva S membandingkan rencana dan realisasi bobot pekerjaan kumulatif tiap minggu."}
+ ]
+}
