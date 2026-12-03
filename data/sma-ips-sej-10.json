@@ -1,0 +1,70 @@
+{
+ "id": "sma-ips-sej-10",
+ "title": "SMA Sejarah kelas 10 (35 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  10
+ ],
+ "desc": "Sejarah untuk jurusan IPS: dari prasejarah dan kerajaan Nusantara, masa kolonial dan pergerakan nasional, sampai kemerdekaan, Orde Baru, reformasi, dan sejarah dunia. Soal latihan orisinal: Konsep dasar sejarah dan berpikir kronologis, Prasejarah, Kerajaan Hindu-Buddha, Kerajaan Islam di Nusantara.",
+ "minutes": 46,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Konsep dasar sejarah dan berpikir kronologis",
+   0
+  ],
+  [
+   "Prasejarah",
+   8
+  ],
+  [
+   "Kerajaan Hindu-Buddha",
+   16
+  ],
+  [
+   "Kerajaan Islam di Nusantara",
+   27
+  ]
+ ],
+ "questions": [
+  {"q": "Sumber sejarah yang dibuat oleh saksi mata pada saat peristiwa terjadi disebut sumber...", "o": ["sekunder", "lisan saja", "tersier", "primer"], "a": 3, "e": "Sumber primer berasal dari pelaku atau saksi sezaman."},
+  {"q": "Prasasti, candi, dan fosil termasuk sumber sejarah berdasarkan bentuknya, yaitu sumber...", "o": ["elektronik", "lisan", "benda", "tertulis"], "a": 2, "e": "Benda peninggalan fisik adalah sumber benda."},
+  {"q": "Tahap penelitian sejarah berupa pengumpulan sumber disebut...", "o": ["heuristik", "historiografi", "interpretasi", "kritik sumber"], "a": 0, "e": "Heuristik berarti mencari dan mengumpulkan sumber."},
+  {"q": "Pengujian keaslian dan kredibilitas sumber sejarah dilakukan dalam tahap...", "o": ["historiografi", "kritik (verifikasi)", "heuristik", "interpretasi"], "a": 1, "e": "Kritik ekstern dan intern menguji keaslian dan isi sumber."},
+  {"q": "Penulisan hasil penelitian sejarah dalam bentuk kisah disebut...", "o": ["historiografi", "eksplanasi saja", "heuristik", "verifikasi"], "a": 0, "e": "Historiografi adalah tahap penulisan sejarah."},
+  {"q": "Peristiwa yang terjadi pada tahun 1908 termasuk abad ke...", "o": ["21", "20", "18", "19"], "a": 1, "e": "Abad ke-20 meliputi tahun 1901-2000."},
+  {"q": "Satu dasawarsa sama dengan... tahun.", "o": ["8", "20", "10", "100"], "a": 2, "e": "Dasawarsa (dekade) adalah 10 tahun."},
+  {"q": "Peristiwa pada tahun 500 SM termasuk abad ke...", "o": ["4 SM", "6 SM", "5 M", "5 SM"], "a": 3, "e": "Untuk SM, tahun 500 berada di abad ke-5 SM."},
+  {"q": "Zaman prasejarah dibatasi oleh ditemukannya...", "o": ["pertanian", "alat batu", "tulisan", "api"], "a": 2, "e": "Prasejarah adalah masa sebelum manusia mengenal tulisan."},
+  {"q": "Fosil Pithecanthropus erectus pertama kali ditemukan oleh Eugene Dubois di daerah...", "o": ["Trinil", "Wajak", "Ngandong saja", "Liang Bua"], "a": 0, "e": "Dubois menemukannya di Trinil, Ngawi, pada 1891."},
+  {"q": "Manusia purba kerdil yang fosilnya ditemukan di Liang Bua, Flores, adalah...", "o": ["Pithecanthropus", "Homo floresiensis", "Meganthropus", "Homo wajakensis"], "a": 1, "e": "Homo floresiensis ditemukan di Liang Bua."},
+  {"q": "Kapak perimbas dan kapak penetak merupakan alat dari zaman...", "o": ["megalitikum", "perunggu", "neolitikum", "paleolitikum"], "a": 3, "e": "Paleolitikum berarti zaman batu tua."},
+  {"q": "Ciri utama zaman neolitikum adalah...", "o": ["manusia mengenal huruf", "manusia hidup berpindah dan berburu", "manusia mulai bercocok tanam dan menetap", "manusia mengenal besi"], "a": 2, "e": "Revolusi neolitik membawa pertanian dan permukiman tetap."},
+  {"q": "Bangunan megalitikum berupa tugu batu tegak adalah...", "o": ["waruga", "menhir", "dolmen", "sarkofagus"], "a": 1, "e": "Menhir adalah tugu batu tunggal."},
+  {"q": "Tumpukan kulit kerang sisa makanan manusia mesolitikum disebut...", "o": ["kjokkenmoddinger", "abris sous roche", "dolmen", "punden berundak"], "a": 0, "e": "Kjokkenmoddinger adalah sampah dapur dari kulit kerang."},
+  {"q": "Nekara perunggu merupakan hasil kebudayaan...", "o": ["Pacitan", "Ngandong", "Sangiran", "Dongson"], "a": 3, "e": "Kebudayaan Dongson dikenal dengan nekara perunggu."},
+  {"q": "Kerajaan Hindu tertua di Indonesia yang meninggalkan tujuh prasasti Yupa adalah...", "o": ["Kalingga", "Mataram Kuno", "Tarumanegara", "Kutai"], "a": 3, "e": "Yupa menyebut raja Mulawarman di Kalimantan Timur."},
+  {"q": "Raja terkenal Tarumanegara yang tercatat dalam prasasti Tugu dan Ciaruteun adalah...", "o": ["Sanjaya", "Purnawarman", "Mulawarman", "Airlangga"], "a": 1, "e": "Purnawarman memerintah Tarumanegara."},
+  {"q": "Pusat pengajaran agama Buddha di Asia Tenggara yang dikunjungi pendeta I-Tsing adalah kerajaan...", "o": ["Sriwijaya", "Kediri", "Majapahit", "Singasari"], "a": 0, "e": "Sriwijaya adalah pusat kajian Buddha di Palembang."},
+  {"q": "Prasasti Kedukan Bukit menyebutkan raja Sriwijaya bernama...", "o": ["Mulawarman", "Balaputradewa", "Dapunta Hyang", "Hayam Wuruk"], "a": 2, "e": "Prasasti tahun 683 M menyebut Dapunta Hyang."},
+  {"q": "Candi Borobudur dibangun pada masa wangsa...", "o": ["Warmadewa", "Sanjaya", "Syailendra", "Isana"], "a": 2, "e": "Borobudur dibangun oleh wangsa Syailendra."},
+  {"q": "Raja Kediri yang namanya terkenal dengan ramalan Jangka Jayabaya adalah...", "o": ["Jayabaya", "Ken Arok", "Kertanegara", "Airlangga"], "a": 0, "e": "Jayabaya memerintah Kediri."},
+  {"q": "Raja terakhir dan terbesar Singasari yang mengirim Ekspedisi Pamalayu adalah...", "o": ["Raden Wijaya", "Anusapati", "Ken Arok", "Kertanegara"], "a": 3, "e": "Kertanegara berupaya meluaskan pengaruh ke Sumatra."},
+  {"q": "Pendiri Kerajaan Majapahit pada 1293 adalah...", "o": ["Jayakatwang", "Raden Wijaya", "Hayam Wuruk", "Gajah Mada"], "a": 1, "e": "Raden Wijaya adalah menantu Kertanegara."},
+  {"q": "Sumpah Palapa untuk mempersatukan Nusantara diucapkan oleh...", "o": ["Tribhuwana Tunggadewi", "Mpu Prapanca", "Hayam Wuruk", "Gajah Mada"], "a": 3, "e": "Gajah Mada adalah mahapatih Majapahit."},
+  {"q": "Kitab Negarakertagama ditulis oleh...", "o": ["Mpu Sedah", "Mpu Prapanca", "Mpu Panuluh", "Mpu Tantular"], "a": 1, "e": "Prapanca menulisnya pada masa Hayam Wuruk."},
+  {"q": "Semboyan Bhinneka Tunggal Ika berasal dari kitab...", "o": ["Negarakertagama", "Arjunawiwaha", "Sutasoma", "Pararaton"], "a": 2, "e": "Kitab Sutasoma karya Mpu Tantular memuat semboyan itu."},
+  {"q": "Kerajaan Islam pertama di Nusantara yang berdiri di pesisir utara Sumatra adalah...", "o": ["Samudra Pasai", "Demak", "Banten", "Aceh Darussalam"], "a": 0, "e": "Samudra Pasai berdiri pada abad ke-13."},
+  {"q": "Puncak kejayaan Aceh Darussalam terjadi pada masa Sultan...", "o": ["Agung", "Hasanuddin", "Iskandar Muda", "Trenggana"], "a": 2, "e": "Iskandar Muda memerintah sekitar 1607-1636."},
+  {"q": "Kerajaan Islam pertama di Jawa adalah...", "o": ["Cirebon", "Demak", "Mataram Islam", "Banten"], "a": 1, "e": "Demak didirikan oleh Raden Patah."},
+  {"q": "Penyebaran Islam di Jawa dilakukan oleh sembilan wali yang dikenal dengan...", "o": ["Walisongo", "Wali Pitu", "Sufi", "Mubalig Sembilan"], "a": 0, "e": "Walisongo adalah para penyebar Islam di Jawa."},
+  {"q": "Perjanjian yang memaksa Gowa-Tallo mengakui dominasi VOC pada 1667 adalah...", "o": ["Perjanjian Salatiga", "Perjanjian Linggarjati", "Perjanjian Giyanti", "Perjanjian Bongaya"], "a": 3, "e": "Sultan Hasanuddin kalah dalam perang melawan VOC."},
+  {"q": "Penyerangan Sultan Agung ke Batavia dilakukan pada tahun...", "o": ["1596 dan 1602", "1830 dan 1870", "1628 dan 1629", "1511 dan 1521"], "a": 2, "e": "Dua serangan terjadi pada 1628 dan 1629."},
+  {"q": "Malaka jatuh ke tangan Portugis pada tahun...", "o": ["1602", "1619", "1596", "1511"], "a": 3, "e": "Portugis merebut Malaka pada 1511."},
+  {"q": "Cara penyebaran Islam melalui kegiatan jual beli antara pedagang Muslim dan penduduk setempat disebut saluran...", "o": ["politik", "perdagangan", "perkawinan", "tasawuf"], "a": 1, "e": "Pedagang membawa ajaran Islam sambil berdagang."}
+ ]
+}

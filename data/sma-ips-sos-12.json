@@ -1,0 +1,73 @@
+{
+ "id": "sma-ips-sos-12",
+ "title": "SMA Sosiologi kelas 12 (34 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  12
+ ],
+ "desc": "Sosiologi untuk jurusan IPS: individu, masyarakat, stratifikasi, perubahan sosial, dan masyarakat global. Soal latihan orisinal: Globalisasi, Masyarakat multikultural, Kearifan lokal, Metode penelitian sosial, Pemberdayaan komunitas dan gerakan sosial.",
+ "minutes": 44,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Globalisasi",
+   0
+  ],
+  [
+   "Masyarakat multikultural",
+   5
+  ],
+  [
+   "Kearifan lokal",
+   12
+  ],
+  [
+   "Metode penelitian sosial",
+   18
+  ],
+  [
+   "Pemberdayaan komunitas dan gerakan sosial",
+   26
+  ]
+ ],
+ "questions": [
+  {"q": "Marshall McLuhan memperkenalkan istilah global village yang menggambarkan...", "o": ["dunia yang terbagi dua blok", "desa yang menolak teknologi", "dunia menjadi seperti desa kecil akibat teknologi komunikasi", "desa yang mengglobal secara ekonomi"], "a": 2, "e": "Media elektronik memperkecil jarak antarmasyarakat."},
+  {"q": "Roland Robertson menggunakan istilah glokalisasi untuk menggambarkan...", "o": ["dominasi satu budaya dunia", "perpaduan unsur global dengan budaya lokal", "penolakan terhadap globalisasi", "hilangnya seluruh budaya lokal"], "a": 1, "e": "Glokalisasi adalah adaptasi unsur global sesuai konteks lokal."},
+  {"q": "George Ritzer menyebut standarisasi, efisiensi, dan kontrol seperti pada restoran cepat saji dengan istilah...", "o": ["glokalisasi", "westernisasi", "akulturasi", "McDonaldisasi"], "a": 3, "e": "Ritzer menulis tentang McDonaldization of Society."},
+  {"q": "Salah satu dampak positif globalisasi bagi masyarakat adalah...", "o": ["kemudahan akses informasi dan teknologi", "hilangnya identitas budaya", "ketergantungan total pada produk impor", "meningkatnya individualisme ekstrem"], "a": 0, "e": "Teknologi komunikasi memudahkan akses informasi."},
+  {"q": "Meniru gaya hidup Barat secara berlebihan sehingga menggeser budaya sendiri disebut...", "o": ["revitalisasi", "westernisasi", "enkulturasi", "glokalisasi"], "a": 1, "e": "Westernisasi adalah peniruan pola budaya Barat."},
+  {"q": "Masyarakat multikultural adalah masyarakat yang...", "o": ["menolak perbedaan", "hanya satu budaya dominan", "terdiri atas beragam budaya yang hidup berdampingan dan saling menghargai", "terpisah tanpa interaksi"], "a": 2, "e": "Multikultural menekankan keberagaman dan pengakuan."},
+  {"q": "Sikap menilai budaya sendiri paling benar dan budaya lain rendah disebut...", "o": ["relativisme budaya", "akulturasi", "toleransi", "etnosentrisme"], "a": 3, "e": "Etnosentrisme memandang budaya sendiri sebagai ukuran."},
+  {"q": "Sikap menilai budaya berdasar konteks nilai masyarakat pemiliknya disebut...", "o": ["relativisme budaya", "etnosentrisme", "stereotip", "diskriminasi"], "a": 0, "e": "Relativisme budaya menilai budaya menurut kerangka sendiri."},
+  {"q": "Penilaian negatif yang digeneralisasi kepada suatu kelompok tanpa dasar kuat disebut...", "o": ["solidaritas", "simpati", "toleransi", "prasangka (prejudice)"], "a": 3, "e": "Prasangka lahir tanpa bukti objektif."},
+  {"q": "Perlakuan yang membedakan hak seseorang karena suku atau agama disebut...", "o": ["asimilasi", "diskriminasi", "integrasi", "akomodasi"], "a": 1, "e": "Diskriminasi adalah tindakan membeda-bedakan perlakuan."},
+  {"q": "Semboyan negara Indonesia yang mencerminkan sikap multikultural adalah...", "o": ["Bhinneka Tunggal Ika", "Eka Prasetya", "Gotong Royong", "Tut Wuri Handayani"], "a": 0, "e": "Berbeda-beda tetapi tetap satu jua."},
+  {"q": "Masyarakat majemuk menurut J.S. Furnivall adalah masyarakat yang...", "o": ["terisolasi total", "seluruhnya homogen", "terdiri atas kelompok berbeda yang hidup berdampingan namun tidak membaur", "seluruhnya menyatu budayanya"], "a": 2, "e": "Kelompok bertemu di pasar tetapi tidak menyatu."},
+  {"q": "Kearifan lokal adalah...", "o": ["ilmu pengetahuan asing", "teknologi industri modern", "pengetahuan dan nilai setempat yang diwariskan untuk mengelola kehidupan dan alam", "aturan hukum nasional tertulis"], "a": 2, "e": "Kearifan lokal merupakan hasil adaptasi masyarakat lokal."},
+  {"q": "Sistem irigasi tradisional Bali yang dikelola secara bersama adalah...", "o": ["seren taun", "sasi", "mapalus", "subak"], "a": 3, "e": "Subak adalah organisasi pengairan sawah di Bali."},
+  {"q": "Larangan sementara mengambil hasil laut atau hutan agar lestari, dikenal di Maluku sebagai...", "o": ["sasi", "awig-awig", "nyepi", "subak"], "a": 0, "e": "Sasi adalah aturan adat pelestarian sumber daya."},
+  {"q": "Filosofi Tri Hita Karana di Bali menekankan keharmonisan hubungan manusia dengan...", "o": ["negara, pasar, dan keluarga", "Tuhan, sesama, dan alam", "teknologi, uang, dan kekuasaan", "desa, kota, dan negara"], "a": 1, "e": "Tri Hita Karana: parahyangan, pawongan, palemahan."},
+  {"q": "Mapalus di Minahasa merupakan contoh kearifan lokal berupa...", "o": ["upacara kematian", "seni tari", "ritual panen", "kerja sama gotong royong"], "a": 3, "e": "Mapalus adalah tradisi saling membantu."},
+  {"q": "Upaya melestarikan kearifan lokal yang paling tepat adalah...", "o": ["hanya menyimpannya di museum", "mengajarkannya melalui pendidikan dan menggunakannya dalam kehidupan", "mengabaikannya", "menggantikan seluruhnya dengan teknologi"], "a": 1, "e": "Pelestarian aktif lewat pewarisan dan praktik."},
+  {"q": "Penelitian yang menekankan data angka dan analisis statistik disebut penelitian...", "o": ["kuantitatif", "etnografi", "studi kasus", "kualitatif"], "a": 0, "e": "Kuantitatif berbasis angka dan uji statistik."},
+  {"q": "Penelitian yang menekankan pemahaman makna dan pengamatan mendalam terhadap perilaku disebut penelitian...", "o": ["survei skala besar", "kuantitatif", "kualitatif", "eksperimental"], "a": 2, "e": "Kualitatif menyajikan data deskriptif dan mendalam."},
+  {"q": "Rumusan jawaban sementara atas masalah penelitian yang diuji kebenarannya disebut...", "o": ["populasi", "variabel", "hipotesis", "sampel"], "a": 2, "e": "Hipotesis adalah dugaan sementara."},
+  {"q": "Urutan tahapan penelitian yang benar adalah...", "o": ["menyimpulkan, mengumpulkan data, merumuskan masalah, menganalisis", "merumuskan masalah, menyusun hipotesis, mengumpulkan data, menganalisis data, menyimpulkan", "mengumpulkan data, merumuskan masalah, menyimpulkan, menyusun hipotesis", "menyusun hipotesis, menyimpulkan, mengumpulkan data, merumuskan masalah"], "a": 1, "e": "Penelitian dimulai dari masalah dan berakhir pada kesimpulan."},
+  {"q": "Teknik pengumpulan data dengan menyebarkan daftar pertanyaan tertulis kepada responden disebut...", "o": ["wawancara mendalam", "studi dokumen", "observasi", "angket (kuesioner)"], "a": 3, "e": "Angket berisi pertanyaan tertulis."},
+  {"q": "Peneliti ikut tinggal dan beraktivitas bersama masyarakat yang diteliti. Teknik pengumpulan datanya adalah...", "o": ["observasi partisipan", "angket", "eksperimen laboratorium", "studi pustaka"], "a": 0, "e": "Peneliti terlibat langsung dalam kegiatan subjek."},
+  {"q": "Menggunakan beberapa sumber atau metode untuk memeriksa keabsahan data disebut...", "o": ["probabilitas", "hipotesis", "triangulasi", "sampling"], "a": 2, "e": "Triangulasi meningkatkan kredibilitas data."},
+  {"q": "Prinsip etika penelitian yang meminta persetujuan responden sebelum berpartisipasi disebut...", "o": ["sampling acak", "informed consent", "plagiarisme", "konflik kepentingan"], "a": 1, "e": "Responden berhak tahu dan setuju secara sukarela."},
+  {"q": "Pemberdayaan komunitas adalah upaya...", "o": ["memaksakan program dari atas", "menggantikan peran masyarakat", "memberi bantuan tanpa melibatkan masyarakat", "meningkatkan kemampuan masyarakat agar mandiri menyelesaikan masalahnya"], "a": 3, "e": "Pemberdayaan menekankan kemandirian dan partisipasi."},
+  {"q": "Pendekatan pemberdayaan yang berangkat dari kebutuhan dan partisipasi masyarakat, bukan dari atas, disebut pendekatan...", "o": ["bottom-up", "sentralistik", "top-down", "otoriter"], "a": 0, "e": "Bottom-up melibatkan masyarakat sejak perencanaan."},
+  {"q": "Salah satu contoh pemberdayaan komunitas di desa adalah...", "o": ["pembentukan BUMDes oleh warga", "impor barang konsumsi", "larangan berkumpul", "penarikan pajak oleh pusat"], "a": 0, "e": "BUMDes dikelola dan dimiliki masyarakat desa."},
+  {"q": "Gerakan sosial adalah...", "o": ["rapat resmi pemerintah", "tindakan kolektif terorganisasi untuk mendorong atau menolak perubahan sosial", "kegiatan individu semata", "kerumunan spontan tanpa tujuan"], "a": 1, "e": "Gerakan sosial bersifat kolektif dan terorganisasi."},
+  {"q": "Menurut David Aberle, gerakan sosial yang ingin mengubah sebagian kecil aspek masyarakat disebut...", "o": ["alternatif", "revolusioner", "reformatif", "redemptif"], "a": 2, "e": "Gerakan reformatif mengubah sebagian aspek secara bertahap."},
+  {"q": "Gerakan sosial yang ingin mengubah seluruh tatanan masyarakat secara mendasar disebut gerakan...", "o": ["alternatif", "reformatif", "redemptif", "revolusioner"], "a": 3, "e": "Revolusioner menuntut perubahan total."},
+  {"q": "Gerakan lingkungan hidup, perempuan, dan hak asasi manusia yang fokus pada isu identitas dan kualitas hidup disebut gerakan sosial...", "o": ["revolusioner buruh", "baru", "lama", "agraria saja"], "a": 1, "e": "Gerakan sosial baru berfokus pada isu nonekonomi kelas."},
+  {"q": "Contoh gerakan sosial modern yang memanfaatkan media sosial adalah...", "o": ["petisi daring untuk isu kebijakan publik", "kerja bakti RT", "pertandingan olahraga", "rapat arisan keluarga"], "a": 0, "e": "Media sosial dipakai untuk mobilisasi dan advokasi."}
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "sma-ips-eko-10",
+ "title": "SMA Ekonomi kelas 10 (31 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  10
+ ],
+ "desc": "Ekonomi untuk jurusan IPS: ekonomi mikro, makro, akuntansi, dan pembangunan. Soal latihan orisinal: Masalah ekonomi dan kelangkaan, Permintaan, penawaran, dan elastisitas, Pasar dan harga keseimbangan, Pelaku ekonomi dan lembaga ekonomi, Koperasi dan UMKM.",
+ "minutes": 40,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Masalah ekonomi dan kelangkaan",
+   0
+  ],
+  [
+   "Permintaan, penawaran, dan elastisitas",
+   7
+  ],
+  [
+   "Pasar dan harga keseimbangan",
+   15
+  ],
+  [
+   "Pelaku ekonomi dan lembaga ekonomi",
+   22
+  ],
+  [
+   "Koperasi dan UMKM",
+   26
+  ]
+ ],
+ "questions": [
+  {"q": "Masalah ekonomi pokok muncul karena...", "o": ["harga barang selalu naik", "kebutuhan manusia tidak terbatas sedangkan alat pemuas kebutuhan terbatas", "jumlah penduduk selalu menurun", "uang beredar terlalu sedikit"], "a": 1, "e": "Kelangkaan terjadi akibat kebutuhan yang tidak terbatas berhadapan dengan sumber daya yang terbatas."},
+  {"q": "Tiga pertanyaan dasar dalam masalah ekonomi pokok adalah...", "o": ["apa, bagaimana, dan untuk siapa barang diproduksi", "siapa, kapan, dan di mana barang dijual", "berapa harga, berapa pajak, dan berapa laba", "kapan, mengapa, dan oleh siapa barang diimpor"], "a": 0, "e": "Setiap masyarakat harus menentukan what, how, dan for whom dalam produksi."},
+  {"q": "Pernyataan berikut yang merupakan kebutuhan primer adalah...", "o": ["mobil pribadi", "telepon pintar", "perhiasan emas", "makanan dan tempat tinggal"], "a": 3, "e": "Kebutuhan primer adalah kebutuhan pokok yang harus dipenuhi untuk bertahan hidup."},
+  {"q": "Biaya peluang (opportunity cost) adalah...", "o": ["seluruh biaya yang dikeluarkan untuk produksi", "keuntungan yang diperoleh dari suatu pilihan", "nilai alternatif terbaik yang dikorbankan ketika memilih suatu pilihan", "biaya tetap yang harus dibayar setiap bulan"], "a": 2, "e": "Biaya peluang adalah pengorbanan terbaik berikutnya yang dilepaskan saat membuat pilihan."},
+  {"q": "Rina punya uang Rp100.000 dan memilih membeli buku dibanding menonton bioskop atau membeli makanan ringan. Biaya peluang pilihannya adalah...", "o": ["harga buku itu sendiri", "kepuasan memiliki buku", "uang Rp100.000 yang tersisa", "alternatif terbaik berikutnya yang tidak dipilih, misalnya menonton bioskop"], "a": 3, "e": "Biaya peluang adalah nilai alternatif terbaik yang dikorbankan."},
+  {"q": "Menyusun urutan kebutuhan berdasarkan tingkat kepentingannya disebut...", "o": ["skala produksi", "skala prioritas", "skala konsumsi", "skala pendapatan"], "a": 1, "e": "Skala prioritas mengurutkan kebutuhan dari yang paling mendesak."},
+  {"q": "Kebutuhan yang jika dipenuhi akan muncul kebutuhan lain dan tidak berhenti disebut ciri bahwa kebutuhan manusia bersifat...", "o": ["terbatas", "seragam", "tidak terbatas", "tetap"], "a": 2, "e": "Kebutuhan manusia berkembang terus sehingga tidak ada habisnya."},
+  {"q": "Menurut hukum permintaan, jika harga suatu barang naik dan faktor lain tetap (ceteris paribus), maka...", "o": ["jumlah barang yang diminta turun", "permintaan tidak berubah", "jumlah barang yang ditawarkan turun", "jumlah barang yang diminta naik"], "a": 0, "e": "Harga dan jumlah diminta berhubungan negatif."},
+  {"q": "Menurut hukum penawaran, jika harga naik maka...", "o": ["jumlah barang diminta naik", "jumlah barang yang ditawarkan turun", "jumlah barang yang ditawarkan naik", "permintaan bergeser ke kiri"], "a": 2, "e": "Harga dan jumlah ditawarkan berhubungan positif."},
+  {"q": "Faktor yang menyebabkan kurva permintaan bergeser ke kanan adalah...", "o": ["kenaikan pendapatan konsumen untuk barang normal", "penurunan harga barang itu sendiri", "kenaikan harga barang itu sendiri", "turunnya biaya bahan baku"], "a": 0, "e": "Pendapatan naik menaikkan permintaan barang normal pada semua tingkat harga sehingga kurva bergeser."},
+  {"q": "Perubahan harga barang itu sendiri menyebabkan...", "o": ["pergeseran kurva penawaran ke kanan", "pergerakan sepanjang kurva permintaan", "pergeseran kurva permintaan", "perubahan selera konsumen"], "a": 1, "e": "Perubahan harga hanya menggerakkan titik pada kurva yang sama."},
+  {"q": "Pasangan barang substitusi (pengganti) yang tepat adalah...", "o": ["mobil dan bensin", "printer dan tinta", "sepatu dan kaus kaki", "teh dan kopi"], "a": 3, "e": "Teh dan kopi dapat saling menggantikan, sedangkan pilihan lain saling melengkapi."},
+  {"q": "Data permintaan: pada harga Rp10 per unit diminta 40 unit, pada harga Rp8 diminta 50 unit. Fungsi permintaannya Qd = 90 - 5P. Pada harga Rp6, jumlah yang diminta adalah...", "o": ["60 unit", "65 unit", "70 unit", "50 unit"], "a": 0, "e": "Qd = 90 - 5(6) = 60."},
+  {"q": "Harga barang naik dari Rp2.000 menjadi Rp2.400, dan jumlah diminta turun dari 100 unit menjadi 70 unit. Koefisien elastisitas permintaannya adalah...", "o": ["1 sehingga uniter", "0,67 sehingga inelastis", "3 sehingga inelastis", "1,5 sehingga elastis"], "a": 3, "e": "%ΔP = 20%, %ΔQ = 30%, Ed = 30/20 = 1,5 > 1 sehingga elastis."},
+  {"q": "Barang kebutuhan pokok seperti garam umumnya memiliki permintaan yang...", "o": ["uniter pada semua harga", "inelastis karena sulit digantikan dan pengeluarannya kecil", "elastis sempurna", "elastis karena banyak substitusinya"], "a": 1, "e": "Perubahan harga garam hanya sedikit mengubah jumlah yang dibeli."},
+  {"q": "Fungsi permintaan Qd = 100 - 2P dan penawaran Qs = -20 + 4P. Harga keseimbangannya adalah...", "o": ["30", "15", "20", "25"], "a": 2, "e": "Qd = Qs sehingga 100 - 2P = -20 + 4P, 120 = 6P, P = 20."},
+  {"q": "Dari fungsi Qd = 100 - 2P dan Qs = -20 + 4P, jumlah keseimbangannya adalah...", "o": ["70", "60", "40", "80"], "a": 1, "e": "P = 20 sehingga Q = 100 - 2(20) = 60."},
+  {"q": "Pada fungsi Qd = 100 - 2P dan Qs = -20 + 4P, jika harga ditetapkan Rp15 maka di pasar terjadi...", "o": ["kelebihan permintaan sebesar 10 unit", "keseimbangan pasar", "kelebihan permintaan sebesar 30 unit", "kelebihan penawaran sebesar 30 unit"], "a": 2, "e": "Pada P = 15, Qd = 70 dan Qs = 40 sehingga kekurangan penawaran 30 unit."},
+  {"q": "Pasar yang dikuasai satu penjual tanpa barang pengganti dekat disebut pasar...", "o": ["persaingan sempurna", "monopsoni", "oligopoli", "monopoli"], "a": 3, "e": "Monopoli memiliki satu penjual dan penjual itu penentu harga."},
+  {"q": "Ciri pasar persaingan sempurna adalah...", "o": ["penjual dan pembeli banyak, barang homogen, dan keluar masuk pasar bebas", "harga ditetapkan sepihak oleh satu perusahaan", "hanya ada satu penjual", "barang sangat berbeda dan bermerek"], "a": 0, "e": "Pada pasar ini pelaku bersifat penerima harga (price taker)."},
+  {"q": "Pasar dengan sedikit penjual yang saling bergantung, misalnya industri semen atau telekomunikasi, disebut...", "o": ["monopsoni", "persaingan monopolistik", "monopoli", "oligopoli"], "a": 3, "e": "Oligopoli dikuasai beberapa perusahaan besar."},
+  {"q": "Pasar yang hanya memiliki satu pembeli untuk banyak penjual disebut...", "o": ["monopsoni", "duopoli", "monopoli", "oligopsoni"], "a": 0, "e": "Monopsoni adalah pasar dengan pembeli tunggal."},
+  {"q": "Empat pelaku ekonomi dalam sistem perekonomian terbuka adalah rumah tangga, perusahaan, pemerintah, dan...", "o": ["organisasi sosial", "partai politik", "masyarakat luar negeri", "lembaga swadaya"], "a": 2, "e": "Pelaku ekonomi: rumah tangga konsumen, produsen, pemerintah, dan masyarakat luar negeri."},
+  {"q": "Dalam diagram arus melingkar sederhana, rumah tangga menyediakan faktor produksi kepada perusahaan dan menerima...", "o": ["barang dan jasa gratis", "balas jasa berupa upah, sewa, bunga, dan laba", "pajak", "subsidi"], "a": 1, "e": "Faktor produksi dibalas dengan pendapatan faktor produksi."},
+  {"q": "Peran rumah tangga konsumen dalam perekonomian terutama adalah sebagai...", "o": ["penentu kebijakan moneter", "pencetak uang", "penerbit surat berharga", "pengguna barang dan jasa serta penyedia faktor produksi"], "a": 3, "e": "Rumah tangga mengonsumsi dan menyediakan tenaga kerja serta faktor lain."},
+  {"q": "Perusahaan yang ingin memperoleh laba maksimum, jika dikaitkan dengan prinsip ekonomi, berusaha...", "o": ["menaikkan harga tanpa batas", "menjual sebanyak mungkin dengan merugi", "mengeluarkan biaya sekecil-kecilnya untuk hasil sebesar-besarnya", "menekan kualitas barang serendah mungkin"], "a": 2, "e": "Prinsip ekonomi produsen: biaya minimum untuk hasil maksimum."},
+  {"q": "Bapak Koperasi Indonesia adalah...", "o": ["Mohammad Hatta", "R.A. Kartini", "Ir. Soekarno", "Ki Hajar Dewantara"], "a": 0, "e": "Mohammad Hatta dijuluki Bapak Koperasi Indonesia."},
+  {"q": "Landasan konstitusional koperasi di Indonesia adalah...", "o": ["Pasal 28 UUD 1945", "Pasal 33 ayat (1) UUD 1945", "Pasal 1 ayat (3) UUD 1945", "Pasal 27 ayat (2) UUD 1945"], "a": 1, "e": "Pasal 33 ayat 1 menyatakan perekonomian disusun sebagai usaha bersama berdasar asas kekeluargaan."},
+  {"q": "Perangkat organisasi koperasi yang memegang kekuasaan tertinggi adalah...", "o": ["Rapat Anggota", "pengurus", "pengawas", "manajer"], "a": 0, "e": "Rapat Anggota adalah kekuasaan tertinggi koperasi."},
+  {"q": "SHU koperasi Rp20.000.000. Bagian untuk jasa usaha 40% (Rp8.000.000), total transaksi seluruh anggota Rp400.000.000. Anggota Dina bertransaksi Rp10.000.000. SHU jasa usaha Dina adalah...", "o": ["Rp80.000", "Rp2.000.000", "Rp200.000", "Rp800.000"], "a": 2, "e": "8.000.000 x 10.000.000 / 400.000.000 = 200.000."},
+  {"q": "Ciri khas yang membedakan koperasi dari perseroan terbatas adalah...", "o": ["bertujuan semata mencari laba", "pengambilan keputusan satu anggota satu suara", "dikelola pemerintah pusat", "suara ditentukan jumlah saham"], "a": 1, "e": "Dalam koperasi, hak suara anggota sama tanpa memandang besar simpanan."}
+ ]
+}

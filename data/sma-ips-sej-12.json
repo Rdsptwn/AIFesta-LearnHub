@@ -1,0 +1,67 @@
+{
+ "id": "sma-ips-sej-12",
+ "title": "SMA Sejarah kelas 12 (32 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  12
+ ],
+ "desc": "Sejarah untuk jurusan IPS: dari prasejarah dan kerajaan Nusantara, masa kolonial dan pergerakan nasional, sampai kemerdekaan, Orde Baru, reformasi, dan sejarah dunia. Soal latihan orisinal: Revolusi kemerdekaan, Demokrasi liberal dan demokrasi terpimpin, Orde Baru dan reformasi, Sejarah dunia pasca Perang Dunia II dan Konferensi Asia Afrika.",
+ "minutes": 42,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Revolusi kemerdekaan",
+   0
+  ],
+  [
+   "Demokrasi liberal dan demokrasi terpimpin",
+   8
+  ],
+  [
+   "Orde Baru dan reformasi",
+   14
+  ],
+  [
+   "Sejarah dunia pasca Perang Dunia II dan Konferensi Asia Afrika",
+   22
+  ]
+ ],
+ "questions": [
+  {"q": "Pertempuran 10 November 1945 terjadi di...", "o": ["Bandung", "Surabaya", "Semarang", "Medan"], "a": 1, "e": "Tanggal itu diperingati sebagai Hari Pahlawan."},
+  {"q": "Perundingan Linggarjati menghasilkan pengakuan de facto Belanda atas Jawa, Sumatra, dan...", "o": ["Madura", "Kalimantan", "Sulawesi", "Maluku"], "a": 0, "e": "Belanda mengakui tiga wilayah tersebut."},
+  {"q": "Agresi Militer Belanda I dilancarkan pada...", "o": ["17 Januari 1948", "1 Maret 1949", "21 Juli 1947", "19 Desember 1948"], "a": 2, "e": "Belanda menyebutnya Operasi Product."},
+  {"q": "Perjanjian Renville ditandatangani di atas kapal...", "o": ["Hikawa Maru", "Cheribon", "Maesa", "USS Renville"], "a": 3, "e": "Perundingan berlangsung di kapal Amerika Serikat."},
+  {"q": "Pemerintah Darurat Republik Indonesia dipimpin oleh...", "o": ["Sjafruddin Prawiranegara", "Moh. Hatta", "Sutan Sjahrir", "Soekarno"], "a": 0, "e": "PDRI dibentuk di Sumatra Barat setelah Yogyakarta diduduki Belanda."},
+  {"q": "Serangan Umum 1 Maret 1949 di Yogyakarta dipimpin oleh...", "o": ["Jenderal Soedirman", "A.H. Nasution", "Sultan Hamengkubuwono IX", "Letkol Soeharto"], "a": 3, "e": "Serangan membuktikan TNI masih ada."},
+  {"q": "Hasil utama Konferensi Meja Bundar (KMB) tahun 1949 adalah...", "o": ["pembubaran PBB", "pembentukan ASEAN", "pengakuan kedaulatan Indonesia oleh Belanda", "penyerahan Irian Barat"], "a": 2, "e": "Pengakuan kedaulatan diberikan pada 27 Desember 1949."},
+  {"q": "Pertempuran Margarana di Bali dipimpin oleh...", "o": ["Pattimura", "I Gusti Ngurah Rai", "Sultan Agung", "Antasari"], "a": 1, "e": "Puputan Margarana terjadi 20 November 1946."},
+  {"q": "Pemilihan umum pertama di Indonesia berlangsung pada tahun...", "o": ["1959", "1971", "1955", "1945"], "a": 2, "e": "Pemilu 1955 memilih DPR dan Konstituante."},
+  {"q": "Konstitusi yang berlaku pada masa demokrasi liberal adalah...", "o": ["UU Pokok", "UUDS 1950", "UUD 1945", "Konstitusi RIS"], "a": 1, "e": "UUDS 1950 menganut sistem parlementer."},
+  {"q": "Dekrit Presiden 5 Juli 1959 berisi, antara lain...", "o": ["pembentukan RIS", "pembentukan KAA", "pengakuan kedaulatan", "pembubaran Konstituante dan kembali ke UUD 1945"], "a": 3, "e": "Konstituante gagal menyusun konstitusi baru."},
+  {"q": "Ajaran Nasakom pada masa Demokrasi Terpimpin merupakan singkatan dari...", "o": ["nasionalis, agama, komunis", "negara, sosial, komunis", "nasionalis, adat, komunal", "nasional, agraris, komunal"], "a": 0, "e": "Soekarno menekankan persatuan tiga unsur itu."},
+  {"q": "Operasi Trikora dicetuskan Soekarno pada 19 Desember 1961 untuk...", "o": ["membebaskan Irian Barat", "mengadili PKI", "menghadapi Malaysia", "menumpas DI/TII"], "a": 0, "e": "Trikora ditujukan untuk merebut Irian Barat dari Belanda."},
+  {"q": "Peristiwa G30S terjadi pada...", "o": ["1 Maret 1949", "30 September-1 Oktober 1965", "11 Maret 1966", "5 Juli 1959"], "a": 1, "e": "Peristiwa itu terjadi pada malam akhir September 1965."},
+  {"q": "Surat Perintah Sebelas Maret (Supersemar) dikeluarkan tahun...", "o": ["1998", "1959", "1966", "1945"], "a": 2, "e": "Supersemar bertanggal 11 Maret 1966."},
+  {"q": "Trilogi pembangunan Orde Baru terdiri atas stabilitas nasional, pertumbuhan ekonomi, dan...", "o": ["swasembada pangan", "penyederhanaan partai", "dwifungsi ABRI", "pemerataan pembangunan"], "a": 3, "e": "Ketiganya menjadi dasar kebijakan pembangunan."},
+  {"q": "Tahun 1973 pemerintah Orde Baru menyederhanakan partai menjadi PPP, Golkar, dan...", "o": ["Masyumi", "PDI", "PKI", "PNI"], "a": 1, "e": "Fusi partai membentuk tiga kontestan pemilu."},
+  {"q": "Krisis ekonomi yang melanda Indonesia pada 1997-1998 diawali oleh krisis...", "o": ["moneter (nilai tukar rupiah)", "pendidikan", "energi", "pangan"], "a": 0, "e": "Jatuhnya nilai rupiah memicu krisis ekonomi."},
+  {"q": "Soeharto menyatakan berhenti sebagai Presiden pada...", "o": ["20 Mei 1908", "12 Mei 1998", "21 Mei 1998", "11 Maret 1966"], "a": 2, "e": "Wakil Presiden B.J. Habibie menggantikannya."},
+  {"q": "Tragedi Trisakti pada Mei 1998 menewaskan...", "o": ["tentara asing", "pejabat", "wartawan asing", "mahasiswa"], "a": 3, "e": "Mahasiswa Trisakti gugur saat aksi."},
+  {"q": "Salah satu tuntutan reformasi 1998 adalah...", "o": ["memperpanjang masa jabatan presiden", "memberlakukan Demokrasi Terpimpin", "mengadili KKN dan mencabut dwifungsi ABRI", "menghapus pemilu"], "a": 2, "e": "Reformasi menuntut pemberantasan KKN."},
+  {"q": "Amandemen UUD 1945 sesudah reformasi dilakukan sebanyak...", "o": ["dua kali", "tiga kali", "lima kali", "empat kali"], "a": 3, "e": "Amandemen berlangsung 1999-2002."},
+  {"q": "Perang Dingin adalah persaingan antara blok...", "o": ["Barat pimpinan AS dan Timur pimpinan Uni Soviet", "Jepang dan Jerman", "Inggris dan Prancis", "NATO dan PBB"], "a": 0, "e": "Persaingan ideologi kapitalis dan komunis."},
+  {"q": "Pakta pertahanan blok Barat yang dibentuk pada 1949 adalah...", "o": ["ANZUS", "NATO", "SEATO", "Pakta Warsawa"], "a": 1, "e": "NATO adalah organisasi pertahanan Atlantik Utara."},
+  {"q": "Bantuan ekonomi Amerika Serikat untuk Eropa Barat setelah Perang Dunia II disebut...", "o": ["Marshall Plan", "Doktrin Truman", "Pakta Warsawa", "Glasnost"], "a": 0, "e": "Rencana Marshall diumumkan 1947-1948."},
+  {"q": "Tembok Berlin runtuh pada tahun...", "o": ["1945", "1991", "1989", "1961"], "a": 2, "e": "Tembok runtuh 9 November 1989."},
+  {"q": "Bubarnya Uni Soviet terjadi pada tahun...", "o": ["1985", "1989", "1975", "1991"], "a": 3, "e": "Uni Soviet resmi bubar Desember 1991."},
+  {"q": "Kebijakan keterbukaan Gorbachev di Uni Soviet disebut...", "o": ["Nasakom", "Glasnost", "Perestroika", "Detente"], "a": 1, "e": "Glasnost berarti keterbukaan, perestroika restrukturisasi."},
+  {"q": "Perang Korea berakhir dengan gencatan senjata pada tahun...", "o": ["1945", "1962", "1975", "1953"], "a": 3, "e": "Gencatan senjata ditandatangani Juli 1953."},
+  {"q": "Konferensi Asia Afrika diselenggarakan di Bandung pada tahun...", "o": ["1961", "1945", "1955", "1965"], "a": 2, "e": "KAA berlangsung 18-24 April 1955."},
+  {"q": "Hasil KAA yang berisi prinsip hubungan antarbangsa adalah...", "o": ["Dasasila Bandung", "Deklarasi Bangkok", "Piagam PBB", "Proklamasi"], "a": 0, "e": "Dasasila Bandung menjadi pedoman perjuangan bangsa Asia Afrika."},
+  {"q": "Gerakan Non-Blok dipelopori antara lain oleh Soekarno, Tito, Nasser, Nehru, dan...", "o": ["Stalin", "Nkrumah", "Churchill", "Mao Zedong"], "a": 1, "e": "Nkrumah dari Ghana ikut mempelopori."}
+ ]
+}

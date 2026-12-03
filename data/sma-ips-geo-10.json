@@ -1,0 +1,76 @@
+{
+ "id": "sma-ips-geo-10",
+ "title": "SMA Geografi kelas 10 (33 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  10
+ ],
+ "desc": "Geografi untuk jurusan IPS: dari konsep dasar, geosfer, dan kependudukan sampai bencana, sumber daya, wilayah Indonesia, dan interaksi antarnegara. Soal latihan orisinal: Konsep dasar geografi, Peta, SIG, dan penginderaan jauh, Litosfer dan tanah, Atmosfer dan iklim, Hidrosfer dan biosfer, Dinamika penduduk.",
+ "minutes": 43,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Konsep dasar geografi",
+   0
+  ],
+  [
+   "Peta, SIG, dan penginderaan jauh",
+   4
+  ],
+  [
+   "Litosfer dan tanah",
+   13
+  ],
+  [
+   "Atmosfer dan iklim",
+   19
+  ],
+  [
+   "Hidrosfer dan biosfer",
+   24
+  ],
+  [
+   "Dinamika penduduk",
+   28
+  ]
+ ],
+ "questions": [
+  {"q": "Kajian geografi yang menitikberatkan pada persebaran, pola, dan keterkaitan gejala di permukaan bumi disebut pendekatan...", "o": ["kelingkungan", "keruangan", "historis", "kewilayahan saja"], "a": 1, "e": "Pendekatan keruangan menganalisis sebaran dan pola gejala dalam ruang."},
+  {"q": "Hujan lebat di daerah hulu menyebabkan banjir di daerah hilir. Peristiwa ini menggambarkan prinsip geografi...", "o": ["korologi", "distribusi", "interelasi", "deskripsi"], "a": 2, "e": "Prinsip interelasi menjelaskan keterkaitan antara gejala yang satu dengan gejala lain."},
+  {"q": "Lapisan batuan yang menyusun kulit bumi disebut...", "o": ["hidrosfer", "biosfer", "atmosfer", "litosfer"], "a": 3, "e": "Litosfer adalah lapisan batuan kulit bumi."},
+  {"q": "Cabang geografi yang mempelajari hubungan manusia dengan lingkungannya, misalnya pola permukiman dan mata pencaharian, adalah geografi...", "o": ["manusia", "teknik", "regional", "fisik"], "a": 0, "e": "Geografi manusia menelaah aspek sosial, ekonomi, dan budaya penduduk."},
+  {"q": "Jarak dua kota pada peta 4 cm dan skala peta 1 : 250.000. Jarak sebenarnya adalah... km.", "o": ["25", "2,5", "10", "100"], "a": 2, "e": "4 cm x 250.000 = 1.000.000 cm = 10 km."},
+  {"q": "Jarak sebenarnya dua tempat 15 km, sedangkan jaraknya pada peta 3 cm. Skala peta tersebut adalah...", "o": ["1 : 5.000.000", "1 : 500.000", "1 : 250.000", "1 : 50.000"], "a": 1, "e": "15 km = 1.500.000 cm; 1.500.000 / 3 = 500.000."},
+  {"q": "Pada peta berskala 1 : 50.000, jarak dua titik 6 cm. Jarak sebenarnya adalah... km.", "o": ["3", "0,3", "300", "30"], "a": 0, "e": "6 x 50.000 = 300.000 cm = 3 km."},
+  {"q": "Garis kontur yang saling berdekatan (rapat) pada peta topografi menandakan bahwa daerah tersebut...", "o": ["berupa dataran rendah", "datar", "merupakan lembah luas", "lerengnya curam"], "a": 3, "e": "Kontur rapat berarti perubahan ketinggian besar dalam jarak pendek, yaitu lereng curam."},
+  {"q": "Keterangan simbol-simbol yang digunakan pada peta terdapat dalam bagian peta yang disebut...", "o": ["legenda", "orientasi", "skala", "inset"], "a": 0, "e": "Legenda menjelaskan arti simbol peta."},
+  {"q": "Dalam SIG, data permukaan bumi yang disajikan berupa titik, garis, dan poligon termasuk data...", "o": ["raster", "spektral", "vektor", "atribut tabular saja"], "a": 2, "e": "Data vektor tersusun atas titik, garis, dan poligon."},
+  {"q": "Data SIG berbentuk kotak-kotak kecil (piksel) yang masing-masing memiliki nilai disebut data...", "o": ["poligon", "raster", "vektor", "atribut"], "a": 1, "e": "Raster tersusun dari sel atau piksel."},
+  {"q": "Penginderaan jauh adalah upaya memperoleh informasi tentang objek tanpa...", "o": ["menggunakan energi", "mengamati permukaan bumi", "menggunakan alat", "kontak langsung dengan objek"], "a": 3, "e": "Informasi diperoleh melalui sensor tanpa menyentuh objek."},
+  {"q": "Dalam interpretasi citra, kenampakan sawah yang berpetak-petak teratur dikenali melalui unsur...", "o": ["situs", "bayangan", "asosiasi", "pola"], "a": 3, "e": "Pola adalah susunan keruangan objek, misalnya petak sawah yang teratur."},
+  {"q": "Lapisan bumi yang berada tepat di bawah kerak bumi dan bersifat kental-pijar adalah...", "o": ["inti luar", "inti dalam", "mantel", "astenosfer saja"], "a": 2, "e": "Mantel terletak di antara kerak dan inti bumi."},
+  {"q": "Wilayah Indonesia rawan gempa dan gunung api karena terletak di pertemuan lempeng...", "o": ["Nazca, Karibia, dan Cocos", "Indo-Australia, Eurasia, dan Pasifik", "Afrika, Amerika, dan Eurasia", "Antartika, Pasifik, dan Afrika"], "a": 1, "e": "Indonesia berada di pertemuan tiga lempeng besar tersebut."},
+  {"q": "Batuan granit tergolong batuan beku yang membeku di dalam bumi, yaitu batuan beku...", "o": ["dalam", "korok", "luar", "sedimen"], "a": 0, "e": "Granit membeku perlahan di bawah permukaan sehingga disebut batuan beku dalam."},
+  {"q": "Marmer terbentuk dari batu kapur yang mengalami perubahan oleh panas dan tekanan. Marmer termasuk batuan...", "o": ["sedimen klastik", "sedimen kimiawi", "beku", "malihan (metamorf)"], "a": 3, "e": "Perubahan akibat suhu dan tekanan menghasilkan batuan malihan."},
+  {"q": "Pelapukan yang terjadi karena akar tumbuhan menembus dan merusak batuan disebut pelapukan...", "o": ["biologis", "fisika", "kimiawi", "mekanik oleh suhu"], "a": 0, "e": "Aktivitas makhluk hidup termasuk pelapukan biologis."},
+  {"q": "Tanah yang berasal dari abu vulkanik dan umumnya subur ditemukan di sekitar gunung api adalah tanah...", "o": ["aluvial", "podsol", "andosol", "laterit"], "a": 2, "e": "Andosol berkembang dari bahan vulkanik."},
+  {"q": "Peristiwa cuaca seperti hujan, awan, dan angin terjadi pada lapisan atmosfer yang disebut...", "o": ["mesosfer", "troposfer", "stratosfer", "termosfer"], "a": 1, "e": "Troposfer adalah lapisan terendah tempat sebagian besar fenomena cuaca."},
+  {"q": "Suhu di permukaan laut 30 derajat Celsius. Jika penurunan suhu 0,6 derajat Celsius per 100 m, suhu di ketinggian 1.500 m adalah... derajat Celsius.", "o": ["27", "24", "21", "9"], "a": 2, "e": "Penurunan 15 x 0,6 = 9, sehingga 30 - 9 = 21."},
+  {"q": "Suatu daerah memiliki 3 bulan kering dan 6 bulan basah. Nilai Q menurut Schmidt-Ferguson adalah... persen.", "o": ["33,3", "200", "18", "50"], "a": 3, "e": "Q = (3/6) x 100% = 50%."},
+  {"q": "Hujan yang terjadi karena massa udara lembap dipaksa naik oleh lereng pegunungan disebut hujan...", "o": ["orografis", "frontal", "zenital", "konvektif"], "a": 0, "e": "Pengangkatan udara oleh pegunungan menimbulkan hujan orografis."},
+  {"q": "Angin muson barat di Indonesia umumnya bertiup pada bulan Oktober sampai Maret dan membawa...", "o": ["hujan es", "banyak uap air sehingga musim hujan", "badai salju", "udara kering sehingga musim kemarau"], "a": 1, "e": "Angin dari Asia ke Australia melewati samudra sehingga membawa uap air."},
+  {"q": "Proses perubahan uap air menjadi titik-titik air di atmosfer dalam siklus hidrologi disebut...", "o": ["evaporasi", "transpirasi", "kondensasi", "infiltrasi"], "a": 2, "e": "Kondensasi adalah pengembunan uap air."},
+  {"q": "Rata-rata kadar garam (salinitas) air laut di dunia adalah sekitar...", "o": ["350 permil", "0,35 permil", "3,5 permil", "35 permil"], "a": 3, "e": "Salinitas rata-rata laut kira-kira 35 gram garam per liter."},
+  {"q": "Garis Wallace memisahkan persebaran fauna...", "o": ["Afrika dan Asiatis", "Asiatis dan peralihan", "Australis dan peralihan", "Asiatis dan Australis langsung"], "a": 1, "e": "Garis Wallace berada di antara Kalimantan-Bali dan Sulawesi-Lombok, memisahkan fauna Asiatis dari peralihan."},
+  {"q": "Komodo, yang hidup di Nusa Tenggara Timur, termasuk fauna daerah...", "o": ["peralihan", "Australis", "Arktik", "Asiatis"], "a": 0, "e": "Nusa Tenggara termasuk zona peralihan antara Asiatis dan Australis."},
+  {"q": "Suatu kota berpenduduk 2.400.000 jiwa dengan luas 800 km². Kepadatan penduduknya adalah... jiwa/km².", "o": ["30.000", "1.920", "300", "3.000"], "a": 3, "e": "2.400.000 / 800 = 3.000."},
+  {"q": "Suatu daerah memiliki angka kelahiran 25 per mil, kematian 7 per mil, dan tidak ada migrasi bersih. Pertumbuhan penduduk alaminya adalah... persen.", "o": ["18", "3,2", "1,8", "2,5"], "a": 2, "e": "(25 - 7) per mil = 18 per mil = 1,8%."},
+  {"q": "Desa X berpenduduk 40.000 jiwa dengan 1.200 kelahiran dan 400 kematian per tahun. Angka kematian kasarnya adalah... per mil.", "o": ["30", "10", "1,0", "20"], "a": 1, "e": "400/40.000 x 1.000 = 10 per mil."},
+  {"q": "Jumlah penduduk 100.000 jiwa tumbuh 2% per tahun. Dua tahun kemudian jumlahnya sekitar... jiwa.", "o": ["104.040", "104.000", "102.000", "140.400"], "a": 0, "e": "100.000 x 1,02 x 1,02 = 104.040."},
+  {"q": "Penduduk usia 0-14 tahun berjumlah 300, usia 65+ berjumlah 100, dan usia 15-64 berjumlah 800. Angka ketergantungannya adalah... persen.", "o": ["37,5", "50", "40", "12,5"], "a": 1, "e": "(300 + 100) / 800 x 100% = 50%."}
+ ]
+}

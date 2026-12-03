@@ -1,0 +1,66 @@
+{
+ "id": "sma-ips-eko-12",
+ "title": "SMA Ekonomi kelas 12 (31 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  12
+ ],
+ "desc": "Ekonomi untuk jurusan IPS: ekonomi mikro, makro, akuntansi, dan pembangunan. Soal latihan orisinal: Persamaan dasar akuntansi dan jurnal, Laporan keuangan perusahaan jasa dan dagang, Perdagangan internasional, Pembangunan ekonomi dan ketenagakerjaan.",
+ "minutes": 40,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Persamaan dasar akuntansi dan jurnal",
+   0
+  ],
+  [
+   "Laporan keuangan perusahaan jasa dan dagang",
+   7
+  ],
+  [
+   "Perdagangan internasional",
+   16
+  ],
+  [
+   "Pembangunan ekonomi dan ketenagakerjaan",
+   22
+  ]
+ ],
+ "questions": [
+  {"q": "Persamaan dasar akuntansi adalah...", "o": ["Aset = Liabilitas + Ekuitas", "Ekuitas = Aset + Liabilitas", "Liabilitas = Aset + Ekuitas", "Aset = Liabilitas - Ekuitas"], "a": 0, "e": "Harta perusahaan dibiayai oleh utang dan modal pemilik."},
+  {"q": "Aset perusahaan Rp50.000.000 dan liabilitas Rp20.000.000. Ekuitasnya adalah...", "o": ["Rp50.000.000", "Rp70.000.000", "Rp20.000.000", "Rp30.000.000"], "a": 3, "e": "Ekuitas = 50 - 20 = 30 juta."},
+  {"q": "Pembelian peralatan secara kredit mengakibatkan...", "o": ["aset bertambah dan ekuitas bertambah", "aset berkurang dan liabilitas bertambah", "aset bertambah dan liabilitas bertambah", "liabilitas berkurang dan ekuitas bertambah"], "a": 2, "e": "Peralatan (aset) naik dan utang usaha (liabilitas) naik."},
+  {"q": "Pembayaran sewa gedung secara tunai dijurnal...", "o": ["debit Kas, kredit Beban Sewa", "debit Beban Sewa, kredit Kas", "debit Pendapatan Sewa, kredit Kas", "debit Utang Sewa, kredit Kas"], "a": 1, "e": "Beban bertambah di debit, kas berkurang di kredit."},
+  {"q": "Akun yang memiliki saldo normal di sisi kredit adalah...", "o": ["pendapatan jasa", "kas", "prive", "beban gaji"], "a": 0, "e": "Pendapatan, liabilitas, dan modal bersaldo normal kredit."},
+  {"q": "Mengirim jumlah dari jurnal ke akun-akun buku besar disebut...", "o": ["penutupan", "posting", "pembalikan", "penyesuaian"], "a": 1, "e": "Posting adalah memindahkan data jurnal ke buku besar."},
+  {"q": "Neraca saldo disusun untuk...", "o": ["menyajikan arus kas", "menghitung laba bersih langsung", "membuktikan kesamaan total debit dan kredit pada buku besar", "menutup akun nominal"], "a": 2, "e": "Neraca saldo mengecek keseimbangan debit dan kredit."},
+  {"q": "Pendapatan jasa Rp15.000.000, beban gaji Rp5.000.000, beban sewa Rp2.000.000, beban listrik Rp1.000.000. Laba bersih adalah...", "o": ["Rp15.000.000", "Rp8.000.000", "Rp23.000.000", "Rp7.000.000"], "a": 3, "e": "15 - (5 + 2 + 1) = 7 juta."},
+  {"q": "Modal awal Rp40.000.000, laba Rp7.000.000, prive Rp3.000.000. Modal akhir adalah...", "o": ["Rp36.000.000", "Rp50.000.000", "Rp44.000.000", "Rp47.000.000"], "a": 2, "e": "40 + 7 - 3 = 44 juta."},
+  {"q": "Laporan yang menunjukkan posisi aset, liabilitas, dan ekuitas pada tanggal tertentu adalah...", "o": ["laporan posisi keuangan (neraca)", "laporan perubahan ekuitas", "laporan laba rugi", "laporan arus kas"], "a": 0, "e": "Neraca menggambarkan posisi pada satu tanggal."},
+  {"q": "Penjualan Rp120 juta, retur penjualan Rp8 juta, potongan penjualan Rp4 juta. Penjualan bersih adalah...", "o": ["Rp112 juta", "Rp108 juta", "Rp132 juta", "Rp116 juta"], "a": 1, "e": "120 - 8 - 4 = 108 juta."},
+  {"q": "Pembelian Rp80 juta, retur pembelian Rp5 juta, potongan pembelian Rp3 juta, beban angkut pembelian Rp2 juta. Pembelian bersih adalah...", "o": ["Rp72 juta", "Rp70 juta", "Rp90 juta", "Rp74 juta"], "a": 3, "e": "80 - 5 - 3 + 2 = 74 juta."},
+  {"q": "Persediaan awal Rp10 juta, pembelian bersih Rp74 juta, persediaan akhir Rp12 juta. Harga pokok penjualan adalah...", "o": ["Rp96 juta", "Rp84 juta", "Rp72 juta", "Rp76 juta"], "a": 2, "e": "10 + 74 - 12 = 72 juta."},
+  {"q": "Penjualan bersih Rp108 juta dan HPP Rp72 juta. Laba kotor adalah...", "o": ["Rp28 juta", "Rp72 juta", "Rp180 juta", "Rp36 juta"], "a": 3, "e": "108 - 72 = 36 juta."},
+  {"q": "Perlengkapan awal periode Rp2.000.000 dan sisa akhir periode Rp500.000. Beban perlengkapan yang diakui adalah...", "o": ["Rp1.500.000", "Rp2.000.000", "Rp500.000", "Rp2.500.000"], "a": 0, "e": "2.000.000 - 500.000 = 1.500.000."},
+  {"q": "Mesin harga perolehan Rp50 juta, nilai residu Rp5 juta, umur 5 tahun. Beban penyusutan garis lurus per tahun adalah...", "o": ["Rp45 juta", "Rp9 juta", "Rp10 juta", "Rp11 juta"], "a": 1, "e": "(50 - 5)/5 = 9 juta."},
+  {"q": "Teori keunggulan mutlak dikemukakan oleh...", "o": ["Adam Smith", "John Maynard Keynes", "Karl Marx", "David Ricardo"], "a": 0, "e": "Adam Smith menyatakan negara berdagang barang yang dapat diproduksi lebih efisien secara mutlak."},
+  {"q": "Teori keunggulan komparatif dikemukakan oleh...", "o": ["Walt Rostow", "Thomas Malthus", "Adam Smith", "David Ricardo"], "a": 3, "e": "Ricardo menekankan biaya peluang relatif."},
+  {"q": "Alasan utama terjadinya perdagangan internasional adalah...", "o": ["larangan perdagangan dalam negeri", "perbedaan sumber daya dan kemampuan produksi antarnegara", "kesamaan seluruh hasil produksi", "ketiadaan alat tukar"], "a": 1, "e": "Tiap negara tidak mampu memproduksi semua kebutuhannya secara efisien."},
+  {"q": "Pengenaan pajak atas barang impor disebut...", "o": ["subsidi", "bea keluar", "bea masuk", "retribusi"], "a": 2, "e": "Bea masuk dikenakan atas barang yang masuk ke daerah pabean."},
+  {"q": "Misalkan 1 USD = Rp15.000. Harga barang impor 200 USD setara dengan...", "o": ["Rp300.000", "Rp75.000", "Rp3.000.000", "Rp30.000.000"], "a": 2, "e": "200 x 15.000 = 3.000.000."},
+  {"q": "Pembatasan jumlah barang impor yang boleh masuk disebut...", "o": ["kuota", "tarif", "dumping", "devaluasi"], "a": 0, "e": "Kuota membatasi volume impor."},
+  {"q": "Pembangunan ekonomi berbeda dari pertumbuhan ekonomi karena pembangunan juga mencakup...", "o": ["hanya kenaikan harga", "hanya penambahan penduduk", "hanya kenaikan PDB", "perubahan struktur dan peningkatan kesejahteraan masyarakat"], "a": 3, "e": "Pembangunan bersifat multidimensi, tidak hanya kenaikan output."},
+  {"q": "PDB tahun lalu Rp2.000 triliun dan tahun ini Rp2.100 triliun. Pertumbuhan ekonominya adalah...", "o": ["2,1%", "5%", "4,76%", "10%"], "a": 1, "e": "(2.100 - 2.000)/2.000 = 5%."},
+  {"q": "Komponen Indeks Pembangunan Manusia (IPM) adalah...", "o": ["jumlah bank, pasar, dan koperasi", "jumlah penduduk, luas wilayah, dan ekspor", "umur panjang dan sehat, pengetahuan, dan standar hidup layak", "inflasi, suku bunga, dan kurs"], "a": 2, "e": "IPM memuat dimensi kesehatan, pendidikan, dan pengeluaran per kapita."},
+  {"q": "Menurut W.W. Rostow, tahap ketika terjadi lonjakan pertumbuhan dan industri maju pesat adalah...", "o": ["prasyarat lepas landas", "lepas landas (take off)", "masyarakat tradisional", "konsumsi massa tinggi"], "a": 1, "e": "Take off ditandai pertumbuhan cepat dan investasi meningkat."},
+  {"q": "Penduduk yang termasuk bukan angkatan kerja adalah...", "o": ["pelajar, ibu rumah tangga, dan pensiunan", "pedagang kaki lima", "buruh pabrik", "pencari kerja"], "a": 0, "e": "Mereka tidak bekerja dan tidak mencari kerja."},
+  {"q": "Penduduk usia kerja 200 juta dan angkatan kerja 130 juta. Tingkat Partisipasi Angkatan Kerja (TPAK) adalah...", "o": ["15%", "130%", "35%", "65%"], "a": 3, "e": "130/200 x 100% = 65%."},
+  {"q": "Angkatan kerja 130 juta dengan penganggur terbuka 13 juta. Tingkat pengangguran terbuka adalah...", "o": ["1%", "13%", "10%", "9%"], "a": 2, "e": "13/130 x 100% = 10%."},
+  {"q": "Pengangguran akibat perpindahan pekerja yang sedang mencari pekerjaan baru disebut pengangguran...", "o": ["siklis", "friksional", "musiman", "struktural"], "a": 1, "e": "Friksional terjadi akibat jeda mencari pekerjaan yang lebih cocok."},
+  {"q": "Petani yang menganggur menunggu musim tanam termasuk pengangguran...", "o": ["musiman", "struktural", "friksional", "siklis"], "a": 0, "e": "Pengangguran musiman berkaitan dengan musim kegiatan."}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "sma-ips-geo-11",
+ "title": "SMA Geografi kelas 11 (34 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  11
+ ],
+ "desc": "Geografi untuk jurusan IPS: dari konsep dasar, geosfer, dan kependudukan sampai bencana, sumber daya, wilayah Indonesia, dan interaksi antarnegara. Soal latihan orisinal: Mitigasi bencana alam, Pola keruangan desa dan kota, Sumber daya alam, Pertanian dan industri, Lingkungan hidup dan pembangunan berkelanjutan.",
+ "minutes": 44,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Mitigasi bencana alam",
+   0
+  ],
+  [
+   "Pola keruangan desa dan kota",
+   8
+  ],
+  [
+   "Sumber daya alam",
+   14
+  ],
+  [
+   "Pertanian dan industri",
+   19
+  ],
+  [
+   "Lingkungan hidup dan pembangunan berkelanjutan",
+   26
+  ]
+ ],
+ "questions": [
+  {"q": "Alat yang digunakan untuk mencatat getaran gempa adalah...", "o": ["seismograf", "anemometer", "higrometer", "barometer"], "a": 0, "e": "Seismograf merekam getaran gempa."},
+  {"q": "Ukuran energi yang dilepaskan gempa di pusat gempa dinyatakan dengan...", "o": ["intensitas Mercalli", "kedalaman", "durasi", "magnitudo"], "a": 3, "e": "Magnitudo menyatakan besar energi gempa, sedangkan Mercalli mengukur dampak."},
+  {"q": "Tanda alami tsunami setelah gempa kuat di pantai, di antaranya...", "o": ["air laut menjadi tenang", "suhu laut turun", "air laut surut secara mendadak", "burung terbang rendah di laut saja"], "a": 2, "e": "Surutnya air laut mendadak dapat mendahului gelombang besar."},
+  {"q": "Pembangunan tanggul dan bangunan tahan gempa termasuk mitigasi...", "o": ["administratif", "struktural", "nonstruktural", "kultural"], "a": 1, "e": "Mitigasi struktural berupa pembangunan fisik."},
+  {"q": "Penyusunan peta rawan bencana, tata ruang, dan penyuluhan kepada warga termasuk mitigasi...", "o": ["rekonstruksi", "nonstruktural", "rehabilitasi", "struktural"], "a": 1, "e": "Mitigasi nonstruktural berupa kebijakan, perencanaan, dan edukasi."},
+  {"q": "Urutan tingkat status aktivitas gunung api dari yang terendah adalah...", "o": ["Waspada, Normal, Awas, Siaga", "Awas, Siaga, Waspada, Normal", "Siaga, Waspada, Normal, Awas", "Normal, Waspada, Siaga, Awas"], "a": 3, "e": "Empat level: Normal, Waspada, Siaga, Awas."},
+  {"q": "Longsor di suatu lereng yang gundul pada musim hujan terutama disebabkan oleh...", "o": ["angin kencang", "kemarau berkepanjangan", "hilangnya penahan tanah dan tanah jenuh air", "gempa bumi besar"], "a": 2, "e": "Akar tanaman hilang sehingga tanah jenuh air mudah meluncur."},
+  {"q": "Kegiatan evakuasi, pencarian, dan pemberian bantuan darurat dilakukan pada tahap...", "o": ["tanggap darurat", "rehabilitasi jangka panjang", "prabencana", "mitigasi"], "a": 0, "e": "Tanggap darurat dilakukan saat terjadi bencana."},
+  {"q": "Permukiman penduduk desa yang memanjang di sepanjang tepi jalan atau sungai disebut pola...", "o": ["radial", "mengelompok", "memanjang", "tersebar"], "a": 2, "e": "Pola memanjang mengikuti jalur transportasi atau sungai."},
+  {"q": "Teori konsentris tentang struktur ruang kota dikemukakan oleh...", "o": ["Harris dan Ullman", "Ernest Burgess", "Walter Christaller", "Homer Hoyt"], "a": 1, "e": "Burgess menggambarkan kota berlapis seperti cincin dari pusat kota."},
+  {"q": "Teori sektoral struktur ruang kota dikemukakan oleh...", "o": ["Harris dan Ullman", "Ernest Burgess", "Von Thunen", "Homer Hoyt"], "a": 3, "e": "Hoyt menyatakan kota berkembang menurut sektor-sektor sepanjang jalur transportasi."},
+  {"q": "Perkembangan kota yang meluas ke wilayah pinggiran secara tidak terkendali disebut...", "o": ["urban sprawl", "gentrifikasi", "urbanisasi", "segregasi"], "a": 0, "e": "Urban sprawl adalah pemekaran kota yang tidak teratur."},
+  {"q": "Contoh interaksi desa dan kota yang menguntungkan desa adalah...", "o": ["desa kehilangan tenaga kerja muda", "desa memperoleh barang industri dan pasar hasil pertanian", "kota mengambil lahan desa", "desa menjadi padat"], "a": 1, "e": "Kota menjadi pasar produk desa dan pemasok barang olahan."},
+  {"q": "Dampak negatif urbanisasi berlebihan terhadap kota adalah...", "o": ["menurunnya kepadatan", "berkurangnya kebutuhan perumahan", "bertambahnya lahan pertanian", "tumbuhnya permukiman kumuh"], "a": 3, "e": "Pendatang yang tidak tertampung membentuk permukiman kumuh."},
+  {"q": "Sumber daya alam yang dapat diperbarui adalah...", "o": ["hutan", "gas alam", "batubara", "minyak bumi"], "a": 0, "e": "Hutan dapat tumbuh kembali bila dikelola lestari."},
+  {"q": "Minyak bumi terbentuk dari sisa makhluk hidup laut yang tertimbun jutaan tahun. Karena itu, minyak bumi termasuk sumber daya...", "o": ["terbarukan", "nonhayati dan terbarukan", "tidak terbarukan", "nabati"], "a": 2, "e": "Pembentukannya sangat lama sehingga tidak dapat diperbarui."},
+  {"q": "Energi panas bumi (geotermal) di Indonesia banyak dimanfaatkan di daerah...", "o": ["dataran rendah pantai", "gurun", "rawa gambut", "gunung api aktif seperti Kamojang"], "a": 3, "e": "Panas bumi tersedia di wilayah vulkanik."},
+  {"q": "Tambang timah di Indonesia terkenal di wilayah...", "o": ["Sulawesi Tenggara", "Bangka Belitung", "Papua Tengah", "Kalimantan Utara"], "a": 1, "e": "Bangka Belitung adalah penghasil timah utama."},
+  {"q": "Penerapan reboisasi pada lahan hutan yang gundul termasuk upaya...", "o": ["ekstensifikasi tambang", "eksploitasi", "konservasi sumber daya", "industrialisasi"], "a": 2, "e": "Reboisasi memulihkan fungsi hutan."},
+  {"q": "Lahan pertanian dengan pengairan irigasi teknis dan ditanami padi disebut...", "o": ["sawah", "ladang", "tegalan", "kebun"], "a": 0, "e": "Sawah adalah lahan basah yang diairi."},
+  {"q": "Program menambah hasil pertanian dengan bibit unggul, pupuk, dan pengendalian hama disebut...", "o": ["rehabilitasi", "diversifikasi", "intensifikasi", "ekstensifikasi"], "a": 2, "e": "Intensifikasi meningkatkan hasil per satuan lahan."},
+  {"q": "Pembukaan lahan baru untuk menambah areal tanam disebut...", "o": ["ekstensifikasi", "intensifikasi", "mekanisasi", "rotasi"], "a": 0, "e": "Ekstensifikasi memperluas lahan garapan."},
+  {"q": "Panen 7,5 ton gabah dari 2 hektare. Produktivitas lahannya adalah... ton/ha.", "o": ["0,27", "5,5", "15", "3,75"], "a": 3, "e": "7,5 / 2 = 3,75."},
+  {"q": "Sebanyak 600.000 jiwa penduduk bertani di lahan pertanian seluas 200 km². Kepadatan agrarisnya adalah... jiwa/km².", "o": ["1.200", "3.000", "120.000", "300"], "a": 1, "e": "600.000 / 200 = 3.000."},
+  {"q": "Pabrik semen biasanya didirikan dekat tambang batu kapur karena berorientasi pada...", "o": ["bahan baku", "tenaga kerja", "pasar", "modal"], "a": 0, "e": "Bahan baku berat dan murah menekan biaya angkut."},
+  {"q": "Industri yang mengolah bahan setengah jadi menjadi barang jadi disebut industri...", "o": ["jasa", "hulu", "hilir", "ekstraktif"], "a": 2, "e": "Industri hilir menghasilkan barang yang siap dipakai."},
+  {"q": "Gas penyebab utama efek rumah kaca yang dihasilkan pembakaran bahan bakar fosil adalah...", "o": ["oksigen", "karbon dioksida", "argon", "nitrogen"], "a": 1, "e": "Pembakaran fosil melepas CO₂."},
+  {"q": "Hujan asam terutama disebabkan oleh gas...", "o": ["metana saja", "helium dan neon", "oksigen dan ozon", "belerang dioksida dan nitrogen oksida"], "a": 3, "e": "SO₂ dan NOx bereaksi dengan uap air menjadi asam."},
+  {"q": "Senyawa CFC pada pendingin dan aerosol merusak...", "o": ["lapisan es kutub secara langsung", "inti bumi", "lapisan troposfer", "lapisan ozon"], "a": 3, "e": "CFC menguraikan ozon di stratosfer."},
+  {"q": "Pembangunan berkelanjutan adalah pembangunan yang memenuhi kebutuhan masa kini...", "o": ["tanpa mengurangi kemampuan generasi mendatang", "tanpa memperhatikan lingkungan", "dengan memaksimalkan eksploitasi alam", "hanya untuk kebutuhan ekonomi"], "a": 0, "e": "Definisi ini berasal dari laporan Brundtland."},
+  {"q": "Tiga pilar pembangunan berkelanjutan adalah...", "o": ["industri, pertanian, dan jasa", "teknologi, hukum, dan pendidikan", "ekonomi, sosial, dan lingkungan", "politik, militer, dan budaya"], "a": 2, "e": "Ketiganya harus seimbang."},
+  {"q": "Kajian yang wajib dilakukan sebelum usaha berdampak penting dijalankan untuk menilai dampaknya terhadap lingkungan adalah...", "o": ["RTRW", "AMDAL", "Sensus", "APBD"], "a": 1, "e": "AMDAL adalah analisis mengenai dampak lingkungan."},
+  {"q": "Pengayaan unsur hara berlebihan di perairan yang menyebabkan ledakan alga disebut...", "o": ["abrasi", "sedimentasi", "eutrofikasi", "salinisasi"], "a": 2, "e": "Limbah pupuk dan detergen memicu eutrofikasi."},
+  {"q": "Prinsip 3R dalam pengelolaan sampah adalah...", "o": ["reduce, rebuild, release", "recycle, repair, remove", "reuse, restore, rebuild", "reduce, reuse, recycle"], "a": 3, "e": "Kurangi, gunakan kembali, dan daur ulang."}
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "sma-ips-eko-11",
+ "title": "SMA Ekonomi kelas 11 (33 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  11
+ ],
+ "desc": "Ekonomi untuk jurusan IPS: ekonomi mikro, makro, akuntansi, dan pembangunan. Soal latihan orisinal: Pendapatan nasional, Inflasi, Kebijakan fiskal dan moneter, APBN, APBD, dan perpajakan, Bank, lembaga keuangan, dan pasar modal.",
+ "minutes": 43,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Pendapatan nasional",
+   0
+  ],
+  [
+   "Inflasi",
+   7
+  ],
+  [
+   "Kebijakan fiskal dan moneter",
+   12
+  ],
+  [
+   "APBN, APBD, dan perpajakan",
+   17
+  ],
+  [
+   "Bank, lembaga keuangan, dan pasar modal",
+   25
+  ]
+ ],
+ "questions": [
+  {"q": "Pendapatan nasional dengan metode pengeluaran dihitung dengan rumus...", "o": ["Y = W + R + i + P", "Y = C - I - G", "Y = C + I + G + (X - M)", "Y = C + S + T"], "a": 2, "e": "PDB pengeluaran = konsumsi + investasi + belanja pemerintah + ekspor neto."},
+  {"q": "Diketahui C = 500, I = 200, G = 150, X = 100, M = 80 (triliun rupiah). PDB menurut pendekatan pengeluaran adalah...", "o": ["930", "870", "850", "770"], "a": 1, "e": "500 + 200 + 150 + (100 - 80) = 870."},
+  {"q": "Pendekatan pendapatan menjumlahkan...", "o": ["harga barang jadi dan bahan baku", "konsumsi, investasi, dan pajak", "nilai tambah dan penyusutan saja", "upah, sewa, bunga, dan laba"], "a": 3, "e": "Metode pendapatan menjumlahkan balas jasa faktor produksi."},
+  {"q": "PDB suatu negara 900. Pendapatan faktor produksi warganya di luar negeri 60 dan pendapatan faktor produksi orang asing di dalam negeri 100. PNB-nya adalah...", "o": ["860", "1.060", "760", "960"], "a": 0, "e": "PNB = PDB + pendapatan dari luar negeri - pendapatan ke luar negeri = 900 + 60 - 100."},
+  {"q": "Jika PNB 860 dan penyusutan 50, maka PNN (Produk Nasional Neto) adalah...", "o": ["50", "810", "860", "910"], "a": 1, "e": "PNN = PNB - penyusutan = 860 - 50."},
+  {"q": "Pendapatan nasional (NI) 2.400 triliun rupiah dengan jumlah penduduk 240 juta jiwa. Pendapatan per kapita adalah...", "o": ["Rp10 miliar", "Rp100 juta", "Rp1 juta", "Rp10 juta"], "a": 3, "e": "2.400 triliun / 240 juta = 10 juta."},
+  {"q": "Perbedaan utama PDB dan PNB adalah...", "o": ["PDB berdasar wilayah negara, PNB berdasar kepemilikan warga negara", "PDB berdasar kepemilikan, PNB berdasar wilayah", "PDB tidak memasukkan barang jasa", "PNB hanya menghitung ekspor"], "a": 0, "e": "PDB mencakup produksi di dalam wilayah, PNB produksi oleh warga negara di mana pun."},
+  {"q": "Inflasi adalah...", "o": ["naiknya nilai tukar rupiah", "kenaikan harga satu barang saja", "kenaikan harga barang dan jasa secara umum dan terus-menerus", "penurunan harga barang secara umum"], "a": 2, "e": "Inflasi menyangkut harga secara umum dan berlangsung terus-menerus."},
+  {"q": "IHK tahun lalu 120 dan tahun ini 126. Laju inflasinya adalah...", "o": ["10%", "5%", "4,76%", "6%"], "a": 1, "e": "(126 - 120)/120 x 100% = 5%."},
+  {"q": "Inflasi yang disebabkan permintaan agregat melebihi kemampuan penawaran disebut...", "o": ["demand pull inflation", "cost push inflation", "deflasi", "imported inflation"], "a": 0, "e": "Permintaan berlebih menarik harga naik."},
+  {"q": "Kenaikan harga bahan baku dan upah yang mendorong naiknya harga jual disebut inflasi...", "o": ["demand pull", "spiral", "cost push", "netral"], "a": 2, "e": "Kenaikan biaya produksi mendorong harga naik."},
+  {"q": "Salah satu dampak buruk inflasi bagi masyarakat berpendapatan tetap adalah...", "o": ["tabungan makin bernilai", "utang makin berat bagi kreditur", "pendapatan riil naik", "daya beli menurun"], "a": 3, "e": "Pendapatan nominal tetap sementara harga naik sehingga daya beli turun."},
+  {"q": "Contoh instrumen kebijakan moneter adalah...", "o": ["penyusunan APBN", "operasi pasar terbuka", "pemungutan pajak penghasilan", "pemberian subsidi pupuk"], "a": 1, "e": "Operasi pasar terbuka adalah instrumen moneter oleh bank sentral."},
+  {"q": "Otoritas yang menjalankan kebijakan moneter di Indonesia adalah...", "o": ["Dewan Perwakilan Rakyat", "Otoritas Jasa Keuangan", "Kementerian Keuangan", "Bank Indonesia"], "a": 3, "e": "Bank Indonesia adalah bank sentral pelaksana kebijakan moneter."},
+  {"q": "Untuk menekan inflasi, bank sentral dapat menempuh kebijakan moneter kontraktif, yaitu...", "o": ["membeli surat berharga di pasar terbuka", "menurunkan suku bunga acuan", "menaikkan suku bunga acuan", "menurunkan giro wajib minimum"], "a": 2, "e": "Bunga lebih tinggi mengurangi permintaan kredit dan uang beredar."},
+  {"q": "Kebijakan fiskal adalah kebijakan pemerintah yang berkaitan dengan...", "o": ["penerimaan dan pengeluaran negara", "jumlah uang beredar", "suku bunga bank umum", "nilai tukar saja"], "a": 0, "e": "Fiskal dilakukan lewat pajak dan belanja pemerintah."},
+  {"q": "Saat ekonomi lesu dan pengangguran tinggi, kebijakan fiskal ekspansif yang tepat adalah...", "o": ["mengurangi belanja negara", "menaikkan tarif pajak", "menambah belanja pemerintah atau menurunkan pajak", "menaikkan suku bunga"], "a": 2, "e": "Ekspansi fiskal menambah permintaan agregat."},
+  {"q": "Menurut UUD 1945, rancangan APBN diajukan Presiden dan ditetapkan dengan...", "o": ["peraturan daerah", "keputusan Bank Indonesia", "peraturan menteri", "undang-undang setelah dibahas bersama DPR"], "a": 3, "e": "APBN ditetapkan dengan undang-undang."},
+  {"q": "APBD ditetapkan dengan...", "o": ["peraturan daerah", "keputusan gubernur tanpa DPRD", "peraturan presiden", "undang-undang"], "a": 0, "e": "APBD ditetapkan melalui perda yang disetujui DPRD."},
+  {"q": "Pendapatan negara dalam APBN terdiri atas penerimaan perpajakan, penerimaan negara bukan pajak, dan...", "o": ["belanja modal", "hibah", "pinjaman luar negeri", "pembiayaan defisit"], "a": 1, "e": "Hibah termasuk komponen pendapatan negara."},
+  {"q": "Pendapatan negara Rp2.000 triliun dan belanja negara Rp2.300 triliun. Kondisi anggarannya adalah...", "o": ["defisit Rp300 triliun", "seimbang", "defisit Rp4.300 triliun", "surplus Rp300 triliun"], "a": 0, "e": "Belanja lebih besar daripada pendapatan, selisih 300."},
+  {"q": "Pajak Penghasilan (PPh) termasuk pajak...", "o": ["tidak langsung", "daerah", "bea masuk", "langsung karena beban tidak dapat dialihkan"], "a": 3, "e": "PPh dibebankan langsung kepada wajib pajak yang bersangkutan."},
+  {"q": "Pajak Pertambahan Nilai (PPN) termasuk pajak tidak langsung karena...", "o": ["dibayar langsung oleh perusahaan tanpa dialihkan", "dipungut pemerintah daerah", "bebannya dapat digeser ke konsumen akhir", "hanya dikenakan atas penghasilan"], "a": 2, "e": "Beban PPN dialihkan lewat harga jual kepada konsumen."},
+  {"q": "Misalkan tarif PPN 10%. Barang seharga Rp2.000.000 sebelum PPN dijual kepada konsumen seharga...", "o": ["Rp1.800.000", "Rp2.200.000", "Rp2.100.000", "Rp2.020.000"], "a": 1, "e": "2.000.000 + 10% x 2.000.000 = 2.200.000."},
+  {"q": "Fungsi regulerend pajak adalah...", "o": ["menjamin pemerataan pendapatan tanpa kebijakan", "mengisi kas negara", "mengatur kebijakan sosial dan ekonomi, misalnya pajak tinggi barang mewah", "membiayai pengeluaran rutin"], "a": 2, "e": "Fungsi mengatur dipakai untuk mengarahkan perilaku ekonomi."},
+  {"q": "Fungsi utama bank umum sebagai lembaga intermediasi adalah...", "o": ["menghimpun dana masyarakat dan menyalurkannya sebagai kredit", "menetapkan kebijakan fiskal", "mencetak uang", "mengawasi seluruh bank"], "a": 0, "e": "Bank menjadi perantara antara penabung dan peminjam."},
+  {"q": "Uang Rp10.000.000 ditabung dengan bunga tunggal 6% per tahun. Setelah satu tahun, jumlahnya adalah...", "o": ["Rp10.060.000", "Rp10.600.000", "Rp10.360.000", "Rp16.000.000"], "a": 1, "e": "Bunga = 6% x 10.000.000 = 600.000."},
+  {"q": "Modal Rp1.000.000 dengan bunga majemuk 10% per tahun. Setelah 2 tahun jumlahnya...", "o": ["Rp1.220.000", "Rp1.100.000", "Rp1.200.000", "Rp1.210.000"], "a": 3, "e": "1.000.000 x (1,1)² = 1.210.000."},
+  {"q": "Lembaga keuangan bukan bank yang memberi perlindungan risiko dengan membayar premi adalah...", "o": ["koperasi simpan pinjam", "pegadaian", "bank perkreditan rakyat", "perusahaan asuransi"], "a": 3, "e": "Asuransi mengalihkan risiko melalui premi."},
+  {"q": "Lembaga yang mengawasi sektor jasa keuangan di Indonesia adalah...", "o": ["Otoritas Jasa Keuangan", "Mahkamah Agung", "Badan Pusat Statistik", "Badan Pemeriksa Keuangan"], "a": 0, "e": "OJK mengatur dan mengawasi jasa keuangan."},
+  {"q": "Perbedaan saham dan obligasi yang tepat adalah...", "o": ["saham surat utang, obligasi bukti kepemilikan", "saham bukti kepemilikan perusahaan, obligasi surat utang", "keduanya bukti kepemilikan", "keduanya hanya diterbitkan pemerintah"], "a": 1, "e": "Pemegang saham adalah pemilik, pemegang obligasi adalah kreditur."},
+  {"q": "Penjualan saham perdana perusahaan kepada publik untuk pertama kali disebut...", "o": ["perdagangan di pasar sekunder", "stock split", "IPO (penawaran umum perdana) di pasar perdana", "right issue"], "a": 2, "e": "IPO terjadi di pasar perdana."},
+  {"q": "Beli saham @Rp1.500, 5 lot (1 lot = 100 lembar), dijual @Rp1.800. Capital gain (tanpa biaya transaksi) adalah...", "o": ["Rp15.000", "Rp150.000", "Rp1.500.000", "Rp300.000"], "a": 1, "e": "Selisih 300 x 500 lembar = 150.000."}
+ ]
+}

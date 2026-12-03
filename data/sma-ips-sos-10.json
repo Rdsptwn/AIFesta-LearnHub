@@ -1,0 +1,66 @@
+{
+ "id": "sma-ips-sos-10",
+ "title": "SMA Sosiologi kelas 10 (31 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  10
+ ],
+ "desc": "Sosiologi untuk jurusan IPS: individu, masyarakat, stratifikasi, perubahan sosial, dan masyarakat global. Soal latihan orisinal: Ruang lingkup dan tokoh sosiologi, Individu, masyarakat, dan sosialisasi, Interaksi sosial, Lembaga sosial, nilai, norma, dan kelompok sosial.",
+ "minutes": 40,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Ruang lingkup dan tokoh sosiologi",
+   0
+  ],
+  [
+   "Individu, masyarakat, dan sosialisasi",
+   9
+  ],
+  [
+   "Interaksi sosial",
+   16
+  ],
+  [
+   "Lembaga sosial, nilai, norma, dan kelompok sosial",
+   23
+  ]
+ ],
+ "questions": [
+  {"q": "Tokoh yang pertama kali memperkenalkan istilah sosiologi dan dijuluki Bapak Sosiologi adalah...", "o": ["Auguste Comte", "Emile Durkheim", "Max Weber", "Herbert Spencer"], "a": 0, "e": "Comte memperkenalkan istilah sosiologi pada abad ke-19 dalam karyanya tentang filsafat positif."},
+  {"q": "Emile Durkheim menekankan bahwa objek kajian sosiologi adalah...", "o": ["dinamika kepribadian", "fakta sosial", "tindakan sosial", "perjuangan kelas"], "a": 1, "e": "Durkheim menulis tentang fakta sosial sebagai objek studi sosiologi."},
+  {"q": "Max Weber mendefinisikan sosiologi sebagai ilmu yang berupaya memahami...", "o": ["struktur kelas ekonomi semata", "fungsi lembaga negara", "evolusi biologis masyarakat", "tindakan sosial yang bermakna subjektif"], "a": 3, "e": "Weber menekankan verstehen, yaitu pemahaman makna tindakan."},
+  {"q": "Karl Marx memandang sejarah masyarakat sebagai...", "o": ["proses penyesuaian fungsional", "sejarah penemuan teknologi saja", "sejarah perjuangan kelas", "sejarah evolusi biologis"], "a": 2, "e": "Marx menekankan konflik antara borjuis dan proletar."},
+  {"q": "Herbert Spencer menganalogikan masyarakat dengan organisme dan dikenal dengan gagasan...", "o": ["evolusi sosial dan survival of the fittest", "solidaritas mekanik", "anomie", "looking-glass self"], "a": 0, "e": "Spencer menerapkan prinsip evolusi pada masyarakat."},
+  {"q": "Talcott Parsons dikenal dengan skema AGIL, yaitu...", "o": ["asimilasi, gotong royong, identitas, dan legitimasi", "adaptasi, pencapaian tujuan, integrasi, dan latensi", "aksi, gerak, interaksi, dan loyalitas", "adaptasi, gotong royong, integrasi, dan lembaga"], "a": 1, "e": "AGIL: Adaptation, Goal attainment, Integration, Latency."},
+  {"q": "Sosiologi disebut ilmu empiris karena...", "o": ["hanya menghafal teori", "hanya menyusun nilai baik dan buruk", "hanya mempelajari hal gaib", "didasarkan pada pengamatan kenyataan, bukan spekulasi semata"], "a": 3, "e": "Ciri empiris berarti bersumber dari fakta yang teramati."},
+  {"q": "Sosiologi bersifat nonetis, artinya...", "o": ["hanya memberi nasihat etika", "tidak memakai metode ilmiah", "tidak menilai baik atau buruk, melainkan menjelaskan apa adanya", "selalu menilai moral masyarakat"], "a": 2, "e": "Sosiologi mengkaji fakta tanpa menghakimi."},
+  {"q": "Perspektif sosiologi yang memandang masyarakat sebagai sistem bagian yang saling bergantung untuk menjaga keteraturan disebut...", "o": ["teori pilihan rasional", "interaksionisme simbolik", "teori konflik", "fungsionalisme struktural"], "a": 3, "e": "Fungsionalisme melihat tiap unsur punya fungsi bagi keseluruhan."},
+  {"q": "Charles Horton Cooley mengemukakan konsep looking-glass self, yaitu...", "o": ["diri adalah bawaan lahir", "diri ditentukan kelas ekonomi", "diri terbentuk dari bayangan penilaian orang lain terhadap kita", "diri terbentuk dari dorongan biologis"], "a": 2, "e": "Cooley: kita menafsirkan bagaimana orang lain menilai kita."},
+  {"q": "George Herbert Mead membagi tahap pembentukan diri anak menjadi preparatory stage, play stage, dan...", "o": ["imitation stage", "game stage", "adult stage", "formal stage"], "a": 1, "e": "Pada game stage anak memahami peran banyak orang (generalized other)."},
+  {"q": "Dalam teori kepribadian Sigmund Freud, bagian yang mewakili norma dan moral adalah...", "o": ["superego", "libido", "id", "ego"], "a": 0, "e": "Superego adalah hati nurani dan norma."},
+  {"q": "Sosialisasi yang dialami anak dalam keluarga pada tahun-tahun awal kehidupan disebut sosialisasi...", "o": ["represif", "resosialisasi", "sekunder", "primer"], "a": 3, "e": "Sosialisasi primer berlangsung pertama dalam keluarga."},
+  {"q": "Seorang mantan narapidana mengikuti pembinaan agar kembali dapat diterima masyarakat. Proses ini disebut...", "o": ["deviasi", "resosialisasi", "sosialisasi primer", "asimilasi budaya"], "a": 1, "e": "Resosialisasi menanamkan kembali nilai dan norma baru."},
+  {"q": "Agen sosialisasi yang berperan menanamkan disiplin, kerja sama, dan nilai kebangsaan secara formal adalah...", "o": ["media massa", "keluarga", "sekolah", "kelompok sebaya"], "a": 2, "e": "Sekolah mensosialisasikan nilai secara formal dan terencana."},
+  {"q": "Pengaruh kelompok sebaya (peer group) pada remaja yang paling menonjol adalah...", "o": ["membentuk kesetaraan, identitas, dan gaya bergaul", "menentukan sistem pemerintahan", "menetapkan hukum negara", "mengajarkan kurikulum resmi"], "a": 0, "e": "Kelompok sebaya berposisi sejajar sehingga membentuk identitas diri."},
+  {"q": "Syarat terjadinya interaksi sosial adalah...", "o": ["kontak sosial dan komunikasi", "norma dan sanksi", "persaingan dan pertentangan", "asimilasi dan akulturasi"], "a": 0, "e": "Soerjono Soekanto menyebut kontak dan komunikasi sebagai syarat interaksi."},
+  {"q": "Dua kelompok budaya berbeda bergaul lama hingga unsur budayanya melebur dan menjadi satu budaya baru disebut...", "o": ["kompetisi", "asimilasi", "kontravensi", "akomodasi"], "a": 1, "e": "Asimilasi memadukan budaya hingga identitas lama berkurang."},
+  {"q": "Masuknya unsur budaya asing yang diterima tanpa menghilangkan kepribadian budaya sendiri disebut...", "o": ["konflik", "persaingan", "akulturasi", "asimilasi"], "a": 2, "e": "Akulturasi: budaya asli tetap memiliki identitas."},
+  {"q": "Dua organisasi bergabung membentuk perusahaan patungan untuk proyek jalan tol. Bentuk kerja samanya adalah...", "o": ["koalisi", "bargaining", "kooptasi", "joint venture"], "a": 3, "e": "Joint venture adalah kerja sama proyek bersama."},
+  {"q": "Dua partai politik menggabungkan diri mencapai tujuan bersama, namun masing-masing mempertahankan identitas. Bentuk kerja samanya adalah...", "o": ["kooptasi", "persaingan", "koalisi", "asimilasi"], "a": 2, "e": "Koalisi adalah penggabungan dua pihak atau lebih dengan tujuan sama."},
+  {"q": "Dua siswa saling berlomba mendapat peringkat tertinggi menurut aturan yang berlaku. Bentuk interaksinya adalah...", "o": ["pertentangan", "persaingan (kompetisi)", "kontravensi", "akomodasi"], "a": 1, "e": "Persaingan adalah perjuangan mencapai tujuan secara damai menurut aturan."},
+  {"q": "Sikap menyebarkan desas-desus dan menghasut untuk menghalangi pihak lain tergolong...", "o": ["kontravensi", "toleransi", "akomodasi", "kooptasi"], "a": 0, "e": "Kontravensi berada di antara persaingan dan pertentangan."},
+  {"q": "Pengelompokan norma berdasar kekuatan mengikat dari yang paling lemah ke yang paling kuat menurut William Graham Sumner adalah...", "o": ["kebiasaan, cara, adat istiadat, tata kelakuan", "adat istiadat, tata kelakuan, kebiasaan, cara", "tata kelakuan, cara, adat istiadat, kebiasaan", "cara, kebiasaan, tata kelakuan, adat istiadat"], "a": 3, "e": "Urutan: usage, folkways, mores, custom."},
+  {"q": "Norma yang bersumber dari ajaran agama dan sanksinya berupa dosa disebut norma...", "o": ["kesusilaan", "kesopanan", "hukum", "agama"], "a": 3, "e": "Sanksi norma agama bersifat transendental."},
+  {"q": "Sanksi berupa penjara atau denda yang dijatuhkan negara berasal dari norma...", "o": ["kebiasaan", "kesusilaan", "hukum", "kesopanan"], "a": 2, "e": "Norma hukum bersifat tegas dan dipaksakan negara."},
+  {"q": "Lembaga sosial yang berfungsi mengatur hubungan keluarga, pewarisan, dan pengasuhan anak adalah lembaga...", "o": ["ekonomi", "keluarga", "pendidikan", "politik"], "a": 1, "e": "Keluarga adalah lembaga dasar pengatur pengasuhan dan pewarisan."},
+  {"q": "Fungsi laten adalah fungsi lembaga sosial yang...", "o": ["tidak disadari dan tidak dimaksudkan", "menyebabkan kekacauan", "hanya berlaku di desa", "disadari dan dimaksudkan"], "a": 0, "e": "Menurut Robert K. Merton, fungsi laten tidak disadari atau tidak diharapkan."},
+  {"q": "Kelompok yang anggotanya saling mengenal dekat dan hubungannya akrab, seperti keluarga, disebut kelompok...", "o": ["formal", "primer", "referensi", "sekunder"], "a": 1, "e": "Charles Cooley: kelompok primer bersifat intim dan tatap muka."},
+  {"q": "Ferdinand Tonnies membedakan kelompok berdasar ikatannya menjadi...", "o": ["in-group dan out-group", "formal dan informal", "primer dan sekunder", "gemeinschaft (paguyuban) dan gesellschaft (patembayan)"], "a": 3, "e": "Paguyuban berciri ikatan batin, patembayan berciri ikatan lahir."},
+  {"q": "Kelompok yang menjadi acuan seseorang dalam bersikap dan berperilaku, meski ia bukan anggotanya, disebut kelompok...", "o": ["referensi", "primer", "formal", "asing"], "a": 0, "e": "Kelompok acuan menjadi patokan penilaian diri."}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "sma-ips-geo-12",
+ "title": "SMA Geografi kelas 12 (34 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  12
+ ],
+ "desc": "Geografi untuk jurusan IPS: dari konsep dasar, geosfer, dan kependudukan sampai bencana, sumber daya, wilayah Indonesia, dan interaksi antarnegara. Soal latihan orisinal: Pemetaan wilayah, Jaringan transportasi dan pusat pertumbuhan, Wilayah Indonesia dan ASEAN, Negara maju dan berkembang, Interaksi antarnegara.",
+ "minutes": 44,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Pemetaan wilayah",
+   0
+  ],
+  [
+   "Jaringan transportasi dan pusat pertumbuhan",
+   6
+  ],
+  [
+   "Wilayah Indonesia dan ASEAN",
+   13
+  ],
+  [
+   "Negara maju dan berkembang",
+   21
+  ],
+  [
+   "Interaksi antarnegara",
+   26
+  ]
+ ],
+ "questions": [
+  {"q": "Pada peta berskala 1 : 200.000, ukuran suatu wilayah 5 cm x 4 cm. Luas sebenarnya adalah... km².", "o": ["800", "8", "20", "80"], "a": 3, "e": "5 cm = 10 km dan 4 cm = 8 km, sehingga 10 x 8 = 80 km²."},
+  {"q": "Peta yang menyajikan data dengan warna berjenjang menurut besar nilai kepadatan penduduk per wilayah disebut peta...", "o": ["titik (dot)", "aliran", "koroplet", "isoline"], "a": 2, "e": "Peta koroplet memakai gradasi warna per area."},
+  {"q": "Garis yang menghubungkan titik-titik dengan nilai sama, misalnya curah hujan sama, disebut...", "o": ["lintasan", "isoline (isohyet)", "poligon", "isobath saja"], "a": 1, "e": "Isohyet menghubungkan titik curah hujan yang sama."},
+  {"q": "Tahap penyederhanaan objek agar peta tetap terbaca pada skala kecil disebut...", "o": ["generalisasi", "digitasi", "overlay", "georeferensi"], "a": 0, "e": "Generalisasi menyeleksi dan menyederhanakan detail."},
+  {"q": "Penggabungan beberapa lapisan peta tematik dalam SIG untuk memperoleh informasi baru disebut...", "o": ["resampling", "buffer", "overlay", "rektifikasi"], "a": 2, "e": "Overlay menumpangtindihkan layer."},
+  {"q": "Dokumen yang mengatur pemanfaatan ruang suatu kabupaten atau kota disebut...", "o": ["rencana tata ruang wilayah", "peta topografi", "sensus penduduk", "katalog citra"], "a": 0, "e": "RTRW memuat arahan penggunaan ruang."},
+  {"q": "Suatu jaringan memiliki 6 jalur dan 4 simpul. Indeks konektivitas beta (e/v) adalah...", "o": ["24", "1,5", "0,67", "2,5"], "a": 1, "e": "6 / 4 = 1,5."},
+  {"q": "Teori tempat sentral (central place) dikemukakan oleh...", "o": ["Francois Perroux", "Gunnar Myrdal", "Alfred Weber", "Walter Christaller"], "a": 3, "e": "Christaller membahas hierarki permukiman sebagai pusat pelayanan."},
+  {"q": "Kota A berpenduduk 100.000 dan kota B 25.000 dengan jarak 90 km. Menurut Reilly, titik henti berada pada jarak... km dari kota B.", "o": ["30", "45", "60", "22,5"], "a": 0, "e": "d(B) = 90 / (1 + akar(100.000/25.000)) = 90 / 3 = 30 km."},
+  {"q": "Kutub pertumbuhan (growth pole) merupakan konsep dari...", "o": ["Walter Isard", "Ernest Burgess", "Francois Perroux", "Von Thunen"], "a": 2, "e": "Perroux mengusulkan pusat pertumbuhan yang menyebar ke sekitarnya."},
+  {"q": "Pengaruh negatif pusat pertumbuhan yang menyedot sumber daya dari wilayah sekitarnya disebut efek...", "o": ["multiplier", "backwash", "trickle", "spread"], "a": 1, "e": "Myrdal menyebutnya backwash effect."},
+  {"q": "Program tol laut dikembangkan terutama untuk...", "o": ["menggantikan seluruh angkutan darat", "memperbanyak jalan tol kota", "mempercepat angkutan udara", "mengurangi disparitas harga antarpulau"], "a": 3, "e": "Angkutan laut yang teratur menekan biaya distribusi barang ke timur."},
+  {"q": "Pemusatan industri di satu kawasan agar memperoleh keuntungan bersama disebut...", "o": ["dispersi", "urbanisasi", "ekstensifikasi", "aglomerasi"], "a": 3, "e": "Aglomerasi memberi penghematan biaya."},
+  {"q": "Letak astronomis Indonesia adalah...", "o": ["6 derajat LU - 11 derajat LS dan 60 derajat BT - 100 derajat BT", "0 derajat - 23,5 derajat LS", "6 derajat LU - 11 derajat LS dan 95 derajat BT - 141 derajat BT", "11 derajat LU - 6 derajat LS dan 95 derajat BB - 141 derajat BB"], "a": 2, "e": "Indonesia membentang di sekitar khatulistiwa."},
+  {"q": "Deklarasi yang menyatakan laut antarpulau sebagai bagian wilayah Indonesia adalah...", "o": ["Deklarasi Juanda 1957", "Proklamasi 1945", "Sumpah Pemuda", "Perjanjian Linggarjati"], "a": 0, "e": "Deklarasi Juanda dicetuskan pada 13 Desember 1957."},
+  {"q": "Lebar laut teritorial menurut hukum laut internasional adalah... mil laut dari garis pangkal.", "o": ["24", "12", "3", "200"], "a": 1, "e": "Laut teritorial 12 mil laut."},
+  {"q": "Lebar Zona Ekonomi Eksklusif (ZEE) adalah... mil laut dari garis pangkal.", "o": ["12", "200", "24", "350"], "a": 1, "e": "ZEE 200 mil laut."},
+  {"q": "Selisih waktu WIB dan WIT adalah 2 jam. Jika di Jakarta pukul 08.00 WIB, di Jayapura pukul...", "o": ["09.00 WIT", "06.00 WIT", "11.00 WIT", "10.00 WIT"], "a": 3, "e": "WIT lebih cepat 2 jam dari WIB."},
+  {"q": "ASEAN dibentuk di Bangkok tahun 1967 melalui...", "o": ["Deklarasi Bangkok", "Konferensi Bandung", "Piagam ASEAN", "Perjanjian Manila"], "a": 0, "e": "Deklarasi Bangkok ditandatangani 8 Agustus 1967."},
+  {"q": "Negara yang bukan pendiri ASEAN adalah...", "o": ["Filipina", "Thailand", "Vietnam", "Singapura"], "a": 2, "e": "Vietnam bergabung pada 1995."},
+  {"q": "Sekretariat ASEAN berkedudukan di...", "o": ["Singapura", "Kuala Lumpur", "Bangkok", "Jakarta"], "a": 3, "e": "Sekretariat berada di Jakarta."},
+  {"q": "Ukuran gabungan harapan hidup, pendidikan, dan standar hidup layak dalam suatu negara disebut...", "o": ["Indeks Pembangunan Manusia", "Indeks harga konsumen", "Produk Domestik Bruto", "rasio ketergantungan"], "a": 0, "e": "IPM memuat tiga dimensi pembangunan manusia."},
+  {"q": "Ciri negara berkembang dibanding negara maju adalah...", "o": ["teknologi sangat canggih", "sektor primer masih besar dan pendapatan per kapita rendah", "penduduk tua mendominasi", "pertumbuhan penduduk sangat rendah"], "a": 1, "e": "Struktur ekonomi berbasis pertanian dan pendapatan lebih rendah."},
+  {"q": "Negara yang tumbuh pesat dari berkembang menuju industri maju, seperti Korea Selatan, disebut...", "o": ["negara terbelakang", "negara agraris murni", "negara industri baru", "negara kepulauan"], "a": 2, "e": "NIC berhasil mengindustrialisasi ekonominya."},
+  {"q": "Kelompok negara BRICS terdiri atas...", "o": ["Brunei, Rusia, Irak, Kanada, Swiss", "Belgia, Rumania, Irlandia, Cile, Spanyol", "Brasil, Rusia, India, Tiongkok, Afrika Selatan", "Brasil, Rumania, Italia, Kuba, Swedia"], "a": 2, "e": "BRICS merupakan kelompok ekonomi berkembang besar."},
+  {"q": "Penduduk berpendidikan tinggi dari negara berkembang bekerja di negara maju. Gejala ini disebut...", "o": ["urbanisasi", "bonus demografi", "remitansi", "brain drain"], "a": 3, "e": "Brain drain adalah perpindahan tenaga terampil."},
+  {"q": "Perserikatan Bangsa-Bangsa (PBB) berdiri pada tahun...", "o": ["1955", "1945", "1949", "1960"], "a": 1, "e": "PBB resmi berdiri 24 Oktober 1945."},
+  {"q": "Kerja sama antara dua negara disebut...", "o": ["bilateral", "trilateral", "regional", "multilateral"], "a": 0, "e": "Bilateral berarti dua pihak."},
+  {"q": "Organisasi perdagangan dunia yang mengatur aturan perdagangan internasional adalah...", "o": ["OPEC", "APEC", "WTO", "NATO"], "a": 2, "e": "WTO mengatur perdagangan antarnegara."},
+  {"q": "Suatu negara mengekspor 120 unit dan mengimpor 100 unit barang. Neraca perdagangannya...", "o": ["surplus 20 unit", "seimbang", "defisit 20 unit", "surplus 220 unit"], "a": 0, "e": "120 - 100 = 20 sehingga surplus."},
+  {"q": "Teori yang menyatakan negara sebaiknya berspesialisasi pada barang yang paling efisien diproduksinya dikemukakan oleh...", "o": ["Adam Smith saja", "Karl Marx", "Thomas Malthus", "David Ricardo"], "a": 3, "e": "Ricardo mengemukakan keunggulan komparatif."},
+  {"q": "Kawasan perdagangan bebas ASEAN yang dibentuk untuk menurunkan hambatan tarif disebut...", "o": ["EFTA", "AFTA", "NAFTA", "MERCOSUR"], "a": 1, "e": "AFTA adalah ASEAN Free Trade Area."},
+  {"q": "Dampak positif globalisasi bagi suatu negara adalah...", "o": ["mempercepat alih teknologi dan informasi", "hilangnya seluruh budaya lokal", "menutup pasar internasional", "berkurangnya perdagangan"], "a": 0, "e": "Teknologi dan informasi mengalir lebih cepat."},
+  {"q": "Organisasi negara-negara pengekspor minyak bumi dikenal dengan singkatan...", "o": ["APEC", "OPEC", "ASEAN", "UNESCO"], "a": 1, "e": "Organization of the Petroleum Exporting Countries."}
+ ]
+}

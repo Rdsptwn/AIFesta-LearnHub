@@ -1,0 +1,72 @@
+{
+ "id": "sma-ips-sos-11",
+ "title": "SMA Sosiologi kelas 11 (33 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  11
+ ],
+ "desc": "Sosiologi untuk jurusan IPS: individu, masyarakat, stratifikasi, perubahan sosial, dan masyarakat global. Soal latihan orisinal: Diferensiasi dan stratifikasi sosial, Mobilitas sosial, Konflik dan integrasi sosial, Perubahan sosial, Penyimpangan dan pengendalian sosial.",
+ "minutes": 43,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Diferensiasi dan stratifikasi sosial",
+   0
+  ],
+  [
+   "Mobilitas sosial",
+   8
+  ],
+  [
+   "Konflik dan integrasi sosial",
+   13
+  ],
+  [
+   "Perubahan sosial",
+   20
+  ],
+  [
+   "Penyimpangan dan pengendalian sosial",
+   26
+  ]
+ ],
+ "questions": [
+  {"q": "Pengelompokan masyarakat secara horizontal berdasar ciri tanpa tingkatan, seperti suku atau agama, disebut...", "o": ["disorganisasi sosial", "mobilitas sosial", "diferensiasi sosial", "stratifikasi sosial"], "a": 2, "e": "Diferensiasi bersifat sejajar tanpa peringkat."},
+  {"q": "Pengelompokan masyarakat secara vertikal berdasar kedudukan tinggi dan rendah disebut...", "o": ["stratifikasi sosial", "diferensiasi sosial", "akulturasi", "integrasi sosial"], "a": 0, "e": "Stratifikasi menyusun masyarakat secara berlapis."},
+  {"q": "Status sosial yang diperoleh sejak lahir, seperti keturunan bangsawan, disebut...", "o": ["assigned status", "ascribed status", "achieved status", "role status"], "a": 1, "e": "Status bawaan tidak dipilih oleh individu."},
+  {"q": "Status sosial sebagai dokter yang diraih melalui pendidikan dan usaha disebut...", "o": ["latent status", "assigned status", "ascribed status", "achieved status"], "a": 3, "e": "Achieved status diperoleh lewat usaha."},
+  {"q": "Max Weber membedakan stratifikasi berdasar tiga dimensi, yaitu...", "o": ["kasta, ras, dan agama", "usia, jenis kelamin, dan pekerjaan", "desa, kota, dan wilayah", "kelas (ekonomi), status (prestise), dan partai (kekuasaan)"], "a": 3, "e": "Weber: class, status, party."},
+  {"q": "Pitirim Sorokin menyatakan bahwa stratifikasi sosial...", "o": ["ada pada hampir setiap masyarakat yang tidak sepenuhnya egaliter", "hanya ada pada masyarakat berburu", "tidak pernah ada pada masyarakat", "hanya ada di masyarakat modern"], "a": 0, "e": "Menurut Sorokin, masyarakat selalu berlapis dalam derajat tertentu."},
+  {"q": "Stratifikasi yang tidak memungkinkan perpindahan antar-lapisan karena ditentukan keturunan, seperti sistem kasta, disebut stratifikasi...", "o": ["dinamis", "tertutup", "terbuka", "campuran"], "a": 1, "e": "Stratifikasi tertutup membatasi perpindahan lapisan."},
+  {"q": "Karl Marx membagi kelas masyarakat kapitalis menjadi...", "o": ["kota dan desa", "ulama dan awam", "borjuis dan proletar", "bangsawan dan rakyat"], "a": 2, "e": "Borjuis memiliki alat produksi, proletar menjual tenaga kerja."},
+  {"q": "Perpindahan seorang buruh yang menjadi manajer perusahaan merupakan mobilitas...", "o": ["vertikal naik", "struktural turun", "horizontal", "vertikal turun"], "a": 0, "e": "Kedudukannya naik ke lapisan lebih tinggi."},
+  {"q": "Pegawai pindah dari satu perusahaan ke perusahaan lain dengan jabatan setara. Ini disebut mobilitas...", "o": ["vertikal turun", "vertikal naik", "horizontal", "intergenerasi"], "a": 2, "e": "Tidak terjadi perubahan lapisan."},
+  {"q": "Saluran mobilitas sosial vertikal yang paling umum bagi masyarakat luas adalah...", "o": ["hukuman pidana", "warisan dari keluarga bangsawan", "pengasingan", "pendidikan"], "a": 3, "e": "Pendidikan membuka peluang kedudukan lebih tinggi."},
+  {"q": "Anak petani yang kemudian menjadi guru, sedangkan ayahnya petani, menunjukkan mobilitas...", "o": ["geografis saja", "antargenerasi", "antarbidang", "horizontal"], "a": 1, "e": "Perbandingan status antara generasi orang tua dan anak."},
+  {"q": "Faktor penghambat mobilitas sosial vertikal adalah...", "o": ["kemajuan teknologi", "diskriminasi dan kemiskinan struktural", "akses pendidikan terbuka", "urbanisasi terencana"], "a": 1, "e": "Diskriminasi dan kemiskinan membatasi kesempatan."},
+  {"q": "Lewis Coser berpendapat bahwa konflik dapat berfungsi...", "o": ["hanya muncul karena individu jahat", "selalu menghancurkan masyarakat", "tidak pernah terjadi dalam masyarakat stabil", "sebagai katup pengaman (safety valve) dan memperkuat solidaritas kelompok"], "a": 3, "e": "Coser menekankan fungsi positif konflik."},
+  {"q": "Penyelesaian konflik oleh pihak ketiga netral yang hanya menyarankan, tanpa keputusan mengikat, disebut...", "o": ["stalemate", "koersi", "mediasi", "arbitrase"], "a": 2, "e": "Mediator memberi saran, bukan memutuskan."},
+  {"q": "Penyelesaian konflik dengan pihak ketiga yang memberi keputusan mengikat kedua pihak disebut...", "o": ["arbitrase", "toleransi", "mediasi", "konsiliasi"], "a": 0, "e": "Arbiter memutuskan dan keputusannya mengikat."},
+  {"q": "Salah satu penyebab konflik menurut Soerjono Soekanto adalah...", "o": ["kerja sama ekonomi", "perbedaan kepentingan dan kebudayaan", "toleransi beragama", "kesamaan norma"], "a": 1, "e": "Perbedaan pendirian, budaya, dan kepentingan memicu konflik."},
+  {"q": "Solidaritas mekanik menurut Durkheim dicirikan oleh...", "o": ["kesadaran kolektif kuat dan pembagian kerja sederhana", "pembagian kerja kompleks dan saling bergantung", "persaingan bebas", "individualisme tinggi"], "a": 0, "e": "Solidaritas mekanik pada masyarakat sederhana yang homogen."},
+  {"q": "Solidaritas organik menurut Durkheim muncul pada masyarakat dengan...", "o": ["kesamaan keyakinan yang kuat", "norma lisan saja", "pembagian kerja kompleks dan saling ketergantungan", "tanpa pembagian kerja"], "a": 2, "e": "Solidaritas organik pada masyarakat modern yang heterogen."},
+  {"q": "Keanggotaan seseorang dalam beberapa kelompok sosial yang menyilang, misalnya organisasi sekolah dan klub olahraga, dapat mengurangi konflik. Ini disebut...", "o": ["segregasi", "anomi", "stratifikasi tertutup", "cross-cutting affiliation"], "a": 3, "e": "Keanggotaan silang melunakkan perpecahan."},
+  {"q": "Teori evolusi perubahan sosial berpendapat bahwa masyarakat berubah...", "o": ["tidak pernah berubah", "secara bertahap dari sederhana ke kompleks", "berputar tanpa arah", "secara tiba-tiba lewat revolusi"], "a": 1, "e": "Teori evolusi dipelopori Comte dan Spencer."},
+  {"q": "William Ogburn memperkenalkan konsep cultural lag, yaitu...", "o": ["kemajuan budaya material yang terhenti", "hilangnya budaya lokal", "ketertinggalan budaya nonmaterial dari perkembangan budaya material", "perbedaan antara dua suku"], "a": 2, "e": "Teknologi berkembang lebih cepat daripada nilai dan norma."},
+  {"q": "Perubahan sosial yang berlangsung cepat dan mengubah dasar kehidupan masyarakat, misalnya revolusi, disebut...", "o": ["revolusi", "perubahan terencana", "perubahan lambat", "evolusi"], "a": 0, "e": "Revolusi terjadi cepat dan mendasar."},
+  {"q": "Penemuan baru yang telah ada sebelumnya kemudian dikembangkan menjadi bentuk berbeda disebut...", "o": ["difusi", "akulturasi", "diskriminasi", "invensi"], "a": 3, "e": "Invensi adalah pengembangan penemuan baru."},
+  {"q": "Faktor eksternal yang dapat menyebabkan perubahan sosial adalah...", "o": ["pengaruh kebudayaan masyarakat lain", "penemuan baru dalam masyarakat", "pemberontakan kelas internal", "pertambahan penduduk"], "a": 0, "e": "Kontak dengan budaya lain termasuk sebab dari luar."},
+  {"q": "Perubahan sosial yang dikehendaki dan direncanakan oleh pihak yang ingin merubah masyarakat disebut...", "o": ["perubahan lambat tanpa sengaja", "perubahan terencana (planned change)", "disorganisasi", "perubahan tak terduga"], "a": 1, "e": "Dilakukan oleh agen perubahan dengan tujuan jelas."},
+  {"q": "Anomie, yaitu keadaan tanpa norma yang jelas, dikemukakan oleh...", "o": ["Karl Marx", "Auguste Comte", "Charles Cooley", "Emile Durkheim"], "a": 3, "e": "Durkheim memakai anomie untuk menjelaskan penyimpangan."},
+  {"q": "Dalam teori Robert K. Merton, individu yang menerima tujuan sukses tetapi memakai cara tidak sah disebut tipe...", "o": ["ritualisme", "konformitas", "inovasi", "retreatisme"], "a": 2, "e": "Inovator menerima tujuan namun menolak cara yang sah."},
+  {"q": "Teori asosiasi diferensial yang menyatakan penyimpangan dipelajari dari interaksi dengan orang lain dikemukakan oleh...", "o": ["Edwin Sutherland", "Howard Becker", "Auguste Comte", "Travis Hirschi"], "a": 0, "e": "Sutherland: perilaku menyimpang dipelajari lewat pergaulan."},
+  {"q": "Teori labeling dikemukakan oleh...", "o": ["Emile Durkheim", "Robert Merton", "Edwin Sutherland", "Howard Becker"], "a": 3, "e": "Becker menekankan label yang diberikan masyarakat."},
+  {"q": "Pengendalian sosial yang dilakukan sebelum terjadi penyimpangan, misalnya penyuluhan, disebut...", "o": ["koersif", "preventif", "kuratif", "represif"], "a": 1, "e": "Preventif bersifat mencegah."},
+  {"q": "Pengendalian sosial berupa sanksi setelah pelanggaran terjadi disebut...", "o": ["edukatif", "preventif", "represif", "persuasif"], "a": 2, "e": "Represif dilakukan setelah penyimpangan terjadi."},
+  {"q": "Gosip dan teguran dari tetangga merupakan contoh pengendalian sosial...", "o": ["legal", "kuratif saja", "formal", "informal"], "a": 3, "e": "Tidak diatur secara tertulis."}
+ ]
+}

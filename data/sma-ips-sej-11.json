@@ -1,0 +1,76 @@
+{
+ "id": "sma-ips-sej-11",
+ "title": "SMA Sejarah kelas 11 (37 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  11
+ ],
+ "desc": "Sejarah untuk jurusan IPS: dari prasejarah dan kerajaan Nusantara, masa kolonial dan pergerakan nasional, sampai kemerdekaan, Orde Baru, reformasi, dan sejarah dunia. Soal latihan orisinal: Kolonialisme VOC dan Hindia Belanda, Perlawanan daerah, Pergerakan nasional, Pendudukan Jepang, Proklamasi kemerdekaan.",
+ "minutes": 48,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Kolonialisme VOC dan Hindia Belanda",
+   0
+  ],
+  [
+   "Perlawanan daerah",
+   9
+  ],
+  [
+   "Pergerakan nasional",
+   16
+  ],
+  [
+   "Pendudukan Jepang",
+   24
+  ],
+  [
+   "Proklamasi kemerdekaan",
+   31
+  ]
+ ],
+ "questions": [
+  {"q": "Kongsi dagang Belanda VOC didirikan pada tahun...", "o": ["1799", "1596", "1830", "1602"], "a": 3, "e": "VOC berdiri 20 Maret 1602."},
+  {"q": "Hak istimewa VOC untuk berperang dan membuat perjanjian disebut hak...", "o": ["preangerstelsel", "ekstirpasi", "octrooi", "monopoli"], "a": 2, "e": "Octrooi memberi wewenang luas kepada VOC."},
+  {"q": "VOC dibubarkan pada tahun...", "o": ["1799", "1870", "1602", "1830"], "a": 0, "e": "VOC dibubarkan pada akhir tahun 1799."},
+  {"q": "Gubernur Jenderal Daendels dikenal karena membangun jalan raya dari...", "o": ["Bandung sampai Cirebon", "Anyer sampai Panarukan", "Batavia sampai Surabaya saja", "Aceh sampai Palembang"], "a": 1, "e": "Jalan Raya Pos membentang di sepanjang Pulau Jawa."},
+  {"q": "Sistem pajak tanah yang diterapkan Raffles disebut...", "o": ["verplichte leverantie", "cultuurstelsel", "contingenten", "landrent"], "a": 3, "e": "Petani membayar sewa tanah."},
+  {"q": "Sistem Tanam Paksa (Cultuurstelsel) mulai diberlakukan oleh Van den Bosch pada tahun...", "o": ["1901", "1830", "1800", "1870"], "a": 1, "e": "Aturan ini dimulai 1830."},
+  {"q": "Politik Etis yang dicetuskan Van Deventer meliputi irigasi, edukasi, dan...", "o": ["emigrasi", "ekspansi", "ekspor", "eksploitasi"], "a": 0, "e": "Trias Van Deventer: irigasi, edukasi, emigrasi."},
+  {"q": "Undang-Undang Agraria 1870 membuka kesempatan bagi...", "o": ["pengawasan tanam paksa diperketat", "VOC kembali berkuasa", "modal swasta menyewa tanah di Hindia Belanda", "rakyat memiliki tanah luas"], "a": 2, "e": "Ini awal kebijakan liberal."},
+  {"q": "Novel Max Havelaar yang mengkritik Tanam Paksa ditulis oleh...", "o": ["Van den Bosch", "Multatuli", "Van Deventer", "Raffles"], "a": 1, "e": "Multatuli adalah nama pena Eduard Douwes Dekker."},
+  {"q": "Perlawanan rakyat Maluku tahun 1817 dipimpin oleh...", "o": ["Pangeran Antasari", "Sultan Hasanuddin", "Pattimura", "Imam Bonjol"], "a": 2, "e": "Pattimura menyerang benteng Duurstede."},
+  {"q": "Perang Padri di Sumatra Barat dipimpin oleh...", "o": ["Sisingamangaraja XII", "Teuku Umar", "Pangeran Antasari", "Tuanku Imam Bonjol"], "a": 3, "e": "Perang berlangsung 1803-1837."},
+  {"q": "Perang Jawa (1825-1830) dipimpin oleh...", "o": ["Pangeran Diponegoro", "Sultan Hamengkubuwono IX", "Mangkubumi", "Sultan Agung"], "a": 0, "e": "Diponegoro dipicu pemasangan patok di tanah leluhurnya."},
+  {"q": "Strategi VOC mengepung pasukan Diponegoro dengan membangun benteng di berbagai tempat disebut...", "o": ["hongi tochten", "benteng stelsel", "devide et impera", "politik etis"], "a": 1, "e": "Benteng stelsel mempersempit gerak pasukan."},
+  {"q": "Perang Aceh melawan Belanda pecah pada tahun...", "o": ["1825", "1859", "1904", "1873"], "a": 3, "e": "Belanda menyatakan perang pada 1873."},
+  {"q": "Perang Banjar di Kalimantan Selatan dipimpin oleh...", "o": ["Pattimura", "Teuku Umar", "Pangeran Antasari", "Pangeran Diponegoro"], "a": 2, "e": "Perang Banjar dimulai pada 1859."},
+  {"q": "Tokoh perempuan Aceh yang melanjutkan perjuangan melawan Belanda adalah...", "o": ["Cut Nyak Dien", "Dewi Sartika", "Martha Christina Tiahahu", "Kartini"], "a": 0, "e": "Cut Nyak Dien adalah istri Teuku Umar."},
+  {"q": "Organisasi Budi Utomo berdiri pada...", "o": ["17 Agustus 1945", "20 Mei 1908", "1 Juni 1945", "28 Oktober 1928"], "a": 1, "e": "Hari Kebangkitan Nasional diperingati tiap 20 Mei."},
+  {"q": "Sarekat Dagang Islam didirikan oleh...", "o": ["Soekarno", "Ki Hajar Dewantara", "Moh. Hatta", "Haji Samanhudi"], "a": 3, "e": "SDI berdiri pada 1905 di Solo."},
+  {"q": "Tiga Serangkai pendiri Indische Partij adalah...", "o": ["Douwes Dekker, Tjipto Mangoenkoesoemo, Suwardi Suryaningrat", "Soekarno, Hatta, Sjahrir", "Soetomo, Wahidin, Samanhudi", "Dahlan, Hasyim, Tjokroaminoto"], "a": 0, "e": "Mereka mendirikan Indische Partij pada 1912."},
+  {"q": "Muhammadiyah didirikan oleh K.H. Ahmad Dahlan pada tahun...", "o": ["1927", "1908", "1912", "1926"], "a": 2, "e": "Muhammadiyah berdiri di Yogyakarta 1912."},
+  {"q": "Partai Nasional Indonesia (PNI) didirikan oleh Soekarno pada tahun...", "o": ["1945", "1912", "1927", "1908"], "a": 2, "e": "PNI berdiri 4 Juli 1927 di Bandung."},
+  {"q": "Sumpah Pemuda dibacakan pada Kongres Pemuda II tanggal...", "o": ["28 Oktober 1928", "20 Mei 1908", "17 Agustus 1945", "22 Desember 1928"], "a": 0, "e": "Isinya satu tanah air, satu bangsa, dan satu bahasa."},
+  {"q": "Lagu Indonesia Raya pertama kali dikumandangkan dengan biola oleh...", "o": ["Ki Hajar Dewantara", "W.R. Supratman", "Moh. Yamin", "Soekarno"], "a": 1, "e": "Hal itu terjadi dalam Kongres Pemuda II."},
+  {"q": "Perhimpunan Indonesia di Belanda dipimpin antara lain oleh...", "o": ["Ki Hajar Dewantara", "Soekarno", "Tan Malaka", "Mohammad Hatta"], "a": 3, "e": "Hatta memimpinnya pada 1920-an."},
+  {"q": "Belanda menyerah kepada Jepang melalui perjanjian di...", "o": ["Bongaya", "Kalijati", "Renville", "Linggarjati"], "a": 1, "e": "Penyerahan terjadi pada 8 Maret 1942."},
+  {"q": "Propaganda Jepang yang menyebut diri sebagai pelindung, pemimpin, dan cahaya Asia disebut gerakan...", "o": ["Jawa Hokokai", "Seinendan", "Putera", "Tiga A"], "a": 3, "e": "Tiga A: Nippon cahaya, pelindung, pemimpin Asia."},
+  {"q": "Pasukan sukarela bentukan Jepang yang kelak menjadi bagian inti TNI adalah...", "o": ["Heiho", "KNIL", "PETA", "Keibodan"], "a": 2, "e": "PETA dibentuk Oktober 1943."},
+  {"q": "Kerja paksa pada masa pendudukan Jepang disebut...", "o": ["romusha", "cultuurstelsel", "heiho", "rodi"], "a": 0, "e": "Romusha dikerahkan untuk proyek militer."},
+  {"q": "Badan yang bertugas menyelidiki usaha persiapan kemerdekaan Indonesia adalah...", "o": ["PPKI", "KNIP", "BPUPKI", "PETA"], "a": 2, "e": "BPUPKI bersidang mulai 29 Mei 1945."},
+  {"q": "Pidato yang mengusulkan dasar negara Pancasila disampaikan Soekarno pada tanggal...", "o": ["18 Agustus 1945", "1 Juni 1945", "17 Agustus 1945", "22 Juni 1945"], "a": 1, "e": "Hari lahir Pancasila diperingati tiap 1 Juni."},
+  {"q": "Kota yang dijatuhi bom atom Amerika pada 6 Agustus 1945 adalah...", "o": ["Tokyo", "Osaka", "Nagasaki", "Hiroshima"], "a": 3, "e": "Nagasaki dibom tiga hari kemudian."},
+  {"q": "Peristiwa penculikan Soekarno dan Hatta oleh golongan pemuda pada 16 Agustus 1945 disebut...", "o": ["Rengasdengklok", "Kalijati", "Madiun", "Linggarjati"], "a": 0, "e": "Pemuda mendesak proklamasi segera."},
+  {"q": "Naskah proklamasi dirumuskan di rumah...", "o": ["Ahmad Soebardjo di Menteng", "Hatta di Tanah Abang", "Laksamana Maeda", "Soekarno di Pegangsaan"], "a": 2, "e": "Perumusan dilakukan di kediaman Laksamana Maeda."},
+  {"q": "Teks proklamasi diketik oleh...", "o": ["Soebardjo", "Sayuti Melik", "Soekarno", "Fatmawati"], "a": 1, "e": "Sayuti Melik mengetik naskah dari tulisan tangan Soekarno."},
+  {"q": "Bendera pusaka dijahit oleh...", "o": ["Fatmawati", "Kartini", "Rahmi Hatta", "Maria Ulfah"], "a": 0, "e": "Fatmawati menjahitnya di Bengkulu."},
+  {"q": "PPKI pada 18 Agustus 1945 menetapkan...", "o": ["Dasasila Bandung", "Piagam Jakarta", "Konstitusi RIS", "UUD 1945 dan memilih Presiden dan Wakil Presiden"], "a": 3, "e": "Soekarno dan Hatta dipilih sebagai Presiden dan Wakil Presiden."},
+  {"q": "Proklamasi dibacakan pada 17 Agustus 1945 di...", "o": ["Istana Merdeka", "Jalan Pegangsaan Timur 56", "Rengasdengklok", "Lapangan Ikada"], "a": 1, "e": "Pembacaan teks dilakukan di kediaman Soekarno."}
+ ]
+}
