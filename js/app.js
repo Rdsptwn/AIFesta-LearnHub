@@ -113,12 +113,12 @@ function tryBox() {
 /* ---------- katalog ---------- */
 function catalog(cat, level, kelas, jur = '') {
   if (!JUR[level]) jur = '';
-  const chips = [['', 'Semua'], ...Object.entries(CATS)];
+  const chips = cat === 'sekolah' ? [] : [['', 'Semua'], ...Object.entries(CATS).filter(([k]) => k !== 'sekolah')];
   const chip = (hash, label, on) => `<a href="#/latihan/sekolah${hash}" ${on ? 'aria-current="page"' : ''}>${label}</a>`;
   view(`<section class="wrap">
     <div class="cat-head"><h1>${level && cat === 'sekolah' ? `Soal ${level}${kelas ? ` kelas ${kelas}` : ''}` : cat ? CATS[cat] : 'Paket latihan'}</h1>
     <label class="search"><span class="sr">Cari paket</span><input type="search" id="find" placeholder="Cari paket, misalnya deret atau AKHLAK"></label></div>
-    <nav class="chips" aria-label="Kategori">${chips.map(([k, n]) => `<a href="#/latihan${k ? '/' + k : ''}" ${k === (cat || '') ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
+    ${chips.length ? `<nav class="chips" aria-label="Kategori">${chips.map(([k, n]) => `<a href="#/latihan${k ? '/' + k : ''}" ${k === (cat || '') ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</nav>`: ''}
     ${cat === 'sekolah' ? `<nav class="chips sub" aria-label="Tingkat">${['', 'TK', 'SD', 'SMP', 'SMA', 'SMK', 'Kuliah'].map(l => chip(l ? '/' + l : '', namaTingkat(l) || 'Semua tingkat', l === (level || ''))).join('')}</nav>` : ''}
     ${cat === 'sekolah' && KELAS[level] ? `<nav class="chips sub" aria-label="Kelas">${[0, ...KELAS[level]].map(k => chip(`/${level}${k || jur ? '/' + k : ''}${jur ? '/' + encodeURIComponent(jur) : ''}`, k ? `Kelas ${k}` : 'Semua kelas', k === (kelas || 0))).join('')}</nav>` : ''}
     ${cat === 'sekolah' && JUR[level] ? `<div class="jurgrid" role="group" aria-label="${level === 'SMK' ? 'Bidang keahlian' : 'Jurusan'}">${['', 'Umum', ...JUR[level]].map(j => { const n = list().filter(b => (GRUP[level] || [level]).includes(b.level) && (!kelas || b.kelas?.includes(kelas)) && (!j || (j === 'Umum' ? !b.jur?.length : b.jur?.includes(j)))).length; return `<a href="#/latihan/sekolah${`/${level}${j ? `/${kelas || 0}/${encodeURIComponent(j)}` : kelas ? '/' + kelas : ''}`}" ${j === jur ? 'aria-current="page"' : ''}><b>${j || (level === 'SMK' ? 'Semua bidang' : 'Semua jurusan')}</b><small>${n} paket</small></a>`; }).join('')}</div>` : ''}
@@ -133,9 +133,14 @@ function catalog(cat, level, kelas, jur = '') {
   const draw = (term = '') => {
     const t = term.toLowerCase();
     const found = rows.filter(b => `${b.title} ${b.desc} ${b.kur || ''} ${b.jur?.join(' ') || ''}`.toLowerCase().includes(t));
-    document.getElementById('packs').innerHTML = found.map(b => {
+    const head = t => `<li class="group-h">${t}</li>`;
+    const lengkap = b => /lengkap|simulasi/i.test(b.title);
+    found.sort((x, y) => lengkap(y) - lengkap(x));
+    const penuh = found.filter(lengkap).length;
+    document.getElementById('packs').innerHTML = found.map((b, i) => {
       const best = bestOf(b.id);
-      return `<li><a href="#/paket/${b.id}" data-cat="${b.category}">
+      const h = penuh && penuh < found.length ? (i === 0 ? head('Paket lengkap, berwaktu seperti aslinya') : i === penuh ? head('Latihan per bagian') : '') : '';
+      return `${h}<li><a href="#/paket/${b.id}" data-cat="${b.category}">
         <div><small>${CATS[b.category]}${b.level ? ' · ' + b.level : ''}${b.kur ? ' · ' + esc(b.kur) : ''}${b.jur?.length ? ' · ' + esc(b.jur.join(' / ')) : ''}${b.kelas ? `${b.level === 'TK' ? ' · SD' : ' ·'} kelas ${rentang(b.kelas)}` : ''}</small>
         <b>${esc(b.title)}</b><span>${esc(b.desc)}</span></div>
         <i><b>${size(b)}</b> soal<br>${b.minutes} menit${best >= 0 ? `<br><mark>terbaik ${best}%</mark>` : ''}</i></a></li>`;
@@ -163,15 +168,19 @@ function pack(id) {
   const fixedOrder = b.combine || b.questions.some(q => q.p || q.sec);
   const counts = [10, 25, 50].filter(x => x < n && !b.combine);
   const profil = store.get('ah-profil', {});
-  view(`<section class="wrap narrow">
+  view(`<section class="wrap packpage">
     <a class="back" href="#/latihan/${b.category}${b.level ? '/' + (b.level === 'SMA/SMK' ? 'SMA' : b.level) : ''}${b.level !== 'TK' && b.kelas?.length === 1 ? '/' + b.kelas[0] : ''}">← ${CATS[b.category]}</a>
+    <header class="packhead" data-cat="${b.category}"><small>${CATS[b.category]}${b.level ? ' · ' + b.level : ''}${b.kur ? ' · ' + esc(b.kur) : ''}${b.jur?.length ? ' · ' + esc(b.jur.join(' / ')) : ''}</small>
     <h1>${esc(b.title)}</h1>
     <p class="lead">${esc(b.desc)}</p>
-    <p class="meta">${n} soal · ${b.minutes} menit untuk semua soal · sumber: ${esc(b.source || '-')}</p>
+    <ul class="stats"><li><b>${n}</b> soal</li><li><b>${b.minutes}</b> menit</li>${b.combine ? '<li>Paket lengkap</li>' : ''}${bestOf(b.id) >= 0 ? `<li>Terbaikmu <b>${bestOf(b.id)}%</b></li>` : ''}</ul></header>
+    <div class="packgrid"><div class="packinfo">
     ${materiHtml(b)}
     ${topik ? aktivitasLink(topik) : ''}
     ${b.combine?.some(c => c.pg) ? `<p class="note">Target tiap bagian mengikuti nilai ambang batas SKD formasi umum (TWK 65, TIU 80, TKP 166)${n < 110 ? ', dihitung proporsional. Ini simulasi mini, jumlah soalnya jauh di bawah 110 soal asli' : ''}.${b.combine.some(c => c.n) ? ' Susunan soal tetap dan berurutan TWK, TIU, TKP, jadi nilaimu adil dibandingkan di peringkat.' : ''}</p>` : ''}
-    ${['TK', 'SD'].includes(b.level) ? `<div class="card kid-cta">${mascot('senang', 'bob')}<div><p><b>Mode anak</b><br>Tombol besar, soal bisa dibacakan, dan dapat bintang.</p><a class="btn primary big" href="#/bermain/paket/${b.id}">Main mode anak</a></div></div><h2>Mode biasa</h2>` : ''}
+    ${b.topik?.length ? `<h2>Isi paket</h2><ol class="topiklist">${b.topik.map(([t, i], k) => `<li>${esc(t)} <small>${(b.topik[k + 1]?.[1] ?? b.questions.length) - i} soal</small></li>`).join('')}</ol>` : ''}
+    ${['TK', 'SD'].includes(b.level) ? `<div class="card kid-cta">${mascot('senang', 'bob')}<div><p><b>Mode anak</b><br>Tombol besar, soal bisa dibacakan, dan dapat bintang.</p><a class="btn primary big" href="#/bermain/paket/${b.id}">Main mode anak</a></div></div>` : ''}
+    </div>
     <form id="start" class="card">
       <fieldset><legend>Cara mengerjakan</legend>
         <label class="pick"><input type="radio" name="mode" value="latihan" ${b.combine ? '' : 'checked'}><span><b>Latihan</b> Kunci dan pembahasan muncul setelah menjawab.</span></label>
@@ -187,7 +196,7 @@ function pack(id) {
       </div></fieldset>
       <label class="check" ${b.combine ? 'hidden' : ''}><input type="checkbox" name="acak" ${fixedOrder ? '' : 'checked'}> Acak urutan soal</label>
       <button class="btn primary" type="submit">Mulai</button>
-    </form>
+    </form></div>
   </section>`, b.title);
   document.getElementById('start').onsubmit = e => {
     e.preventDefault();
@@ -461,7 +470,7 @@ function tutorials(slug) {
   const t = TUTORIALS.find(t => t.slug === slug);
   if (slug && !t) return notFound();
   if (t) return view(`<article class="wrap narrow prose"><a class="back" href="#/tutorial">← Semua tutorial</a><h1>${t.title}</h1>${t.body}</article>`, t.title);
-  view(`<section class="wrap narrow"><h1>Tutorial</h1><ul class="packs one">${TUTORIALS.map(t => `<li><a href="#/tutorial/${t.slug}"><small>${t.group}</small><b>${t.title}</b><span>${t.desc}</span></a></li>`).join('')}</ul></section>`, 'Tutorial');
+  view(`<section class="wrap narrow"><h1>Tutorial</h1><p class="lead">Panduan singkat sebelum tes: apa yang diuji dan cara mengerjakannya.</p><ul class="packs one tutlist">${TUTORIALS.map(t => `<li><a href="#/tutorial/${t.slug}"><div><small>${t.group}</small><b>${t.title}</b><span>${t.desc}</span></div></a></li>`).join('')}</ul></section>`, 'Tutorial');
 }
 
 function notFound() { view(`<section class="wrap narrow">${mascot('mikir', 'hero-mascot')}<h1>Halaman tidak ditemukan</h1><p><a class="btn primary" href="#/">Kembali ke beranda</a></p></section>`, 'Tidak ditemukan'); }
@@ -470,7 +479,7 @@ function route() {
   cleanup(); cleanup = () => {};
   const [page = '', a, b, c, d] = location.hash.replace(/^#\/?/, '').split('/');
   if (page === 'main') return; // tautan "lewati ke isi"
-  const bank = page === 'paket' ? banks.get(a) : null;
+  const bank = page === 'paket' ? banks.get(a) : page === 'kerjakan' ? banks.get(store.get('ah-session', null)?.id) : page === 'hasil' ? banks.get(store.get('ah-result', null)?.id) : null;
   const sekolah = page === 'latihan' ? (a === 'sekolah' || !a) : bank?.category === 'sekolah';
   const zone = { '': '', bermain: 'anak', rekam: 'anak', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier' }[page] ?? (page === 'latihan' || bank
     ? (['TK', 'SD'].includes(b) || ['TK', 'SD'].includes(bank?.level) ? 'anak' : sekolah ? 'pelajar' : 'ujian') : '');
