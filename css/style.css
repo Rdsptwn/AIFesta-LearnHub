@@ -531,3 +531,46 @@ small.kuat { color: var(--ok); } small.cukup { color: #8a5d00; } small.lemah { c
 .packs span { color: var(--muted); font-size: .85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .packs i { flex: none; text-align: right; font-style: normal; font-size: .8rem; line-height: 1.4; color: var(--muted); }
 .packs i b { font-size: 1rem; color: var(--ink); }
+
+/* zona: tiap pintu punya warna dan watak sendiri */
+body { --zone: var(--primary); --font-h: "Plus Jakarta Sans", system-ui, sans-serif; }
+[data-zone=anak] { --zone: #f08a24; --r: 22px; --font-h: "Fredoka", "Plus Jakarta Sans", system-ui, sans-serif; }
+[data-zone=pelajar] { --zone: #2f55d4; }
+[data-zone=ujian] { --zone: #c2492f; --r: 10px; }
+[data-zone=karier] { --zone: #0b7a7c; --r: 12px; }
+h1, h2, .door h2 { font-family: var(--font-h); }
+body[data-zone=anak] .btn, body[data-zone=anak] .chips a { border-radius: 99px; }
+body[data-zone=anak] main { background: radial-gradient(circle at 90% -10%, color-mix(in srgb, var(--zone) 18%, transparent), transparent 40%); }
+body[data-zone] .top { border-bottom: 4px solid var(--zone); }
+body[data-zone] .chips a[aria-current], body[data-zone] .top nav a[data-on] { border-color: var(--zone); }
+body[data-zone] .chips a[aria-current] { background: var(--zone); color: #fff; }
+.top nav a[data-on] { color: var(--ink); border-bottom-color: var(--zone); }
+
+.hero2 { padding-block: 32px 8px; text-align: center; }
+.hero2 h1 { font-size: clamp(2rem, 6vw, 3.2rem); margin: 0 0 .3em; }
+.hero2 .lead { margin-inline: auto; }
+.doors { display: grid; gap: 16px; margin-block: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.door { --r: 22px; position: relative; display: flex; flex-direction: column; gap: 6px; padding: 22px 20px 18px; border-radius: 22px; background: color-mix(in srgb, var(--zone) 13%, var(--card)); border: 2px solid color-mix(in srgb, var(--zone) 45%, var(--line)); box-shadow: var(--shadow); transition: transform .18s; }
+.door:hover { transform: translateY(-4px); }
+.door h2 { margin: 0; font-size: 1.4rem; }
+.door h2 a { color: var(--ink); text-decoration: none; }
+.door h2 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.door p { margin: 0 0 8px; color: var(--muted); font-size: .94rem; }
+.door ul { list-style: none; margin: auto 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; position: relative; z-index: 1; }
+.door li a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border-radius: 99px; background: var(--card); border: 1.5px solid color-mix(in srgb, var(--zone) 40%, var(--line)); color: var(--ink); text-decoration: none; font-weight: 700; font-size: .82rem; }
+.door li a:hover { background: var(--zone); border-color: var(--zone); color: #fff; }
+.door-mascot { position: absolute; right: 10px; top: 10px; width: 60px; height: auto; }
+.door[data-zone=anak] h2, .door[data-zone=anak] p { padding-right: 64px; }
+.try-row { grid-template-columns: 1fr; align-items: start; padding-top: 8px; }
+.try-row h2 { margin-top: 0; }
+@media (min-width: 880px) { .try-row { grid-template-columns: .8fr 1.2fr; } }
+.hub { padding-top: 24px; }
+.hub h1 { border-left: 8px solid var(--zone); padding-left: 14px; }
+
+.jurgrid { display: grid; gap: 8px; margin: 12px 0; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+.jurgrid a { display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; border-radius: var(--r); border: 1.5px solid var(--line); background: var(--card); color: var(--ink); text-decoration: none; }
+.jurgrid a b { font-size: .9rem; line-height: 1.3; }
+.jurgrid a small { color: var(--muted); font-weight: 700; }
+.jurgrid a:hover { border-color: var(--zone); }
+.jurgrid a[aria-current] { background: var(--zone); border-color: var(--zone); color: #fff; }
+.jurgrid a[aria-current] small { color: inherit; }

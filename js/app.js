@@ -50,47 +50,47 @@ function view(html, title) {
   document.title = title ? `${title} · AIFesta LearnHub` : 'AIFesta LearnHub: latihan soal TK sampai tes kerja';
 }
 
-/* ---------- beranda ---------- */
+/* ---------- beranda dan pintu masuk ---------- */
+const jml = cat => list().filter(b => b.category === cat).reduce((n, b) => n + b.questions.length * !b.combine, 0);
+const door = (zone, href, judul, ket, links, extra = '') => `<article class="door" data-zone="${zone}">${extra}<h2><a href="${href}">${judul}</a></h2><p>${ket}</p><ul>${links.map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul></article>`;
 function home() {
   const total = list().reduce((n, b) => n + b.questions.length * !b.combine, 0);
   const s = loadSession();
   view(`
-  <section class="hero wrap">
-    <div>
-      <h1>Naik satu tingkat, <em>satu soal</em> tiap kali.</h1>
-      <p class="lead">${total.toLocaleString('id-ID')} soal latihan dari TK sampai kuliah, psikotes, BUMN, CPNS, TOEFL, dan tes ke luar negeri. Gratis, tanpa akun.</p>
-      <div class="row">
-        <a class="btn primary" href="#/latihan">Pilih paket latihan</a>
-        <a class="btn" href="#/cv">Buat CV ATS</a>
-      </div>
-      <div class="buddy">${mascot('hai', 'bob')}<p class="bubble">Halo, aku <b>Festi si Kancil</b>! Mau bermain dulu atau langsung latihan?</p></div>
-    </div>
-    <div class="try card" id="try" aria-live="polite"></div>
+  <section class="wrap hero2">
+    <h1>Mau belajar apa hari ini?</h1>
+    <p class="lead">${total.toLocaleString('id-ID')} soal latihan dari TK sampai tes kerja. Gratis, tanpa akun. Pilih pintunya, sisanya kami tunjukkan.</p>
   </section>
   ${s ? `<section class="wrap resume card"><p>Kamu belum selesai di <b>${esc(s.title)}</b> (${s.v.filter(x => x !== null).length}/${s.items.length} terjawab).</p><a class="btn primary" href="#/kerjakan">Lanjutkan</a></section>` : ''}
-  <section class="wrap">
-    <h2>Taman bermain TK dan SD</h2>
-    ${aktivitasLink()}
-    ${gameTiles()}
+  <section class="wrap doors" aria-label="Pilih tujuan">
+    ${door('anak', '#/bermain', 'Anak TK dan SD', 'Belajar sambil bermain: hitung, huruf, hijaiyah, doa, dan lembar kerja bergambar.', [['#/bermain', 'Taman bermain'], ['#/latihan/sekolah/TK', 'Soal TK'], ['#/latihan/sekolah/SD', 'Soal SD 1–6']], mascot('hai', 'door-mascot'))}
+    ${door('pelajar', '#/latihan/sekolah', 'Pelajar SMP, SMA, SMK', 'Soal per kelas dan jurusan, termasuk simulasi US dan UN per kurikulum.', [['#/latihan/sekolah/SMP', 'SMP'], ['#/latihan/sekolah/SMA', 'SMA (IPA, IPS, Bahasa)'], ['#/latihan/sekolah/SMK', 'SMK (10 bidang)'], ['#/latihan/sekolah/Kuliah', 'Kuliah']])}
+    ${door('ujian', '#/ujian', 'Ujian dan seleksi', 'Simulasi CPNS, PPPK, BUMN, UTBK SNBT, TOEFL, dan tes luar negeri.', [['#/latihan/cpns', 'CPNS'], ['#/latihan/pppk', 'PPPK'], ['#/latihan/bumn', 'BUMN'], ['#/latihan/utbk', 'UTBK SNBT'], ['#/latihan/toefl', 'TOEFL']])}
+    ${door('karier', '#/karier', 'Karier dan CV', 'Pembuat CV ATS, psikotes, simulator Kraepelin, dan tutorial wawancara.', [['#/cv', 'Buat CV ATS'], ['#/latihan/psikotes', 'Psikotes'], ['#/kraepelin', 'Kraepelin'], ['#/tutorial', 'Tutorial']])}
   </section>
-  <section class="wrap">
-    <h2>Mulai dari tingkatmu</h2>
-    <ol class="ladder">${LADDER.map(([a, b, h], i) => `<li style="--i:${i}"><a href="#/${h}"><b>${a}</b><span>${b}</span></a></li>`).join('')}</ol>
-    <div class="kelas">${Object.entries(KELAS).map(([l, ks]) => `<div role="group" aria-label="${namaTingkat(l)}"><b>${namaTingkat(l)}</b>${ks.map(k => `<a href="#/latihan/sekolah/${l}/${k}" aria-label="Kelas ${k}">${k}</a>`).join('')}</div>`).join('')}</div>
-  </section>
-  <section class="wrap">
-    <h2>Persiapan tes</h2>
-    <ul class="tracks">${Object.entries(CATS).filter(([k]) => k !== 'sekolah').map(([k, name]) => {
-      const bs = list().filter(b => b.category === k);
-      return `<li><a href="#/latihan/${k}" data-cat="${k}"><b>${name}</b><span>${bs.map(b => esc(b.title.replace(/^[^:]+: /, ''))).slice(0, 4).join(' · ')}</span><i>${bs.reduce((n, b) => n + b.questions.length * !b.combine, 0)} soal</i></a></li>`;
-    }).join('')}</ul>
-  </section>
-  <section class="wrap duo">
-    <a class="card promo" href="#/cv"><b>Pembuat CV ATS</b><span>Ketik datamu, lihat hasilnya langsung, unduh sebagai PDF atau Word. Ada desain kreatif juga.</span></a>
-    <a class="card promo" href="#/kraepelin"><b>Simulator Kraepelin</b><span>Latihan menjumlah angka berkolom dengan waktu, lengkap dengan grafik kecepatanmu.</span></a>
-    <a class="card promo" href="#/tutorial"><b>Tutorial</b><span>Wawancara kerja, tes gambar, alur CPNS 2026, strategi TOEFL.</span></a>
+  <section class="wrap hero try-row">
+    <div><h2>Coba satu soal dulu</h2><p class="lead">Belum yakin mulai dari mana? Jawab satu soal acak, lihat pembahasannya, lalu pilih pintu di atas.</p></div>
+    <div class="try card" id="try" aria-live="polite"></div>
   </section>`);
   tryBox();
+}
+
+function ujianHub() {
+  view(`<section class="wrap hub" data-zone="ujian"><h1>Ujian dan seleksi</h1><p class="lead">Pilih tes yang mau kamu tuju. Paket lengkap berwaktu dan berbobot seperti aslinya, ada juga latihan per bagian.</p>
+  <ul class="tracks">${['cpns', 'pppk', 'bumn', 'utbk', 'toefl', 'luar', 'psikotes'].map(k => {
+    const bs = list().filter(b => b.category === k);
+    return `<li><a href="#/latihan/${k}" data-cat="${k}"><b>${CATS[k]}</b><span>${bs.map(b => esc(b.title.replace(/^[^:]+: /, ''))).slice(0, 4).join(' · ')}</span><i>${jml(k)} soal</i></a></li>`;
+  }).join('')}</ul></section>`, 'Ujian dan seleksi');
+}
+
+function karierHub() {
+  view(`<section class="wrap hub" data-zone="karier"><h1>Karier dan CV</h1><p class="lead">Alat bantu buat melamar kerja: CV, latihan psikotes, dan tutorial dari wawancara sampai tes gambar.</p>
+  <div class="duo">
+    <a class="card promo" href="#/cv"><b>Pembuat CV ATS</b><span>Ketik datamu, lihat hasilnya langsung, unduh sebagai PDF atau Word. Ada desain kreatif juga.</span></a>
+    <a class="card promo" href="#/latihan/psikotes"><b>Latihan psikotes</b><span>${jml('psikotes')} soal: analogi, logika, deret, dan tes gambar.</span></a>
+    <a class="card promo" href="#/kraepelin"><b>Simulator Kraepelin</b><span>Menjumlah angka berkolom dengan waktu, lengkap dengan grafik kecepatan.</span></a>
+    <a class="card promo" href="#/tutorial"><b>Tutorial</b><span>Wawancara kerja, tes gambar, alur CPNS 2026, strategi TOEFL.</span></a>
+  </div></section>`, 'Karier dan CV');
 }
 
 function tryBox() {
@@ -116,12 +116,12 @@ function catalog(cat, level, kelas, jur = '') {
   const chips = [['', 'Semua'], ...Object.entries(CATS)];
   const chip = (hash, label, on) => `<a href="#/latihan/sekolah${hash}" ${on ? 'aria-current="page"' : ''}>${label}</a>`;
   view(`<section class="wrap">
-    <div class="cat-head"><h1>Paket latihan</h1>
+    <div class="cat-head"><h1>${level && cat === 'sekolah' ? `Soal ${level}${kelas ? ` kelas ${kelas}` : ''}` : cat ? CATS[cat] : 'Paket latihan'}</h1>
     <label class="search"><span class="sr">Cari paket</span><input type="search" id="find" placeholder="Cari paket, misalnya deret atau AKHLAK"></label></div>
     <nav class="chips" aria-label="Kategori">${chips.map(([k, n]) => `<a href="#/latihan${k ? '/' + k : ''}" ${k === (cat || '') ? 'aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
     ${cat === 'sekolah' ? `<nav class="chips sub" aria-label="Tingkat">${['', 'TK', 'SD', 'SMP', 'SMA', 'SMK', 'Kuliah'].map(l => chip(l ? '/' + l : '', namaTingkat(l) || 'Semua tingkat', l === (level || ''))).join('')}</nav>` : ''}
     ${cat === 'sekolah' && KELAS[level] ? `<nav class="chips sub" aria-label="Kelas">${[0, ...KELAS[level]].map(k => chip(`/${level}${k || jur ? '/' + k : ''}${jur ? '/' + encodeURIComponent(jur) : ''}`, k ? `Kelas ${k}` : 'Semua kelas', k === (kelas || 0))).join('')}</nav>` : ''}
-    ${cat === 'sekolah' && JUR[level] ? `<nav class="chips sub" aria-label="${level === 'SMK' ? 'Bidang keahlian' : 'Jurusan'}">${['', 'Umum', ...JUR[level]].map(j => chip(`/${level}${j ? `/${kelas || 0}/${encodeURIComponent(j)}` : kelas ? '/' + kelas : ''}`, j || (level === 'SMK' ? 'Semua bidang' : 'Semua jurusan'), j === jur)).join('')}</nav>` : ''}
+    ${cat === 'sekolah' && JUR[level] ? `<div class="jurgrid" role="group" aria-label="${level === 'SMK' ? 'Bidang keahlian' : 'Jurusan'}">${['', 'Umum', ...JUR[level]].map(j => { const n = list().filter(b => (GRUP[level] || [level]).includes(b.level) && (!kelas || b.kelas?.includes(kelas)) && (!j || (j === 'Umum' ? !b.jur?.length : b.jur?.includes(j)))).length; return `<a href="#/latihan/sekolah${`/${level}${j ? `/${kelas || 0}/${encodeURIComponent(j)}` : kelas ? '/' + kelas : ''}`}" ${j === jur ? 'aria-current="page"' : ''}><b>${j || (level === 'SMK' ? 'Semua bidang' : 'Semua jurusan')}</b><small>${n} paket</small></a>`; }).join('')}</div>` : ''}
     ${level === 'TK' || kelas === 1 ? aktivitasLink() : ''}
     <ul class="packs" id="packs"></ul>
   </section>`, cat ? CATS[cat] : 'Latihan');
@@ -470,10 +470,16 @@ function route() {
   cleanup(); cleanup = () => {};
   const [page = '', a, b, c, d] = location.hash.replace(/^#\/?/, '').split('/');
   if (page === 'main') return; // tautan "lewati ke isi"
-  document.querySelectorAll('[data-nav]').forEach(n => n.toggleAttribute('data-on', n.dataset.nav === page));
+  const bank = page === 'paket' ? banks.get(a) : null;
+  const sekolah = page === 'latihan' ? (a === 'sekolah' || !a) : bank?.category === 'sekolah';
+  const zone = { '': '', bermain: 'anak', rekam: 'anak', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier' }[page] ?? (page === 'latihan' || bank
+    ? (['TK', 'SD'].includes(b) || ['TK', 'SD'].includes(bank?.level) ? 'anak' : sekolah ? 'pelajar' : 'ujian') : '');
+  document.body.dataset.zone = zone;
+  const navKey = { bermain: 'bermain', rekam: 'bermain', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier', riwayat: 'riwayat' }[page] ?? (zone === 'anak' ? 'bermain' : { pelajar: 'belajar', ujian: 'ujian' }[zone] || '');
+  document.querySelectorAll('[data-nav]').forEach(n => n.toggleAttribute('data-on', n.dataset.nav === navKey));
   const pages = {
     '': home, latihan: () => catalog(CATS[a] ? a : '', b, +c || 0, decodeURIComponent(d || '')), paket: () => pack(a), kerjakan: runner, hasil: resultPage,
-    riwayat: historyPage, peringkat: () => rankPage(a), tutorial: () => tutorials(a),
+    ujian: ujianHub, karier: karierHub, riwayat: historyPage, peringkat: () => rankPage(a), tutorial: () => tutorials(a),
     cv: () => { document.title = 'Pembuat CV ATS · AIFesta LearnHub'; cleanup = cvPage(main) || cleanup; },
     bermain: () => {
       if (a === 'lembar') {
