@@ -1,0 +1,92 @@
+{
+ "id": "smk-rpl",
+ "title": "SMK Rekayasa Perangkat Lunak (RPL) (43 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Teknologi Informasi"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "RPL: algoritma, pemrograman dasar, OOP, basis data SQL, pemrograman web, UML dan SDLC, serta Git dan pengujian perangkat lunak. Soal latihan orisinal: Algoritma dan logika pemrograman, Pemrograman dasar (Python), Pemrograman berorientasi objek (OOP), Basis data dan SQL, Pemrograman web, UML dan siklus pengembangan perangkat lunak (SDLC), Git dan pengujian perangkat lunak.",
+ "minutes": 56,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Algoritma dan logika pemrograman",
+   0
+  ],
+  [
+   "Pemrograman dasar (Python)",
+   6
+  ],
+  [
+   "Pemrograman berorientasi objek (OOP)",
+   12
+  ],
+  [
+   "Basis data dan SQL",
+   18
+  ],
+  [
+   "Pemrograman web",
+   24
+  ],
+  [
+   "UML dan siklus pengembangan perangkat lunak (SDLC)",
+   31
+  ],
+  [
+   "Git dan pengujian perangkat lunak",
+   37
+  ]
+ ],
+ "questions": [
+  {"q": "Pada diagram alir (flowchart), simbol belah ketupat dipakai untuk...", "o": ["proses perhitungan", "input atau output data", "awal dan akhir program", "percabangan atau keputusan"], "a": 3, "e": "Belah ketupat menandakan kondisi dengan dua cabang ya atau tidak."},
+  {"q": "Perhatikan pseudocode: jumlah = 0; untuk i dari 1 sampai 5: jumlah = jumlah + i. Nilai akhir jumlah adalah...", "o": ["21", "15", "5", "10"], "a": 1, "e": "1 + 2 + 3 + 4 + 5 = 15."},
+  {"q": "Hasil dari 17 mod 5 adalah...", "o": ["12", "3,4", "2", "3"], "a": 2, "e": "17 dibagi 5 bersisa 2 sehingga 17 mod 5 = 2."},
+  {"q": "Struktur data yang mengambil elemen dengan prinsip LIFO (last in first out) adalah...", "o": ["stack", "array terurut", "linked list tunggal", "queue"], "a": 0, "e": "Stack mengeluarkan elemen yang terakhir dimasukkan terlebih dahulu."},
+  {"q": "Hasil dari bubble sort satu putaran pertama (naik) pada data [5, 2, 4, 1] adalah...", "o": ["[5, 4, 2, 1]", "[1, 2, 4, 5]", "[2, 4, 1, 5]", "[2, 5, 4, 1]"], "a": 2, "e": "Elemen terbesar 5 bergeser ke ujung kanan melalui pertukaran berturut-turut: 2,4,1,5."},
+  {"q": "Pencarian biner (binary search) hanya dapat dipakai jika data...", "o": ["berjumlah genap", "sudah terurut", "disimpan di file", "bertipe string"], "a": 1, "e": "Binary search membagi dua rentang berdasarkan perbandingan sehingga data harus terurut."},
+  {"q": "Fungsi input() pada Python 3 selalu mengembalikan data bertipe...", "o": ["string", "float", "boolean", "integer"], "a": 0, "e": "input() membaca teks sehingga angka perlu dikonversi dengan int() atau float()."},
+  {"q": "Hasil dari ekspresi 7 // 2 pada Python adalah...", "o": ["1", "3.5", "4", "3"], "a": 3, "e": "Operator // adalah pembagian bulat sehingga hasilnya 3."},
+  {"q": "Perintah for i in range(2, 10, 3): print(i) akan mencetak nilai...", "o": ["3, 6, 9", "2, 3, 4", "2, 5, 8", "2, 5, 8, 10"], "a": 2, "e": "Mulai dari 2 dengan langkah 3 sampai kurang dari 10 menghasilkan 2, 5, 8."},
+  {"q": "Program berjalan tanpa pesan kesalahan tetapi hasil perhitungannya keliru. Jenis kesalahan ini disebut...", "o": ["logic error", "runtime exception selalu", "compile error", "syntax error"], "a": 0, "e": "Logic error berasal dari kesalahan alur atau rumus, bukan dari penulisan kode."},
+  {"q": "Jika x = [1, 2, 3] lalu dijalankan x.append(4), maka len(x) bernilai...", "o": ["3", "4", "5", "2"], "a": 1, "e": "append menambah satu elemen sehingga panjang list menjadi 4."},
+  {"q": "Kegunaan pernyataan return di dalam sebuah fungsi adalah...", "o": ["mencetak nilai ke layar", "mengulang fungsi", "menghapus variabel lokal", "mengembalikan nilai ke pemanggil dan mengakhiri fungsi"], "a": 3, "e": "return mengirim hasil ke tempat fungsi dipanggil lalu keluar dari fungsi."},
+  {"q": "Cetak biru yang mendefinisikan atribut dan method dari objek disebut...", "o": ["class", "variabel", "instance", "library"], "a": 0, "e": "Class adalah template, sedangkan objek adalah wujud (instance) dari class."},
+  {"q": "Menyembunyikan data internal objek dan hanya membukanya lewat method disebut...", "o": ["polimorfisme", "enkapsulasi", "pewarisan", "iterasi"], "a": 1, "e": "Enkapsulasi melindungi atribut dari akses langsung di luar class."},
+  {"q": "Class Mobil menurunkan sifat dari class Kendaraan. Konsep OOP yang dipakai adalah...", "o": ["encapsulation saja", "polymorphism saja", "inheritance (pewarisan)", "overloading"], "a": 2, "e": "Subclass mewarisi atribut dan method dari superclass."},
+  {"q": "Method pada class turunan yang menulis ulang method bernama sama milik class induk disebut...", "o": ["casting", "encapsulation", "overloading", "overriding"], "a": 3, "e": "Overriding mengganti perilaku method induk dengan versi baru pada subclass."},
+  {"q": "Pada Python, method khusus yang otomatis dijalankan ketika objek dibuat adalah...", "o": ["__call__", "__del__", "__str__", "__init__"], "a": 3, "e": "__init__ berperan sebagai konstruktor untuk inisialisasi atribut."},
+  {"q": "Kemampuan objek berbeda merespons pemanggilan method yang sama dengan cara berbeda disebut...", "o": ["enkapsulasi", "rekursi", "polimorfisme", "abstraksi"], "a": 2, "e": "Polimorfisme memungkinkan satu nama method berperilaku sesuai tipe objeknya."},
+  {"q": "Kolom yang nilainya unik dan mengidentifikasi tiap baris dalam tabel disebut...", "o": ["index kosong", "primary key", "alias", "foreign key"], "a": 1, "e": "Primary key tidak boleh duplikat maupun NULL."},
+  {"q": "Perintah SQL untuk menampilkan data siswa yang namanya diawali huruf A adalah...", "o": ["SELECT * FROM siswa WHERE nama LIKE 'A%';", "SELECT * FROM siswa HAVING A;", "SELECT nama FROM siswa ORDER BY 'A';", "SELECT * FROM siswa WHERE nama = 'A%';"], "a": 0, "e": "LIKE dengan wildcard % mencocokkan awalan huruf A."},
+  {"q": "Perintah DELETE FROM siswa; tanpa klausa WHERE akan...", "o": ["menghapus seluruh baris pada tabel siswa", "tidak melakukan apa pun", "menghapus satu baris pertama", "menghapus tabel beserta strukturnya"], "a": 0, "e": "Tanpa WHERE, semua baris terhapus, tetapi struktur tabel tetap ada."},
+  {"q": "Klausa yang dipakai untuk menggabungkan baris dari dua tabel berdasarkan kolom yang berelasi adalah...", "o": ["LIMIT", "JOIN", "UNION ALL saja", "DISTINCT"], "a": 1, "e": "JOIN menghubungkan tabel melalui foreign key atau kolom berelasi."},
+  {"q": "Untuk menghitung jumlah siswa di setiap kelas digunakan perintah...", "o": ["SELECT COUNT(kelas) FROM siswa ORDER BY kelas;", "SELECT kelas FROM siswa COUNT;", "SELECT SUM(*) FROM siswa WHERE kelas;", "SELECT kelas, COUNT(*) FROM siswa GROUP BY kelas;"], "a": 3, "e": "GROUP BY mengelompokkan data dan COUNT menghitung baris tiap kelompok."},
+  {"q": "Pernyataan DDL yang menghapus tabel beserta seluruh strukturnya dari basis data adalah...", "o": ["UPDATE TABLE", "TRUNCATE ROW", "DROP TABLE", "DELETE FROM"], "a": 2, "e": "DROP TABLE menghilangkan tabel secara keseluruhan, sedangkan DELETE hanya baris."},
+  {"q": "Tag HTML untuk membuat tautan ke halaman lain adalah...", "o": ["<a href=\"...\">", "<img href=\"...\">", "<url>", "<link src=\"...\">"], "a": 0, "e": "Elemen anchor <a> dengan atribut href membuat hyperlink."},
+  {"q": "Selector CSS untuk elemen yang memiliki class bernama menu adalah...", "o": ["*menu", "#menu", "menu()", ".menu"], "a": 3, "e": "Titik di depan nama menandai selector class; tanda # untuk id."},
+  {"q": "Di JavaScript, hasil dari 5 === \"5\" adalah...", "o": ["true", "false", "undefined", "error"], "a": 1, "e": "Operator === membandingkan nilai sekaligus tipe sehingga angka dan string berbeda."},
+  {"q": "Variabel dalam PHP selalu diawali dengan simbol...", "o": ["@", "#", "$", "&"], "a": 2, "e": "Contoh variabel PHP: $nama."},
+  {"q": "Data form yang dikirim dengan method POST pada PHP dibaca melalui...", "o": ["$_GET", "$_POST", "$_FILES saja", "$_SERVER['url']"], "a": 1, "e": "Superglobal $_POST menampung data yang dikirim dengan metode POST."},
+  {"q": "Pada method GET, data form dikirim melalui...", "o": ["cookie terenkripsi", "badan permintaan tersembunyi", "URL sebagai query string", "file sementara di server"], "a": 2, "e": "GET menempelkan parameter di URL sehingga tidak cocok untuk data sensitif."},
+  {"q": "Aturan CSS @media (max-width: 600px) { ... } dipakai untuk...", "o": ["mengatur tampilan responsif pada layar sempit", "memuat font eksternal", "memutar video", "membuat animasi basis data"], "a": 0, "e": "Media query menerapkan gaya tertentu sesuai ukuran viewport."},
+  {"q": "Diagram UML yang menggambarkan interaksi aktor dengan fungsi sistem adalah...", "o": ["deployment diagram", "class diagram", "state diagram", "use case diagram"], "a": 3, "e": "Use case diagram menunjukkan aktor dan fitur yang dapat mereka gunakan."},
+  {"q": "Diagram UML yang menggambarkan struktur class beserta atribut, method, dan relasinya adalah...", "o": ["activity diagram", "class diagram", "use case diagram", "sequence diagram"], "a": 1, "e": "Class diagram memodelkan struktur statis sistem."},
+  {"q": "Urutan tahap pada model waterfall yang benar adalah...", "o": ["analisis kebutuhan, desain, implementasi, pengujian, pemeliharaan", "desain, pengujian, analisis, implementasi, pemeliharaan", "implementasi, desain, analisis, pengujian, pemeliharaan", "pemeliharaan, desain, implementasi, analisis, pengujian"], "a": 0, "e": "Waterfall berjalan berurutan dari kebutuhan hingga pemeliharaan."},
+  {"q": "Keunggulan pendekatan Agile dibanding waterfall adalah...", "o": ["dokumentasi tidak pernah dibuat", "pengujian dilakukan hanya di akhir", "pelanggan tidak dilibatkan", "pengembangan dilakukan bertahap dan mudah menyesuaikan perubahan kebutuhan"], "a": 3, "e": "Agile memakai iterasi pendek dengan umpan balik pelanggan."},
+  {"q": "Diagram UML yang menekankan urutan pesan antar objek menurut waktu adalah...", "o": ["class diagram", "component diagram", "sequence diagram", "package diagram"], "a": 2, "e": "Sequence diagram menampilkan lifeline objek dan pesan bertahap."},
+  {"q": "Dokumen yang memuat daftar kebutuhan fungsional dan non-fungsional sistem disebut...", "o": ["ERD", "buku manual pengguna", "flowchart saja", "SRS (Software Requirements Specification)"], "a": 3, "e": "SRS merinci apa yang harus dilakukan perangkat lunak."},
+  {"q": "Perintah Git untuk mengunduh salinan repositori dari remote server ke komputer adalah...", "o": ["git clone", "git init", "git branch", "git commit"], "a": 0, "e": "git clone menyalin repositori beserta riwayatnya."},
+  {"q": "Urutan perintah Git yang benar untuk menyimpan perubahan lokal lalu mengirimkannya ke remote adalah...", "o": ["git init, git pull, git add", "git add, git commit, git push", "git push, git add, git commit", "git commit, git clone, git push"], "a": 1, "e": "Perubahan di-stage, di-commit, lalu di-push ke remote."},
+  {"q": "Tujuan membuat branch baru dalam Git adalah...", "o": ["menggandakan server", "menghapus riwayat commit", "mengembangkan fitur terpisah tanpa mengganggu kode utama", "mempercepat internet"], "a": 2, "e": "Branch memungkinkan kerja paralel yang kemudian digabung dengan merge."},
+  {"q": "Pengujian yang memeriksa fungsi tanpa melihat kode sumber, hanya masukan dan keluaran, disebut...", "o": ["black box testing", "white box testing", "unit refactoring", "code review"], "a": 0, "e": "Black box menguji perilaku dari sudut pandang pengguna."},
+  {"q": "Pengujian terhadap bagian terkecil program, misalnya satu fungsi, disebut...", "o": ["system testing", "stress testing", "acceptance testing", "unit testing"], "a": 3, "e": "Unit test memeriksa fungsi atau method secara terpisah."},
+  {"q": "Pengujian ulang setelah perubahan kode untuk memastikan fitur lama tidak rusak disebut...", "o": ["load testing", "usability survey", "regression testing", "alpha testing saja"], "a": 2, "e": "Regression testing memastikan perubahan baru tidak merusak fungsi yang sudah ada."}
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "sma-ips-mat-10",
+ "title": "SMA Matematika Umum kelas 10 (31 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  10
+ ],
+ "desc": "Matematika wajib untuk jurusan IPS: eksponen, fungsi kuadrat, SPLTV, trigonometri, barisan, program linear, matriks, statistika, peluang, limit, dan turunan. Soal latihan orisinal: Eksponen, Logaritma, Persamaan dan fungsi kuadrat, Sistem persamaan linear tiga variabel, Trigonometri dasar.",
+ "minutes": 40,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Eksponen",
+   0
+  ],
+  [
+   "Logaritma",
+   6
+  ],
+  [
+   "Persamaan dan fungsi kuadrat",
+   12
+  ],
+  [
+   "Sistem persamaan linear tiga variabel",
+   19
+  ],
+  [
+   "Trigonometri dasar",
+   24
+  ]
+ ],
+ "questions": [
+  {"q": "Bentuk sederhana dari (2⁴ × 2³) : 2⁵ adalah...", "o": ["8", "2", "4", "16"], "a": 2, "e": "Pangkat dijumlah lalu dikurangi: 4 + 3 - 5 = 2 sehingga 2² = 4."},
+  {"q": "Bentuk sederhana dari (3x²y)³ adalah...", "o": ["27x⁵y³", "3x⁶y³", "9x⁵y³", "27x⁶y³"], "a": 3, "e": "Setiap faktor dipangkatkan 3: 3³ = 27, (x²)³ = x⁶, y³."},
+  {"q": "Nilai dari 8^(2/3) adalah...", "o": ["12", "4", "2", "16"], "a": 1, "e": "8^(2/3) = (∛8)² = 2² = 4."},
+  {"q": "Nilai x yang memenuhi 2^(x+1) = 32 adalah...", "o": ["4", "16", "3", "5"], "a": 0, "e": "32 = 2⁵ sehingga x + 1 = 5 dan x = 4."},
+  {"q": "Bentuk rasional dari 6/√3 adalah...", "o": ["2√3", "3√2", "2√6", "6√3"], "a": 0, "e": "Kalikan dengan √3/√3: 6√3/3 = 2√3."},
+  {"q": "Suatu koloni bakteri berjumlah 100 dan menjadi dua kali lipat setiap jam. Jumlah bakteri setelah 5 jam adalah...", "o": ["1.000", "500", "1.600", "3.200"], "a": 3, "e": "100 × 2⁵ = 100 × 32 = 3.200."},
+  {"q": "Nilai ³log 27 adalah...", "o": ["27", "3", "9", "1/3"], "a": 1, "e": "3³ = 27 sehingga ³log 27 = 3."},
+  {"q": "Hasil dari ²log 48 - ²log 3 adalah...", "o": ["16", "45", "4", "3"], "a": 2, "e": "²log 48 - ²log 3 = ²log 16 = 4."},
+  {"q": "Nilai ⁴log 8 adalah...", "o": ["3/2", "2/3", "2", "1/2"], "a": 0, "e": "⁴log 8 = ²log 8 / ²log 4 = 3/2."},
+  {"q": "Diketahui log 2 = 0,3. Nilai log 40 adalah...", "o": ["4,3", "0,6", "1,2", "1,6"], "a": 3, "e": "log 40 = log 4 + log 10 = 2(0,3) + 1 = 1,6."},
+  {"q": "Nilai x yang memenuhi ²log (x - 1) = 3 adalah...", "o": ["8", "9", "10", "7"], "a": 1, "e": "x - 1 = 2³ = 8 sehingga x = 9."},
+  {"q": "Nilai x yang memenuhi ³log x = -2 adalah...", "o": ["-6", "9", "1/9", "-9"], "a": 2, "e": "x = 3⁻² = 1/9."},
+  {"q": "Akar-akar persamaan x² - 5x - 14 = 0 adalah...", "o": ["7 dan -2", "-7 dan 2", "14 dan -1", "7 dan 2"], "a": 0, "e": "(x - 7)(x + 2) = 0 sehingga x = 7 atau x = -2."},
+  {"q": "Jumlah akar-akar persamaan 2x² - 3x - 5 = 0 adalah...", "o": ["-5/2", "-3/2", "5/2", "3/2"], "a": 3, "e": "Jumlah akar = -b/a = 3/2."},
+  {"q": "Persamaan x² + 6x + k = 0 mempunyai dua akar kembar. Nilai k adalah...", "o": ["36", "9", "-9", "6"], "a": 1, "e": "Akar kembar berarti D = 0: 36 - 4k = 0 sehingga k = 9."},
+  {"q": "Persamaan kuadrat yang akar-akarnya 2 dan -3 adalah...", "o": ["x² + x + 6 = 0", "x² - x - 6 = 0", "x² + x - 6 = 0", "x² - 5x - 6 = 0"], "a": 2, "e": "Jumlah akar -1 dan hasil kali -6 sehingga x² - (-1)x + (-6) = 0."},
+  {"q": "Nilai minimum fungsi f(x) = x² - 6x + 8 adalah...", "o": ["3", "-1", "8", "1"], "a": 1, "e": "Sumbu simetri x = 3 dan f(3) = 9 - 18 + 8 = -1."},
+  {"q": "Keliling sebuah persegi panjang 28 cm dan luasnya 48 cm². Panjang sisi yang terpanjang adalah...", "o": ["6 cm", "12 cm", "7 cm", "8 cm"], "a": 3, "e": "p + l = 14 dan pl = 48 sehingga x² - 14x + 48 = 0 dengan akar 6 dan 8."},
+  {"q": "Tinggi sebuah bola yang dilempar ke atas dinyatakan h(t) = 20t - 5t² (h dalam meter, t dalam detik). Tinggi maksimumnya adalah...", "o": ["10 m", "15 m", "20 m", "40 m"], "a": 2, "e": "Maksimum saat t = 2 sehingga h = 40 - 20 = 20 m."},
+  {"q": "Dari x + y + z = 6, x - y + z = 2, dan x + y - z = 0, nilai z adalah...", "o": ["3", "6", "2", "1"], "a": 0, "e": "Eliminasi: x + y = 3 sehingga z = 3, lalu y = 2 dan x = 1."},
+  {"q": "Tiga pensil dan dua buku berharga Rp13.000, sedangkan dua pensil dan satu buku berharga Rp8.000. Harga satu pensil ditambah satu buku adalah...", "o": ["Rp5.000", "Rp4.000", "Rp6.000", "Rp3.000"], "a": 0, "e": "Pensil Rp3.000 dan buku Rp2.000 sehingga jumlahnya Rp5.000."},
+  {"q": "Satu kg apel, jeruk, dan mangga berharga Rp60.000 bila dibeli masing-masing 1 kg. Membeli 2 kg apel, 1 kg jeruk, 1 kg mangga seharga Rp80.000, dan 1 kg apel, 2 kg jeruk, 1 kg mangga seharga Rp75.000. Harga 1 kg mangga adalah...", "o": ["Rp30.000", "Rp20.000", "Rp25.000", "Rp15.000"], "a": 2, "e": "Apel Rp20.000, jeruk Rp15.000, sehingga mangga = 60.000 - 35.000 = Rp25.000."},
+  {"q": "Dari sistem 2x + 3y = 12 dan x - y = 1, nilai x adalah...", "o": ["1", "5", "2", "3"], "a": 3, "e": "x = y + 1 sehingga 2y + 2 + 3y = 12, y = 2, x = 3."},
+  {"q": "Agar suatu sistem persamaan linear dengan tiga variabel mempunyai penyelesaian tunggal, dibutuhkan paling sedikit...", "o": ["satu persamaan", "tiga persamaan yang saling bebas", "dua persamaan", "empat persamaan yang sama"], "a": 1, "e": "Banyak persamaan bebas harus sama dengan banyak variabel."},
+  {"q": "Nilai sin 60° + cos 30° adalah...", "o": ["√3", "2", "√3/2", "1"], "a": 0, "e": "Keduanya bernilai √3/2 sehingga jumlahnya √3."},
+  {"q": "Pada segitiga siku-siku dengan sisi 5, 12, dan sisi miring 13, nilai cos dari sudut yang diapit sisi 5 dan sisi miring adalah...", "o": ["13/5", "5/12", "5/13", "12/13"], "a": 2, "e": "cos = sisi samping / sisi miring = 5/13."},
+  {"q": "Sebuah tangga 6 m bersandar pada dinding dan membentuk sudut 30° dengan tanah. Tinggi dinding yang dicapai tangga adalah...", "o": ["6 m", "3 m", "3√3 m", "12 m"], "a": 1, "e": "Tinggi = 6 sin 30° = 3 m."},
+  {"q": "Sudut 135° jika dinyatakan dalam radian adalah...", "o": ["π/4", "2π/3", "5π/6", "3π/4"], "a": 3, "e": "135 × π/180 = 3π/4."},
+  {"q": "Dari jarak 20 m, sudut elevasi puncak menara 45° (tinggi mata diabaikan). Tinggi menara adalah...", "o": ["10 m", "40 m", "20 m", "20√3 m"], "a": 2, "e": "tan 45° = 1 sehingga tinggi = 20 m."},
+  {"q": "Jika sin θ = 3/5 dengan θ sudut lancip, maka tan θ adalah...", "o": ["3/4", "3/5", "4/3", "4/5"], "a": 0, "e": "Sisi samping = 4 sehingga tan θ = 3/4."},
+  {"q": "Nilai sin 150° adalah...", "o": ["-√3/2", "1/2", "-1/2", "√3/2"], "a": 1, "e": "sin 150° = sin (180° - 30°) = sin 30° = 1/2."}
+ ]
+}

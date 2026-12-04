@@ -1,0 +1,72 @@
+{
+ "id": "sma-ppkn-10",
+ "title": "SMA PPKn kelas 10 (31 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA",
+  "IPS",
+  "Bahasa"
+ ],
+ "kelas": [
+  10
+ ],
+ "desc": "Pendidikan Pancasila dan Kewarganegaraan: Pancasila, UUD 1945, HAM, bela negara, demokrasi, hukum, integrasi nasional, wawasan nusantara, dan ketahanan nasional. Soal latihan orisinal: Pancasila, UUD 1945 dan konstitusi, Hak asasi manusia, Bhinneka Tunggal Ika dan keberagaman, Bela negara.",
+ "minutes": 40,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Pancasila",
+   0
+  ],
+  [
+   "UUD 1945 dan konstitusi",
+   7
+  ],
+  [
+   "Hak asasi manusia",
+   14
+  ],
+  [
+   "Bhinneka Tunggal Ika dan keberagaman",
+   20
+  ],
+  [
+   "Bela negara",
+   26
+  ]
+ ],
+ "questions": [
+  {"q": "Pidato Ir. Soekarno tentang rumusan dasar negara yang kemudian diperingati sebagai Hari Lahir Pancasila disampaikan pada sidang BPUPKI tanggal...", "o": ["1 Juni 1945", "22 Juni 1945", "18 Agustus 1945", "17 Agustus 1945"], "a": 0, "e": "Pada 1 Juni 1945 Soekarno mengemukakan lima dasar negara dan menamainya Pancasila."},
+  {"q": "Panitia Sembilan menghasilkan rancangan pembukaan konstitusi yang dikenal sebagai...", "o": ["Supersemar", "Piagam Jakarta", "Proklamasi Kemerdekaan", "Dekret Presiden"], "a": 1, "e": "Piagam Jakarta disusun 22 Juni 1945 oleh Panitia Sembilan."},
+  {"q": "Rumusan Pancasila yang sah dan berlaku sekarang terdapat dalam...", "o": ["Pasal 1 UUD 1945", "Piagam Jakarta", "alinea pertama Pembukaan UUD 1945", "alinea keempat Pembukaan UUD 1945"], "a": 3, "e": "Pancasila tercantum dalam alinea keempat Pembukaan UUD 1945 dan ditetapkan PPKI 18 Agustus 1945."},
+  {"q": "Lambang bintang pada perisai Garuda Pancasila melambangkan sila...", "o": ["Kemanusiaan yang adil dan beradab", "Persatuan Indonesia", "Ketuhanan Yang Maha Esa", "Keadilan sosial bagi seluruh rakyat Indonesia"], "a": 2, "e": "Bintang bersudut lima melambangkan sila pertama."},
+  {"q": "Pohon beringin pada lambang Garuda Pancasila melambangkan sila...", "o": ["Persatuan Indonesia", "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan", "Ketuhanan Yang Maha Esa", "Kemanusiaan yang adil dan beradab"], "a": 0, "e": "Pohon beringin menaungi dan melambangkan persatuan."},
+  {"q": "Pancasila sebagai dasar negara berarti Pancasila merupakan...", "o": ["hukum yang hanya berlaku bagi pegawai negeri", "sumber dari segala sumber hukum negara", "peraturan daerah", "aturan teknis penyelenggaraan pemilu"], "a": 1, "e": "Semua peraturan perundang-undangan harus bersumber dan tidak bertentangan dengan Pancasila."},
+  {"q": "Perilaku yang mencerminkan pengamalan sila kedua Pancasila adalah...", "o": ["mengikuti pemilu dengan jujur", "memaksakan pendapat dalam rapat", "menjalankan ibadah sesuai keyakinan", "membantu korban bencana tanpa membedakan suku dan agama"], "a": 3, "e": "Sila kedua menekankan penghargaan terhadap martabat manusia tanpa diskriminasi."},
+  {"q": "Undang-Undang Dasar 1945 disahkan oleh PPKI pada tanggal...", "o": ["17 Agustus 1945", "22 Juni 1945", "18 Agustus 1945", "1 Juni 1945"], "a": 2, "e": "PPKI mengesahkan UUD 1945 sehari setelah proklamasi kemerdekaan."},
+  {"q": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar tercantum dalam...", "o": ["Pasal 33 UUD 1945", "Pasal 1 ayat (3) UUD 1945", "Pasal 1 ayat (2) UUD 1945", "Pasal 27 ayat (1) UUD 1945"], "a": 2, "e": "Pasal 1 ayat (2) menegaskan kedaulatan rakyat."},
+  {"q": "Ketentuan bahwa Negara Indonesia adalah negara hukum tercantum dalam...", "o": ["Pasal 29 UUD 1945", "Pasal 31 UUD 1945", "Pasal 1 ayat (2) UUD 1945", "Pasal 1 ayat (3) UUD 1945"], "a": 3, "e": "Pasal 1 ayat (3): Negara Indonesia adalah negara hukum."},
+  {"q": "Perubahan (amandemen) UUD 1945 dilakukan oleh...", "o": ["Presiden", "Majelis Permusyawaratan Rakyat", "Mahkamah Konstitusi", "Dewan Perwakilan Rakyat saja"], "a": 1, "e": "Menurut Pasal 37, MPR berwenang mengubah UUD."},
+  {"q": "Pasal 27 ayat (1) UUD 1945 menegaskan bahwa...", "o": ["segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan", "kemerdekaan berserikat dijamin", "fakir miskin dipelihara negara", "setiap orang berhak memeluk agama"], "a": 0, "e": "Ketentuan ini memuat asas persamaan kedudukan warga negara."},
+  {"q": "Urutan hierarki peraturan perundang-undangan dari yang tertinggi ke terendah yang benar adalah...", "o": ["Peraturan Presiden, Peraturan Pemerintah, Undang-Undang, UUD 1945", "Undang-Undang, UUD 1945, Peraturan Presiden, Peraturan Pemerintah", "Peraturan Pemerintah, UUD 1945, Undang-Undang, Peraturan Presiden", "UUD 1945, Undang-Undang, Peraturan Pemerintah, Peraturan Presiden"], "a": 3, "e": "UUD 1945 berada di puncak hierarki, disusul undang-undang, peraturan pemerintah, dan peraturan presiden."},
+  {"q": "Fungsi utama konstitusi dalam negara demokrasi adalah...", "o": ["membatasi kekuasaan penguasa dan menjamin hak warga negara", "menentukan harga barang", "mengatur urusan pribadi warga", "memberi kekuasaan tanpa batas kepada pemerintah"], "a": 0, "e": "Konstitusi membatasi kekuasaan agar tidak sewenang-wenang."},
+  {"q": "Hak asasi manusia adalah hak yang dimiliki manusia sejak lahir karena...", "o": ["diberikan oleh pemerintah", "ia adalah manusia sebagai anugerah Tuhan", "ditentukan oleh jabatan", "diperoleh dari pendidikan"], "a": 1, "e": "HAM melekat pada hakikat manusia dan tidak diberikan oleh negara."},
+  {"q": "Deklarasi Universal Hak Asasi Manusia diterima Perserikatan Bangsa-Bangsa pada tanggal...", "o": ["17 Agustus 1945", "1 Januari 1950", "10 Desember 1948", "24 Oktober 1945"], "a": 2, "e": "Tanggal tersebut diperingati sebagai Hari HAM Sedunia."},
+  {"q": "Ketentuan HAM dalam UUD 1945 hasil amandemen diatur terutama dalam...", "o": ["Pasal 28A sampai 28J", "Pasal 33 sampai 34", "Pasal 30 sampai 31", "Pasal 1 sampai 5"], "a": 0, "e": "Bab XA UUD 1945 memuat pasal-pasal HAM."},
+  {"q": "Hak yang tidak dapat dikurangi dalam keadaan apa pun menurut Pasal 28I ayat (1) adalah...", "o": ["hak memperoleh kerja tertentu", "hak mendapat subsidi", "hak memilih tempat wisata", "hak untuk hidup"], "a": 3, "e": "Hak hidup termasuk hak yang tidak dapat dikurangi."},
+  {"q": "Lembaga di Indonesia yang bertugas memajukan penghormatan dan penegakan HAM adalah...", "o": ["Badan Pemeriksa Keuangan", "Komisi Pemilihan Umum", "Komisi Nasional Hak Asasi Manusia", "Mahkamah Konstitusi"], "a": 2, "e": "Komnas HAM menjalankan pengkajian, penelitian, penyuluhan, dan pemantauan HAM."},
+  {"q": "Menurut Pasal 28J UUD 1945, setiap orang dalam menjalankan haknya wajib...", "o": ["menghindari kewajiban hukum", "menghormati hak asasi orang lain dan tunduk pada pembatasan yang ditetapkan undang-undang", "menuntut hak tanpa batas", "mengutamakan kepentingan pribadi"], "a": 1, "e": "Hak dan kewajiban asasi berjalan seimbang."},
+  {"q": "Semboyan Bhinneka Tunggal Ika diambil dari kitab Sutasoma karya...", "o": ["Mpu Tantular", "Mpu Prapanca", "Mpu Sindok", "Mpu Gandring"], "a": 0, "e": "Mpu Tantular menulis kitab Sutasoma pada masa Majapahit."},
+  {"q": "Arti Bhinneka Tunggal Ika adalah...", "o": ["bersatu kita teguh", "gotong royong membangun negeri", "satu nusa satu bangsa", "berbeda-beda tetapi tetap satu"], "a": 3, "e": "Frasa itu menegaskan kesatuan dalam keberagaman."},
+  {"q": "Sikap menganggap suku atau budaya sendiri paling unggul dan merendahkan budaya lain disebut...", "o": ["multikulturalisme", "etnosentrisme", "asimilasi", "toleransi"], "a": 1, "e": "Etnosentrisme adalah penilaian budaya lain berdasarkan ukuran budaya sendiri."},
+  {"q": "Pemuda dari berbagai daerah mengikrarkan satu tanah air, satu bangsa, dan menjunjung bahasa persatuan pada...", "o": ["Sidang BPUPKI 1945", "Konferensi Asia Afrika 1955", "Sumpah Pemuda 28 Oktober 1928", "Proklamasi 17 Agustus 1945"], "a": 2, "e": "Sumpah Pemuda 1928 menjadi tonggak persatuan bangsa."},
+  {"q": "Contoh sikap toleransi dalam masyarakat majemuk adalah...", "o": ["menolak berteman dengan suku lain", "mengejek logat daerah lain", "memaksakan adat sendiri", "menghargai perbedaan cara beribadah tetangga"], "a": 3, "e": "Toleransi berarti menghormati perbedaan tanpa memaksakan kehendak."},
+  {"q": "Faktor yang menyebabkan Indonesia memiliki masyarakat majemuk adalah...", "o": ["tidak adanya hubungan antardaerah", "satu agama di seluruh wilayah", "wilayah berupa kepulauan yang luas dengan banyak suku dan budaya", "seluruh penduduk berasal dari satu suku"], "a": 2, "e": "Letak geografis kepulauan dan sejarah migrasi melahirkan keberagaman."},
+  {"q": "Hak dan kewajiban warga negara ikut serta dalam pembelaan negara tercantum dalam...", "o": ["Pasal 27 ayat (1) UUD 1945", "Pasal 27 ayat (3) UUD 1945", "Pasal 33 ayat (1) UUD 1945", "Pasal 31 ayat (1) UUD 1945"], "a": 1, "e": "Pasal 27 ayat (3): setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara."},
+  {"q": "Sistem pertahanan dan keamanan negara Indonesia adalah...", "o": ["sistem pertahanan dan keamanan rakyat semesta", "sistem keamanan polisi saja", "sistem pertahanan militer murni", "sistem pertahanan pasif"], "a": 0, "e": "Sishankamrata melibatkan seluruh warga, wilayah, dan sumber daya nasional."},
+  {"q": "Kekuatan utama dalam sistem pertahanan dan keamanan rakyat semesta adalah...", "o": ["pegawai negeri sipil", "pelajar", "organisasi massa", "TNI dan Polri"], "a": 3, "e": "Rakyat menjadi kekuatan pendukung."},
+  {"q": "Contoh bela negara nonmiliter yang dapat dilakukan pelajar adalah...", "o": ["belajar sungguh-sungguh dan menaati aturan", "membentuk kelompok bersenjata", "menolak membayar iuran sekolah", "memanggul senjata"], "a": 0, "e": "Belajar dan berprestasi adalah wujud bela negara non-fisik."},
+  {"q": "Unsur dasar bela negara adalah cinta tanah air, kesadaran berbangsa dan bernegara, yakin Pancasila sebagai ideologi, rela berkorban, dan...", "o": ["memperoleh imbalan jabatan", "memiliki kemampuan awal bela negara", "mengutamakan kepentingan golongan", "bersikap acuh tak acuh"], "a": 1, "e": "Kelima unsur ini menjadi pedoman bela negara."}
+ ]
+}

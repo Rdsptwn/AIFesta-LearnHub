@@ -1,0 +1,92 @@
+{
+ "id": "smk-busana",
+ "title": "SMK Desain dan Produksi Busana (43 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Seni dan Ekonomi Kreatif"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Desain dan Produksi Busana: K3 dan alat jahit, tekstil, pola, teknik menjahit, desain busana, pengepasan dan finishing, serta produksi. Soal latihan orisinal: K3 dan peralatan menjahit, Bahan tekstil, Pola dan ukuran busana, Teknik menjahit, Desain busana, Pengepasan dan finishing, Produksi dan kendali mutu.",
+ "minutes": 56,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "K3 dan peralatan menjahit",
+   0
+  ],
+  [
+   "Bahan tekstil",
+   6
+  ],
+  [
+   "Pola dan ukuran busana",
+   12
+  ],
+  [
+   "Teknik menjahit",
+   18
+  ],
+  [
+   "Desain busana",
+   24
+  ],
+  [
+   "Pengepasan dan finishing",
+   30
+  ],
+  [
+   "Produksi dan kendali mutu",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Sebelum mengganti jarum mesin jahit, langkah yang paling aman adalah...", "o": ["menjalankan mesin pelan", "mematikan mesin atau melepas daya listrik", "menekan pedal sambil memasang", "mengganti jarum saat kain berjalan"], "a": 1, "e": "Mesin harus mati agar tidak ada gerakan tak sengaja yang melukai jari."},
+  {"q": "Alat untuk membuka jahitan yang salah dengan memotong benang tanpa merusak kain adalah...", "o": ["jarum pentul", "rader", "gunting kertas", "pendedel (seam ripper)"], "a": 3, "e": "Pendedel dirancang untuk memutus benang jahitan."},
+  {"q": "Alat untuk memindahkan tanda pola ke kain dengan cara menggelindingkan roda bergerigi adalah...", "o": ["rader (tracing wheel)", "kapur jahit", "bidal", "pita ukur"], "a": 0, "e": "Rader menandai garis pola melalui kertas karbon jahit."},
+  {"q": "Pada mesin jahit, jarum dengan nomor yang lebih besar (misalnya 16) umumnya dipakai untuk kain...", "o": ["rajut sangat elastis saja", "tipis seperti sifon", "tebal seperti denim", "kain jaring halus"], "a": 2, "e": "Jarum besar lebih kuat menembus kain tebal."},
+  {"q": "Penyetrika sebaiknya diletakkan pada posisi berdiri (tegak) atau di alasnya saat tidak digunakan agar...", "o": ["lebih hemat benang", "suhu naik lebih cepat", "kabel menjadi panjang", "tidak membakar kain atau menyebabkan kebakaran"], "a": 3, "e": "Pelat panas yang menempel kain dapat membakar bahan dan memicu api."},
+  {"q": "Pita ukur (meteran jahit) digunakan untuk...", "o": ["menandai pola dengan kapur", "memotong kain", "mengambil ukuran tubuh dan panjang bahan", "menjahit kancing"], "a": 2, "e": "Pita ukur fleksibel cocok untuk mengukur lingkar tubuh."},
+  {"q": "Serat alam yang berasal dari tanaman dan menyerap keringat dengan baik adalah...", "o": ["kapas (katun)", "nilon", "akrilik", "poliester"], "a": 0, "e": "Kapas adalah serat selulosa alami yang menyerap air baik."},
+  {"q": "Serat tekstil yang berasal dari kepompong ulat sutra adalah...", "o": ["rayon", "sutra", "wol", "linen"], "a": 1, "e": "Sutra dihasilkan dari kokon ulat sutra."},
+  {"q": "Serat poliester dibandingkan katun umumnya memiliki sifat...", "o": ["berasal dari bulu domba", "sangat menyerap keringat", "tahan kusut tetapi kurang menyerap keringat", "mudah dimakan ngengat"], "a": 2, "e": "Poliester sintetis yang tahan kusut namun menyerap air rendah."},
+  {"q": "Anyaman kain yang paling sederhana dengan benang lungsi dan pakan saling menyilang satu-satu disebut...", "o": ["anyaman polos (plain weave)", "anyaman keper", "anyaman satin", "anyaman jacquard"], "a": 0, "e": "Plain weave adalah silangan paling sederhana."},
+  {"q": "Garis lungsi (arah benang memanjang sejajar pinggiran kain) pada pola busana penting karena...", "o": ["tidak berpengaruh", "hanya untuk hiasan", "menentukan warna kain", "menentukan jatuhnya kain dan mengurangi perubahan bentuk"], "a": 3, "e": "Pola harus mengikuti arah serat agar busana jatuh baik dan tidak melintir."},
+  {"q": "Batik tulis dibuat dengan cara menutup bagian kain memakai...", "o": ["alat jahit tangan", "lilin malam panas yang digoreskan canting", "sablon bubuk", "cat minyak"], "a": 1, "e": "Malam menahan warna sehingga bagian tertutup tidak terwarnai."},
+  {"q": "Pola pecah pola dilakukan untuk...", "o": ["menyetrika hasil jadi", "menggunting kain", "mengembangkan pola dasar menjadi model busana sesuai desain", "menjahit kampuh"], "a": 2, "e": "Pecah pola mengubah pola dasar menjadi pola model tertentu."},
+  {"q": "Kupnat (dart) pada pola busana berfungsi untuk...", "o": ["menambah panjang busana", "membentuk lekuk tubuh agar busana pas", "menyambung dua kain", "menghias tepi"], "a": 1, "e": "Kupnat mengecilkan kain pada bagian pinggang atau dada agar mengikuti bentuk tubuh."},
+  {"q": "Pola dengan skala 1 : 4 memiliki lebar 12,5 cm pada kertas. Lebar sebenarnya adalah...", "o": ["50 cm", "25 cm", "12,5 cm", "3,1 cm"], "a": 0, "e": "12,5 x 4 = 50 cm."},
+  {"q": "Kelebihan kain di luar garis pola yang disediakan untuk dijahit disebut...", "o": ["kupnat", "lipit", "belahan", "kampuh"], "a": 3, "e": "Kampuh atau seam allowance tersedia di luar garis jahit."},
+  {"q": "Ukuran lingkar badan diambil dengan cara...", "o": ["mengukur panjang lengan", "melingkarkan pita ukur melalui bagian dada penuh sejajar lantai", "mengukur lebar bahu", "mengukur dari bahu ke pinggang"], "a": 1, "e": "Lingkar badan diukur horizontal pada bagian terpenuh dada."},
+  {"q": "Tanda pada pola yang menunjukkan arah serat kain biasanya berupa...", "o": ["titik-titik kecil", "garis putus-putus melengkung", "garis dengan anak panah", "lingkaran tanpa isi"], "a": 2, "e": "Panah pada pola harus sejajar garis lungsi."},
+  {"q": "Jahitan sementara dengan tusuk besar yang kelak dibuka disebut...", "o": ["tusuk feston", "tusuk silang", "tusuk balik", "tusuk jelujur"], "a": 3, "e": "Jelujur dipakai untuk menahan kain sementara sebelum dijahit mesin."},
+  {"q": "Jahitan tepi kain dengan benang yang berfungsi mencegah serat terurai disebut...", "o": ["obras", "kelim saja", "pasang kerah", "kupnat"], "a": 0, "e": "Obras mengunci tepi kain agar tidak berumbai."},
+  {"q": "Benang bawah pada hasil jahitan tampak terlihat melingkar di atas kain. Penyebab yang paling mungkin adalah...", "o": ["kain terlalu tebal", "jarum terlalu besar", "tegangan benang atas terlalu longgar", "pedal rusak"], "a": 2, "e": "Tegangan atas longgar membuat benang bawah menarik jahitan ke atas."},
+  {"q": "Kampuh Perancis (french seam) cocok digunakan pada bahan...", "o": ["jala besar", "tipis dan tembus pandang", "kaku seperti kanvas", "tebal seperti kulit"], "a": 1, "e": "Kampuh Perancis menyembunyikan tepi mentah di dalam sehingga rapi pada kain tipis."},
+  {"q": "Pemasangan resleting yang rapi mensyaratkan...", "o": ["kedua sisi kampuh dijahit sejajar dan sama tinggi", "kain ditarik kencang", "jahitan acak", "resleting dipotong"], "a": 0, "e": "Kesejajaran kedua sisi menjaga resleting tidak bergelombang."},
+  {"q": "Tusuk balik (back stitch) dipakai pada jahitan tangan karena...", "o": ["mudah dilepas", "hanya untuk hiasan", "tidak kelihatan", "kuat dan menyerupai jahitan mesin"], "a": 3, "e": "Tusuk balik kuat sehingga cocok untuk menyambung kain."},
+  {"q": "Garis vertikal pada busana cenderung memberi kesan...", "o": ["tubuh tampak lebih lebar", "tubuh tampak lebih pendek", "tubuh tampak lebih tinggi dan ramping", "tidak ada efek"], "a": 2, "e": "Garis tegak menuntun mata ke atas dan ke bawah."},
+  {"q": "Warna gelap seperti hitam atau navy pada busana umumnya memberi kesan...", "o": ["tampak lebih besar", "tampak lebih kecil atau ramping", "lebih riang", "lebih lebar"], "a": 1, "e": "Warna gelap menyerap cahaya sehingga bentuk tampak mengecil."},
+  {"q": "Siluet busana yang melebar dari bahu ke bawah seperti huruf A disebut siluet...", "o": ["S", "H", "Y", "A"], "a": 3, "e": "Siluet A sempit di atas dan melebar ke bawah."},
+  {"q": "Desainer menyusun potongan gambar, warna, dan kain yang menunjukkan konsep koleksi pada satu papan. Papan ini disebut...", "o": ["moodboard", "marker", "pola dasar", "label perawatan"], "a": 0, "e": "Moodboard mengomunikasikan inspirasi dan konsep desain."},
+  {"q": "Prinsip desain busana yang memastikan ukuran bagian-bagian busana tampak sepadan disebut...", "o": ["proporsi", "irama", "kontras", "aksentuasi"], "a": 0, "e": "Proporsi mengatur perbandingan ukuran antar bagian."},
+  {"q": "Gambar sketsa fashion biasanya memakai figur dengan tinggi sekitar...", "o": ["1 kali tinggi kepala", "8 sampai 9 kali tinggi kepala", "3 kali tinggi kepala", "20 kali tinggi kepala"], "a": 1, "e": "Figur fashion dipanjangkan menjadi sekitar 8 sampai 9 kepala agar busana tampak elegan."},
+  {"q": "Pengepasan (fitting) dilakukan untuk...", "o": ["menambah warna", "mengganti kain", "menyetrika kain", "memeriksa kesesuaian busana pada pemakai sebelum dijahit akhir"], "a": 3, "e": "Koreksi ukuran bisa dilakukan sebelum jahitan akhir."},
+  {"q": "Setrika untuk kain katun biasanya diatur pada suhu...", "o": ["tanpa panas", "sangat rendah", "tinggi", "sama dengan sutra"], "a": 2, "e": "Katun tahan panas sehingga disetrika pada suhu tinggi."},
+  {"q": "Pada kain poliester, suhu setrika sebaiknya...", "o": ["setinggi mungkin", "rendah agar tidak meleleh", "tanpa uap sama sekali", "sama dengan linen"], "a": 1, "e": "Serat sintetis mudah meleleh bila terkena panas tinggi."},
+  {"q": "Tepi bawah busana yang dilipat dan dijahit agar rapi disebut...", "o": ["kelim", "kupnat", "kampuh buka", "obras"], "a": 0, "e": "Kelim menyelesaikan tepi bawah busana."},
+  {"q": "Menempelkan benda kecil berkilau satu per satu untuk hiasan busana pesta disebut...", "o": ["membuat kupnat", "mengobras", "menjelujur", "memayet"], "a": 3, "e": "Payet adalah hiasan manik atau lempengan kecil."},
+  {"q": "Label perawatan pada busana dipasang untuk...", "o": ["menambah berat", "menghias saja", "memberi petunjuk cara mencuci dan menyetrika", "menunjukkan harga pasar"], "a": 2, "e": "Label memuat petunjuk perawatan agar busana awet."},
+  {"q": "Memperbesar atau memperkecil pola ke beberapa ukuran standar (S, M, L, XL) disebut...", "o": ["marking", "grading", "draping", "bleaching"], "a": 1, "e": "Grading menghasilkan pola ukuran lain dari satu pola dasar."},
+  {"q": "Penataan pola pada kain secara efisien untuk meminimalkan sisa kain disebut...", "o": ["marker (layout pola)", "pressing", "obras", "fitting"], "a": 0, "e": "Marker mengatur letak pola agar pemakaian kain hemat."},
+  {"q": "Tahap meletakkan lapisan kain bertumpuk sebelum dipotong secara massal disebut...", "o": ["sketching", "buttoning", "spreading", "ironing"], "a": 2, "e": "Spreading menyiapkan tumpukan kain untuk pemotongan."},
+  {"q": "Pemeriksaan mutu jahitan dan ukuran terhadap standar sebelum barang dikirim disebut...", "o": ["costing", "grading", "marketing", "quality control (QC)"], "a": 3, "e": "QC memastikan produk sesuai standar."},
+  {"q": "Biaya bahan Rp40.000, upah Rp25.000, dan biaya overhead Rp10.000 per potong. Harga pokok produksinya adalah...", "o": ["Rp85.000", "Rp75.000", "Rp65.000", "Rp100.000"], "a": 1, "e": "40.000 + 25.000 + 10.000 = 75.000."},
+  {"q": "Dari HPP Rp75.000 dengan keuntungan 20 persen dari HPP, harga jual per potong adalah...", "o": ["Rp85.000", "Rp80.000", "Rp95.000", "Rp90.000"], "a": 3, "e": "Laba = 0,2 x 75.000 = 15.000 sehingga harga jual 90.000."},
+  {"q": "Prosedur kerja tertulis yang menjadi acuan tahap produksi agar hasil konsisten disebut...", "o": ["SOP", "brosur", "invoice", "katalog"], "a": 0, "e": "SOP menjaga konsistensi cara kerja dan mutu."}
+ ]
+}

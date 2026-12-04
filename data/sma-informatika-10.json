@@ -1,0 +1,71 @@
+{
+ "id": "sma-informatika-10",
+ "title": "SMA Informatika kelas 10 (30 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA",
+  "IPS",
+  "Bahasa"
+ ],
+ "kelas": [
+  10
+ ],
+ "desc": "Informatika SMA: berpikir komputasional, sistem komputer, jaringan, analisis data, algoritma dan pemrograman, keamanan digital, dan kecerdasan artifisial. Soal latihan orisinal: Berpikir komputasional, Sistem komputer, Jaringan komputer dan internet, Teknologi informasi dan masyarakat, Analisis data dasar.",
+ "minutes": 39,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Berpikir komputasional",
+   0
+  ],
+  [
+   "Sistem komputer",
+   7
+  ],
+  [
+   "Jaringan komputer dan internet",
+   13
+  ],
+  [
+   "Teknologi informasi dan masyarakat",
+   19
+  ],
+  [
+   "Analisis data dasar",
+   24
+  ]
+ ],
+ "questions": [
+  {"q": "Empat pilar berpikir komputasional adalah...", "o": ["analisis, desain, implementasi, dan evaluasi", "variabel, perulangan, percabangan, dan fungsi", "dekomposisi, pengenalan pola, abstraksi, dan algoritma", "input, proses, output, dan penyimpanan"], "a": 2, "e": "Keempat pilar itu adalah dekomposisi, pengenalan pola, abstraksi, dan perancangan algoritma."},
+  {"q": "Panitia menyelenggarakan pentas seni sekolah dan membagi pekerjaan menjadi seksi acara, konsumsi, dekorasi, dan keamanan. Langkah ini mencerminkan...", "o": ["dekomposisi", "abstraksi", "pengenalan pola", "debugging"], "a": 0, "e": "Dekomposisi adalah memecah masalah besar menjadi bagian-bagian yang lebih kecil dan mudah dikelola."},
+  {"q": "Seorang siswa menyadari bahwa soal cerita tentang kecepatan, jarak, dan waktu selalu dapat diselesaikan dengan pola jarak = kecepatan x waktu. Kemampuan ini disebut...", "o": ["algoritma", "simulasi", "dekomposisi", "pengenalan pola"], "a": 3, "e": "Mengenali kesamaan atau keteraturan pada beberapa masalah disebut pengenalan pola."},
+  {"q": "Peta jalur transportasi umum hanya menampilkan garis dan nama halte tanpa menggambarkan bentuk jalan yang sebenarnya. Hal ini merupakan contoh...", "o": ["enkripsi", "abstraksi", "dekomposisi", "kompresi data"], "a": 1, "e": "Abstraksi menyederhanakan dengan menonjolkan informasi penting dan mengabaikan detail yang tidak relevan."},
+  {"q": "Algoritma adalah...", "o": ["urutan langkah yang terhingga dan sistematis untuk menyelesaikan suatu masalah", "bahasa yang hanya dipahami komputer", "perangkat keras untuk memproses data", "program yang sudah dikompilasi"], "a": 0, "e": "Algoritma berupa langkah-langkah logis, terbatas, dan terurut untuk memecahkan masalah."},
+  {"q": "Dalam diagram alir (flowchart), simbol belah ketupat digunakan untuk menyatakan...", "o": ["proses perhitungan", "keputusan atau percabangan", "masukan atau keluaran data", "awal atau akhir program"], "a": 1, "e": "Belah ketupat melambangkan kondisi yang memiliki jawaban ya atau tidak."},
+  {"q": "Pada algoritma menyeduh teh, langkah (1) panaskan air, (2) masukkan teh ke gelas, (3) tuang air panas, (4) aduk. Jika langkah 3 dan 1 ditukar urutannya, masalah yang muncul adalah...", "o": ["algoritma berubah menjadi abstraksi", "jumlah langkah menjadi tak terhingga", "tidak ada masalah karena hasilnya sama", "urutan langkah tidak logis sehingga hasil tidak tercapai"], "a": 3, "e": "Urutan langkah menentukan kebenaran algoritma sehingga menuang air sebelum dipanaskan tidak menghasilkan teh panas."},
+  {"q": "Tiga tahap utama pengolahan data pada komputer secara berurutan adalah...", "o": ["output, proses, input", "input, output, proses", "input, proses, output", "proses, input, output"], "a": 2, "e": "Data dimasukkan, diolah oleh prosesor, lalu hasilnya ditampilkan."},
+  {"q": "Perangkat berikut yang termasuk perangkat keluaran (output) adalah...", "o": ["keyboard", "mikrofon", "monitor", "pemindai (scanner)"], "a": 2, "e": "Monitor menampilkan hasil pengolahan, sedangkan lainnya adalah perangkat masukan."},
+  {"q": "Unit yang disebut sebagai otak komputer karena mengeksekusi instruksi program adalah...", "o": ["hard disk", "CPU", "RAM", "motherboard"], "a": 1, "e": "CPU (prosesor) menjalankan instruksi dan mengolah data."},
+  {"q": "Sifat RAM yang membedakannya dari penyimpanan seperti SSD adalah...", "o": ["kapasitasnya selalu lebih besar", "tidak dapat dibaca prosesor", "hanya dapat dibaca tanpa dapat ditulis", "datanya hilang ketika daya listrik dimatikan"], "a": 3, "e": "RAM bersifat volatil sehingga isinya hilang saat komputer dimatikan."},
+  {"q": "Fungsi utama sistem operasi adalah...", "o": ["mengelola perangkat keras dan menyediakan lingkungan bagi aplikasi", "menghubungkan komputer ke penyedia internet", "mengubah teks menjadi gambar", "mengolah angka pada lembar kerja"], "a": 0, "e": "Sistem operasi menjembatani pengguna, aplikasi, dan perangkat keras."},
+  {"q": "Satu byte terdiri atas...", "o": ["16 bit", "10 bit", "4 bit", "8 bit"], "a": 3, "e": "Satu byte setara dengan delapan bit."},
+  {"q": "Jaringan komputer yang mencakup satu gedung atau satu ruang lab sekolah disebut...", "o": ["LAN", "PAN", "WAN", "MAN"], "a": 0, "e": "LAN (Local Area Network) mencakup area terbatas seperti gedung."},
+  {"q": "Perangkat yang menghubungkan jaringan lokal dengan jaringan lain, seperti internet, adalah...", "o": ["monitor", "router", "kabel UTP", "printer jaringan"], "a": 1, "e": "Router meneruskan paket antarjaringan yang berbeda."},
+  {"q": "Pada topologi bintang (star), semua komputer terhubung ke...", "o": ["setiap komputer lain secara langsung", "komputer di sebelahnya secara berantai", "sebuah perangkat pusat seperti switch", "satu kabel utama yang panjang"], "a": 2, "e": "Topologi bintang bertumpu pada satu titik pusat, biasanya switch atau hub."},
+  {"q": "Peran DNS (Domain Name System) pada internet adalah...", "o": ["menerjemahkan nama domain menjadi alamat IP", "menyimpan berkas situs secara permanen", "membagi bandwidth secara adil", "mengenkripsi seluruh lalu lintas data"], "a": 0, "e": "DNS memetakan nama seperti situs.id menjadi alamat IP yang dipahami jaringan."},
+  {"q": "Perbedaan internet dan World Wide Web (WWW) yang tepat adalah...", "o": ["WWW adalah jaringan kabel, internet adalah peramban", "internet hanya berisi situs, WWW hanya berisi surel", "internet adalah jaringan global perangkat, WWW adalah layanan halaman web yang berjalan di atasnya", "internet dan WWW adalah istilah yang sama persis"], "a": 2, "e": "WWW hanyalah salah satu layanan yang memanfaatkan infrastruktur internet."},
+  {"q": "Berkas berukuran 80 megabit diunduh dengan kecepatan stabil 10 megabit per detik. Waktu unduhnya adalah...", "o": ["80 detik", "8 detik", "0,8 detik", "800 detik"], "a": 1, "e": "Waktu = 80 / 10 = 8 detik."},
+  {"q": "Tindakan yang paling tepat ketika menerima pesan berantai berisi kabar mengejutkan tanpa sumber jelas adalah...", "o": ["membagikannya jika banyak orang sudah membagikan", "segera meneruskan ke semua grup", "mempercayainya karena tampak meyakinkan", "memeriksa kebenarannya melalui sumber tepercaya sebelum membagikan"], "a": 3, "e": "Verifikasi sumber mencegah penyebaran hoaks."},
+  {"q": "Jejak digital adalah...", "o": ["data yang tertinggal akibat aktivitas seseorang di dunia maya", "riwayat servis perangkat keras", "catatan kerusakan jaringan", "salinan cadangan sistem operasi"], "a": 0, "e": "Unggahan, komentar, dan riwayat penelusuran membentuk jejak digital yang sulit dihapus."},
+  {"q": "Contoh dampak positif perkembangan TIK bagi pendidikan adalah...", "o": ["hilangnya peran guru sepenuhnya", "akses materi belajar dan kelas jarak jauh yang lebih luas", "berkurangnya kebutuhan literasi", "menurunnya kebutuhan akses internet"], "a": 1, "e": "TIK memperluas akses belajar tanpa terikat tempat dan waktu."},
+  {"q": "Seorang pelajar mengunggah swafoto lengkap dengan alamat rumah dan jadwal harian. Risiko terbesarnya adalah...", "o": ["kualitas foto menurun", "jumlah pengikut berkurang", "data pribadi disalahgunakan, misalnya untuk penguntitan atau penipuan", "akun otomatis terhapus"], "a": 2, "e": "Informasi pribadi yang terbuka memudahkan pihak jahat memanfaatkannya."},
+  {"q": "Kemampuan memahami, mengevaluasi, dan menggunakan informasi digital secara bijak disebut...", "o": ["komputasi awan", "enkripsi digital", "virtualisasi", "literasi digital"], "a": 3, "e": "Literasi digital mencakup kecakapan menggunakan, menilai, dan menciptakan informasi digital."},
+  {"q": "Perbedaan data dan informasi yang tepat adalah...", "o": ["keduanya tidak dapat disimpan di komputer", "keduanya selalu berupa angka", "data adalah fakta mentah, informasi adalah data yang telah diolah dan bermakna", "data adalah hasil akhir, informasi adalah bahan mentah"], "a": 2, "e": "Pengolahan data menghasilkan informasi yang berguna bagi keputusan."},
+  {"q": "Data jenis kelamin, warna favorit, dan asal daerah termasuk data...", "o": ["kuantitatif diskret", "biner murni", "kuantitatif kontinu", "kualitatif (kategorik)"], "a": 3, "e": "Data berupa kategori atau label termasuk data kualitatif."},
+  {"q": "Nilai ulangan lima siswa adalah 5, 7, 8, 10, dan 10. Rata-ratanya adalah...", "o": ["8", "7", "9", "10"], "a": 0, "e": "(5 + 7 + 8 + 10 + 10) / 5 = 40 / 5 = 8."},
+  {"q": "Data tinggi badan (cm): 150, 152, 152, 155, 160, 161. Median data tersebut adalah...", "o": ["154", "153,5", "155", "152"], "a": 1, "e": "Dua nilai tengah adalah 152 dan 155 sehingga mediannya (152 + 155) / 2 = 153,5."},
+  {"q": "Untuk menampilkan persentase bagian-bagian terhadap keseluruhan, misalnya proporsi jenis ekstrakurikuler yang diikuti siswa, jenis visualisasi yang paling sesuai adalah...", "o": ["diagram garis", "histogram suhu", "diagram pencar", "diagram lingkaran"], "a": 3, "e": "Diagram lingkaran menggambarkan bagian terhadap keseluruhan."},
+  {"q": "Data yang dikumpulkan sendiri oleh peneliti langsung dari responden melalui angket disebut data...", "o": ["tersier", "primer", "sampingan", "sekunder"], "a": 1, "e": "Data primer diperoleh langsung dari sumber pertama."}
+ ]
+}

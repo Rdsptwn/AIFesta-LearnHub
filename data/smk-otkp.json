@@ -1,0 +1,94 @@
+{
+ "id": "smk-otkp",
+ "title": "SMK Manajemen Perkantoran dan Layanan Bisnis (OTKP) (45 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Bisnis dan Manajemen"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Manajemen Perkantoran dan Layanan Bisnis: administrasi umum, korespondensi, kearsipan dan arsip digital, kehumasan, keprotokoleran, teknologi perkantoran, dan layanan prima. Soal latihan orisinal: Administrasi umum dan ketatalaksanaan, Korespondensi dan surat dinas, Kearsipan dan arsip digital, Kehumasan, Keprotokoleran, Teknologi perkantoran, Pelayanan dan komunikasi kantor.",
+ "minutes": 58,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Administrasi umum dan ketatalaksanaan",
+   0
+  ],
+  [
+   "Korespondensi dan surat dinas",
+   7
+  ],
+  [
+   "Kearsipan dan arsip digital",
+   14
+  ],
+  [
+   "Kehumasan",
+   21
+  ],
+  [
+   "Keprotokoleran",
+   27
+  ],
+  [
+   "Teknologi perkantoran",
+   33
+  ],
+  [
+   "Pelayanan dan komunikasi kantor",
+   39
+  ]
+ ],
+ "questions": [
+  {"q": "Fungsi manajemen yang berkaitan dengan menentukan tujuan dan merumuskan langkah untuk mencapainya adalah...", "o": ["pengawasan (controlling)", "pelaksanaan (actuating)", "perencanaan (planning)", "pengorganisasian (organizing)"], "a": 2, "e": "Perencanaan adalah fungsi awal yang menetapkan tujuan dan cara mencapainya."},
+  {"q": "Standar Operasional Prosedur (SOP) disusun terutama untuk...", "o": ["menentukan gaji pegawai", "menyeragamkan langkah kerja agar hasil konsisten dan efisien", "menambah jumlah pegawai", "menggantikan struktur organisasi"], "a": 1, "e": "SOP memberi urutan kerja baku sehingga pekerjaan dilakukan sama oleh siapa pun."},
+  {"q": "Pada diagram alir (flowchart), simbol belah ketupat digunakan untuk menggambarkan...", "o": ["percabangan atau keputusan (ya/tidak)", "awal atau akhir proses", "proses pengolahan data", "dokumen yang dicetak"], "a": 0, "e": "Belah ketupat berisi pertanyaan yang memiliki dua jalur jawaban."},
+  {"q": "Pada struktur organisasi garis (lini), wewenang...", "o": ["dibagi kepada banyak atasan sekaligus", "hanya berupa saran tanpa perintah", "dipegang oleh staf ahli", "mengalir langsung dari pimpinan kepada bawahan dalam satu garis komando"], "a": 3, "e": "Organisasi garis memiliki satu jalur perintah dari atas ke bawah."},
+  {"q": "Pimpinan menyerahkan sebagian wewenangnya kepada bawahan untuk menyelesaikan tugas tertentu. Tindakan ini disebut...", "o": ["mutasi pegawai", "sentralisasi", "delegasi wewenang", "rotasi jabatan"], "a": 2, "e": "Delegasi adalah pelimpahan wewenang dan tanggung jawab tugas tertentu kepada bawahan."},
+  {"q": "Formulir yang baik dirancang dengan ciri...", "o": ["tanpa judul dan nomor", "memakai bahasa yang rumit", "memuat banyak isian yang tidak perlu", "ringkas, jelas, dan mudah diisi"], "a": 3, "e": "Formulir berfungsi mempermudah pengumpulan data sehingga harus sederhana dan jelas."},
+  {"q": "Kantor memiliki 5 rim kertas HVS (1 rim = 500 lembar). Jika kantor memakai 250 lembar per hari kerja, persediaan itu habis dalam...", "o": ["20 hari kerja", "10 hari kerja", "5 hari kerja", "25 hari kerja"], "a": 1, "e": "Total 5 x 500 = 2.500 lembar; 2.500 / 250 = 10 hari kerja."},
+  {"q": "Surat yang dibuat pimpinan untuk menetapkan sesuatu yang bersifat mengikat, misalnya pengangkatan pegawai, disebut...", "o": ["surat keputusan", "surat undangan", "surat tugas", "surat edaran"], "a": 0, "e": "Surat keputusan memuat penetapan resmi yang berlaku mengikat."},
+  {"q": "Surat edaran berbeda dari surat undangan karena surat edaran...", "o": ["mengajak penerima menghadiri acara", "menetapkan sanksi kepada pegawai", "meminta jawaban tertulis dari penerima", "memberi pemberitahuan atau penjelasan hal tertentu kepada banyak pihak"], "a": 3, "e": "Surat edaran bersifat menyebarkan informasi, bukan mengundang kehadiran."},
+  {"q": "Setelah menerima surat penawaran yang sesuai, pembeli membalasnya dengan surat...", "o": ["pesanan", "klaim", "pengantar", "permintaan penawaran"], "a": 0, "e": "Pembeli yang setuju akan memesan barang melalui surat pesanan."},
+  {"q": "Pembeli menerima barang yang rusak dan ingin mengajukan keberatan beserta tuntutan penggantian. Surat yang dibuat adalah surat...", "o": ["pesanan", "klaim", "penawaran", "pengantar"], "a": 1, "e": "Surat klaim berisi keberatan dan tuntutan atas barang atau jasa yang tidak sesuai."},
+  {"q": "Pada nomor surat 045/HRD/XII/2025, angka romawi XII lazim menunjukkan...", "o": ["nomor urut kelompok kerja", "jumlah lampiran", "bulan pembuatan surat (Desember)", "kode unit kerja"], "a": 2, "e": "Dalam penomoran surat, angka romawi biasanya dipakai untuk bulan."},
+  {"q": "Catatan atau instruksi pimpinan pada lembar surat masuk agar ditindaklanjuti oleh bawahan disebut...", "o": ["tembusan", "lampiran", "perihal", "disposisi"], "a": 3, "e": "Disposisi adalah arahan pimpinan terhadap surat yang diterima."},
+  {"q": "Lampiran yang lazim disertakan pada surat lamaran kerja adalah...", "o": ["daftar riwayat hidup, fotokopi ijazah, dan pas foto", "laporan keuangan perusahaan", "daftar harga produk", "surat penawaran barang"], "a": 0, "e": "Pelamar menunjukkan data diri dan kualifikasi lewat dokumen pendukung tersebut."},
+  {"q": "Sistem penyimpanan arsip berdasarkan nomor kode disebut sistem...", "o": ["subjek", "numerik", "abjad", "geografis"], "a": 1, "e": "Pada sistem numerik arsip disusun menurut urutan nomor atau kode."},
+  {"q": "Jadwal Retensi Arsip (JRA) memuat...", "o": ["nama pegawai kearsipan", "denah ruang arsip", "jangka waktu penyimpanan arsip serta nasib akhirnya (dimusnahkan atau dipermanenkan)", "daftar harga alat arsip"], "a": 2, "e": "JRA menjadi pedoman lamanya arsip disimpan dan tindakan penyusutannya."},
+  {"q": "Proses mengubah arsip kertas menjadi berkas digital melalui pemindaian disebut...", "o": ["penyusutan arsip", "alih media (digitalisasi)", "disposisi", "pemusnahan arsip"], "a": 1, "e": "Alih media memindahkan informasi arsip dari satu bentuk ke bentuk lain, misalnya kertas ke digital."},
+  {"q": "Penamaan berkas digital yang paling baik adalah...", "o": ["2025-12-03_SuratUndangan_Rapat.pdf", "surat.pdf", "scan001.pdf", "dokumen baru (2) final final.pdf"], "a": 0, "e": "Nama konsisten yang memuat tanggal dan jenis dokumen memudahkan penelusuran."},
+  {"q": "Aturan backup 3-2-1 menyarankan...", "o": ["3 media, 2 salinan, 1 tahun penyimpanan", "3 kali sehari, 2 kali seminggu, 1 kali sebulan", "3 pegawai, 2 komputer, 1 server", "3 salinan data, 2 jenis media berbeda, 1 salinan di lokasi lain"], "a": 3, "e": "Cadangan di beberapa media dan lokasi mengurangi risiko kehilangan data."},
+  {"q": "Kegiatan penyusutan arsip menurut peraturan kearsipan mencakup...", "o": ["pengetikan dan pengiriman surat", "pembelian lemari arsip dan rak", "pemindahan arsip inaktif, pemusnahan, dan penyerahan arsip statis", "penulisan surat dan disposisi"], "a": 2, "e": "Penyusutan adalah pengurangan jumlah arsip lewat tiga kegiatan tersebut."},
+  {"q": "Arsip yang keberadaannya sangat penting bagi kelangsungan organisasi dan tidak dapat diganti disebut arsip...", "o": ["statis", "terjaga", "dinamis aktif", "vital"], "a": 3, "e": "Arsip vital, misalnya akta pendirian dan sertifikat aset, harus dilindungi khusus."},
+  {"q": "Tugas utama humas (public relations) dalam organisasi adalah...", "o": ["membangun dan menjaga citra serta hubungan baik dengan publik", "mengurus gaji pegawai", "menyusun laporan keuangan", "memproduksi barang"], "a": 0, "e": "Humas mengelola komunikasi dua arah antara organisasi dan publiknya."},
+  {"q": "Termasuk publik internal sebuah perusahaan adalah...", "o": ["wartawan media massa", "karyawan dan pimpinan", "pemasok", "pelanggan"], "a": 1, "e": "Publik internal berasal dari dalam organisasi, yaitu karyawan dan manajemen."},
+  {"q": "Pernyataan tertulis resmi organisasi yang dikirim ke media agar diberitakan disebut...", "o": ["surat edaran", "kliping", "siaran pers (press release)", "notulen"], "a": 2, "e": "Siaran pers adalah bahan berita yang disiapkan organisasi untuk media."},
+  {"q": "Pertemuan yang mengundang wartawan untuk menyampaikan informasi sekaligus sesi tanya jawab disebut...", "o": ["konferensi pers", "studi banding", "rapat intern", "lokakarya"], "a": 0, "e": "Konferensi pers adalah forum resmi organisasi dengan media."},
+  {"q": "Kumpulan guntingan berita tentang organisasi yang disusun rapi disebut...", "o": ["siaran pers", "notulen", "memorandum", "kliping (press clipping)"], "a": 3, "e": "Kliping dipakai humas untuk memantau pemberitaan."},
+  {"q": "Muncul isu negatif mengenai produk perusahaan di media sosial. Langkah humas yang paling tepat adalah...", "o": ["membiarkan sampai isu mereda", "menyampaikan klarifikasi yang cepat, jujur, dan melalui satu juru bicara", "menghapus semua komentar tanpa penjelasan", "menyalahkan konsumen secara terbuka"], "a": 1, "e": "Klarifikasi cepat dan satu pintu menjaga kepercayaan publik."},
+  {"q": "Tiga unsur pokok keprotokolan dalam acara resmi adalah...", "o": ["tata surat, tata arsip, dan tata ruang", "tata busana, tata rias, dan tata boga", "tata tempat, tata upacara, dan tata penghormatan", "tata niaga, tata usaha, dan tata kelola"], "a": 2, "e": "Undang-Undang tentang Keprotokolan mengatur ketiga hal tersebut."},
+  {"q": "Dalam pengaturan tempat, tamu kehormatan lazimnya ditempatkan...", "o": ["paling belakang", "di sebelah kanan tuan rumah", "di sebelah kiri tuan rumah", "di dekat pintu keluar"], "a": 1, "e": "Posisi kanan adalah posisi kehormatan dalam tata tempat."},
+  {"q": "Pada undangan tertulis PDH, singkatan tersebut berarti...", "o": ["Pakaian Dinas Hormat", "Pakaian Dinas Hujan", "Pakaian Dinas Hari Besar", "Pakaian Dinas Harian"], "a": 3, "e": "PDH adalah seragam yang dikenakan sehari-hari pada hari kerja."},
+  {"q": "Master of Ceremony (MC) dalam suatu acara bertugas...", "o": ["memandu jalannya acara sesuai rundown", "memasang dekorasi panggung", "menyusun laporan keuangan", "mengatur anggaran acara"], "a": 0, "e": "MC memastikan acara berjalan runtut sesuai susunan acara."},
+  {"q": "Gladi resik dilakukan untuk...", "o": ["menutup acara", "memberi hadiah peserta", "berlatih menyeluruh seperti acara sebenarnya agar kekurangan dapat diperbaiki", "menyebar undangan"], "a": 2, "e": "Gladi resik adalah simulasi akhir sebelum acara berlangsung."},
+  {"q": "Penerima tamu (usher) pada acara resmi bertugas...", "o": ["memotret seluruh acara", "menyambut tamu dan mengarahkan ke tempat duduk yang disediakan", "mengatur uang pendaftaran", "menyunting naskah pidato"], "a": 1, "e": "Usher memberi pelayanan awal serta mengarahkan tamu sesuai tata tempat."},
+  {"q": "Fungsi Excel yang mencari data pada kolom pertama sebuah tabel lalu mengambil nilai dari kolom lain pada baris yang sama adalah...", "o": ["ROUND", "COUNT", "SUM", "VLOOKUP"], "a": 3, "e": "VLOOKUP mencari nilai kunci secara vertikal lalu mengembalikan data pada kolom yang ditentukan."},
+  {"q": "Jika sel B2 berisi 70, hasil rumus =IF(B2>=75;\"Lulus\";\"Remidi\") adalah...", "o": ["70", "Lulus", "Remidi", "Error"], "a": 2, "e": "70 tidak memenuhi syarat >= 75 sehingga hasilnya \"Remidi\"."},
+  {"q": "Agar daftar isi otomatis dapat dibuat di Word, judul bab harus diformat dengan...", "o": ["gaya Heading (Heading 1, Heading 2)", "huruf tebal saja", "ukuran huruf besar saja", "warna merah"], "a": 0, "e": "Daftar isi otomatis membaca gaya Heading yang diterapkan pada judul."},
+  {"q": "Rapat jarak jauh yang mempertemukan peserta lewat internet dengan suara dan gambar disebut...", "o": ["rapat umum pemegang saham", "konferensi pers", "lokakarya", "konferensi video (video conference)"], "a": 3, "e": "Konferensi video memungkinkan rapat tanpa pertemuan fisik."},
+  {"q": "Fitur Pivot Table pada Excel berguna untuk...", "o": ["mengubah ukuran kertas", "meringkas dan menganalisis data dalam jumlah besar", "membuat animasi", "mengetik laporan panjang"], "a": 1, "e": "Pivot Table merangkum data berdasarkan kategori dengan cepat."},
+  {"q": "Kata sandi yang kuat sebaiknya...", "o": ["sama untuk semua akun", "berupa tanggal lahir", "panjang dan memadukan huruf besar, huruf kecil, angka, serta simbol", "berupa nama sendiri"], "a": 2, "e": "Kombinasi karakter yang beragam dan panjang sulit ditebak."},
+  {"q": "Komunikasi nonverbal yang mendukung layanan ramah adalah...", "o": ["kontak mata, senyum, dan sikap tubuh terbuka", "membuang muka", "melipat tangan di dada", "melihat ke layar ponsel"], "a": 0, "e": "Bahasa tubuh positif menunjukkan perhatian kepada pelanggan."},
+  {"q": "Umpan balik (feedback) dalam komunikasi diperlukan untuk...", "o": ["mengubah isi pesan sepihak", "mempercepat pesan dilupakan", "menghindari percakapan", "memastikan pesan dipahami sesuai maksud pengirim"], "a": 3, "e": "Feedback menunjukkan apakah penerima memahami pesan."},
+  {"q": "Dalam matriks prioritas, tugas yang penting sekaligus mendesak sebaiknya...", "o": ["diabaikan", "ditunda ke minggu depan", "dikerjakan segera", "dilimpahkan tanpa kontrol"], "a": 2, "e": "Tugas penting dan mendesak berisiko tinggi jika ditunda."},
+  {"q": "Subjek email kantor yang baik adalah yang...", "o": ["singkat dan menggambarkan isi email", "dikosongkan", "berisi cerita panjang", "ditulis dengan huruf kapital semua"], "a": 0, "e": "Subjek jelas memudahkan penerima memahami dan menemukan email."},
+  {"q": "Seorang staf menerima telepon dari orang yang mengaku rekan dan meminta data pribadi pegawai. Tindakan yang tepat adalah...", "o": ["menutup telepon tanpa penjelasan", "memverifikasi identitas dan kewenangan penelepon sebelum memberi informasi", "memberikan setengah data", "langsung memberikan data"], "a": 1, "e": "Data pegawai bersifat rahasia dan hanya diberikan kepada pihak yang berwenang."},
+  {"q": "Mendengarkan aktif (active listening) ditunjukkan dengan...", "o": ["sibuk mengetik saat lawan bicara berbicara", "menjawab sebelum pertanyaan selesai", "menyela agar cepat selesai", "menyimak tanpa memotong dan menyampaikan kembali inti pembicaraan"], "a": 3, "e": "Mendengarkan aktif berarti memberi perhatian penuh dan memastikan pemahaman."}
+ ]
+}

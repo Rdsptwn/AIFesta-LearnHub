@@ -1,0 +1,92 @@
+{
+ "id": "smk-dkv",
+ "title": "SMK Desain Komunikasi Visual (DKV) (43 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Seni dan Ekonomi Kreatif"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "DKV: prinsip dan elemen desain, teori warna, tipografi, layout, Photoshop dan Illustrator, fotografi, serta branding dan produksi cetak. Soal latihan orisinal: Prinsip dan elemen desain, Teori warna, Tipografi, Layout dan komposisi, Photoshop dan Illustrator, Fotografi, Branding dan produksi cetak.",
+ "minutes": 56,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Prinsip dan elemen desain",
+   0
+  ],
+  [
+   "Teori warna",
+   6
+  ],
+  [
+   "Tipografi",
+   12
+  ],
+  [
+   "Layout dan komposisi",
+   18
+  ],
+  [
+   "Photoshop dan Illustrator",
+   24
+  ],
+  [
+   "Fotografi",
+   30
+  ],
+  [
+   "Branding dan produksi cetak",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Elemen dasar desain yang berupa rangkaian titik yang memiliki panjang dan arah disebut...", "o": ["tekstur", "bidang", "garis", "ruang"], "a": 2, "e": "Garis adalah goresan atau deretan titik yang memiliki panjang dan arah."},
+  {"q": "Pembagian bobot visual yang seimbang antara sisi kiri dan kanan dengan unsur yang serupa disebut keseimbangan...", "o": ["simetris", "radial", "dinamis", "asimetris"], "a": 0, "e": "Keseimbangan simetris menyajikan bobot visual yang sama di kedua sisi sumbu."},
+  {"q": "Penekanan (emphasis) dalam desain bertujuan untuk...", "o": ["menambah jumlah warna", "menarik perhatian pada elemen utama", "menghilangkan ruang kosong", "menyamakan semua elemen"], "a": 1, "e": "Emphasis membuat satu elemen menjadi pusat perhatian pembaca."},
+  {"q": "Pengulangan elemen visual secara teratur sehingga menimbulkan kesan gerak disebut...", "o": ["kontras", "proporsi", "harmoni warna", "irama (ritme)"], "a": 3, "e": "Ritme tercipta dari pengulangan elemen yang teratur."},
+  {"q": "Prinsip proximity pada teori Gestalt menyatakan bahwa...", "o": ["objek berwarna sama selalu terpisah", "objek yang berdekatan dipersepsikan sebagai satu kelompok", "objek miring tidak terlihat", "objek besar selalu dilihat pertama"], "a": 1, "e": "Kedekatan jarak membuat mata mengelompokkan elemen."},
+  {"q": "Desainer menampilkan kontras tinggi antara teks dan latar. Tujuan utama pilihan ini adalah...", "o": ["meningkatkan keterbacaan", "mengurangi ukuran file", "menghindari penggunaan huruf", "menghemat tinta"], "a": 0, "e": "Kontras yang cukup membuat teks mudah dibaca."},
+  {"q": "Mode warna yang dipakai pada layar monitor dan bersifat aditif adalah...", "o": ["Pantone cetak", "CMYK", "Grayscale", "RGB"], "a": 3, "e": "Layar memancarkan cahaya merah, hijau, biru yang dicampur secara aditif."},
+  {"q": "Mode warna yang lazim untuk mencetak pada percetakan adalah...", "o": ["Indexed web", "HSB saja", "CMYK", "RGB"], "a": 2, "e": "Cetak memakai tinta cyan, magenta, yellow, dan black (key)."},
+  {"q": "Pada roda warna pigmen (merah, kuning, biru), campuran merah dan kuning menghasilkan warna...", "o": ["cokelat tua", "hijau", "jingga (oranye)", "ungu"], "a": 2, "e": "Merah dan kuning bercampur menjadi jingga."},
+  {"q": "Warna analogus adalah warna yang...", "o": ["berdampingan pada roda warna", "saling berseberangan pada roda warna", "berjarak tiga posisi", "hanya hitam dan putih"], "a": 0, "e": "Warna analogus bertetangga sehingga serasi."},
+  {"q": "Pasangan warna komplementer pada roda warna pigmen tradisional adalah...", "o": ["kuning dan jingga", "merah dan hijau", "biru dan ungu", "merah dan jingga"], "a": 1, "e": "Komplementer saling berseberangan sehingga kontrasnya paling kuat."},
+  {"q": "Tingkat kemurnian atau intensitas suatu warna disebut...", "o": ["value", "tint saja", "hue", "saturasi"], "a": 3, "e": "Saturasi menunjukkan seberapa murni warna dari abu-abu."},
+  {"q": "Jenis huruf yang memiliki kaki atau sirip kecil pada ujung guratannya adalah...", "o": ["sans serif", "script", "serif", "monospace"], "a": 2, "e": "Serif memiliki tonjolan di ujung guratan, misalnya Times New Roman."},
+  {"q": "Pengaturan jarak antar baris teks disebut...", "o": ["leading", "baseline", "kerning", "tracking"], "a": 0, "e": "Leading adalah jarak antara baseline satu baris dan baris berikutnya."},
+  {"q": "Penyesuaian jarak antara sepasang huruf tertentu, misalnya A dan V, disebut...", "o": ["justify", "indent", "leading", "kerning"], "a": 3, "e": "Kerning mengatur jarak per pasang huruf agar tampak seimbang."},
+  {"q": "Untuk badan teks panjang pada buku cetak, pilihan huruf yang umumnya paling nyaman dibaca adalah...", "o": ["huruf dekoratif besar", "huruf serif ukuran sedang dengan leading cukup", "huruf blackletter kapital", "huruf script tipis"], "a": 1, "e": "Huruf sederhana dengan leading cukup mudah dibaca dalam paragraf panjang."},
+  {"q": "Perbedaan ukuran dan ketebalan huruf antara judul, subjudul, dan isi mencerminkan...", "o": ["hierarki tipografi", "ketidakseimbangan warna", "resolusi rendah", "kesalahan layout"], "a": 0, "e": "Hierarki tipografi menuntun mata dari informasi terpenting ke detail."},
+  {"q": "Pada anatomi huruf, garis sejajar tempat huruf berdiri disebut...", "o": ["ascender", "serif", "descender", "baseline"], "a": 3, "e": "Baseline adalah garis dasar tempat sebagian besar huruf bertumpu."},
+  {"q": "Aturan sepertiga (rule of thirds) membagi bidang menjadi...", "o": ["dua bagian sama", "empat bagian segitiga", "sembilan bagian sama dengan dua garis vertikal dan dua horizontal", "tujuh kolom"], "a": 2, "e": "Titik pertemuan garis bagi menjadi posisi menarik untuk objek utama."},
+  {"q": "Ruang kosong di sekitar elemen desain yang membantu keterbacaan disebut...", "o": ["bleed", "white space (negative space)", "kerning", "margin cetak saja"], "a": 1, "e": "White space memberi ruang bernapas dan memperjelas hierarki."},
+  {"q": "Ukuran kertas A4 menurut standar ISO adalah...", "o": ["297 x 420 mm", "210 x 297 mm", "215 x 330 mm", "148 x 210 mm"], "a": 1, "e": "A4 berukuran 210 x 297 mm; 297 x 420 mm adalah A3."},
+  {"q": "Sistem kolom dan baris tak terlihat yang menjaga keteraturan penempatan elemen disebut...", "o": ["slug", "mask", "bleed", "grid"], "a": 3, "e": "Grid memberi struktur agar elemen sejajar dan konsisten."},
+  {"q": "Rasio emas (golden ratio) kira-kira bernilai...", "o": ["1 : 1,618", "1 : 3", "1 : 2", "1 : 1,414"], "a": 0, "e": "Rasio emas sekitar 1,618 sering dipakai untuk proporsi harmonis."},
+  {"q": "Susunan perataan teks yang memudahkan pembacaan paragraf panjang berbahasa Indonesia adalah rata...", "o": ["acak", "tengah untuk semua paragraf", "kiri (left aligned)", "kanan untuk seluruh buku"], "a": 2, "e": "Rata kiri menjaga jarak kata konsisten dan titik awal baris tetap."},
+  {"q": "Gambar yang terdiri atas piksel dan menurun kualitasnya bila diperbesar disebut gambar...", "o": ["raster", "metafile", "vektor", "SVG"], "a": 0, "e": "Raster berbasis piksel, misalnya hasil kerja di Photoshop."},
+  {"q": "Perangkat lunak yang berbasis vektor dan cocok untuk membuat logo adalah...", "o": ["Windows Paint", "Adobe Lightroom", "Adobe Photoshop", "Adobe Illustrator"], "a": 3, "e": "Illustrator memakai kurva vektor yang tetap tajam pada ukuran berapa pun."},
+  {"q": "Fitur di Photoshop yang menyembunyikan sebagian layer tanpa menghapus piksel aslinya adalah...", "o": ["eraser tool", "flatten image", "layer mask", "crop tool"], "a": 2, "e": "Layer mask bersifat non-destruktif sehingga bagian tersembunyi dapat dipulihkan."},
+  {"q": "Format berkas yang mendukung latar transparan dan tidak mengalami kompresi lossy adalah...", "o": ["JPEG", "PNG", "GIF 8 bit tanpa palet", "BMP lama"], "a": 1, "e": "PNG mendukung kanal alfa dan kompresi lossless."},
+  {"q": "Resolusi umum yang dianjurkan untuk gambar yang akan dicetak adalah...", "o": ["1000 ppi untuk web", "300 dpi", "10 dpi", "72 dpi"], "a": 1, "e": "Cetak membutuhkan sekitar 300 dpi agar hasil tajam."},
+  {"q": "Alat di Illustrator untuk membuat dan mengedit jalur kurva dengan titik jangkar disebut...", "o": ["Brush saja", "Zoom tool", "Eyedropper", "Pen tool"], "a": 3, "e": "Pen tool membuat path vektor melalui anchor point."},
+  {"q": "Bukaan diafragma f/1.8 dibandingkan f/16 menghasilkan...", "o": ["cahaya lebih sedikit dan semua tajam", "gambar selalu gelap", "cahaya lebih banyak dan latar lebih buram", "bidang tajam lebih luas"], "a": 2, "e": "Angka f kecil berarti bukaan besar dan ruang tajam sempit."},
+  {"q": "Kecepatan rana (shutter speed) cepat, misalnya 1/1000 detik, cocok untuk...", "o": ["membekukan gerakan objek bergerak cepat", "membuat efek jejak cahaya", "mengurangi ukuran file", "memotret bintang"], "a": 0, "e": "Rana cepat menghentikan gerakan."},
+  {"q": "ISO yang sangat tinggi pada kamera cenderung menimbulkan...", "o": ["ketajaman lebih besar", "noise atau bintik pada gambar", "ruang tajam lebih luas", "warna lebih natural"], "a": 1, "e": "Sensitivitas tinggi memperkuat sinyal beserta noise."},
+  {"q": "Jika kecepatan rana diubah dari 1/250 detik menjadi 1/125 detik dengan pengaturan lain tetap, cahaya yang masuk menjadi...", "o": ["setengahnya", "empat kali lipat", "dua kali lipat", "sama"], "a": 2, "e": "Waktu penyinaran dua kali lebih lama sehingga cahaya dua kali lipat (naik satu stop)."},
+  {"q": "Tiga unsur segitiga eksposur pada fotografi adalah...", "o": ["warna, kontras, saturasi", "fokus, zoom, flash", "lensa, tripod, filter", "aperture, shutter speed, ISO"], "a": 3, "e": "Ketiganya menentukan terang gambarnya."},
+  {"q": "Pengaturan keseimbangan putih (white balance) berfungsi untuk...", "o": ["menyesuaikan warna agar putih terlihat netral di bawah berbagai cahaya", "memperbesar zoom", "menambah bukaan lensa", "menambah ISO"], "a": 0, "e": "White balance mengoreksi warna sesuai suhu warna cahaya."},
+  {"q": "Elemen identitas visual yang berupa simbol atau tulisan khas dan mewakili sebuah merek adalah...", "o": ["logo", "kolom", "margin", "brief"], "a": 0, "e": "Logo adalah tanda pengenal visual merek."},
+  {"q": "Dokumen yang mengatur penggunaan logo, warna, dan tipografi agar identitas merek konsisten disebut...", "o": ["storyboard", "brand guideline", "invoice", "purchase order"], "a": 1, "e": "Pedoman merek menetapkan aturan konsistensi identitas."},
+  {"q": "Area tambahan di luar batas potong pada desain cetak, umumnya sekitar 3 mm, disebut...", "o": ["gutter", "slug kosong", "bleed", "margin dalam"], "a": 2, "e": "Bleed mencegah tepi putih jika terjadi sedikit pergeseran potongan."},
+  {"q": "Untuk mencetak ribuan brosur dengan kualitas warna konsisten, metode yang umumnya lebih ekonomis per eksemplar adalah...", "o": ["cetak manual dengan printer rumahan", "sablon kaca", "screen printing kaus", "cetak offset"], "a": 3, "e": "Offset efisien untuk jumlah besar karena biaya per lembar turun."},
+  {"q": "Warna khusus yang dicampur dan diacu dengan sistem nomor seperti Pantone disebut...", "o": ["process color", "grayscale", "duotone saja", "spot color"], "a": 3, "e": "Spot color memberi kecocokan warna merek yang konsisten."},
+  {"q": "Logo sebaiknya dibuat dalam format vektor karena...", "o": ["dapat diperbesar tanpa pecah", "hanya bisa dicetak hitam putih", "tidak dapat diedit", "ukuran filenya selalu terbesar"], "a": 0, "e": "Vektor berbasis kurva sehingga skalanya bebas."},
+  {"q": "Penggunaan lapisan plastik tipis pada permukaan kertas untuk melindungi cetakan dan menambah kesan mengilap disebut...", "o": ["binding", "embossing", "laminasi", "folding"], "a": 2, "e": "Laminasi melindungi kertas dari goresan dan air."}
+ ]
+}

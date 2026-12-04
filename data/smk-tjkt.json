@@ -1,0 +1,91 @@
+{
+ "id": "smk-tjkt",
+ "title": "SMK Teknik Jaringan Komputer dan Telekomunikasi (TJKT/TKJ) (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Teknologi Informasi"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "TJKT: model OSI dan TCP/IP, subnetting, routing, Mikrotik, server Linux, keamanan jaringan, serta fiber optik dan telekomunikasi. Soal latihan orisinal: Dasar jaringan: model OSI dan TCP/IP, Subnetting dan pengalamatan IP, Routing dan switching, Konfigurasi Mikrotik RouterOS, Server Linux dan layanan jaringan, Keamanan jaringan, Fiber optik dan telekomunikasi.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Dasar jaringan: model OSI dan TCP/IP",
+   0
+  ],
+  [
+   "Subnetting dan pengalamatan IP",
+   6
+  ],
+  [
+   "Routing dan switching",
+   12
+  ],
+  [
+   "Konfigurasi Mikrotik RouterOS",
+   18
+  ],
+  [
+   "Server Linux dan layanan jaringan",
+   24
+  ],
+  [
+   "Keamanan jaringan",
+   30
+  ],
+  [
+   "Fiber optik dan telekomunikasi",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Pada model OSI, perangkat router bekerja terutama pada lapisan...", "o": ["data link (lapisan 2)", "physical (lapisan 1)", "transport (lapisan 4)", "network (lapisan 3)"], "a": 3, "e": "Router meneruskan paket berdasarkan alamat IP yang berada di lapisan network."},
+  {"q": "Alamat MAC dan perangkat switch layer 2 berkaitan dengan lapisan OSI...", "o": ["data link", "network", "session", "application"], "a": 0, "e": "Switch layer 2 meneruskan frame berdasarkan alamat MAC pada lapisan data link."},
+  {"q": "Protokol yang menjamin pengiriman data berurutan dan andal melalui proses handshake adalah...", "o": ["ICMP", "UDP", "TCP", "ARP"], "a": 2, "e": "TCP bersifat connection-oriented dengan three-way handshake dan pengiriman ulang data yang hilang."},
+  {"q": "Urutan three-way handshake pada TCP adalah...", "o": ["FIN, ACK, SYN", "SYN, SYN-ACK, ACK", "SYN, ACK, FIN", "ACK, SYN, SYN-ACK"], "a": 1, "e": "Klien mengirim SYN, server membalas SYN-ACK, lalu klien menutup dengan ACK."},
+  {"q": "Nomor port default layanan HTTPS adalah...", "o": ["443", "80", "53", "22"], "a": 0, "e": "HTTPS memakai port 443, sedangkan 80 untuk HTTP, 22 untuk SSH, dan 53 untuk DNS."},
+  {"q": "Pada kabel UTP, penyambungan kedua ujung dengan urutan warna yang sama (T568B di kedua sisi) disebut kabel...", "o": ["crossover, untuk PC ke switch", "loopback, untuk PC ke PC", "rollover, untuk PC ke router", "straight-through, lazim untuk PC ke switch"], "a": 3, "e": "Straight-through dipakai menghubungkan perangkat berbeda jenis seperti PC ke switch."},
+  {"q": "Subnet mask 255.255.255.192 jika ditulis dalam notasi CIDR adalah...", "o": ["/25", "/27", "/26", "/28"], "a": 2, "e": "192 = 11000000 sehingga 24 + 2 = 26 bit jaringan."},
+  {"q": "Jumlah host valid yang dapat dipakai pada jaringan dengan prefiks /28 adalah...", "o": ["62", "14", "30", "16"], "a": 1, "e": "Sisa 4 bit host: 2^4 - 2 = 14 alamat host."},
+  {"q": "Sebuah host berIP 192.168.10.70/26. Alamat network dari host tersebut adalah...", "o": ["192.168.10.68", "192.168.10.0", "192.168.10.128", "192.168.10.64"], "a": 3, "e": "Blok /26 berukuran 64 sehingga 70 berada pada blok 64 sampai 127 dengan network 192.168.10.64."},
+  {"q": "Alamat broadcast untuk host 192.168.10.70/26 adalah...", "o": ["192.168.10.127", "192.168.10.71", "192.168.10.255", "192.168.10.65"], "a": 0, "e": "Blok 64 sampai 127, alamat terakhirnya (127) adalah alamat broadcast."},
+  {"q": "Suatu LAN membutuhkan 50 host. Prefiks terkecil (subnet paling hemat) yang mencukupi adalah...", "o": ["/25", "/27", "/26", "/28"], "a": 2, "e": "/26 menyediakan 62 host valid, sedangkan /27 hanya 30 host."},
+  {"q": "Rentang alamat IP privat kelas A menurut RFC 1918 adalah...", "o": ["172.16.0.0 sampai 172.31.255.255", "10.0.0.0 sampai 10.255.255.255", "127.0.0.0 sampai 127.255.255.255", "192.168.0.0 sampai 192.168.255.255"], "a": 1, "e": "Blok 10.0.0.0/8 adalah rentang privat kelas A, sedangkan 127.x adalah loopback."},
+  {"q": "Fungsi utama default gateway pada konfigurasi IP sebuah komputer adalah...", "o": ["menerjemahkan nama domain", "meneruskan paket yang menuju jaringan lain", "menyaring virus", "memberikan alamat IP otomatis"], "a": 1, "e": "Paket ke luar subnet dikirim ke gateway yang kemudian meneruskannya."},
+  {"q": "Rute default pada router ditulis dengan tujuan...", "o": ["0.0.0.0/0", "127.0.0.1/8", "192.168.0.0/16", "255.255.255.255/32"], "a": 0, "e": "0.0.0.0/0 mencocokkan semua tujuan yang tidak ada rute lebih spesifik."},
+  {"q": "Protokol routing dinamis yang memakai hop count sebagai metrik dengan batas maksimum 15 hop adalah...", "o": ["OSPF", "BGP", "EIGRP", "RIP"], "a": 3, "e": "RIP memakai jumlah hop dan menganggap 16 hop sebagai tidak dapat dijangkau."},
+  {"q": "OSPF termasuk protokol routing jenis...", "o": ["hanya untuk jaringan antar-ISP", "statis tanpa metrik", "link-state dengan metrik cost", "distance-vector dengan metrik hop"], "a": 2, "e": "OSPF menyebarkan status link dan menghitung jalur terbaik memakai algoritma Dijkstra berdasarkan cost."},
+  {"q": "Tujuan penerapan VLAN pada switch adalah...", "o": ["menggantikan fungsi firewall sepenuhnya", "memisahkan domain broadcast secara logis dalam satu switch fisik", "menambah kecepatan kabel", "menambah jumlah port fisik"], "a": 1, "e": "VLAN membagi jaringan layer 2 menjadi beberapa domain broadcast terpisah."},
+  {"q": "Port switch yang membawa lalu lintas banyak VLAN sekaligus antar-switch disebut port...", "o": ["trunk", "mirror", "stub", "access"], "a": 0, "e": "Port trunk (misalnya 802.1Q) membawa frame dengan tag dari banyak VLAN."},
+  {"q": "Aplikasi bawaan Mikrotik yang dipakai untuk mengonfigurasi router lewat antarmuka grafis dari komputer adalah...", "o": ["PuTTY", "Nmap", "Winbox", "Wireshark"], "a": 2, "e": "Winbox adalah utilitas konfigurasi grafis resmi RouterOS."},
+  {"q": "Perintah RouterOS untuk menambahkan alamat IP 192.168.1.1/24 pada ether2 adalah...", "o": ["/interface set ip=192.168.1.1/24 ether2", "/ip route add address=192.168.1.1/24 interface=ether2", "/ip dhcp-server add address=192.168.1.1/24", "/ip address add address=192.168.1.1/24 interface=ether2"], "a": 3, "e": "Alamat IP dikonfigurasi lewat menu /ip address dengan parameter address dan interface."},
+  {"q": "Agar komputer di LAN dapat mengakses internet lewat satu IP publik pada router Mikrotik, aturan firewall yang dibuat adalah...", "o": ["filter chain input dengan action drop", "NAT chain srcnat dengan action masquerade pada interface ke internet", "mangle chain prerouting dengan action accept", "NAT chain dstnat dengan action drop"], "a": 1, "e": "Masquerade pada srcnat mengubah alamat sumber privat menjadi IP interface keluar."},
+  {"q": "Pada firewall filter Mikrotik, chain yang menangani lalu lintas yang MENUJU router itu sendiri adalah...", "o": ["output", "forward", "input", "prerouting"], "a": 2, "e": "Chain input memproses paket yang tujuannya router, sedangkan forward untuk paket yang melintas."},
+  {"q": "Fitur Mikrotik yang dipakai untuk membatasi bandwidth per pengguna atau per IP secara sederhana adalah...", "o": ["Simple Queue", "Bridge", "Netwatch", "Torch"], "a": 0, "e": "Simple Queue mengatur batas upload dan download untuk target tertentu."},
+  {"q": "Layanan Mikrotik yang membagikan IP otomatis kepada klien di LAN disebut...", "o": ["Hotspot Gateway", "Bridge Filter", "DNS Cache", "DHCP Server"], "a": 3, "e": "DHCP Server memberi IP, gateway, dan DNS kepada klien secara otomatis."},
+  {"q": "Hak akses file Linux chmod 755 berarti...", "o": ["pemilik rw-, grup dan lainnya r--", "pemilik rwx, grup dan lainnya r-x", "pemilik r-x, grup dan lainnya rwx", "semua pengguna rwx"], "a": 1, "e": "Angka 7 = rwx (4+2+1), angka 5 = r-x (4+1)."},
+  {"q": "Perintah untuk menginstal paket apache2 pada Debian atau Ubuntu dengan hak administrator adalah...", "o": ["sudo apt install apache2", "sudo chmod apache2", "sudo ls apache2", "sudo mkdir apache2"], "a": 0, "e": "apt adalah pengelola paket pada Debian dan turunannya."},
+  {"q": "Berkas yang berisi daftar pengguna lokal pada sistem Linux adalah...", "o": ["/boot/grub", "/var/log/syslog", "/etc/hosts", "/etc/passwd"], "a": 3, "e": "Informasi akun pengguna disimpan di /etc/passwd, sedangkan hash kata sandi di /etc/shadow."},
+  {"q": "Pada DNS, record yang memetakan nama domain ke alamat IPv4 adalah record...", "o": ["MX", "CNAME", "A", "PTR"], "a": 2, "e": "Record A menghubungkan nama host dengan alamat IPv4."},
+  {"q": "Perangkat lunak server DNS yang sangat umum dipakai pada Linux adalah...", "o": ["BIND9", "Samba", "Postfix", "Squid"], "a": 0, "e": "BIND9 adalah server DNS yang banyak dipakai; Samba untuk berbagi berkas dan Postfix untuk surel."},
+  {"q": "Perintah untuk memulai ulang layanan apache2 pada sistem berbasis systemd adalah...", "o": ["sudo ip restart apache2", "sudo systemctl restart apache2", "sudo kill -9 apache2", "sudo apache2 reboot-all"], "a": 1, "e": "systemctl restart memulai ulang layanan yang dikelola systemd."},
+  {"q": "Tiga aspek utama keamanan informasi (CIA triad) adalah...", "o": ["control, identity, access", "capacity, integrity, accuracy", "confidentiality, integrity, availability", "confidentiality, identity, authority"], "a": 2, "e": "CIA adalah kerahasiaan, integritas, dan ketersediaan."},
+  {"q": "Serangan yang membanjiri server dengan permintaan dari banyak sumber sehingga layanan tidak dapat diakses disebut...", "o": ["sniffing", "spoofing", "phishing", "DDoS"], "a": 3, "e": "DDoS menghabiskan sumber daya server lewat lalu lintas dari banyak perangkat."},
+  {"q": "Perbedaan IDS dan IPS adalah...", "o": ["IDS mendeteksi dan memberi peringatan, IPS juga dapat memblokir serangan", "keduanya sama persis", "IDS hanya untuk Wi-Fi, IPS untuk kabel", "IDS memblokir, IPS hanya mencatat"], "a": 0, "e": "IPS bekerja inline sehingga dapat menolak lalu lintas berbahaya."},
+  {"q": "Protokol akses jarak jauh yang mengenkripsi komunikasi sehingga lebih aman daripada Telnet adalah...", "o": ["FTP", "HTTP", "TFTP", "SSH"], "a": 3, "e": "SSH mengenkripsi sesi, sedangkan Telnet mengirim data termasuk kata sandi sebagai teks biasa."},
+  {"q": "Standar keamanan Wi-Fi yang paling baik di antara pilihan berikut adalah...", "o": ["WPA lama dengan TKIP", "WEP", "WPA3", "jaringan terbuka tanpa kata sandi"], "a": 2, "e": "WPA3 adalah generasi terbaru dengan enkripsi dan otentikasi yang lebih kuat daripada WEP atau WPA."},
+  {"q": "Email palsu yang mengarahkan korban memasukkan kata sandi di situs tiruan merupakan serangan...", "o": ["brute force", "phishing", "smurf attack", "port scanning"], "a": 1, "e": "Phishing memakai rekayasa sosial untuk mencuri kredensial."},
+  {"q": "Cahaya dapat merambat sepanjang inti serat optik karena adanya peristiwa...", "o": ["induksi elektromagnetik", "difraksi pada ujung serat", "pemantulan sempurna di batas inti dan cladding", "polarisasi pada selubung"], "a": 2, "e": "Indeks bias inti lebih besar daripada cladding sehingga cahaya dipantulkan total."},
+  {"q": "Dibanding multimode, serat optik singlemode memiliki...", "o": ["diameter inti sama dengan kabel UTP", "hanya untuk jarak di bawah 100 m", "inti lebih besar dan cocok untuk jarak jauh", "inti lebih kecil dan cocok untuk jarak jauh"], "a": 3, "e": "Inti sekitar 9 mikrometer hanya meneruskan satu mode cahaya sehingga redaman dispersi kecil."},
+  {"q": "Alat yang dipakai untuk mengukur redaman serta menemukan titik putus pada serat optik adalah...", "o": ["OTDR", "LAN tester", "crimping tool", "multimeter"], "a": 0, "e": "OTDR mengirim pulsa cahaya dan menganalisis pantulannya sepanjang serat."},
+  {"q": "Redaman kabel serat optik 0,35 dB/km pada kabel sepanjang 20 km menghasilkan total redaman...", "o": ["70 dB", "7 dB", "5,7 dB", "0,7 dB"], "a": 1, "e": "0,35 x 20 = 7 dB (belum termasuk sambungan dan konektor)."},
+  {"q": "Teknologi akses fiber ke rumah pada jaringan pasif dengan OLT di sentral dan ONT di pelanggan disebut...", "o": ["GPON (FTTH)", "Frame Relay", "ADSL", "ISDN"], "a": 0, "e": "GPON memakai splitter pasif antara OLT dan ONT pada FTTH."},
+  {"q": "Penyambungan dua serat optik secara permanen dengan peleburan memakai alat khusus disebut...", "o": ["patching", "soldering", "crimping", "fusion splicing"], "a": 3, "e": "Fusion splicer melebur ujung serat dengan busur listrik sehingga redaman sambungan sangat kecil."}
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "sma-ppkn-12",
+ "title": "SMA PPKn kelas 12 (23 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA",
+  "IPS",
+  "Bahasa"
+ ],
+ "kelas": [
+  12
+ ],
+ "desc": "Pendidikan Pancasila dan Kewarganegaraan: Pancasila, UUD 1945, HAM, bela negara, demokrasi, hukum, integrasi nasional, wawasan nusantara, dan ketahanan nasional. Soal latihan orisinal: Ketahanan nasional, Politik luar negeri dan hubungan internasional, Pancasila sebagai ideologi, Kewarganegaraan dan penegakan hukum.",
+ "minutes": 30,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Ketahanan nasional",
+   0
+  ],
+  [
+   "Politik luar negeri dan hubungan internasional",
+   6
+  ],
+  [
+   "Pancasila sebagai ideologi",
+   12
+  ],
+  [
+   "Kewarganegaraan dan penegakan hukum",
+   17
+  ]
+ ],
+ "questions": [
+  {"q": "Ketahanan nasional adalah kondisi dinamis suatu bangsa yang berisi keuletan dan ketangguhan dalam menghadapi...", "o": ["perubahan musim", "perdagangan bebas saja", "ancaman, tantangan, hambatan, dan gangguan", "pemilu dan pilkada"], "a": 2, "e": "Ketahanan nasional meliputi kemampuan menghadapi ATHG."},
+  {"q": "Lembaga di Indonesia yang berperan dalam pengkajian ketahanan nasional adalah...", "o": ["Lembaga Ketahanan Nasional", "Badan Pemeriksa Keuangan", "Komisi Nasional HAM", "Badan Pusat Statistik"], "a": 0, "e": "Lemhannas mengkaji dan mengembangkan ketahanan nasional."},
+  {"q": "Trigatra dalam astagatra meliputi aspek...", "o": ["ideologi, politik, dan ekonomi", "sosial budaya, ideologi, dan pertahanan", "politik, hukum, dan keamanan", "geografi, demografi, dan sumber kekayaan alam"], "a": 3, "e": "Trigatra adalah aspek alamiah."},
+  {"q": "Pancagatra dalam astagatra meliputi aspek...", "o": ["hanya ekonomi dan politik", "ideologi, politik, ekonomi, sosial budaya, dan pertahanan keamanan", "geografi, demografi, dan kekayaan alam", "hanya pertahanan dan keamanan"], "a": 1, "e": "Pancagatra adalah aspek sosial kemasyarakatan."},
+  {"q": "Penguatan ketahanan di bidang ekonomi yang tepat dilakukan dengan cara...", "o": ["menutup kegiatan usaha kecil", "bergantung seluruhnya pada impor", "mengembangkan usaha rakyat dan memperkuat produksi dalam negeri", "menghentikan semua kegiatan ekspor"], "a": 2, "e": "Ketahanan ekonomi bergantung pada kemandirian dan produktivitas masyarakat."},
+  {"q": "Ancaman nonmiliter terhadap kedaulatan negara dapat berupa...", "o": ["penyebaran berita bohong dan serangan siber", "perang antarnegara secara terbuka", "pelanggaran wilayah udara oleh pesawat tempur", "invasi pasukan bersenjata"], "a": 0, "e": "Ancaman nonmiliter muncul dari bidang ideologi, ekonomi, sosial budaya, dan teknologi."},
+  {"q": "Prinsip politik luar negeri Indonesia adalah...", "o": ["blok barat", "blok timur", "netral abadi", "bebas aktif"], "a": 3, "e": "Bebas berarti tidak memihak blok, aktif berarti ikut menciptakan perdamaian dunia."},
+  {"q": "Gagasan politik luar negeri bebas aktif pertama kali dikemukakan oleh...", "o": ["Ir. Soekarno", "Mohammad Hatta", "Sutan Sjahrir", "Jenderal Soedirman"], "a": 1, "e": "Hatta menyampaikan pidato Mendayung di Antara Dua Karang pada 1948."},
+  {"q": "Tujuan politik luar negeri Indonesia tercantum dalam...", "o": ["Pasal 31 UUD 1945", "alinea keempat Pembukaan UUD 1945", "alinea pertama Pembukaan UUD 1945", "Pasal 27 UUD 1945"], "a": 1, "e": "Alinea keempat memuat ikut melaksanakan ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial."},
+  {"q": "Konferensi Asia Afrika 1955 diselenggarakan di kota...", "o": ["Jakarta", "Beograd", "Bandung", "Bangkok"], "a": 2, "e": "KAA diadakan di Bandung dan melahirkan Dasasila Bandung."},
+  {"q": "ASEAN dibentuk pada tahun 1967 melalui...", "o": ["Deklarasi Bangkok", "Piagam Jakarta", "Deklarasi Djuanda", "Deklarasi Bogor"], "a": 0, "e": "ASEAN didirikan di Bangkok pada 8 Agustus 1967."},
+  {"q": "Pejabat yang mewakili negara Indonesia di negara lain dalam urusan diplomatik penuh adalah...", "o": ["jaksa agung", "konsul kehormatan", "atase pertanian", "duta besar"], "a": 3, "e": "Duta besar adalah wakil diplomatik tertinggi negara pengirim."},
+  {"q": "Pancasila sebagai ideologi terbuka berarti...", "o": ["tidak boleh dikembangkan sama sekali", "nilai dasarnya tetap, sedangkan nilai instrumentalnya dapat berkembang sesuai zaman", "nilai dasarnya boleh diganti kapan saja", "menolak semua pengaruh luar"], "a": 1, "e": "Ideologi terbuka mempertahankan nilai dasar tetapi dinamis dalam penjabarannya."},
+  {"q": "Perbedaan Pancasila dengan liberalisme adalah Pancasila...", "o": ["menyeimbangkan kepentingan individu dan masyarakat", "menolak agama", "meniadakan hak individu", "menganggap individu mutlak di atas masyarakat"], "a": 0, "e": "Pancasila menjaga keseimbangan hak dan kewajiban individu serta masyarakat."},
+  {"q": "Nilai dasar Pancasila berupa nilai...", "o": ["petunjuk teknis pelaksanaan", "program kerja pemerintah", "ketuhanan, kemanusiaan, persatuan, kerakyatan, dan keadilan", "peraturan daerah"], "a": 2, "e": "Nilai dasar terkandung dalam kelima sila yang bersifat tetap."},
+  {"q": "Mengamalkan nilai Pancasila dalam menghadapi globalisasi dilakukan dengan...", "o": ["menolak seluruh budaya asing", "menutup diri dari teknologi", "meniru semua budaya asing", "menyaring budaya asing dan menerima yang sesuai dengan kepribadian bangsa"], "a": 3, "e": "Filter selektif menjaga identitas tanpa menghambat kemajuan."},
+  {"q": "Sikap yang berlebihan membanggakan bangsa sendiri dan merendahkan bangsa lain disebut...", "o": ["patriotisme", "nasionalisme", "toleransi", "chauvinisme"], "a": 3, "e": "Chauvinisme adalah nasionalisme sempit yang berlebihan."},
+  {"q": "Asas kewarganegaraan berdasarkan keturunan disebut...", "o": ["ius sanguinis", "apatride", "ius soli", "bipatride"], "a": 0, "e": "Ius sanguinis menentukan kewarganegaraan menurut darah atau keturunan orang tua."},
+  {"q": "Asas kewarganegaraan berdasarkan tempat kelahiran disebut...", "o": ["ius sanguinis", "repatriasi", "ius soli", "naturalisasi"], "a": 2, "e": "Ius soli menentukan kewarganegaraan menurut tempat lahir."},
+  {"q": "Seseorang yang tidak memiliki kewarganegaraan disebut...", "o": ["multipatride", "apatride", "bipatride", "naturalisasi"], "a": 1, "e": "Apatride adalah keadaan tanpa kewarganegaraan."},
+  {"q": "Pewarganegaraan bagi orang asing yang memenuhi syarat dan disahkan negara disebut...", "o": ["ekstradisi", "deportasi", "repatriasi", "naturalisasi"], "a": 3, "e": "Naturalisasi adalah proses memperoleh kewarganegaraan baru."},
+  {"q": "Tindakan menerima uang agar pejabat memberi kemudahan yang bertentangan dengan tugasnya disebut...", "o": ["donasi", "gotong royong", "suap", "iuran"], "a": 2, "e": "Suap merupakan salah satu bentuk korupsi."},
+  {"q": "Upaya mencegah korupsi yang dapat dilakukan pelajar di sekolah adalah...", "o": ["membiasakan kejujuran, misalnya tidak menyontek", "menyalahgunakan dana kelas", "menyuap petugas agar diterima kerja", "mencontek saat ujian"], "a": 0, "e": "Kejujuran sejak dini membentuk budaya antikorupsi."}
+ ]
+}

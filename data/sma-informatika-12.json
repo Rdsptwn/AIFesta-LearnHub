@@ -1,0 +1,74 @@
+{
+ "id": "sma-informatika-12",
+ "title": "SMA Informatika kelas 12 (33 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA",
+  "IPS",
+  "Bahasa"
+ ],
+ "kelas": [
+  12
+ ],
+ "desc": "Informatika SMA: berpikir komputasional, sistem komputer, jaringan, analisis data, algoritma dan pemrograman, keamanan digital, dan kecerdasan artifisial. Soal latihan orisinal: Kecerdasan artifisial dan pembelajaran mesin, Keamanan digital dan etika, Algoritma lanjut dan rekursi, Basis data dan data besar, Dampak sosial dan teknologi masa depan.",
+ "minutes": 43,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Kecerdasan artifisial dan pembelajaran mesin",
+   0
+  ],
+  [
+   "Keamanan digital dan etika",
+   8
+  ],
+  [
+   "Algoritma lanjut dan rekursi",
+   15
+  ],
+  [
+   "Basis data dan data besar",
+   22
+  ],
+  [
+   "Dampak sosial dan teknologi masa depan",
+   28
+  ]
+ ],
+ "questions": [
+  {"q": "Kecerdasan artifisial (AI) secara sederhana adalah...", "o": ["komputer yang bekerja tanpa program sama sekali", "perangkat keras khusus untuk menyimpan data", "kemampuan sistem komputer meniru kecerdasan manusia seperti mengenali pola dan mengambil keputusan", "jaringan kabel berkecepatan tinggi"], "a": 2, "e": "AI memungkinkan mesin melakukan tugas yang biasanya memerlukan kecerdasan manusia."},
+  {"q": "Pembelajaran mesin (machine learning) bekerja dengan cara...", "o": ["menyalin program lain", "menjalankan instruksi tetap tanpa data", "menghapus data lama secara berkala", "belajar pola dari data untuk membuat prediksi atau keputusan"], "a": 3, "e": "Model dilatih dengan data sehingga dapat menggeneralisasi pola."},
+  {"q": "Mengajarkan model mengenali foto kucing dan anjing menggunakan foto yang sudah diberi label termasuk pembelajaran...", "o": ["terawasi (supervised learning)", "enkripsi", "tak terawasi (unsupervised learning)", "penguatan tanpa data"], "a": 0, "e": "Data berlabel menjadi ciri pembelajaran terawasi."},
+  {"q": "Mengelompokkan pelanggan toko ke dalam beberapa kelompok berdasarkan kebiasaan belanja tanpa label sebelumnya merupakan contoh...", "o": ["pembelajaran terawasi dengan label", "pembelajaran tak terawasi (clustering)", "kompresi gambar", "enkripsi data"], "a": 1, "e": "Pengelompokan tanpa label adalah tugas unsupervised."},
+  {"q": "Model memprediksi 45 dari 50 data uji dengan benar. Akurasinya adalah...", "o": ["90%", "45%", "95%", "50%"], "a": 0, "e": "45 / 50 x 100% = 90%."},
+  {"q": "Model yang sangat akurat pada data latih tetapi buruk pada data baru mengalami...", "o": ["kompresi", "underfitting", "enkripsi", "overfitting"], "a": 3, "e": "Model terlalu menghafal data latih sehingga gagal menggeneralisasi."},
+  {"q": "Sistem AI perekrutan menolak pelamar dari kelompok tertentu karena data latihnya didominasi satu kelompok. Masalah ini disebut...", "o": ["latensi jaringan", "bias data atau bias algoritmik", "kompresi data", "overclocking"], "a": 1, "e": "Data latih yang tidak seimbang menghasilkan keputusan yang bias."},
+  {"q": "Contoh penerapan AI generatif adalah...", "o": ["menyimpan berkas ke awan", "menghubungkan dua jaringan lokal", "membuat teks atau gambar baru berdasarkan perintah pengguna", "memindai virus pada cakram"], "a": 2, "e": "AI generatif menghasilkan konten baru seperti teks, gambar, atau audio."},
+  {"q": "Penipuan yang menyamar sebagai pihak tepercaya melalui pesan atau situs palsu untuk mencuri data disebut...", "o": ["caching", "spooling", "routing", "phishing"], "a": 3, "e": "Phishing memancing korban memberikan data sensitif."},
+  {"q": "Kata sandi yang paling kuat di antara pilihan berikut adalah...", "o": ["kombinasi panjang huruf besar, huruf kecil, angka, dan simbol yang unik", "123456", "nama panggilan ditambah angka satu", "tanggal lahir sendiri"], "a": 0, "e": "Panjang dan keragaman karakter mempersulit tebakan atau serangan brute force."},
+  {"q": "Autentikasi dua faktor (2FA) memperkuat keamanan karena...", "o": ["jaringan menjadi lebih cepat", "login memerlukan bukti kedua selain kata sandi, misalnya kode sekali pakai", "kata sandi tidak diperlukan lagi", "akun otomatis terenkripsi tanpa kunci"], "a": 1, "e": "Walau kata sandi bocor, penyerang masih memerlukan faktor kedua."},
+  {"q": "Malware yang mengunci berkas korban dan meminta tebusan agar dibuka kembali disebut...", "o": ["adware", "firewall", "ransomware", "spyware"], "a": 2, "e": "Ransomware mengenkripsi data dan menuntut tebusan."},
+  {"q": "Enkripsi data bertujuan untuk...", "o": ["menghapus data permanen", "mempercepat unduhan", "memperbesar kapasitas penyimpanan", "mengubah data menjadi bentuk yang tidak terbaca tanpa kunci"], "a": 3, "e": "Hanya pemegang kunci yang dapat mengembalikan data ke bentuk semula."},
+  {"q": "Menggunakan foto karya orang lain pada tugas tanpa menyebut sumber dan izin merupakan pelanggaran...", "o": ["standar jaringan", "hak cipta dan etika atribusi", "kebijakan baterai", "hukum fisika"], "a": 1, "e": "Karya cipta memerlukan izin atau pencantuman sumber sesuai lisensinya."},
+  {"q": "Lisensi Creative Commons dengan atribusi (CC BY) mengizinkan karya digunakan ulang dengan syarat...", "o": ["meminta izin tertulis setiap kali", "menghapus identitas pencipta", "mencantumkan nama pencipta aslinya", "membayar royalti tahunan"], "a": 2, "e": "CC BY mewajibkan pemberian kredit kepada pencipta."},
+  {"q": "Nilai 5! (faktorial lima) adalah...", "o": ["120", "25", "60", "24"], "a": 0, "e": "5 x 4 x 3 x 2 x 1 = 120."},
+  {"q": "Fungsi rekursif harus memiliki kondisi dasar (base case) agar...", "o": ["variabel tidak perlu dideklarasikan", "program berjalan lebih lambat", "hasilnya selalu nol", "pemanggilan berhenti dan tidak berlangsung tanpa akhir"], "a": 3, "e": "Tanpa kondisi dasar, rekursi berulang tanpa henti hingga memori habis."},
+  {"q": "Dalam barisan Fibonacci 1, 1, 2, 3, 5, 8, bilangan berikutnya adalah...", "o": ["16", "12", "13", "11"], "a": 2, "e": "Setiap suku adalah jumlah dua suku sebelumnya: 5 + 8 = 13."},
+  {"q": "Dari pilihan berikut, algoritma pengurutan yang bekerja dengan membandingkan pasangan bersebelahan lalu menukarnya jika urutannya salah adalah...", "o": ["enkripsi", "bubble sort", "stack", "binary search"], "a": 1, "e": "Bubble sort menukar elemen bertetangga yang urutannya keliru."},
+  {"q": "Untuk n data, algoritma dengan kompleksitas waktu O(n) berarti...", "o": ["waktu eksekusi bertambah sebanding dengan jumlah data", "waktu eksekusi bertambah kuadrat", "waktu eksekusi tetap tidak peduli jumlah data", "waktu eksekusi selalu nol"], "a": 0, "e": "O(n) berarti pertumbuhan waktu linear terhadap ukuran masukan."},
+  {"q": "Pencarian biner dibandingkan pencarian linear pada data terurut yang sangat besar...", "o": ["jauh lebih efisien karena kompleksitasnya O(log n)", "selalu lebih lambat", "sama persis efisiensinya", "tidak dapat dipakai"], "a": 0, "e": "Pencarian biner menyingkirkan setengah data pada tiap langkah."},
+  {"q": "Dalam algoritma, 'optimasi' berarti...", "o": ["menambah jumlah baris kode", "mengubah bahasa pemrograman", "memperbaiki cara menyelesaikan masalah agar lebih cepat atau hemat sumber daya", "menghapus semua variabel"], "a": 2, "e": "Optimasi menurunkan waktu atau memori yang dibutuhkan."},
+  {"q": "Kolom yang nilainya unik dan mengidentifikasi setiap baris pada tabel disebut...", "o": ["indeks bahasa", "kunci primer (primary key)", "kunci asing saja", "alias"], "a": 1, "e": "Kunci primer membedakan satu baris dengan baris lainnya."},
+  {"q": "Pada tabel Siswa(nama, kelas, nilai) terdapat Ani (10, 80), Budi (10, 70), dan Citra (11, 90). Perintah SELECT nama FROM Siswa WHERE nilai > 75 menghasilkan...", "o": ["Budi saja", "Citra saja", "Ani, Budi, dan Citra", "Ani dan Citra"], "a": 3, "e": "Hanya nilai 80 dan 90 yang lebih dari 75."},
+  {"q": "Dari tabel yang sama, perintah SELECT COUNT(*) FROM Siswa WHERE kelas = 10 menghasilkan...", "o": ["3", "2", "0", "1"], "a": 1, "e": "Ada dua baris berkelas 10, yaitu Ani dan Budi."},
+  {"q": "Kunci asing (foreign key) berfungsi untuk...", "o": ["mengenkripsi kolom", "menghapus baris duplikat otomatis", "mempercepat prosesor", "menghubungkan data antartabel"], "a": 3, "e": "Kunci asing merujuk kunci primer tabel lain sehingga tabel berelasi."},
+  {"q": "Tiga karakteristik data besar (big data) yaitu...", "o": ["warna, ukuran, dan bentuk", "volume, validasi, dan visualisasi", "volume, kecepatan (velocity), dan ragam (variety)", "input, proses, dan output"], "a": 2, "e": "Data besar dicirikan jumlah besar, laju datang cepat, dan bentuk beragam."},
+  {"q": "Menyimpulkan bahwa 'penjualan es krim naik sehingga menyebabkan kasus tenggelam naik' padahal keduanya naik saat musim panas adalah kekeliruan...", "o": ["menganggap korelasi sebagai sebab-akibat", "memakai data primer", "membersihkan data", "memakai diagram lingkaran"], "a": 0, "e": "Ada faktor ketiga (musim panas), bukan hubungan sebab-akibat langsung."},
+  {"q": "Internet of Things (IoT) adalah...", "o": ["jaringan khusus untuk komputer kantor", "jaringan perangkat sehari-hari yang dilengkapi sensor dan tersambung ke internet", "sistem operasi ponsel", "jenis bahasa pemrograman"], "a": 1, "e": "Benda seperti lampu atau pendingin pintar dapat berkomunikasi lewat internet."},
+  {"q": "Otomatisasi berbasis AI dapat memengaruhi dunia kerja dengan...", "o": ["tidak mengubah pekerjaan apa pun", "menghentikan seluruh pekerjaan manusia", "meniadakan kebutuhan belajar", "menghilangkan sebagian pekerjaan rutin dan menciptakan pekerjaan baru yang menuntut keterampilan digital"], "a": 3, "e": "Teknologi mengubah komposisi pekerjaan sehingga diperlukan pembelajaran keterampilan baru."},
+  {"q": "Informasi pribadi yang tidak boleh sembarangan dibagikan di media sosial karena berisiko dimanfaatkan penipu adalah...", "o": ["nama kota terkenal", "hobi umum", "nomor identitas, alamat rumah, dan kode OTP", "warna favorit"], "a": 2, "e": "Data identitas dan kode verifikasi dapat dipakai untuk mengambil alih akun."},
+  {"q": "Sikap yang tepat ketika menjumpai perundungan siber (cyberbullying) terhadap teman adalah...", "o": ["tidak ikut menyebarkan, mendokumentasikan bukti, dan melaporkan ke pihak berwenang atau platform", "ikut mengomentari agar ramai", "membiarkan karena bukan urusan sendiri", "membalas dengan hinaan"], "a": 0, "e": "Melaporkan dan mendukung korban membantu menghentikan perundungan."},
+  {"q": "Blockchain terutama dikenal sebagai teknologi...", "o": ["pencatatan data terdistribusi yang sulit diubah", "pengolah kata di awan", "pemindai virus", "pengompresi gambar"], "a": 0, "e": "Data dicatat dalam blok yang saling terkait dan disimpan di banyak node."}
+ ]
+}

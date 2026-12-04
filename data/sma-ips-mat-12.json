@@ -1,0 +1,70 @@
+{
+ "id": "sma-ips-mat-12",
+ "title": "SMA Matematika Umum kelas 12 (31 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  12
+ ],
+ "desc": "Matematika wajib untuk jurusan IPS: eksponen, fungsi kuadrat, SPLTV, trigonometri, barisan, program linear, matriks, statistika, peluang, limit, dan turunan. Soal latihan orisinal: Limit fungsi, Turunan fungsi, Aplikasi turunan, Ukuran penyebaran data, Peluang kejadian majemuk.",
+ "minutes": 40,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Limit fungsi",
+   0
+  ],
+  [
+   "Turunan fungsi",
+   6
+  ],
+  [
+   "Aplikasi turunan",
+   13
+  ],
+  [
+   "Ukuran penyebaran data",
+   20
+  ],
+  [
+   "Peluang kejadian majemuk",
+   26
+  ]
+ ],
+ "questions": [
+  {"q": "Nilai lim x→5 (x² - 25)/(x - 5) adalah...", "o": ["5", "10", "25", "0"], "a": 1, "e": "Faktorkan (x - 5)(x + 5) sehingga hasilnya x + 5 = 10."},
+  {"q": "Nilai lim x→∞ (4x² + 3x)/(2x² - 1) adalah...", "o": ["0", "tidak terdefinisi", "4", "2"], "a": 3, "e": "Bagi pembilang dan penyebut dengan x²: hasil 4/2 = 2."},
+  {"q": "Nilai lim x→∞ (3x + 1)/(x² + 5) adalah...", "o": ["0", "3", "1/5", "tak hingga"], "a": 0, "e": "Derajat penyebut lebih tinggi dari pembilang sehingga limitnya 0."},
+  {"q": "Nilai lim x→0 (sin 3x)/x adalah...", "o": ["0", "1", "3", "1/3"], "a": 2, "e": "lim sin ax / x = a sehingga hasilnya 3."},
+  {"q": "Nilai lim x→1 (x² - 3x + 2)/(x - 1) adalah...", "o": ["2", "-1", "1", "0"], "a": 1, "e": "(x - 1)(x - 2)/(x - 1) = x - 2 sehingga hasilnya -1."},
+  {"q": "Nilai lim x→4 (√x - 2)/(x - 4) adalah...", "o": ["1/2", "0", "4", "1/4"], "a": 3, "e": "Kalikan sekawan: 1/(√x + 2) = 1/4."},
+  {"q": "Turunan dari f(x) = 4x³ - 2x² + 5 adalah...", "o": ["12x² - 2x", "12x³ - 4x²", "12x² - 4x", "4x² - 4x"], "a": 2, "e": "Turunkan tiap suku dengan aturan pangkat."},
+  {"q": "Jika f(x) = (x + 1)(x - 3), maka f′(4) adalah...", "o": ["6", "2", "4", "8"], "a": 0, "e": "f(x) = x² - 2x - 3 sehingga f′(x) = 2x - 2 dan f′(4) = 6."},
+  {"q": "Turunan dari f(x) = (3x - 2)⁴ adalah...", "o": ["12(3x - 2)³", "4(3x - 2)³", "12(3x - 2)⁴", "3(3x - 2)³"], "a": 0, "e": "Aturan rantai: 4(3x - 2)³ × 3."},
+  {"q": "Turunan dari y = x² sin x adalah...", "o": ["x² cos x", "2x cos x", "2x sin x + x² cos x", "2x sin x - x² cos x"], "a": 2, "e": "Aturan hasil kali: u′v + uv′."},
+  {"q": "Turunan dari f(x) = x/(x + 1) adalah...", "o": ["x/(x + 1)²", "1/(x + 1)", "-1/(x + 1)²", "1/(x + 1)²"], "a": 3, "e": "(1·(x + 1) - x·1)/(x + 1)² = 1/(x + 1)²."},
+  {"q": "Turunan dari f(x) = cos 2x adalah...", "o": ["2 sin 2x", "-2 sin 2x", "-sin 2x", "2 cos 2x"], "a": 1, "e": "Aturan rantai: -sin 2x × 2."},
+  {"q": "Persamaan garis singgung kurva y = x² - 3x + 2 di titik berabsis 1 adalah...", "o": ["y = -x + 1", "y = x - 1", "y = x + 1", "y = -x - 1"], "a": 0, "e": "Gradien y′(1) = -1 dan y(1) = 0 sehingga y = -(x - 1)."},
+  {"q": "Fungsi f(x) = x³ - 12x turun pada interval...", "o": ["x < 2", "x > -2", "-2 < x < 2", "x < -2 atau x > 2"], "a": 2, "e": "f′(x) = 3x² - 12 < 0 untuk -2 < x < 2."},
+  {"q": "Titik stasioner fungsi f(x) = x² - 4x + 7 adalah...", "o": ["(4, 7)", "(-2, 3)", "(2, 7)", "(2, 3)"], "a": 3, "e": "f′(x) = 2x - 4 = 0 sehingga x = 2 dan f(2) = 3."},
+  {"q": "Nilai maksimum fungsi f(x) = -x² + 6x - 5 adalah...", "o": ["-5", "4", "9", "3"], "a": 1, "e": "Maksimum di x = 3: f(3) = -9 + 18 - 5 = 4."},
+  {"q": "Persegi panjang berkeliling 40 m. Luas terbesar yang mungkin adalah...", "o": ["75 m²", "100 m²", "96 m²", "120 m²"], "a": 1, "e": "Luas maksimum saat berbentuk persegi bersisi 10 m."},
+  {"q": "Posisi suatu benda s(t) = t³ - 6t² + 9t (meter). Kecepatannya pada t = 4 detik adalah...", "o": ["9 m/s", "12 m/s", "4 m/s", "0 m/s"], "a": 0, "e": "v = s′ = 3t² - 12t + 9 sehingga v(4) = 48 - 48 + 9 = 9."},
+  {"q": "Keuntungan (dalam ribu rupiah) dari x unit barang L(x) = -2x² + 80x - 100. Keuntungan maksimum dicapai pada produksi...", "o": ["10 unit", "40 unit", "20 unit", "80 unit"], "a": 2, "e": "L′(x) = -4x + 80 = 0 sehingga x = 20."},
+  {"q": "Jika f′(a) = 0 dan f″(a) > 0, maka f(a) merupakan nilai...", "o": ["maksimum lokal", "titik belok", "nol", "minimum lokal"], "a": 3, "e": "Turunan kedua positif berarti kurva cekung ke atas di titik itu."},
+  {"q": "Simpangan baku data 2, 4, 4, 4, 5, 5, 7, 9 adalah...", "o": ["√2", "4", "8", "2"], "a": 3, "e": "Rata-rata 5, ragam = 32/8 = 4 sehingga simpangan baku 2."},
+  {"q": "Simpangan rata-rata data 5, 7, 9, 11, 13 adalah...", "o": ["2", "2,4", "3", "9"], "a": 1, "e": "Rata-rata 9, simpangan: 4, 2, 0, 2, 4 sehingga rata-ratanya 12/5 = 2,4."},
+  {"q": "Jangkauan data 12, 5, 20, 9, 15 adalah...", "o": ["10", "8", "15", "20"], "a": 2, "e": "20 - 5 = 15."},
+  {"q": "Jika setiap nilai data ditambah 5, maka simpangan bakunya...", "o": ["tetap", "bertambah 5", "berkurang 5", "menjadi 5 kali"], "a": 0, "e": "Penggeseran data tidak mengubah sebaran."},
+  {"q": "Jika setiap nilai data dikalikan 2, maka ragamnya menjadi...", "o": ["8 kali semula", "2 kali semula", "4 kali semula", "tetap"], "a": 2, "e": "Simpangan baku menjadi 2 kali sehingga ragam (kuadratnya) menjadi 4 kali."},
+  {"q": "Ukuran pemusatan data yang paling terpengaruh oleh nilai pencilan adalah...", "o": ["kuartil tengah", "modus", "median", "rata-rata (mean)"], "a": 3, "e": "Mean memperhitungkan seluruh nilai sehingga bergeser oleh nilai ekstrem."},
+  {"q": "Jika P(A) = 0,5, P(B) = 0,4, dan P(A ∩ B) = 0,2, maka P(A ∪ B) adalah...", "o": ["0,7", "0,2", "0,5", "0,9"], "a": 0, "e": "0,5 + 0,4 - 0,2 = 0,7."},
+  {"q": "Dua dadu dilempar bersama. Peluang jumlah mata dadu 8 adalah...", "o": ["1/6", "5/36", "7/36", "1/9"], "a": 1, "e": "Pasangan (2,6), (3,5), (4,4), (5,3), (6,2) = 5 dari 36."},
+  {"q": "Kantong berisi 5 bola merah dan 3 bola putih. Dua bola diambil sekaligus. Peluang keduanya merah adalah...", "o": ["25/64", "5/8", "5/14", "3/7"], "a": 2, "e": "C(5,2)/C(8,2) = 10/28 = 5/14."},
+  {"q": "Diketahui P(A ∩ B) = 0,2 dan P(B) = 0,5. Peluang bersyarat P(A | B) adalah...", "o": ["0,4", "0,7", "0,1", "0,25"], "a": 0, "e": "P(A | B) = 0,2 / 0,5 = 0,4."},
+  {"q": "Peluang sebuah produk cacat 0,02. Dari 500 produk, frekuensi harapan produk cacat adalah...", "o": ["50", "2", "20", "10"], "a": 3, "e": "500 × 0,02 = 10."}
+ ]
+}

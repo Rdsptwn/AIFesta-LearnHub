@@ -1,0 +1,72 @@
+{
+ "id": "sma-bhs-sastra-12",
+ "title": "SMA Bahasa dan Sastra Indonesia (peminatan) kelas 12 (33 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "Bahasa"
+ ],
+ "kelas": [
+  12
+ ],
+ "desc": "Bahasa dan Sastra Indonesia peminatan: puisi, prosa, drama, majas, sejarah sastra, kritik dan esai, teks naratif dan argumentasi, serta kaidah kebahasaan. Soal latihan orisinal: Kritik dan esai sastra, Puisi: analisis dan perbandingan, Sastra periode lanjut dan kontemporer, Kalimat dan kebahasaan lanjut, Teks naratif lanjutan dan penulisan kreatif.",
+ "minutes": 43,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Kritik dan esai sastra",
+   0
+  ],
+  [
+   "Puisi: analisis dan perbandingan",
+   7
+  ],
+  [
+   "Sastra periode lanjut dan kontemporer",
+   14
+  ],
+  [
+   "Kalimat dan kebahasaan lanjut",
+   20
+  ],
+  [
+   "Teks naratif lanjutan dan penulisan kreatif",
+   27
+  ]
+ ],
+ "questions": [
+  {"q": "Kritik sastra adalah kegiatan...", "o": ["menulis ulang karya orang lain", "menyalin karya sastra", "menganalisis, menafsirkan, dan menilai karya sastra berdasarkan alasan yang jelas", "menerjemahkan karya sastra"], "a": 2, "e": "Kritik meliputi analisis, interpretasi, dan evaluasi."},
+  {"q": "Urutan langkah menulis kritik sastra yang benar adalah...", "o": ["evaluasi, deskripsi, penyalinan, penutup", "deskripsi, analisis, interpretasi, evaluasi", "pembukaan, salam, isi, penutup", "orientasi, komplikasi, koda"], "a": 1, "e": "Kritik dimulai dengan memaparkan karya, lalu menganalisis, menafsirkan, dan menilai."},
+  {"q": "Pendekatan kritik yang menitikberatkan hubungan karya dengan kenyataan, atau tiruan dunia nyata, disebut pendekatan...", "o": ["mimetik", "pragmatik", "ekspresif", "objektif"], "a": 0, "e": "Pendekatan mimetik melihat karya sebagai cermin kenyataan."},
+  {"q": "Pendekatan kritik yang memusatkan perhatian pada hubungan karya dengan pengarangnya disebut pendekatan...", "o": ["objektif", "pragmatik", "mimetik", "ekspresif"], "a": 3, "e": "Ekspresif menelaah karya sebagai ungkapan batin pengarang."},
+  {"q": "Kritik yang hanya menelaah unsur-unsur dalam teks tanpa mempertimbangkan pengarang dan pembaca menggunakan pendekatan...", "o": ["pragmatik", "mimetik", "ekspresif", "objektif"], "a": 3, "e": "Pendekatan objektif berfokus pada struktur teks."},
+  {"q": "Kritik sastra yang baik harus...", "o": ["disertai alasan dan bukti dari teks", "tidak membaca karya terlebih dahulu", "berisi pujian saja", "berisi celaan saja"], "a": 0, "e": "Penilaian harus beralasan dan didukung kutipan atau bukti dari teks."},
+  {"q": "Struktur esai yang lazim terdiri atas...", "o": ["abstrak, orientasi, dan koda", "salam, isi, dan tanda tangan", "pendahuluan, isi atau pembahasan, dan penutup", "tesis, antitesis, dan lampiran"], "a": 2, "e": "Esai memiliki pembukaan gagasan, pengembangan, dan simpulan."},
+  {"q": "Penyair yang menulis kumpulan puisi Hujan Bulan Juni adalah...", "o": ["Chairil Anwar", "Sapardi Djoko Damono", "Amir Hamzah", "W.S. Rendra"], "a": 1, "e": "Hujan Bulan Juni adalah karya Sapardi Djoko Damono."},
+  {"q": "Jenis puisi lama yang terdiri atas empat larik dengan pola sajak a-b-a-b, dua larik sampiran dan dua larik isi, adalah...", "o": ["karmina", "syair", "gurindam", "pantun"], "a": 3, "e": "Pantun memiliki sampiran dan isi dengan pola a-b-a-b."},
+  {"q": "Puisi lama yang setiap baitnya empat larik bersajak a-a-a-a dan seluruh larik berisi cerita atau nasihat disebut...", "o": ["karmina", "syair", "seloka", "pantun"], "a": 1, "e": "Syair bersajak a-a-a-a dan tidak memiliki sampiran."},
+  {"q": "Gurindam Dua Belas adalah karya...", "o": ["Hamzah Fansuri", "Abdullah bin Abdul Kadir Munsyi", "Raja Ali Haji", "Raja Ahmad"], "a": 2, "e": "Gurindam Dua Belas ditulis oleh Raja Ali Haji."},
+  {"q": "Puisi bebas modern yang menekankan kata-kata sebagai mantra dan bunyi, misalnya dalam kumpulan O Amuk Kapak, dihubungkan dengan penyair...", "o": ["Sutardji Calzoum Bachri", "Chairil Anwar", "Amir Hamzah", "Taufiq Ismail"], "a": 0, "e": "Sutardji dikenal dengan kredo puisi yang membebaskan kata."},
+  {"q": "Perbandingan dua puisi bertema alam yang satu memuja keindahan dan yang lain mengkritik kerusakan hutan harus difokuskan pada...", "o": ["jumlah halaman buku", "harga buku", "nama penerbit", "perbedaan sudut pandang, diksi, dan amanat"], "a": 3, "e": "Perbandingan yang bermakna meninjau unsur isi dan bentuk puisi."},
+  {"q": "Larik yang makna kalimatnya dilanjutkan ke larik berikutnya tanpa tanda berhenti disebut...", "o": ["tipografi", "enjambemen", "rima", "alegori"], "a": 1, "e": "Enjambemen adalah pemenggalan kalimat di antara dua larik."},
+  {"q": "Majalah sastra Horison berkaitan erat dengan lahirnya...", "o": ["Pujangga Baru", "hikayat", "sastrawan Angkatan 66", "sastra Balai Pustaka"], "a": 2, "e": "Horison terbit sekitar 1966 sebagai wadah karya Angkatan 66."},
+  {"q": "Novel Bumi Manusia merupakan karya...", "o": ["Pramoedya Ananta Toer", "Armijn Pane", "Marah Rusli", "Idrus"], "a": 0, "e": "Bumi Manusia adalah karya Pramoedya Ananta Toer."},
+  {"q": "Novel Belenggu karya Armijn Pane dianggap pembaruan karena...", "o": ["menyajikan konflik batin tokoh secara psikologis", "menggunakan bahasa Arab", "berbentuk syair", "bertema kerajaan"], "a": 0, "e": "Belenggu mengangkat pergulatan jiwa tokohnya."},
+  {"q": "Setelah Reformasi 1998, karya sastra era itu banyak menampilkan...", "o": ["larangan membahas masyarakat", "hanya puisi lama", "hanya hikayat kerajaan", "keterbukaan tema seperti kritik sosial dan isu perempuan"], "a": 3, "e": "Kebebasan berekspresi memperluas tema sastra."},
+  {"q": "Pernyataan yang tepat tentang periodisasi sastra adalah...", "o": ["periodisasi dibuat tanpa memperhatikan karya", "setiap karya hanya cocok satu periode tanpa tumpang tindih", "periodisasi memudahkan pemahaman ciri karya, tetapi batasnya tidak mutlak", "periodisasi hanya ada pada puisi"], "a": 2, "e": "Perubahan ciri sastra berlangsung bertahap."},
+  {"q": "Novel Atheis karya Achdiat Karta Mihardja termasuk karya periode...", "o": ["Balai Pustaka", "Angkatan 45 hingga 50-an", "Angkatan 2000", "Pujangga Baru"], "a": 1, "e": "Atheis terbit pada tahun 1949."},
+  {"q": "Kalimat yang memiliki dua klausa setara dihubungkan kata dan, serta, atau tetapi disebut kalimat majemuk...", "o": ["setara", "bertingkat", "campuran", "tunggal"], "a": 0, "e": "Klausa setara memiliki kedudukan sama."},
+  {"q": "Kalimat 'Karena hujan deras, pertandingan ditunda' adalah kalimat majemuk...", "o": ["setara", "bertingkat", "imperatif", "tunggal"], "a": 1, "e": "Klausa 'karena hujan deras' adalah anak kalimat."},
+  {"q": "Konjungsi antarkalimat yang tepat untuk menyatakan akibat adalah...", "o": ["sebaliknya", "namun", "selanjutnya", "oleh karena itu"], "a": 3, "e": "Konjungsi 'oleh karena itu' menandai hubungan akibat."},
+  {"q": "Penulisan tanda koma yang benar terdapat pada kalimat...", "o": ["Ia, membeli apel jeruk dan mangga.", "Ia membeli apel jeruk dan, mangga.", "Ia membeli apel, jeruk, dan mangga.", "Ia membeli, apel, jeruk dan mangga."], "a": 2, "e": "Tanda koma dipakai di antara unsur dalam perincian."},
+  {"q": "Bentuk baku yang benar adalah...", "o": ["mengubah", "menguba", "merubah", "meruba"], "a": 0, "e": "Bentuk baku dari kata ubah adalah mengubah."},
+  {"q": "Kalimat 'Para hadirin dimohon berdiri' tidak efektif karena...", "o": ["tidak ada predikat", "kata berdiri tidak baku", "tidak ada subjek", "makna jamak ganda pada para dan hadirin sama"], "a": 3, "e": "Para sudah bermakna jamak, tetapi hadirin juga jamak."},
+  {"q": "Kalimat yang menggunakan kata depan di dengan benar adalah...", "o": ["Dia di tinggal Jakarta.", "Dia di duduk Jakarta.", "Dia tinggal di Jakarta.", "Dia ditinggal di Jakarta kota."], "a": 2, "e": "Kata depan di ditulis terpisah dari kata tempat."},
+  {"q": "Sudut pandang orang ketiga serbatahu menceritakan tokoh dengan...", "o": ["memakai kata aku", "mengetahui pikiran dan perasaan semua tokoh", "tidak ada narator", "hanya mengetahui perasaan satu tokoh"], "a": 1, "e": "Narator serbatahu mengetahui segala hal dalam cerita."},
+  {"q": "Teknik penulisan cerpen yang membuka cerita langsung dengan percakapan disebut pembukaan...", "o": ["monolog", "dialog", "sorot balik", "deskripsi latar"], "a": 1, "e": "Dialog dipakai untuk menarik minat pembaca sejak awal."},
+  {"q": "Dalam menulis cerpen, penulis mengembangkan konflik dengan...", "o": ["menghilangkan semua tokoh", "menjelaskan seluruh tema di paragraf pertama", "menambah hambatan hingga mencapai klimaks sebelum resolusi", "menyelesaikan masalah sejak awal"], "a": 2, "e": "Konflik dibangun bertahap menuju klimaks."},
+  {"q": "Teks naratif yang menceritakan pengalaman nyata penulis disebut...", "o": ["dongeng", "fabel", "hikayat", "memoar atau cerita pengalaman"], "a": 3, "e": "Memoar mengisahkan pengalaman pribadi penulis."},
+  {"q": "Cerita yang tokohnya hewan dan mengandung pelajaran moral disebut...", "o": ["fabel", "saga", "legenda", "mite"], "a": 0, "e": "Fabel menampilkan hewan yang berperilaku seperti manusia."},
+  {"q": "Cerita rakyat yang menjelaskan asal-usul suatu tempat, seperti Danau Toba, termasuk...", "o": ["fabel", "legenda", "mite tentang dewa", "biografi"], "a": 1, "e": "Legenda berkaitan dengan asal-usul suatu tempat atau peristiwa."}
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "sma-bhs-sastra-10",
+ "title": "SMA Bahasa dan Sastra Indonesia (peminatan) kelas 10 (30 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "Bahasa"
+ ],
+ "kelas": [
+  10
+ ],
+ "desc": "Bahasa dan Sastra Indonesia peminatan: puisi, prosa, drama, majas, sejarah sastra, kritik dan esai, teks naratif dan argumentasi, serta kaidah kebahasaan. Soal latihan orisinal: Puisi dan unsur pembangunnya, Prosa fiksi dan unsur intrinsik, Majas, Teks naratif dan cerpen, Kaidah kebahasaan dan ejaan.",
+ "minutes": 39,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Puisi dan unsur pembangunnya",
+   0
+  ],
+  [
+   "Prosa fiksi dan unsur intrinsik",
+   7
+  ],
+  [
+   "Majas",
+   14
+  ],
+  [
+   "Teks naratif dan cerpen",
+   20
+  ],
+  [
+   "Kaidah kebahasaan dan ejaan",
+   25
+  ]
+ ],
+ "questions": [
+  {"q": "Pilihan kata yang dipilih penyair secara cermat untuk mengungkapkan gagasan dan perasaan disebut...", "o": ["tipografi", "diksi", "enjambemen", "rima"], "a": 1, "e": "Diksi adalah pemilihan kata yang tepat dan indah dalam puisi."},
+  {"q": "Persamaan bunyi pada akhir larik puisi disebut...", "o": ["ritme", "tipografi", "rima", "amanat"], "a": 2, "e": "Rima atau sajak adalah pengulangan bunyi yang sama."},
+  {"q": "Citraan yang membuat pembaca seolah-olah mendengar suara, misalnya 'debur ombak memecah sunyi', disebut citraan...", "o": ["perabaan (taktil)", "penciuman (olfaktori)", "penglihatan (visual)", "pendengaran (auditif)"], "a": 3, "e": "Citraan auditif merangsang indra pendengaran."},
+  {"q": "Larik puisi 'tanganmu dingin seperti salju yang kugenggam' menggunakan citraan...", "o": ["perabaan", "penciuman", "pencecapan", "pendengaran"], "a": 0, "e": "Kata dingin dan genggam merangsang indra peraba."},
+  {"q": "Susunan larik, bait, dan tata letak tulisan dalam puisi disebut...", "o": ["tipografi", "diksi", "latar", "alur"], "a": 0, "e": "Tipografi adalah wujud visual tata letak puisi."},
+  {"q": "Makna kata yang muncul karena asosiasi atau tambahan perasaan di luar arti sebenarnya disebut makna...", "o": ["leksikal", "konotatif", "denotatif", "gramatikal"], "a": 1, "e": "Konotasi menambah nilai rasa pada kata."},
+  {"q": "Tema puisi tentang kerinduan seorang anak perantau kepada ibunya paling tepat dirumuskan sebagai...", "o": ["keindahan alam pegunungan", "kritik terhadap pemerintah", "semangat belajar siswa", "kerinduan terhadap ibu dan kampung halaman"], "a": 3, "e": "Tema merupakan gagasan pokok yang mendasari seluruh puisi."},
+  {"q": "Unsur pembangun cerita yang berasal dari dalam karya sastra itu sendiri disebut unsur...", "o": ["ekstrinsik", "sosiologis", "intrinsik", "kontekstual"], "a": 2, "e": "Unsur intrinsik meliputi tema, alur, tokoh, latar, sudut pandang, dan amanat."},
+  {"q": "Alur yang bergerak dari awal cerita hingga akhir secara kronologis disebut alur...", "o": ["campuran", "lingkar", "maju", "mundur"], "a": 2, "e": "Alur maju menyajikan peristiwa berurutan dari awal sampai akhir."},
+  {"q": "Cerita yang dimulai dari peristiwa masa kini lalu menengok kembali kejadian masa kecil tokoh menggunakan alur...", "o": ["datar tanpa konflik", "campuran dengan sorot balik (flashback)", "mundur murni", "maju murni"], "a": 1, "e": "Penggunaan sorot balik menjadikan alurnya campuran."},
+  {"q": "Sudut pandang orang pertama pelaku utama ditandai pemakaian kata ganti...", "o": ["dia", "kamu", "mereka", "aku"], "a": 3, "e": "Pengarang menempatkan diri sebagai tokoh yang bercerita dengan kata aku."},
+  {"q": "Penggambaran watak tokoh melalui perilaku dan ucapannya tanpa penjelasan langsung dari pengarang disebut metode...", "o": ["dramatik (tidak langsung)", "analitik (langsung)", "kronologis", "simbolik murni"], "a": 0, "e": "Dalam metode dramatik, pembaca menyimpulkan watak dari tindakan dan dialog."},
+  {"q": "Latar dalam cerita meliputi tiga hal, yaitu...", "o": ["diksi, rima, dan majas", "judul, tema, dan amanat", "tempat, waktu, dan suasana", "tokoh, alur, dan tema"], "a": 2, "e": "Latar mencakup tempat, waktu, dan suasana peristiwa."},
+  {"q": "Pesan moral yang ingin disampaikan pengarang kepada pembaca melalui cerita disebut...", "o": ["tema", "amanat", "klimaks", "konflik"], "a": 1, "e": "Amanat adalah pesan atau nilai yang hendak disampaikan."},
+  {"q": "Majas yang membandingkan dua hal secara langsung menggunakan kata seperti atau bagai adalah...", "o": ["simile", "metafora", "hiperbola", "personifikasi"], "a": 0, "e": "Simile atau perumpamaan memakai kata pembanding eksplisit."},
+  {"q": "'Dialah bintang kelas kami.' Majas pada kalimat tersebut adalah...", "o": ["litotes", "simile", "ironi", "metafora"], "a": 3, "e": "Metafora membandingkan tanpa kata pembanding."},
+  {"q": "'Angin membisikkan rahasia kepada daun-daun.' Majas yang dipakai adalah...", "o": ["sinekdoke", "hiperbola", "paradoks", "personifikasi"], "a": 3, "e": "Angin diberi sifat manusia, yaitu membisikkan."},
+  {"q": "'Tangisnya membanjiri seluruh kota.' Kalimat tersebut mengandung majas...", "o": ["litotes", "eufemisme", "hiperbola", "antitesis"], "a": 2, "e": "Hiperbola melebih-lebihkan keadaan."},
+  {"q": "Majas yang merendahkan diri untuk menghormati lawan bicara, misalnya 'Silakan singgah di gubuk kami', disebut...", "o": ["ironi", "litotes", "repetisi", "hiperbola"], "a": 1, "e": "Litotes menyatakan sesuatu dengan merendah."},
+  {"q": "'Pagi-pagi sudah mandi lumpur, bagus sekali penampilanmu!' Majas yang tepat adalah...", "o": ["ironi", "simile", "alegori", "metafora"], "a": 0, "e": "Ironi menyatakan makna yang berlawanan dengan maksud sebenarnya."},
+  {"q": "Struktur teks cerpen yang urutannya benar adalah...", "o": ["orientasi, tesis, argumentasi, penegasan", "abstrak, orientasi, komplikasi, evaluasi, resolusi, koda", "pembukaan, isi, penutup, tanda tangan", "identifikasi, deskripsi, simpulan"], "a": 1, "e": "Struktur naratif mencakup pengenalan, konflik, penyelesaian, dan penutup."},
+  {"q": "Bagian cerita yang berisi pengenalan tokoh, tempat, dan waktu disebut...", "o": ["komplikasi", "resolusi", "koda", "orientasi"], "a": 3, "e": "Orientasi memperkenalkan latar awal cerita."},
+  {"q": "Bagian cerita ketika masalah mulai muncul dan konflik memuncak disebut...", "o": ["koda", "abstrak", "komplikasi", "orientasi"], "a": 2, "e": "Komplikasi memuat rangkaian masalah yang memicu ketegangan."},
+  {"q": "Kalimat 'Sejak hari itu, aku tak lagi menyepelekan waktu' yang berada di akhir cerpen berfungsi sebagai...", "o": ["koda berupa pesan atau perubahan tokoh", "komplikasi", "orientasi", "abstrak"], "a": 0, "e": "Koda adalah penutup yang memuat pelajaran atau perubahan."},
+  {"q": "Kalimat yang menyatakan peristiwa berurutan, misalnya 'kemudian' dan 'akhirnya', menandakan penggunaan kata penghubung...", "o": ["kausalitas", "temporal", "kondisional", "konsesif"], "a": 1, "e": "Konjungsi temporal menunjukkan urutan waktu."},
+  {"q": "Penulisan kata baku yang benar adalah...", "o": ["analisys", "analisa", "analisis", "analysis"], "a": 2, "e": "Bentuk baku dalam KBBI adalah analisis."},
+  {"q": "Penulisan awalan di- yang benar terdapat pada kalimat...", "o": ["Dia pergi dikota.", "Mereka tinggal didesa.", "Buku itu di baca semalam.", "Buku itu dibaca semalam."], "a": 3, "e": "Awalan di- ditulis serangkai dengan kata kerja."},
+  {"q": "Kata ulang berimbuhan dengan makna saling terdapat pada kata...", "o": ["tolong-menolong", "kuda-kuda", "berlari-lari", "anak-anakan"], "a": 0, "e": "Kata ulang tolong-menolong bermakna saling menolong."},
+  {"q": "Penulisan huruf kapital yang tepat adalah...", "o": ["Dia lahir di kota medan pada bulan Agustus.", "Dia Lahir di Kota Medan pada Bulan Agustus.", "Dia lahir di Kota Medan pada bulan Agustus.", "dia lahir di kota Medan pada Bulan agustus."], "a": 2, "e": "Huruf kapital dipakai untuk awal kalimat dan nama geografi, bukan untuk nama bulan secara berlebihan."},
+  {"q": "Kata berimbuhan yang benar dari kata dasar sapu dengan awalan meN- adalah...", "o": ["menyapu", "mensapu", "memapu", "mengsapu"], "a": 0, "e": "Huruf s luluh menjadi ny pada awalan meN-."}
+ ]
+}

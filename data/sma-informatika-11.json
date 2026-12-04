@@ -1,0 +1,75 @@
+{
+ "id": "sma-informatika-11",
+ "title": "SMA Informatika kelas 11 (34 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA",
+  "IPS",
+  "Bahasa"
+ ],
+ "kelas": [
+  11
+ ],
+ "desc": "Informatika SMA: berpikir komputasional, sistem komputer, jaringan, analisis data, algoritma dan pemrograman, keamanan digital, dan kecerdasan artifisial. Soal latihan orisinal: Algoritma dan pemrograman, Struktur data dan pencarian, Representasi data dan sistem bilangan, Jaringan dan internet lanjutan, Analisis data dengan perangkat lunak.",
+ "minutes": 44,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Algoritma dan pemrograman",
+   0
+  ],
+  [
+   "Struktur data dan pencarian",
+   11
+  ],
+  [
+   "Representasi data dan sistem bilangan",
+   17
+  ],
+  [
+   "Jaringan dan internet lanjutan",
+   23
+  ],
+  [
+   "Analisis data dengan perangkat lunak",
+   29
+  ]
+ ],
+ "questions": [
+  {"q": "Variabel dalam pemrograman berfungsi untuk...", "o": ["menghapus kesalahan sintaks", "menyimpan nilai data di memori yang dapat berubah selama program berjalan", "menghubungkan program dengan internet", "menggantikan kompiler"], "a": 1, "e": "Variabel adalah tempat bernama untuk menyimpan data."},
+  {"q": "Tipe data yang paling tepat untuk menyimpan nilai 3,14 adalah...", "o": ["karakter tunggal", "bilangan bulat (integer)", "boolean", "bilangan pecahan (float)"], "a": 3, "e": "Nilai desimal disimpan dengan tipe bilangan real atau float."},
+  {"q": "Pada Python, hasil ekspresi 17 % 5 adalah...", "o": ["3", "12", "2", "3,4"], "a": 2, "e": "Operator % menghasilkan sisa bagi, yaitu 17 = 3 x 5 + 2."},
+  {"q": "Pada Python, hasil ekspresi 17 // 5 adalah...", "o": ["3", "4", "3,4", "2"], "a": 0, "e": "Operator // adalah pembagian bulat sehingga 17 // 5 = 3."},
+  {"q": "Perhatikan: total = 0; untuk i dari 1 sampai 5: total = total + i. Nilai total di akhir adalah...", "o": ["120", "10", "5", "15"], "a": 3, "e": "1 + 2 + 3 + 4 + 5 = 15."},
+  {"q": "Struktur kendali yang dipakai ketika sebuah program harus memilih tindakan berdasarkan nilai ujian apakah lulus atau tidak adalah...", "o": ["perulangan (for)", "percabangan (if-else)", "deklarasi variabel", "rekursi tanpa kondisi dasar"], "a": 1, "e": "Percabangan memilih jalur eksekusi berdasarkan kondisi."},
+  {"q": "Perulangan sangat tepat digunakan ketika...", "o": ["suatu instruksi harus dijalankan berulang kali, misalnya mencetak 100 baris", "ingin mendeklarasikan konstanta", "ingin memilih salah satu dari dua kondisi", "program hanya dijalankan sekali"], "a": 0, "e": "Perulangan menghindari penulisan instruksi yang sama berkali-kali."},
+  {"q": "Program: x = 7; jika x > 5 maka cetak 'A', jika tidak cetak 'B'; lalu cetak 'C'. Keluaran program adalah...", "o": ["A saja", "C saja", "A lalu C", "B lalu C"], "a": 2, "e": "Kondisi x > 5 benar sehingga A tercetak, kemudian C selalu tercetak."},
+  {"q": "Pada array berindeks mulai dari nol, elemen pertama diakses dengan indeks...", "o": ["0", "1", "-1", "panjang array"], "a": 0, "e": "Python dan banyak bahasa lain memulai indeks dari 0."},
+  {"q": "Keuntungan menggunakan fungsi dalam program adalah...", "o": ["memori tidak pernah terpakai", "kode dapat dipakai ulang dan program lebih terstruktur", "tidak perlu variabel lagi", "program otomatis bebas kesalahan"], "a": 1, "e": "Fungsi mengelompokkan instruksi sehingga mudah digunakan ulang dan dipelihara."},
+  {"q": "Kesalahan logika (logic error) berbeda dari kesalahan sintaks karena...", "o": ["hanya terjadi akibat salah ketik tanda kurung", "selalu dilaporkan kompiler", "program tidak dapat dijalankan sama sekali", "program tetap berjalan tetapi menghasilkan keluaran yang salah"], "a": 3, "e": "Kesalahan logika tidak menghentikan program, tetapi hasilnya tidak sesuai rancangan."},
+  {"q": "Pencarian linear pada array berisi 500 elemen, dalam kasus terburuk, memeriksa sebanyak...", "o": ["9 elemen", "1 elemen", "500 elemen", "250 elemen"], "a": 2, "e": "Kasus terburuk terjadi bila elemen berada di akhir atau tidak ada sehingga semua elemen diperiksa."},
+  {"q": "Syarat agar pencarian biner dapat digunakan adalah...", "o": ["data harus disimpan dalam basis data", "data harus berupa bilangan genap", "data harus berjumlah genap", "data harus sudah terurut"], "a": 3, "e": "Pencarian biner membagi dua ruang cari berdasarkan urutan data."},
+  {"q": "Pencarian biner pada 1.000 data terurut, dalam kasus terburuk, memerlukan paling banyak sekitar...", "o": ["10 langkah", "500 langkah", "100 langkah", "1.000 langkah"], "a": 0, "e": "Setiap langkah membelah ruang cari menjadi dua dan 2^10 = 1.024 > 1.000."},
+  {"q": "Array [5, 2, 4, 1] diurutkan naik dengan bubble sort. Kondisi array setelah satu putaran penuh adalah...", "o": ["[2, 5, 4, 1]", "[2, 4, 1, 5]", "[1, 2, 4, 5]", "[5, 2, 4, 1]"], "a": 1, "e": "Elemen terbesar bergeser ke ujung: 5 menggeser 2, 4, dan 1 sehingga menjadi 2, 4, 1, 5."},
+  {"q": "Struktur data yang mengikuti prinsip masuk terakhir keluar pertama (LIFO) adalah...", "o": ["array tak terurut", "queue (antrean)", "stack (tumpukan)", "pohon biner"], "a": 2, "e": "Stack mengambil elemen yang paling akhir dimasukkan terlebih dahulu."},
+  {"q": "Antrean pelanggan di kasir sesuai dengan struktur data...", "o": ["queue yang menerapkan FIFO", "tabel hash", "array statis dua dimensi", "stack yang menerapkan LIFO"], "a": 0, "e": "Yang pertama datang dilayani pertama, yaitu FIFO."},
+  {"q": "Bilangan biner 1101 bernilai desimal...", "o": ["15", "11", "13", "9"], "a": 2, "e": "1x8 + 1x4 + 0x2 + 1x1 = 13."},
+  {"q": "Bilangan desimal 25 jika diubah ke biner menjadi...", "o": ["10101", "11001", "11010", "10011"], "a": 1, "e": "25 = 16 + 8 + 1 sehingga 11001."},
+  {"q": "Bilangan heksadesimal 2F bernilai desimal...", "o": ["31", "63", "37", "47"], "a": 3, "e": "2 x 16 + 15 = 47."},
+  {"q": "Jumlah kombinasi berbeda yang dapat dibentuk oleh 8 bit adalah...", "o": ["256", "64", "512", "128"], "a": 0, "e": "2^8 = 256."},
+  {"q": "Gambar 100 x 100 piksel dengan kedalaman warna 24 bit (tanpa kompresi) memerlukan penyimpanan sekitar...", "o": ["240.000 byte", "30.000 byte", "10.000 byte", "2.400 byte"], "a": 1, "e": "Per piksel 24 bit = 3 byte sehingga 10.000 x 3 = 30.000 byte."},
+  {"q": "Kode ASCII dipakai untuk...", "o": ["mengenkripsi kata sandi", "menghubungkan dua jaringan", "menyatakan karakter huruf, angka, dan simbol sebagai bilangan", "menyimpan gambar bergerak"], "a": 2, "e": "Setiap karakter dipetakan ke sebuah kode angka."},
+  {"q": "Alamat IPv4 tersusun atas...", "o": ["48 bit", "64 bit", "128 bit", "32 bit"], "a": 3, "e": "IPv4 menggunakan 32 bit, sedangkan IPv6 menggunakan 128 bit."},
+  {"q": "Pada subnet 192.168.1.0 dengan subnet mask 255.255.255.0 (/24), jumlah alamat host yang dapat dipakai perangkat adalah...", "o": ["254", "253", "255", "256"], "a": 0, "e": "Dari 256 alamat dikurangi alamat jaringan dan alamat siaran, tersisa 254."},
+  {"q": "Protokol yang digunakan peramban untuk mengakses halaman web secara terenkripsi adalah...", "o": ["FTP", "DHCP", "SMTP", "HTTPS"], "a": 3, "e": "HTTPS adalah HTTP yang diamankan dengan enkripsi TLS."},
+  {"q": "Layanan yang secara otomatis memberi alamat IP kepada perangkat yang tersambung ke jaringan adalah...", "o": ["DNS", "DHCP", "SMTP", "SSH"], "a": 1, "e": "DHCP membagikan konfigurasi alamat IP secara dinamis."},
+  {"q": "Pada model TCP/IP, pengiriman paket data melalui alamat IP dan pemilihan rute dilakukan pada lapisan...", "o": ["transport", "aplikasi", "internet", "akses jaringan (fisik)"], "a": 2, "e": "Lapisan internet menangani pengalamatan IP dan routing."},
+  {"q": "Komputasi awan (cloud computing) memungkinkan pengguna untuk...", "o": ["meniadakan kebutuhan jaringan", "mengunduh seluruh internet", "menjalankan program tanpa listrik", "memakai penyimpanan dan layanan komputasi melalui internet tanpa memilikinya secara fisik"], "a": 3, "e": "Sumber daya komputasi disediakan penyedia layanan melalui jaringan."},
+  {"q": "Pada lembar kerja, rumus untuk menghitung rata-rata sel A1 sampai A10 adalah...", "o": ["=SUM(A1:A10)", "=COUNT(A1,A10)", "=AVERAGE(A1:A10)", "=MAX(A1:A10)"], "a": 2, "e": "Fungsi AVERAGE menghitung nilai rata-rata rentang sel."},
+  {"q": "Langkah membersihkan data (data cleaning) yang tepat adalah...", "o": ["menghapus duplikat, memperbaiki kesalahan ketik, dan menangani data kosong", "mengubah semua data menjadi angka nol", "menambah data acak agar jumlahnya banyak", "menyembunyikan data yang tidak disukai"], "a": 0, "e": "Data yang bersih meningkatkan keandalan hasil analisis."},
+  {"q": "Dua variabel memiliki korelasi positif yang kuat. Kesimpulan yang paling tepat adalah...", "o": ["variabel kedua pasti turun ketika yang pertama naik", "ketika satu variabel naik, variabel lain cenderung naik, tetapi belum tentu saling menyebabkan", "kedua variabel tidak berkaitan", "variabel pertama pasti menyebabkan variabel kedua"], "a": 1, "e": "Korelasi menunjukkan keterkaitan, bukan bukti sebab-akibat."},
+  {"q": "Untuk menampilkan perubahan suhu kota selama 12 bulan, diagram yang paling sesuai adalah...", "o": ["diagram batang bertumpuk untuk proporsi", "diagram lingkaran", "diagram venn", "diagram garis"], "a": 3, "e": "Diagram garis cocok untuk menampilkan tren data dari waktu ke waktu."},
+  {"q": "Pada hasil survei, data pencilan (outlier) adalah...", "o": ["nilai yang jauh berbeda dari mayoritas data", "nilai yang paling sering muncul", "nilai tengah data", "rata-rata seluruh data"], "a": 0, "e": "Pencilan menyimpang jauh dari pola data lainnya."}
+ ]
+}

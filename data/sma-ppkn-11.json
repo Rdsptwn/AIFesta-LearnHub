@@ -1,0 +1,75 @@
+{
+ "id": "sma-ppkn-11",
+ "title": "SMA PPKn kelas 11 (34 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPA",
+  "IPS",
+  "Bahasa"
+ ],
+ "kelas": [
+  11
+ ],
+ "desc": "Pendidikan Pancasila dan Kewarganegaraan: Pancasila, UUD 1945, HAM, bela negara, demokrasi, hukum, integrasi nasional, wawasan nusantara, dan ketahanan nasional. Soal latihan orisinal: Demokrasi, Lembaga negara dan sistem pemerintahan, Hukum dan peradilan, Integrasi nasional, Wawasan nusantara.",
+ "minutes": 44,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Demokrasi",
+   0
+  ],
+  [
+   "Lembaga negara dan sistem pemerintahan",
+   7
+  ],
+  [
+   "Hukum dan peradilan",
+   14
+  ],
+  [
+   "Integrasi nasional",
+   21
+  ],
+  [
+   "Wawasan nusantara",
+   27
+  ]
+ ],
+ "questions": [
+  {"q": "Menurut Abraham Lincoln, demokrasi adalah pemerintahan...", "o": ["dari raja untuk rakyat", "dari rakyat, oleh rakyat, dan untuk rakyat", "dari penguasa, oleh penguasa, dan untuk penguasa", "oleh militer untuk negara"], "a": 1, "e": "Rumusan ini menekankan rakyat sebagai pemegang kekuasaan tertinggi."},
+  {"q": "Asas pemilihan umum di Indonesia adalah...", "o": ["langsung, umum, bebas, rahasia, jujur, dan adil", "langsung, terbatas, terbuka, dan jujur", "wajib, umum, bebas, dan terbuka", "tidak langsung, umum, rahasia, dan adil"], "a": 0, "e": "Asas Pemilu dikenal sebagai Luber dan Jurdil."},
+  {"q": "Demokrasi yang menggunakan wakil-wakil rakyat untuk membuat keputusan disebut demokrasi...", "o": ["terpimpin", "totaliter", "langsung", "perwakilan (tidak langsung)"], "a": 3, "e": "Rakyat memilih wakil yang duduk di lembaga perwakilan."},
+  {"q": "Ciri khas demokrasi Pancasila dalam pengambilan keputusan adalah...", "o": ["keputusan oleh kelompok terkuat", "keputusan sepihak oleh pemimpin", "musyawarah untuk mencapai mufakat", "pemungutan suara tanpa diskusi"], "a": 2, "e": "Sila keempat mengedepankan musyawarah mufakat."},
+  {"q": "Pemilihan umum di Indonesia diselenggarakan secara berkala setiap...", "o": ["lima tahun sekali", "dua tahun sekali", "sepuluh tahun sekali", "tiga tahun sekali"], "a": 0, "e": "Pasal 22E ayat (1) UUD 1945 menyatakan pemilu dilaksanakan lima tahun sekali."},
+  {"q": "Dekret Presiden 5 Juli 1959 menandai dimulainya masa...", "o": ["Demokrasi Reformasi", "Demokrasi Parlementer", "Demokrasi Liberal", "Demokrasi Terpimpin"], "a": 3, "e": "Dekret memberlakukan kembali UUD 1945 dan membuka era Demokrasi Terpimpin."},
+  {"q": "Sikap berikut yang mencerminkan budaya demokrasi adalah...", "o": ["menolak hasil pemilu tanpa bukti", "membungkam pendapat yang berbeda", "menerima hasil keputusan bersama meskipun berbeda pendapat", "memaksakan kehendak pada kelompok lain"], "a": 2, "e": "Menghargai hasil musyawarah dan perbedaan adalah ciri demokrasi."},
+  {"q": "Sistem pemerintahan Indonesia menurut UUD 1945 adalah...", "o": ["parlementer", "presidensial", "federal murni", "monarki konstitusional"], "a": 1, "e": "Presiden adalah kepala negara sekaligus kepala pemerintahan."},
+  {"q": "Lembaga yang berwenang menguji undang-undang terhadap UUD 1945 adalah...", "o": ["Mahkamah Konstitusi", "Komisi Yudisial", "Dewan Perwakilan Daerah", "Mahkamah Agung"], "a": 0, "e": "Pengujian undang-undang terhadap UUD adalah kewenangan MK."},
+  {"q": "Lembaga yang memeriksa pengelolaan dan tanggung jawab keuangan negara adalah...", "o": ["Otoritas Jasa Keuangan", "Badan Pemeriksa Keuangan", "Kejaksaan Agung", "Bank Indonesia"], "a": 1, "e": "BPK diatur dalam Pasal 23E UUD 1945."},
+  {"q": "Fungsi Dewan Perwakilan Rakyat adalah legislasi, anggaran, dan...", "o": ["penegakan hukum", "pemeriksaan keuangan", "pengawasan", "peradilan"], "a": 2, "e": "DPR memiliki tiga fungsi: legislasi, anggaran, pengawasan."},
+  {"q": "Majelis Permusyawaratan Rakyat terdiri atas...", "o": ["anggota DPD dan hakim agung", "anggota DPR dan menteri", "presiden dan wakil presiden", "anggota DPR dan anggota DPD"], "a": 3, "e": "Menurut Pasal 2 ayat (1), MPR terdiri dari anggota DPR dan DPD."},
+  {"q": "Lembaga yang berwenang mengadili pada tingkat kasasi adalah...", "o": ["Mahkamah Konstitusi", "Mahkamah Agung", "Komisi Yudisial", "Kejaksaan"], "a": 1, "e": "Mahkamah Agung berwenang mengadili pada tingkat kasasi."},
+  {"q": "Pembagian kekuasaan negara menjadi eksekutif, legislatif, dan yudikatif dikenal sebagai ajaran...", "o": ["Dwipraja oleh Marx", "Contrat Social oleh Rousseau", "Leviathan oleh Hobbes", "Trias Politica oleh Montesquieu"], "a": 3, "e": "Montesquieu mengembangkan pemisahan tiga kekuasaan."},
+  {"q": "Ciri negara hukum adalah...", "o": ["semua orang sama kedudukannya di hadapan hukum", "hukum hanya berlaku bagi rakyat", "penguasa kebal hukum", "keputusan berdasarkan kekuasaan semata"], "a": 0, "e": "Persamaan di hadapan hukum merupakan prinsip negara hukum."},
+  {"q": "Asas praduga tak bersalah berarti...", "o": ["bukti tidak diperlukan dalam sidang", "hakim boleh menghukum tanpa pembuktian", "seseorang dianggap tidak bersalah sampai terbukti bersalah oleh putusan pengadilan", "tersangka langsung dianggap bersalah"], "a": 2, "e": "Orang yang disangka tetap dianggap tidak bersalah sebelum ada putusan berkekuatan hukum tetap."},
+  {"q": "Perkara pencurian termasuk dalam ranah hukum...", "o": ["pidana", "perdata", "tata negara", "internasional"], "a": 0, "e": "Hukum pidana mengatur perbuatan yang diancam hukuman oleh negara."},
+  {"q": "Sengketa warisan antaranggota keluarga diselesaikan menurut hukum...", "o": ["administrasi negara", "militer", "perdata", "pidana"], "a": 2, "e": "Hukum perdata mengatur hubungan antarperorangan."},
+  {"q": "Salah satu fungsi hukum bagi masyarakat adalah...", "o": ["menghapus seluruh perbedaan pendapat", "menambah beban pajak", "membatasi pendidikan", "menciptakan ketertiban dan keadilan"], "a": 3, "e": "Hukum mengatur perilaku agar tercipta tertib dan adil."},
+  {"q": "Pasal 28D ayat (1) UUD 1945 menjamin hak setiap orang atas...", "o": ["kebebasan dari seluruh kewajiban", "pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil serta perlakuan yang sama di hadapan hukum", "penghasilan tetap", "jabatan publik"], "a": 1, "e": "Pasal ini menjadi dasar kepastian hukum dan persamaan perlakuan."},
+  {"q": "Pengadilan yang menangani sengketa keputusan pejabat tata usaha negara adalah peradilan...", "o": ["umum pidana", "agama", "militer", "tata usaha negara"], "a": 3, "e": "PTUN mengadili sengketa antara warga dan pejabat tata usaha negara."},
+  {"q": "Integrasi nasional adalah...", "o": ["penggantian ideologi negara", "proses penyatuan berbagai kelompok masyarakat menjadi satu kesatuan bangsa", "perpindahan penduduk antarpulau", "pemisahan wilayah dari negara"], "a": 1, "e": "Integrasi berarti penyatuan unsur yang berbeda menjadi satu bangsa."},
+  {"q": "Faktor pendorong integrasi nasional adalah...", "o": ["persamaan sejarah, bahasa persatuan, dan ideologi bersama", "kesenjangan antardaerah", "perbedaan kepentingan ekonomi", "sikap primordial yang sempit"], "a": 0, "e": "Kesamaan pengalaman sejarah, bahasa, dan Pancasila mempererat persatuan."},
+  {"q": "Faktor penghambat integrasi nasional adalah...", "o": ["penggunaan bahasa persatuan", "kerja sama antardaerah", "kesenjangan pembangunan dan sentimen SARA", "rasa senasib sepenanggungan"], "a": 2, "e": "Ketimpangan dan prasangka kelompok melemahkan persatuan."},
+  {"q": "Bahasa Indonesia berperan dalam integrasi bangsa karena...", "o": ["menjadi bahasa persatuan yang menghubungkan masyarakat dari berbagai suku", "menggantikan semua bahasa daerah", "dilarang dipakai di sekolah", "hanya dipakai di lingkungan pemerintah"], "a": 0, "e": "Bahasa persatuan memungkinkan komunikasi lintas suku."},
+  {"q": "Kegiatan gotong royong membersihkan lingkungan yang melibatkan warga berbagai agama dan suku mencerminkan...", "o": ["separatisme", "etnosentrisme", "disintegrasi", "integrasi sosial"], "a": 3, "e": "Kerja sama lintas kelompok memperkuat persatuan."},
+  {"q": "Gerakan yang berupaya memisahkan diri dari negara kesatuan disebut...", "o": ["toleransi", "akulturasi", "separatisme", "federasi"], "a": 2, "e": "Separatisme mengancam keutuhan wilayah negara."},
+  {"q": "Wawasan Nusantara adalah...", "o": ["aturan perdagangan antarpulau", "cara pandang bangsa Indonesia terhadap diri dan lingkungannya berdasarkan Pancasila dan UUD 1945", "rumusan hukum laut internasional", "cara pandang kelompok tertentu terhadap wilayah desa"], "a": 1, "e": "Wawasan Nusantara menjadi cara pandang yang menjunjung persatuan dan kesatuan."},
+  {"q": "Deklarasi Djuanda diumumkan pada tanggal...", "o": ["1 Juni 1945", "13 Desember 1957", "17 Agustus 1945", "28 Oktober 1928"], "a": 1, "e": "Deklarasi Djuanda menyatakan laut di antara pulau-pulau Indonesia adalah bagian dari wilayah negara."},
+  {"q": "Inti Deklarasi Djuanda adalah...", "o": ["laut di antara pulau Indonesia merupakan satu kesatuan wilayah", "Indonesia hanya memiliki laut selebar tiga mil", "wilayah laut dikuasai negara lain", "penghapusan seluruh batas wilayah laut"], "a": 0, "e": "Deklarasi menegaskan konsep negara kepulauan."},
+  {"q": "Indonesia disebut negara kepulauan (archipelagic state) karena...", "o": ["terdiri atas satu provinsi", "hanya memiliki satu pulau besar", "terdiri atas banyak pulau yang dihubungkan dan dipersatukan oleh laut", "tidak memiliki laut"], "a": 2, "e": "Laut dipandang sebagai penghubung antarpulau."},
+  {"q": "Zona Ekonomi Eksklusif Indonesia diukur dari garis pangkal sejauh...", "o": ["24 mil laut", "3 mil laut", "12 mil laut", "200 mil laut"], "a": 3, "e": "Menurut Konvensi Hukum Laut 1982, ZEE selebar paling jauh 200 mil laut dari garis pangkal."},
+  {"q": "Laut teritorial Indonesia diukur dari garis pangkal sejauh...", "o": ["12 mil laut", "200 mil laut", "100 mil laut", "3 mil laut"], "a": 0, "e": "Laut teritorial paling jauh 12 mil laut dari garis pangkal."},
+  {"q": "Posisi silang Indonesia berarti Indonesia terletak di antara...", "o": ["dua benua Amerika", "dua benua (Asia dan Australia) dan dua samudra (Hindia dan Pasifik)", "dua gurun besar", "dua samudra di Kutub"], "a": 1, "e": "Posisi silang memengaruhi aspek ekonomi, pertahanan, dan budaya."}
+ ]
+}

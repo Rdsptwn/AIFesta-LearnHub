@@ -1,0 +1,70 @@
+{
+ "id": "sma-bhs-sastra-11",
+ "title": "SMA Bahasa dan Sastra Indonesia (peminatan) kelas 11 (31 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "Bahasa"
+ ],
+ "kelas": [
+  11
+ ],
+ "desc": "Bahasa dan Sastra Indonesia peminatan: puisi, prosa, drama, majas, sejarah sastra, kritik dan esai, teks naratif dan argumentasi, serta kaidah kebahasaan. Soal latihan orisinal: Drama, Sejarah sastra Indonesia, Teks argumentasi dan esai, Unsur ekstrinsik karya sastra, Prosa lama dan analisis novel.",
+ "minutes": 40,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Drama",
+   0
+  ],
+  [
+   "Sejarah sastra Indonesia",
+   7
+  ],
+  [
+   "Teks argumentasi dan esai",
+   15
+  ],
+  [
+   "Unsur ekstrinsik karya sastra",
+   21
+  ],
+  [
+   "Prosa lama dan analisis novel",
+   26
+  ]
+ ],
+ "questions": [
+  {"q": "Teks dalam naskah drama yang berisi percakapan antartokoh disebut...", "o": ["epilog", "monolog", "prolog", "dialog"], "a": 3, "e": "Dialog adalah percakapan antartokoh dalam drama."},
+  {"q": "Petunjuk pengarang tentang gerak, ekspresi, dan suasana yang ditulis dalam tanda kurung pada naskah disebut...", "o": ["babak", "kramagung (petunjuk lakuan)", "prolog", "latar"], "a": 1, "e": "Kramagung membantu pemain memahami tindakan dan intonasi."},
+  {"q": "Bagian pembuka drama yang berisi pengantar sebelum cerita dimulai disebut...", "o": ["epilog", "dialog", "prolog", "konflik"], "a": 2, "e": "Prolog adalah kata pembuka."},
+  {"q": "Bagian drama yang ditandai pergantian latar atau waktu yang lebih besar disebut...", "o": ["babak", "dialog", "monolog", "tokoh"], "a": 0, "e": "Babak adalah bagian besar dalam lakon, sedangkan adegan adalah bagian lebih kecil."},
+  {"q": "Seorang tokoh berbicara sendirian mengungkapkan isi hatinya kepada penonton. Hal ini disebut...", "o": ["improvisasi", "prolog", "monolog", "dialog"], "a": 2, "e": "Monolog adalah tuturan satu tokoh tanpa lawan bicara."},
+  {"q": "Pemain yang menghidupkan watak tokoh melalui ucapan, ekspresi, dan gerak disebut...", "o": ["menulis naskah", "memerankan tokoh dengan penghayatan", "menyutradarai", "mengatur panggung"], "a": 1, "e": "Penghayatan peran menyatukan lafal, mimik, dan gestur."},
+  {"q": "Konflik batin dalam diri tokoh, misalnya bimbang memilih antara tugas dan keluarga, disebut konflik...", "o": ["fisik", "alam", "eksternal sosial", "internal"], "a": 3, "e": "Konflik internal terjadi di dalam diri tokoh."},
+  {"q": "Periode sastra yang diterbitkan oleh penerbit negara kolonial dan banyak bertema adat serta kawin paksa adalah...", "o": ["Balai Pustaka", "Angkatan 66", "Pujangga Baru", "Angkatan 45"], "a": 0, "e": "Balai Pustaka memuat roman bertema pertentangan adat dan pendidikan."},
+  {"q": "Novel Siti Nurbaya karya Marah Rusli termasuk periode...", "o": ["Angkatan 2000", "Pujangga Baru", "Angkatan 45", "Balai Pustaka"], "a": 3, "e": "Siti Nurbaya terbit tahun 1922 pada masa Balai Pustaka."},
+  {"q": "Novel Layar Terkembang karya Sutan Takdir Alisjahbana termasuk periode...", "o": ["Angkatan 70-an", "Balai Pustaka", "Pujangga Baru", "Angkatan 66"], "a": 2, "e": "Layar Terkembang adalah karya penting Pujangga Baru."},
+  {"q": "Kumpulan puisi Nyanyi Sunyi merupakan karya...", "o": ["Sapardi Djoko Damono", "Amir Hamzah", "Chairil Anwar", "Taufiq Ismail"], "a": 1, "e": "Amir Hamzah dikenal sebagai Raja Penyair Pujangga Baru."},
+  {"q": "Penyair yang menjadi tokoh utama Angkatan 45 dan menulis puisi Aku adalah...", "o": ["Chairil Anwar", "W.S. Rendra", "Amir Hamzah", "Sutardji Calzoum Bachri"], "a": 0, "e": "Chairil Anwar menulis Aku dan Krawang-Bekasi."},
+  {"q": "Ciri umum karya Angkatan 45 dibandingkan Balai Pustaka adalah...", "o": ["memakai bahasa Melayu klasik", "selalu berbentuk hikayat", "selalu bertema adat dan kawin paksa", "bahasa lebih bebas, lugas, dan bertema perjuangan serta kemanusiaan"], "a": 3, "e": "Angkatan 45 mengedepankan kebebasan berekspresi dan realisme perjuangan."},
+  {"q": "Taufiq Ismail dikenal melalui kumpulan puisi Tirani dan Benteng yang lahir pada masa...", "o": ["Balai Pustaka", "Angkatan 66", "Pujangga Baru", "Angkatan 45"], "a": 1, "e": "Karya itu merekam gejolak sosial-politik sekitar 1966."},
+  {"q": "H.B. Jassin dikenal dalam sejarah sastra Indonesia sebagai...", "o": ["penyair Angkatan 45", "penulis hikayat", "kritikus dan dokumentator sastra yang dijuluki Paus Sastra Indonesia", "penerbit Balai Pustaka"], "a": 2, "e": "Jassin banyak menulis kritik dan membukukan dokumentasi sastra."},
+  {"q": "Struktur teks argumentasi yang tepat adalah...", "o": ["tesis, argumentasi, dan penegasan ulang", "orientasi, komplikasi, dan resolusi", "identifikasi dan deskripsi bagian", "judul, pembuka, dan salam"], "a": 0, "e": "Argumentasi dimulai pernyataan pendapat, diperkuat alasan, lalu ditegaskan kembali."},
+  {"q": "Kalimat yang berisi pendapat penulis dalam tesis argumentasi adalah...", "o": ["Pembelajaran daring seharusnya tetap dipertahankan sebagai pelengkap tatap muka.", "Pembelajaran daring dimulai pukul 07.00.", "Siswa kelas sepuluh berjumlah 36 orang.", "Ruang kelas itu berada di lantai dua."], "a": 0, "e": "Tesis memuat sikap atau pendapat yang perlu dibuktikan."},
+  {"q": "Pernyataan yang dapat dibuktikan kebenarannya dengan data disebut...", "o": ["opini", "asumsi pribadi", "hipotesis tanpa uji", "fakta"], "a": 3, "e": "Fakta bersifat objektif dan terukur."},
+  {"q": "Kalimat 'Menurut saya, film itu sangat membosankan' merupakan...", "o": ["data statistik", "opini", "fakta", "definisi"], "a": 1, "e": "Penilaian yang dipengaruhi perasaan penulis adalah opini."},
+  {"q": "Esai berbeda dari artikel berita karena esai...", "o": ["ditulis tanpa struktur", "hanya melaporkan peristiwa tanpa pendapat", "memuat sudut pandang dan gagasan pribadi penulis atas suatu topik", "selalu berbentuk puisi"], "a": 2, "e": "Esai bersifat subjektif dan reflektif."},
+  {"q": "Kata penghubung yang tepat untuk menyatakan sebab pada kalimat 'Hasil panen menurun ... hujan tak kunjung turun' adalah...", "o": ["sedangkan", "sehingga", "karena", "meskipun"], "a": 2, "e": "Karena menandai hubungan sebab antarklausa."},
+  {"q": "Unsur ekstrinsik karya sastra adalah unsur yang...", "o": ["selalu berupa tokoh dan latar", "membangun cerita dari dalam teks", "hanya berupa gaya bahasa", "berada di luar teks tetapi memengaruhi penciptaan karya"], "a": 3, "e": "Unsur ekstrinsik meliputi latar belakang pengarang, masyarakat, dan nilai."},
+  {"q": "Contoh unsur ekstrinsik berikut yang benar adalah...", "o": ["sudut pandang pengarang dalam teks", "kondisi sosial budaya pada saat pengarang menulis", "penokohan tokoh utama", "alur cerita"], "a": 1, "e": "Kondisi masyarakat berada di luar teks tetapi memengaruhi isinya."},
+  {"q": "Nilai yang menekankan gotong royong dan tolong-menolong dalam novel termasuk nilai...", "o": ["sosial", "politik praktis", "estetika murni", "ekonomi"], "a": 0, "e": "Gotong royong berkaitan dengan hubungan sosial antarwarga."},
+  {"q": "Cerita tentang pantangan menebang pohon keramat yang diwariskan leluhur mencerminkan nilai...", "o": ["teknologi", "budaya dan kepercayaan masyarakat", "hukum pidana", "finansial"], "a": 1, "e": "Tradisi dan kepercayaan lokal adalah nilai budaya."},
+  {"q": "Pengarang yang pernah hidup di pengungsian lalu menulis novel tentang perang sangat dimungkinkan dipengaruhi oleh...", "o": ["tipografi bait", "rima akhir", "latar belakang kehidupan pengarang", "diksi puisi"], "a": 2, "e": "Pengalaman hidup pengarang memengaruhi gagasan karya."},
+  {"q": "Ciri hikayat sebagai prosa lama adalah...", "o": ["bertema perjuangan mahasiswa", "ditulis dengan sudut pandang pertama pengarang yang dikenal", "menggunakan bahasa gaul modern", "istana sentris, bersifat anonim, dan sering berisi hal ajaib"], "a": 3, "e": "Hikayat bersifat anonim, mengisahkan kerajaan dengan unsur kemustahilan."},
+  {"q": "Hikayat Hang Tuah termasuk jenis karya...", "o": ["prosa lama", "puisi modern", "drama modern", "esai"], "a": 0, "e": "Hikayat adalah bentuk prosa Melayu klasik."},
+  {"q": "Dalam sebuah novel, tokoh yang berwatak jujur dan menjadi pusat cerita disebut...", "o": ["antagonis", "protagonis", "tritagonis", "figuran"], "a": 1, "e": "Protagonis adalah tokoh utama yang biasanya berwatak baik."},
+  {"q": "Tokoh yang menentang tokoh utama dan menimbulkan konflik disebut...", "o": ["antagonis", "protagonis", "figuran", "narator"], "a": 0, "e": "Antagonis menjadi lawan bagi protagonis."},
+  {"q": "Klimaks dalam alur cerita adalah...", "o": ["penyelesaian akhir", "kalimat pembuka cerita", "puncak ketegangan konflik", "pengenalan tokoh"], "a": 2, "e": "Klimaks merupakan titik tertinggi ketegangan."}
+ ]
+}

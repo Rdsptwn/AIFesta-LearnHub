@@ -1,0 +1,70 @@
+{
+ "id": "sma-ips-mat-11",
+ "title": "SMA Matematika Umum kelas 11 (31 soal)",
+ "category": "sekolah",
+ "level": "SMA",
+ "jur": [
+  "IPS"
+ ],
+ "kelas": [
+  11
+ ],
+ "desc": "Matematika wajib untuk jurusan IPS: eksponen, fungsi kuadrat, SPLTV, trigonometri, barisan, program linear, matriks, statistika, peluang, limit, dan turunan. Soal latihan orisinal: Barisan dan deret, Program linear, Matriks, Statistika, Peluang.",
+ "minutes": 40,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Barisan dan deret",
+   0
+  ],
+  [
+   "Program linear",
+   7
+  ],
+  [
+   "Matriks",
+   12
+  ],
+  [
+   "Statistika",
+   19
+  ],
+  [
+   "Peluang",
+   25
+  ]
+ ],
+ "questions": [
+  {"q": "Suku ke-20 barisan aritmetika 5, 8, 11, ... adalah...", "o": ["60", "65", "59", "62"], "a": 3, "e": "U20 = 5 + 19 × 3 = 62."},
+  {"q": "Jumlah 12 suku pertama deret 4 + 7 + 10 + ... adalah...", "o": ["252", "246", "123", "240"], "a": 1, "e": "S12 = 12/2 × (2×4 + 11×3) = 6 × 41 = 246."},
+  {"q": "Suku ke-7 barisan geometri 3, 6, 12, ... adalah...", "o": ["126", "384", "192", "96"], "a": 2, "e": "U7 = 3 × 2⁶ = 192."},
+  {"q": "Jumlah tak hingga deret 12 + 4 + 4/3 + ... adalah...", "o": ["18", "16", "36", "24"], "a": 0, "e": "r = 1/3 sehingga S = 12 / (1 - 1/3) = 18."},
+  {"q": "Gaji awal Rp5.000.000 naik Rp200.000 setiap tahun. Gaji pada tahun ke-6 adalah...", "o": ["Rp5.200.000", "Rp6.500.000", "Rp6.200.000", "Rp6.000.000"], "a": 3, "e": "U6 = 5.000.000 + 5 × 200.000 = 6.000.000."},
+  {"q": "Pada barisan aritmetika diketahui U3 = 10 dan U7 = 26. Suku ke-10 adalah...", "o": ["40", "38", "34", "42"], "a": 1, "e": "Beda b = 4 dan a = 2 sehingga U10 = 2 + 9 × 4 = 38."},
+  {"q": "Bola dijatuhkan dari ketinggian 8 m dan memantul setiap kali setinggi 3/4 tinggi sebelumnya. Panjang lintasan bola sampai berhenti adalah...", "o": ["56 m", "32 m", "48 m", "64 m"], "a": 0, "e": "8 + 2 × (6 / (1 - 3/4)) = 8 + 48 = 56 m."},
+  {"q": "Garis 2x + y = 8 memotong sumbu X dan sumbu Y berturut-turut di...", "o": ["(4, 0) dan (0, 4)", "(2, 0) dan (0, 1)", "(4, 0) dan (0, 8)", "(8, 0) dan (0, 4)"], "a": 2, "e": "Jika y = 0 maka x = 4, jika x = 0 maka y = 8."},
+  {"q": "Nilai maksimum Z = 3x + 2y dengan syarat x + y ≤ 6, x ≤ 4, x ≥ 0, y ≥ 0 adalah...", "o": ["14", "12", "16", "18"], "a": 2, "e": "Titik pojok (0,0), (4,0), (4,2), (0,6) memberi Z = 0, 12, 16, 12."},
+  {"q": "Nilai minimum Z = 2x + 3y dengan syarat x + y ≥ 5, x + 2y ≥ 8, x ≥ 0, y ≥ 0 adalah...", "o": ["13", "15", "16", "12"], "a": 0, "e": "Titik pojok (8,0), (2,3), (0,5) memberi Z = 16, 13, 15."},
+  {"q": "Penjahit membuat baju A (2 m kain, laba Rp40.000) dan baju B (1 m kain, laba Rp30.000). Kain tersedia 20 m dan paling banyak dibuat 14 potong baju. Laba maksimum adalah...", "o": ["Rp400.000", "Rp480.000", "Rp420.000", "Rp500.000"], "a": 1, "e": "Titik pojok (6, 8): laba 6 × 40.000 + 8 × 30.000 = 480.000."},
+  {"q": "Titik yang termasuk daerah penyelesaian x + 2y ≤ 6, x ≥ 0, y ≥ 0 adalah...", "o": ["(6, 1)", "(4, 2)", "(1, 3)", "(2, 2)"], "a": 3, "e": "Hanya (2, 2) yang menghasilkan 2 + 4 = 6 ≤ 6."},
+  {"q": "Jika A = [[2, 1], [0, 3]] dan B = [[1, 4], [2, -1]], maka A + B adalah...", "o": ["[[3, 4], [2, 2]]", "[[1, -3], [-2, 4]]", "[[3, 5], [2, 2]]", "[[2, 4], [0, -3]]"], "a": 2, "e": "Jumlahkan elemen yang seletak."},
+  {"q": "Jika P = [[2, 0], [1, 3]] dan Q = [[1, 2], [4, 0]], maka PQ adalah...", "o": ["[[4, 6], [8, 0]]", "[[2, 4], [13, 2]]", "[[2, 0], [4, 0]]", "[[3, 2], [5, 3]]"], "a": 1, "e": "Baris dikali kolom: baris 1 = [2, 4] dan baris 2 = [1 + 12, 2 + 0] = [13, 2]."},
+  {"q": "Determinan matriks [[3, 5], [2, 4]] adalah...", "o": ["2", "-2", "7", "22"], "a": 0, "e": "3 × 4 - 5 × 2 = 2."},
+  {"q": "Invers matriks [[3, 5], [2, 4]] adalah...", "o": ["[[2, 5/2], [1, 3/2]]", "[[4, -5], [-2, 3]]", "[[3/2, -1], [-5/2, 2]]", "[[2, -5/2], [-1, 3/2]]"], "a": 3, "e": "Invers = 1/det × [[4, -5], [-2, 3]] dengan det = 2."},
+  {"q": "Matriks [[2, 4], [3, k]] tidak mempunyai invers jika k sama dengan...", "o": ["8", "6", "3", "12"], "a": 1, "e": "Determinan 2k - 12 = 0 sehingga k = 6."},
+  {"q": "Dari sistem 2x + y = 5 dan x + y = 3, nilai x dengan memakai invers matriks adalah...", "o": ["3", "-1", "1", "2"], "a": 3, "e": "Invers [[2, 1], [1, 1]] = [[1, -1], [-1, 2]] sehingga x = 5 - 3 = 2."},
+  {"q": "Hasil kali matriks berordo 2 × 3 dengan matriks berordo 3 × 4 berordo...", "o": ["3 × 3", "3 × 4", "2 × 4", "2 × 3"], "a": 2, "e": "Ordo hasil kali adalah baris matriks pertama kali kolom matriks kedua."},
+  {"q": "Rata-rata nilai 8 siswa adalah 70. Setelah satu siswa bernilai 79 bergabung, rata-rata menjadi...", "o": ["71", "74,5", "70,5", "72"], "a": 0, "e": "(560 + 79) / 9 = 71."},
+  {"q": "Median dari data 4, 9, 5, 7, 12, 6 adalah...", "o": ["7", "7,5", "6", "6,5"], "a": 3, "e": "Data terurut 4, 5, 6, 7, 9, 12 sehingga median = (6 + 7)/2 = 6,5."},
+  {"q": "Data kelompok: 41-50 frekuensi 4, 51-60 frekuensi 10, 61-70 frekuensi 6. Modusnya adalah...", "o": ["60,5", "57,5", "56,5", "55,5"], "a": 2, "e": "Mo = 50,5 + 10 × 6/(6 + 4) = 56,5."},
+  {"q": "Data kelompok: 1-5 frekuensi 2, 6-10 frekuensi 3, 11-15 frekuensi 5. Rata-ratanya adalah...", "o": ["10,5", "9,5", "8", "9"], "a": 1, "e": "(2×3 + 3×8 + 5×13) / 10 = 95/10 = 9,5."},
+  {"q": "Data: 11-20 (f = 5), 21-30 (f = 10), 31-40 (f = 20), 41-50 (f = 5). Mediannya adalah...", "o": ["33", "35,5", "30,5", "34"], "a": 0, "e": "Median = 30,5 + 10 × (20 - 15)/20 = 33."},
+  {"q": "Jangkauan interkuartil dari data 2, 4, 6, 8, 10, 12, 14 adalah...", "o": ["12", "6", "10", "8"], "a": 3, "e": "Q1 = 4 dan Q3 = 12 sehingga selisihnya 8."},
+  {"q": "Banyak bilangan tiga angka berbeda yang dapat disusun dari angka 1, 2, 3, 4, 5 adalah...", "o": ["10", "20", "60", "125"], "a": 2, "e": "5 × 4 × 3 = 60."},
+  {"q": "Banyak susunan berbeda huruf pada kata KAKAK adalah...", "o": ["10", "120", "60", "20"], "a": 0, "e": "5! / (3! × 2!) = 10."},
+  {"q": "Dari 6 siswa akan dipilih 3 untuk mewakili sekolah. Banyak cara memilih adalah...", "o": ["120", "20", "18", "6"], "a": 1, "e": "C(6, 3) = 20."},
+  {"q": "Dua dadu dilempar bersama. Peluang jumlah mata dadu 7 adalah...", "o": ["1/12", "1/36", "7/36", "1/6"], "a": 3, "e": "Ada 6 pasangan dari 36 kemungkinan."},
+  {"q": "Kotak berisi 4 bola merah dan 6 bola biru. Satu bola diambil acak. Peluang terambil bola merah adalah...", "o": ["2/5", "2/3", "1/4", "3/5"], "a": 0, "e": "4/10 = 2/5."},
+  {"q": "Sebuah dadu dilempar 60 kali. Frekuensi harapan muncul mata dadu 5 adalah...", "o": ["12", "6", "10", "5"], "a": 2, "e": "60 × 1/6 = 10."}
+ ]
+}
