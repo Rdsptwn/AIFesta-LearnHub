@@ -1,0 +1,92 @@
+{
+ "id": "smk-akl",
+ "title": "SMK Akuntansi dan Keuangan Lembaga (43 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Bisnis dan Manajemen"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Akuntansi dan Keuangan Lembaga: persamaan akuntansi, jurnal, buku besar, penyesuaian, laporan keuangan, perusahaan dagang, kas kecil, rekonsiliasi bank, pajak dasar, dan aplikasi akuntansi. Soal latihan orisinal: Persamaan akuntansi dan jurnal, Buku besar dan neraca saldo, Penyesuaian dan penutupan, Laporan keuangan, Akuntansi perusahaan dagang, Kas kecil dan rekonsiliasi bank, Pajak dasar dan aplikasi akuntansi.",
+ "minutes": 56,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Persamaan akuntansi dan jurnal",
+   0
+  ],
+  [
+   "Buku besar dan neraca saldo",
+   6
+  ],
+  [
+   "Penyesuaian dan penutupan",
+   12
+  ],
+  [
+   "Laporan keuangan",
+   18
+  ],
+  [
+   "Akuntansi perusahaan dagang",
+   24
+  ],
+  [
+   "Kas kecil dan rekonsiliasi bank",
+   30
+  ],
+  [
+   "Pajak dasar dan aplikasi akuntansi",
+   37
+  ]
+ ],
+ "questions": [
+  {"q": "Sebuah usaha memiliki aset Rp80.000.000 dan kewajiban Rp30.000.000. Berdasarkan persamaan akuntansi, modal pemilik adalah...", "o": ["Rp50.000.000", "Rp30.000.000", "Rp110.000.000", "Rp80.000.000"], "a": 0, "e": "Aset = Kewajiban + Modal, sehingga Modal = 80.000.000 - 30.000.000 = 50.000.000."},
+  {"q": "Perusahaan membeli peralatan secara tunai Rp5.000.000. Jurnal yang benar adalah...", "o": ["Debit Kas, kredit Peralatan", "Debit Beban Peralatan, kredit Modal", "Debit Peralatan, kredit Utang Usaha", "Debit Peralatan, kredit Kas"], "a": 3, "e": "Peralatan (aset) bertambah di debit dan Kas (aset) berkurang di kredit."},
+  {"q": "Perusahaan membeli perlengkapan secara kredit Rp2.000.000. Pengaruhnya terhadap persamaan akuntansi adalah...", "o": ["kewajiban berkurang dan modal bertambah", "aset bertambah dan kewajiban bertambah", "aset bertambah dan modal bertambah", "aset berkurang dan kewajiban bertambah"], "a": 1, "e": "Perlengkapan (aset) naik dan utang usaha (kewajiban) naik dengan jumlah sama."},
+  {"q": "Akun yang pada umumnya bersaldo normal di sisi kredit adalah...", "o": ["Kas", "Beban Gaji", "Utang Usaha", "Prive"], "a": 2, "e": "Kewajiban, modal, dan pendapatan bersaldo normal kredit; aset, beban, dan prive bersaldo normal debit."},
+  {"q": "Perusahaan membayar utang usaha secara tunai Rp1.500.000. Jurnal yang benar adalah...", "o": ["Debit Kas, kredit Utang Usaha", "Debit Utang Usaha, kredit Kas", "Debit Beban Usaha, kredit Kas", "Debit Utang Usaha, kredit Modal"], "a": 1, "e": "Utang berkurang (debit) dan kas berkurang (kredit)."},
+  {"q": "Bukti transaksi yang diterbitkan pemasok ketika perusahaan membeli barang secara kredit adalah...", "o": ["rekening koran", "cek kosong", "faktur (invoice)", "kuitansi penerimaan kas"], "a": 2, "e": "Faktur memuat rincian barang, harga, dan syarat pembayaran pembelian kredit."},
+  {"q": "Memindahkan catatan dari jurnal ke akun-akun buku besar disebut...", "o": ["penutupan", "rekonsiliasi", "penyesuaian", "posting"], "a": 3, "e": "Proses pemindahan jurnal ke buku besar dinamakan posting."},
+  {"q": "Akun Kas awalnya bersaldo debit Rp10.000.000, lalu bertambah (debit) Rp4.000.000 dan berkurang (kredit) Rp3.000.000. Saldo akhir akun Kas adalah...", "o": ["Rp11.000.000 debit", "Rp11.000.000 kredit", "Rp17.000.000 debit", "Rp9.000.000 debit"], "a": 0, "e": "10.000.000 + 4.000.000 - 3.000.000 = 11.000.000, bersaldo debit."},
+  {"q": "Fungsi utama neraca saldo adalah...", "o": ["menghitung pajak", "memeriksa kesamaan jumlah saldo debit dan kredit seluruh akun", "mengetahui posisi kas bank", "mengetahui laba perusahaan"], "a": 1, "e": "Neraca saldo menguji keseimbangan debit dan kredit setelah posting."},
+  {"q": "Neraca saldo tetap seimbang meskipun ada kesalahan berikut, yaitu...", "o": ["satu akun lupa diposting di sisi debit saja", "jumlah debit dicatat lebih besar dari kredit", "saldo akun dihitung salah sendiri", "satu transaksi tidak dicatat sama sekali"], "a": 3, "e": "Transaksi yang tidak dicatat sama sekali tidak mengganggu keseimbangan karena debit dan kredit sama-sama hilang."},
+  {"q": "Kolom Ref pada jurnal umum diisi dengan nomor akun setelah...", "o": ["transaksi diposting ke buku besar", "laporan laba rugi dibuat", "neraca saldo disusun", "jurnal penutup dibuat"], "a": 0, "e": "Kolom Ref menandai bahwa jurnal sudah diposting dan menunjukkan akun tujuannya."},
+  {"q": "Selisih neraca saldo sebesar Rp450.000 habis dibagi 9. Kemungkinan penyebabnya adalah...", "o": ["transaksi tidak dijurnal", "saldo akun lupa disalin sama sekali", "kesalahan transposisi (angka tertukar tempat)", "akun salah klasifikasi"], "a": 2, "e": "Selisih yang habis dibagi 9 merupakan petunjuk khas kesalahan transposisi angka."},
+  {"q": "Pada 1 Oktober dibayar sewa 12 bulan Rp12.000.000 dan dicatat sebagai Sewa Dibayar Dimuka. Beban sewa yang diakui sampai 31 Desember adalah...", "o": ["Rp1.000.000", "Rp3.000.000", "Rp9.000.000", "Rp12.000.000"], "a": 1, "e": "Tiga bulan terpakai: 3/12 x 12.000.000 = 3.000.000."},
+  {"q": "Perlengkapan awal periode Rp2.500.000 dan hasil pencacahan akhir periode tersisa Rp800.000. Beban perlengkapan periode itu adalah...", "o": ["Rp1.700.000", "Rp3.300.000", "Rp800.000", "Rp2.500.000"], "a": 0, "e": "Beban = 2.500.000 - 800.000 = 1.700.000."},
+  {"q": "Harga perolehan mesin Rp60.000.000, nilai residu Rp6.000.000, umur ekonomis 5 tahun. Beban penyusutan per tahun metode garis lurus adalah...", "o": ["Rp9.000.000", "Rp12.000.000", "Rp10.800.000", "Rp13.200.000"], "a": 2, "e": "(60.000.000 - 6.000.000) / 5 = 10.800.000."},
+  {"q": "Gaji bulan Desember Rp4.000.000 belum dibayar pada akhir periode. Jurnal penyesuaiannya adalah...", "o": ["Debit Gaji Dibayar Dimuka, kredit Beban Gaji", "Debit Kas, kredit Beban Gaji", "Debit Utang Gaji, kredit Kas", "Debit Beban Gaji, kredit Utang Gaji"], "a": 3, "e": "Beban sudah terjadi tetapi belum dibayar sehingga muncul kewajiban Utang Gaji."},
+  {"q": "Pendapatan diterima dimuka sebagian sudah menjadi hak perusahaan karena jasanya telah diberikan. Jurnal penyesuaiannya adalah...", "o": ["Debit Pendapatan Diterima Dimuka, kredit Pendapatan Jasa", "Debit Beban, kredit Pendapatan Diterima Dimuka", "Debit Pendapatan Jasa, kredit Kas", "Debit Kas, kredit Pendapatan Jasa"], "a": 0, "e": "Kewajiban memberi jasa berkurang (debit) dan pendapatan diakui (kredit)."},
+  {"q": "Akun yang TIDAK ditutup pada akhir periode akuntansi adalah...", "o": ["Pendapatan Jasa", "Beban Gaji", "Prive", "Kas"], "a": 3, "e": "Akun riil seperti Kas tidak ditutup; akun nominal (pendapatan, beban, prive) ditutup."},
+  {"q": "Urutan penyusunan laporan keuangan yang benar adalah...", "o": ["laporan posisi keuangan, laporan laba rugi, laporan perubahan modal", "laporan laba rugi, laporan perubahan modal, laporan posisi keuangan", "laporan arus kas, neraca, laporan laba rugi", "laporan perubahan modal, laporan laba rugi, laporan posisi keuangan"], "a": 1, "e": "Laba dari laporan laba rugi dipakai di perubahan modal, lalu modal akhir dipakai di laporan posisi keuangan."},
+  {"q": "Pendapatan satu periode Rp25.000.000 dan total beban Rp18.000.000. Hasil usaha periode itu adalah...", "o": ["rugi Rp7.000.000", "laba Rp18.000.000", "laba Rp7.000.000", "laba Rp43.000.000"], "a": 2, "e": "Laba = pendapatan - beban = 25.000.000 - 18.000.000 = 7.000.000."},
+  {"q": "Modal awal Rp40.000.000, laba bersih Rp7.000.000, dan prive Rp2.000.000. Modal akhir adalah...", "o": ["Rp45.000.000", "Rp49.000.000", "Rp35.000.000", "Rp47.000.000"], "a": 0, "e": "40.000.000 + 7.000.000 - 2.000.000 = 45.000.000."},
+  {"q": "Kelompok akun yang seluruhnya termasuk aset lancar adalah...", "o": ["Kas, Tanah, Gedung", "Kas, Piutang Usaha, Perlengkapan", "Piutang Usaha, Peralatan, Kendaraan", "Perlengkapan, Utang Usaha, Kas"], "a": 1, "e": "Aset lancar adalah aset yang mudah dikonversi atau habis terpakai dalam satu periode."},
+  {"q": "Utang bank yang jatuh temponya 5 tahun lagi diklasifikasikan sebagai...", "o": ["kewajiban jangka pendek", "modal", "aset tetap", "kewajiban jangka panjang"], "a": 3, "e": "Kewajiban yang jatuh tempo lebih dari satu tahun adalah kewajiban jangka panjang."},
+  {"q": "Pembelian mesin secara tunai dicatat dalam laporan arus kas pada aktivitas...", "o": ["tidak dicatat", "operasi", "investasi", "pendanaan"], "a": 2, "e": "Perolehan aset tetap adalah aktivitas investasi."},
+  {"q": "Pada metode perpetual, pembelian barang dagang dicatat dengan mendebet akun...", "o": ["Harga Pokok Penjualan", "Pembelian", "Persediaan Barang Dagang", "Beban Barang Dagang"], "a": 2, "e": "Metode perpetual langsung memperbarui akun persediaan setiap ada pembelian dan penjualan."},
+  {"q": "Persediaan awal Rp12.000.000, pembelian bersih Rp48.000.000, dan persediaan akhir Rp10.000.000. Harga pokok penjualan adalah...", "o": ["Rp50.000.000", "Rp46.000.000", "Rp70.000.000", "Rp58.000.000"], "a": 0, "e": "HPP = 12.000.000 + 48.000.000 - 10.000.000 = 50.000.000."},
+  {"q": "Faktur Rp10.000.000 bersyarat 2/10, n/30 dibayar pada hari ke-8. Jumlah yang dibayar adalah...", "o": ["Rp10.000.000", "Rp9.800.000", "Rp9.980.000", "Rp8.000.000"], "a": 1, "e": "Potongan 2% x 10.000.000 = 200.000, sehingga bayar 9.800.000."},
+  {"q": "Pada syarat pengiriman FOB shipping point, beban angkut pembelian ditanggung oleh...", "o": ["penjual", "perusahaan ekspedisi", "bank", "pembeli"], "a": 3, "e": "Kepemilikan berpindah saat barang dikirim sehingga ongkos kirim menjadi tanggungan pembeli."},
+  {"q": "Retur penjualan dalam laporan laba rugi diperlakukan sebagai...", "o": ["penambah penjualan", "pendapatan lain-lain", "pengurang penjualan", "beban usaha"], "a": 2, "e": "Retur penjualan mengurangi penjualan bruto untuk memperoleh penjualan bersih."},
+  {"q": "Penjualan Rp85.000.000, retur penjualan Rp3.000.000, potongan penjualan Rp2.000.000, harga pokok penjualan Rp56.000.000. Laba kotor adalah...", "o": ["Rp26.000.000", "Rp27.000.000", "Rp29.000.000", "Rp24.000.000"], "a": 3, "e": "Penjualan bersih = 85 - 3 - 2 = 80 juta; laba kotor = 80 - 56 = 24 juta."},
+  {"q": "Pada sistem dana tetap (imprest) kas kecil, pengisian kembali dana dilakukan sebesar...", "o": ["total pengeluaran yang sudah terjadi", "selisih dana dengan modal", "sisa kas di tangan", "seluruh saldo bank"], "a": 0, "e": "Pengisian mengembalikan dana ke jumlah tetap semula, yaitu sebesar pengeluarannya."},
+  {"q": "Dana kas kecil Rp2.000.000. Bukti pengeluaran Rp1.350.000 dan sisa uang Rp650.000. Jumlah pengisian kembali adalah...", "o": ["Rp2.650.000", "Rp1.350.000", "Rp2.000.000", "Rp650.000"], "a": 1, "e": "Pengisian sama dengan total bukti pengeluaran, yaitu 1.350.000."},
+  {"q": "Dokumen bukti pengeluaran kas kecil yang ditandatangani penerima dan pemberi persetujuan disebut...", "o": ["cek mundur", "faktur penjualan", "bukti pengeluaran kas kecil (voucher)", "nota kredit bank"], "a": 2, "e": "Voucher kas kecil menjadi dasar pencatatan dan pengisian kembali dana."},
+  {"q": "Tujuan rekonsiliasi bank adalah...", "o": ["menaikkan saldo bank", "mencocokkan saldo kas menurut buku dengan rekening koran dan menjelaskan perbedaannya", "menyusun laporan laba rugi", "menghitung pajak perusahaan"], "a": 1, "e": "Rekonsiliasi mengungkap penyebab beda saldo buku dan saldo bank."},
+  {"q": "Cek yang sudah diterbitkan perusahaan tetapi belum dicairkan pemegangnya (cek beredar) diperlakukan pada rekonsiliasi sebagai...", "o": ["penambah saldo menurut buku", "penambah saldo menurut bank", "pengurang saldo menurut buku", "pengurang saldo menurut bank"], "a": 3, "e": "Cek beredar sudah mengurangi buku perusahaan tetapi belum mengurangi saldo bank."},
+  {"q": "Setoran yang sudah dicatat perusahaan tetapi belum tercatat di bank (setoran dalam perjalanan) diperlakukan sebagai...", "o": ["penambah saldo menurut bank", "pengurang saldo menurut bank", "penambah saldo menurut buku", "pengurang saldo menurut buku"], "a": 0, "e": "Setoran itu sudah menambah buku tetapi belum menambah rekening koran."},
+  {"q": "Saldo kas menurut buku Rp9.500.000. Bank mengkredit jasa giro Rp100.000 dan mendebet biaya administrasi Rp50.000 yang belum dicatat perusahaan. Saldo buku setelah disesuaikan adalah...", "o": ["Rp9.550.000", "Rp9.650.000", "Rp9.450.000", "Rp9.600.000"], "a": 0, "e": "9.500.000 + 100.000 - 50.000 = 9.550.000."},
+  {"q": "Perusahaan menjual barang kena pajak dengan dasar pengenaan pajak Rp5.000.000. Jika dihitung dengan tarif PPN 10% (contoh hitungan), PPN yang dipungut adalah...", "o": ["Rp50.000", "Rp500.000", "Rp5.500.000", "Rp5.000.000"], "a": 1, "e": "PPN = 10% x 5.000.000 = 500.000."},
+  {"q": "PPN keluaran suatu bulan Rp3.000.000 dan PPN masukan Rp1.800.000. Posisi PPN bulan itu adalah...", "o": ["lebih bayar Rp1.200.000", "kurang bayar Rp4.800.000", "nihil", "kurang bayar Rp1.200.000"], "a": 3, "e": "PPN keluaran dikurangi PPN masukan = 1.200.000 yang harus disetor."},
+  {"q": "PPh Pasal 21 adalah pajak atas penghasilan berupa...", "o": ["sewa tanah dan bangunan saja", "bunga deposito saja", "gaji, upah, dan honorarium sehubungan dengan pekerjaan", "keuntungan penjualan barang dagang"], "a": 2, "e": "PPh 21 dikenakan atas penghasilan pekerja dalam bentuk gaji, upah, dan imbalan sejenis."},
+  {"q": "NPWP adalah...", "o": ["nomor izin usaha", "nomor induk kependudukan", "nomor identitas wajib pajak untuk administrasi perpajakan", "nomor rekening perusahaan"], "a": 2, "e": "Nomor Pokok Wajib Pajak dipakai sebagai identitas dalam urusan perpajakan."},
+  {"q": "Keunggulan utama aplikasi akuntansi seperti Zahir atau MYOB dibandingkan pencatatan manual adalah...", "o": ["laporan keuangan tersusun otomatis dari data transaksi yang dimasukkan", "hasilnya pasti selalu benar tanpa pengecekan", "tidak perlu memasukkan transaksi", "tidak memerlukan daftar akun"], "a": 0, "e": "Data transaksi yang diinput diproses otomatis menjadi buku besar dan laporan, meskipun input tetap harus diperiksa."},
+  {"q": "Sebelum memasukkan transaksi pada aplikasi akuntansi, hal mendasar yang perlu disiapkan adalah...", "o": ["laporan arus kas tahun depan", "surat izin usaha asing", "neraca lajur manual", "data perusahaan dan daftar akun (chart of accounts)"], "a": 3, "e": "Aplikasi membutuhkan daftar akun dan saldo awal sebagai dasar pencatatan transaksi."}
+ ]
+}

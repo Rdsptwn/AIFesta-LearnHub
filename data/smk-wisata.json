@@ -1,0 +1,92 @@
+{
+ "id": "smk-wisata",
+ "title": "SMK Usaha Layanan Wisata (43 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Pariwisata"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Usaha Layanan Wisata: dasar kepariwisataan, pelayanan prima, biro perjalanan dan tiket, pemanduan wisata, penyusunan paket dan harga, akomodasi, serta keselamatan wisata. Soal latihan orisinal: Dasar kepariwisataan, Pelayanan prima dan komunikasi, Biro perjalanan, tiket, dan dokumen perjalanan, Pemanduan wisata, Paket wisata dan perhitungan harga, Akomodasi dan transportasi wisata, Keselamatan, P3K, dan wisata berkelanjutan.",
+ "minutes": 56,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Dasar kepariwisataan",
+   0
+  ],
+  [
+   "Pelayanan prima dan komunikasi",
+   6
+  ],
+  [
+   "Biro perjalanan, tiket, dan dokumen perjalanan",
+   12
+  ],
+  [
+   "Pemanduan wisata",
+   18
+  ],
+  [
+   "Paket wisata dan perhitungan harga",
+   24
+  ],
+  [
+   "Akomodasi dan transportasi wisata",
+   31
+  ],
+  [
+   "Keselamatan, P3K, dan wisata berkelanjutan",
+   37
+  ]
+ ],
+ "questions": [
+  {"q": "Wisatawan nusantara adalah...", "o": ["warga negara Indonesia yang melakukan perjalanan wisata di wilayah Indonesia", "penduduk yang bepergian setiap hari ke tempat kerja", "warga negara Indonesia yang berwisata ke luar negeri", "warga negara asing yang berwisata di Indonesia"], "a": 0, "e": "Wisatawan nusantara (wisnus) adalah penduduk Indonesia yang berwisata di dalam negeri."},
+  {"q": "Sikap penduduk yang bersahabat dan sopan kepada wisatawan termasuk unsur Sapta Pesona yaitu...", "o": ["tertib", "ramah", "kenangan", "sejuk"], "a": 1, "e": "Sapta Pesona terdiri atas aman, tertib, bersih, sejuk, indah, ramah, dan kenangan; keramahan menyangkut sikap penduduk."},
+  {"q": "Hotel, restoran, dan toilet umum di kawasan wisata termasuk komponen destinasi yang disebut...", "o": ["ancillary", "atraksi", "amenitas", "aksesibilitas"], "a": 2, "e": "Amenitas adalah fasilitas pendukung yang melayani kebutuhan wisatawan selama berada di destinasi."},
+  {"q": "Jalan yang baik, bandara, dan pelabuhan yang memudahkan wisatawan mencapai destinasi termasuk komponen...", "o": ["amenitas", "promosi", "atraksi", "aksesibilitas"], "a": 3, "e": "Aksesibilitas berkaitan dengan kemudahan menuju dan bergerak di destinasi."},
+  {"q": "Ekowisata adalah kegiatan wisata alam yang...", "o": ["mengutamakan hiburan malam di kota", "menghindari kawasan alam", "bertanggung jawab menjaga kelestarian lingkungan dan menyejahterakan penduduk setempat", "berfokus pada belanja barang mewah"], "a": 2, "e": "Ekowisata memadukan konservasi, edukasi, dan manfaat bagi masyarakat lokal."},
+  {"q": "Kepanjangan dari MICE dalam industri pariwisata adalah...", "o": ["Meeting, Island, Conference, Education", "Meeting, Incentive, Convention, Exhibition", "Marketing, Information, Culinary, Event", "Management, Industry, Culture, Entertainment"], "a": 1, "e": "MICE adalah wisata bisnis: rapat, perjalanan insentif, konvensi, dan pameran."},
+  {"q": "Pelayanan prima adalah pelayanan yang...", "o": ["mengutamakan kecepatan tanpa peduli kebutuhan tamu", "hanya memenuhi kewajiban minimum perusahaan", "hanya diberikan kepada tamu yang membayar mahal", "berupaya memenuhi atau melampaui harapan pelanggan"], "a": 3, "e": "Pelayanan prima berorientasi pada kepuasan dan harapan pelanggan."},
+  {"q": "Wisatawan menyampaikan keluhan karena jadwal penjemputan terlambat. Sikap pertama yang paling tepat dari petugas adalah...", "o": ["mendengarkan dengan tenang, meminta maaf, lalu menawarkan solusi", "mengalihkan pembicaraan", "membantah dan menjelaskan bahwa itu bukan kesalahan petugas", "meminta tamu menunggu tanpa penjelasan"], "a": 0, "e": "Menyimak dan meminta maaf meredakan emosi, kemudian solusi diberikan."},
+  {"q": "Kontak mata, ekspresi wajah, dan postur tubuh termasuk komunikasi...", "o": ["digital", "tertulis", "nonverbal", "verbal lisan"], "a": 2, "e": "Komunikasi nonverbal menyampaikan pesan tanpa kata-kata."},
+  {"q": "Cara yang tepat saat mengangkat telepon di kantor biro perjalanan adalah...", "o": ["menjawab dengan nada rendah tanpa identitas", "langsung bertanya keperluan tanpa salam", "membiarkan telepon berdering lama", "mengucapkan salam dan menyebut nama perusahaan serta nama sendiri"], "a": 3, "e": "Salam dan identitas menunjukkan keramahan serta profesionalisme."},
+  {"q": "Wisatawan pengguna kursi roda akan naik ke bus. Sikap petugas yang paling tepat adalah...", "o": ["membiarkan tamu mencoba sendiri tanpa menawarkan bantuan", "menanyakan bantuan apa yang dibutuhkan lalu membantu sesuai permintaannya", "menolak tamu karena merepotkan", "langsung mengangkatnya tanpa bertanya"], "a": 1, "e": "Bantuan diberikan dengan menghormati keinginan dan kebutuhan tamu."},
+  {"q": "Terhadap wisatawan dari budaya yang berbeda, petugas wisata sebaiknya...", "o": ["menghormati perbedaan kebiasaan dan tidak menghakimi", "menertawakan perbedaan", "mengabaikan kebiasaan mereka", "memaksa tamu mengikuti kebiasaan lokal"], "a": 0, "e": "Kepekaan lintas budaya adalah bagian dari keramahtamahan."},
+  {"q": "Kode bandara internasional CGK menunjukkan bandara...", "o": ["Ngurah Rai, Denpasar", "Juanda, Surabaya", "Soekarno-Hatta, Tangerang", "Sultan Hasanuddin, Makassar"], "a": 2, "e": "CGK adalah kode IATA Bandara Soekarno-Hatta."},
+  {"q": "Pesawat berangkat dari Jakarta pukul 08.00 WIB dengan lama terbang 2 jam menuju Denpasar. Waktu tiba di Denpasar menurut waktu setempat (WITA) adalah...", "o": ["09.00 WITA", "11.00 WITA", "10.00 WITA", "12.00 WITA"], "a": 1, "e": "Tiba 10.00 WIB; WITA lebih cepat 1 jam dari WIB sehingga 11.00 WITA."},
+  {"q": "Kode pemesanan (booking code atau PNR) pada tiket pesawat berfungsi untuk...", "o": ["menandakan berat bagasi", "menunjukkan harga tiket", "menentukan nomor kursi saja", "mengidentifikasi data pemesanan penumpang pada sistem maskapai"], "a": 3, "e": "PNR adalah catatan pemesanan penumpang yang dipakai untuk mengecek dan mengelola tiket."},
+  {"q": "Negara tujuan umumnya mensyaratkan paspor wisatawan masih berlaku minimal...", "o": ["6 bulan sejak tanggal kedatangan", "2 tahun", "1 minggu", "tidak ada syarat"], "a": 0, "e": "Banyak negara menerapkan aturan sisa masa berlaku paspor enam bulan."},
+  {"q": "Visa adalah...", "o": ["kartu asuransi perjalanan", "kartu identitas penduduk setempat", "izin masuk dari negara tujuan yang dicantumkan atau dilekatkan pada paspor", "tiket pulang pergi"], "a": 2, "e": "Visa dikeluarkan oleh negara yang akan dikunjungi sebagai izin masuk dan tinggal sementara."},
+  {"q": "Perusahaan yang menjual tiket dan hotel melalui situs atau aplikasi disebut...", "o": ["pengelola homestay", "Pemandu wisata lokal", "biro jasa pengurusan paspor", "Online Travel Agent (OTA)"], "a": 3, "e": "OTA melayani pemesanan perjalanan secara daring."},
+  {"q": "Pendamping rombongan yang ikut dari keberangkatan sampai kembali dan memastikan itinerary berjalan disebut...", "o": ["resepsionis", "tour leader", "operator hotel", "local guide"], "a": 1, "e": "Tour leader bertanggung jawab atas rombongan selama seluruh perjalanan."},
+  {"q": "Pemandu wisata lokal (local guide) terutama bertugas...", "o": ["memberikan informasi dan memandu wisatawan di destinasi tertentu", "menjaga administrasi kantor pusat", "menetapkan harga paket", "mengurus tiket pesawat rombongan"], "a": 0, "e": "Local guide menguasai objek wisata dan wilayah yang dipandu."},
+  {"q": "Informasi yang wajib disampaikan pemandu saat briefing sebelum perjalanan adalah...", "o": ["rahasia perusahaan", "keuntungan biro perjalanan", "jadwal, aturan perjalanan, dan nomor kontak darurat", "keluhan antar petugas"], "a": 2, "e": "Briefing memberi bekal agar perjalanan tertib dan aman."},
+  {"q": "Seorang peserta tidak terlihat di tempat wisata yang ramai. Tindakan awal pemandu yang paling tepat adalah...", "o": ["menyalahkan peserta di depan rombongan", "membubarkan rombongan", "melanjutkan jadwal tanpa mencari", "tetap tenang, menghubungi peserta, mencari di titik terakhir dilihat, dan melapor ke petugas lokasi bila belum ketemu"], "a": 3, "e": "Penanganan tenang dan sistematis melindungi peserta dan rombongan."},
+  {"q": "Menghitung jumlah peserta sebelum meninggalkan suatu lokasi disebut...", "o": ["check out", "head count", "briefing", "boarding"], "a": 1, "e": "Head count memastikan tidak ada peserta tertinggal."},
+  {"q": "Penyampaian informasi pemandu wisata yang baik harus...", "o": ["akurat, runtut, dan disesuaikan dengan usia serta minat pendengar", "berisi dugaan agar menarik", "dibaca tanpa kontak mata", "panjang dan teknis untuk semua peserta"], "a": 0, "e": "Informasi yang akurat dan menarik membuat wisatawan memahami nilai destinasi."},
+  {"q": "Rencana perjalanan yang memuat jadwal kegiatan, tempat, dan waktu secara rinci disebut...", "o": ["invoice", "manifest", "itinerary", "voucher"], "a": 2, "e": "Itinerary adalah rencana perjalanan harian terperinci."},
+  {"q": "Perjalanan rombongan dengan paket tetap yang sudah ditentukan oleh penyelenggara disebut...", "o": ["Group Inclusive Tour (GIT)", "Free Independent Traveler (FIT)", "wisata ziarah saja", "backpacker mandiri"], "a": 0, "e": "GIT adalah paket rombongan, sedangkan FIT adalah wisatawan individu yang mengatur sendiri."},
+  {"q": "Rombongan 20 peserta. Biaya tetap: bus Rp6.000.000 dan pemandu Rp1.000.000. Biaya variabel per orang: makan Rp150.000 dan tiket masuk Rp100.000. Harga pokok per peserta adalah...", "o": ["Rp7.250.000", "Rp600.000", "Rp350.000", "Rp250.000"], "a": 1, "e": "Biaya tetap per orang = 7.000.000 / 20 = 350.000; ditambah 250.000 menjadi 600.000."},
+  {"q": "Harga pokok paket Rp800.000 per orang dan perusahaan menetapkan mark-up 25% dari harga pokok. Harga jual per orang adalah...", "o": ["Rp825.000", "Rp1.025.000", "Rp960.000", "Rp1.000.000"], "a": 3, "e": "800.000 + (25% x 800.000) = 1.000.000."},
+  {"q": "Pada brosur tertulis 'harga belum termasuk tiket pesawat' (exclude). Artinya...", "o": ["harga paket menjadi lebih mahal", "pesawat tidak dipakai dalam perjalanan", "tiket pesawat harus dibeli atau dibayar peserta di luar harga paket", "tiket pesawat sudah disediakan gratis"], "a": 2, "e": "Exclude berarti komponen itu tidak termasuk dalam harga paket."},
+  {"q": "Kebijakan FOC: 1 peserta gratis untuk setiap 15 peserta berbayar. Rombongan 31 peserta berbayar akan mendapat FOC sebanyak...", "o": ["2 orang", "1 orang", "4 orang", "3 orang"], "a": 0, "e": "31 / 15 = 2,07 sehingga 2 kelipatan penuh, yaitu 2 FOC."},
+  {"q": "Biaya tetap sewa bus Rp4.500.000, harga jual Rp300.000 per orang, dan biaya variabel Rp150.000 per orang. Jumlah peserta minimal agar tidak rugi (titik impas) adalah...", "o": ["20 orang", "15 orang", "45 orang", "30 orang"], "a": 3, "e": "Titik impas = 4.500.000 / (300.000 - 150.000) = 30 orang."},
+  {"q": "Kamar hotel tipe twin adalah kamar yang...", "o": ["berada di lantai paling atas", "memiliki dua tempat tidur terpisah", "memiliki satu tempat tidur besar untuk dua orang", "hanya untuk satu orang"], "a": 1, "e": "Twin berisi dua tempat tidur single; double satu tempat tidur besar."},
+  {"q": "Daftar pembagian penghuni setiap kamar untuk rombongan yang diserahkan ke hotel disebut...", "o": ["manifest penerbangan", "tour voucher", "itinerary", "rooming list"], "a": 3, "e": "Rooming list memuat nama tamu dan pembagian kamar."},
+  {"q": "Voucher hotel atau layanan wisata berfungsi sebagai...", "o": ["izin masuk negara", "bukti pemesanan atau pembayaran yang dapat ditunjukkan kepada penyedia layanan", "asuransi kesehatan", "pengganti paspor"], "a": 1, "e": "Voucher menjamin layanan yang sudah dibayar akan diberikan penyedia."},
+  {"q": "Paket makan 'full board' di hotel mencakup...", "o": ["kamar dengan makan pagi, siang, dan malam", "kamar dengan satu kali makan malam saja", "kamar dengan sarapan saja", "kamar tanpa makan"], "a": 0, "e": "Full board berarti tiga kali makan; sarapan saja disebut bed and breakfast."},
+  {"q": "Overbooking pada hotel atau maskapai terjadi ketika...", "o": ["harga dinaikkan", "pemesanan dibatalkan semua", "jumlah pemesanan melebihi kapasitas kamar atau kursi yang tersedia", "tamu check in lebih awal"], "a": 2, "e": "Overbooking berarti pesanan lebih banyak dari kapasitas yang ada."},
+  {"q": "Batas berat bagasi gratis bagi tiap penumpang pesawat disebut...", "o": ["baggage allowance (bagasi cuma-cuma)", "airport tax", "overweight charge", "boarding pass"], "a": 0, "e": "Baggage allowance adalah jatah bagasi yang tidak dikenai biaya tambahan."},
+  {"q": "Pertolongan pertama pada luka bakar ringan akibat air panas adalah...", "o": ["mengoleskan mentega", "mengoleskan pasta gigi", "memecahkan lepuh", "mengalirkan air dingin pada bagian yang terbakar"], "a": 3, "e": "Air dingin mengalir mengurangi panas jaringan dan nyeri."},
+  {"q": "Wisatawan pingsan tanpa dugaan cedera berat. Tindakan yang tepat adalah...", "o": ["memberi minum langsung", "membaringkan dengan kaki lebih tinggi dan melonggarkan pakaian", "menyuruh berjalan", "mendudukkannya paksa"], "a": 1, "e": "Posisi berbaring melancarkan aliran darah ke otak."},
+  {"q": "Untuk menghentikan perdarahan akibat luka terbuka, langkah awal yang benar adalah...", "o": ["mengikat sangat erat di sembarang tempat", "mencuci luka dengan alkohol pekat saja", "menekan luka langsung dengan kain bersih", "membiarkan darah mengalir"], "a": 2, "e": "Penekanan langsung pada luka membantu menghentikan perdarahan."},
+  {"q": "Manfaat utama asuransi perjalanan bagi wisatawan adalah...", "o": ["mengganti sebagian risiko seperti biaya medis, kehilangan bagasi, atau pembatalan", "menggantikan paspor", "menurunkan harga tiket", "menjamin cuaca cerah"], "a": 0, "e": "Asuransi mengalihkan risiko finansial akibat kejadian tak terduga selama perjalanan."},
+  {"q": "Tiga pilar pariwisata berkelanjutan adalah...", "o": ["transportasi, penginapan, dan promosi", "politik, militer, dan perdagangan", "ekonomi, sosial budaya, dan lingkungan", "hiburan, belanja, dan kuliner"], "a": 2, "e": "Pariwisata berkelanjutan menyeimbangkan manfaat ekonomi, sosial budaya, dan kelestarian lingkungan."},
+  {"q": "Perilaku wisatawan yang tepat di kawasan konservasi adalah...", "o": ["mengambil karang sebagai oleh-oleh", "memberi makan satwa liar", "keluar jalur demi foto", "tidak membuang sampah, tidak mengambil flora atau fauna, dan mengikuti aturan petugas"], "a": 3, "e": "Kawasan konservasi dijaga agar ekosistemnya tidak rusak."}
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "smk-film",
+ "title": "SMK Produksi Film dan Program Televisi (43 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Seni dan Ekonomi Kreatif"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Produksi Film dan Program Televisi: tahapan produksi, penulisan skenario, sinematografi, tata cahaya dan suara, penyuntingan, dan produksi program televisi. Soal latihan orisinal: Tahapan produksi dan kru, Pra-produksi, Penulisan skenario, Sinematografi dan kamera, Tata cahaya dan tata suara, Penyuntingan dan pasca-produksi, Produksi program televisi.",
+ "minutes": 56,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Tahapan produksi dan kru",
+   0
+  ],
+  [
+   "Pra-produksi",
+   6
+  ],
+  [
+   "Penulisan skenario",
+   12
+  ],
+  [
+   "Sinematografi dan kamera",
+   18
+  ],
+  [
+   "Tata cahaya dan tata suara",
+   24
+  ],
+  [
+   "Penyuntingan dan pasca-produksi",
+   30
+  ],
+  [
+   "Produksi program televisi",
+   37
+  ]
+ ],
+ "questions": [
+  {"q": "Tiga tahap utama produksi film berurutan adalah...", "o": ["pasca-produksi, produksi, pra-produksi", "pra-produksi, produksi, pasca-produksi", "produksi, pra-produksi, pasca-produksi", "distribusi, produksi, penulisan"], "a": 1, "e": "Persiapan dulu, lalu pengambilan gambar, lalu penyuntingan dan penyelesaian."},
+  {"q": "Orang yang bertanggung jawab pada visi kreatif dan mengarahkan pemain serta kru di lokasi adalah...", "o": ["sutradara", "penata suara", "editor", "asisten rumah tangga"], "a": 0, "e": "Sutradara memimpin aspek artistik dan penyampaian cerita."},
+  {"q": "Kru yang bertanggung jawab atas komposisi gambar, pencahayaan, dan pemilihan lensa di bawah arahan sutradara adalah...", "o": ["penata kostum", "script supervisor", "juru rias", "Director of Photography (DOP)"], "a": 3, "e": "DOP menentukan tampilan visual gambar."},
+  {"q": "Produser pada produksi film bertugas terutama...", "o": ["menyunting suara", "memutar kamera", "mengelola dana, jadwal, dan sumber daya produksi", "menulis dialog saja"], "a": 2, "e": "Produser mengurus pendanaan dan pengorganisasian agar proyek berjalan."},
+  {"q": "Perbedaan utama film layar lebar dengan program televisi adalah...", "o": ["film tidak memakai suara", "program televisi terikat durasi siaran dan jam tayang tertentu", "program televisi tidak memerlukan naskah", "film layar lebar tidak memakai kamera"], "a": 1, "e": "Televisi mengikuti slot siaran sehingga durasi dan format lebih ketat."},
+  {"q": "Bagian kru yang menyiapkan set, properti, dan latar tempat cerita disebut...", "o": ["departemen audio", "departemen keuangan", "departemen artistik (art department)", "departemen distribusi"], "a": 2, "e": "Tim artistik merancang tampilan dunia cerita."},
+  {"q": "Ringkasan inti cerita dalam satu atau dua kalimat disebut...", "o": ["rushes", "treatment", "rundown", "logline"], "a": 3, "e": "Logline merangkum premis dan konflik utama cerita secara singkat."},
+  {"q": "Rangkaian gambar sketsa per adegan yang merencanakan urutan visual disebut...", "o": ["storyboard", "rushes", "call sheet", "slate"], "a": 0, "e": "Storyboard memvisualkan shot sebelum pengambilan gambar."},
+  {"q": "Dokumen harian yang berisi jadwal, lokasi, pemain, dan kru yang dipanggil untuk syuting disebut...", "o": ["rough cut", "synopsis", "call sheet", "clapperboard"], "a": 2, "e": "Call sheet membagikan informasi pelaksanaan syuting hari itu."},
+  {"q": "Kegiatan mengunjungi dan menilai calon tempat syuting disebut...", "o": ["dubbing", "survei lokasi (location hunting)", "mixing", "color grading"], "a": 1, "e": "Survei lokasi menilai kelayakan akses, cahaya, suara, dan izin."},
+  {"q": "Anggaran produksi: kru Rp15.000.000, sewa alat Rp10.000.000, lokasi Rp5.000.000, konsumsi Rp3.000.000, dan dana tak terduga 10% dari jumlah seluruhnya tersebut. Total anggaran adalah...", "o": ["Rp36.300.000", "Rp33.000.000", "Rp34.500.000", "Rp43.000.000"], "a": 0, "e": "Jumlah = 33.000.000; cadangan 10% = 3.300.000; total 36.300.000."},
+  {"q": "Proses memilih pemain yang tepat untuk peran dalam film disebut...", "o": ["editing", "grading", "blocking kamera", "casting"], "a": 3, "e": "Casting adalah seleksi pemeran sesuai karakter."},
+  {"q": "Struktur tiga babak dalam skenario terdiri dari...", "o": ["pembukaan, jeda iklan, penutup", "judul, isi, dan penutup", "pengenalan, konfrontasi, dan penyelesaian", "prolog, dialog, epilog tanpa konflik"], "a": 2, "e": "Babak I pengantar, babak II konflik berkembang, babak III klimaks dan resolusi."},
+  {"q": "Judul adegan pada skenario yang benar untuk adegan di dalam rumah pada malam hari adalah...", "o": ["INT. RUMAH - MALAM", "EXT. RUMAH - SIANG", "TAKE 1 - RUMAH", "SCENE MUSIK"], "a": 0, "e": "INT. berarti dalam ruangan, EXT. di luar ruangan, diikuti lokasi dan waktu."},
+  {"q": "Tokoh yang menjadi penghalang tujuan tokoh utama disebut...", "o": ["protagonis", "antagonis", "figuran", "narator"], "a": 1, "e": "Antagonis menjadi sumber konflik bagi protagonis."},
+  {"q": "Dialog yang baik dalam skenario adalah dialog yang...", "o": ["panjang berulang tanpa tujuan", "hanya menjelaskan hal yang sudah terlihat di layar", "selalu bersifat nasihat", "singkat, wajar, dan mendukung karakter serta alur cerita"], "a": 3, "e": "Dialog efektif memajukan cerita dan memperlihatkan watak tokoh."},
+  {"q": "Kejadian yang mengubah arah cerita dan mendorong transisi antarbabak disebut...", "o": ["shot list", "credit title", "titik balik (plot point)", "rushes"], "a": 2, "e": "Plot point membuat arah cerita berpindah ke babak berikutnya."},
+  {"q": "Deskripsi aksi dalam skenario sebaiknya ditulis...", "o": ["dengan kata kerja aktif dan hanya hal yang dapat dilihat atau didengar", "tanpa urutan kejadian", "dengan bahasa teknis rumit", "dengan perasaan batin tokoh yang tidak tampak"], "a": 0, "e": "Skenario adalah panduan visual, sehingga yang ditulis hanya yang tampak dan terdengar."},
+  {"q": "Ukuran shot yang memperlihatkan wajah tokoh dari kepala sampai bahu adalah...", "o": ["extreme long shot (ELS)", "close up (CU)", "long shot (LS)", "medium shot (MS)"], "a": 1, "e": "Close up menonjolkan ekspresi wajah dan detail."},
+  {"q": "Gerakan kamera memutar ke kiri atau kanan dengan posisi kamera tetap pada tripod disebut...", "o": ["dolly", "tilt", "zoom", "pan"], "a": 3, "e": "Pan adalah gerak horizontal, tilt gerak vertikal."},
+  {"q": "Sudut pengambilan gambar dari bawah ke atas yang memberi kesan objek besar dan berkuasa disebut...", "o": ["bird eye", "eye level", "low angle", "high angle"], "a": 2, "e": "Low angle menempatkan kamera di bawah objek."},
+  {"q": "Tiga unsur yang menentukan eksposur kamera adalah...", "o": ["lensa, baterai, dan memori", "bukaan diafragma, kecepatan rana, dan ISO", "fokus, zoom, dan tripod", "warna, bentuk, dan garis"], "a": 1, "e": "Ketiganya mengatur jumlah cahaya yang diterima sensor."},
+  {"q": "Bukaan diafragma yang lebar (angka f kecil, misalnya f/1.8) menghasilkan...", "o": ["gambar selalu lebih gelap", "seluruh gambar tajam dari dekat sampai jauh", "gambar tanpa cahaya", "kedalaman ruang tajam yang dangkal (latar belakang kabur)"], "a": 3, "e": "Bukaan lebar memasukkan banyak cahaya dan menipiskan daerah fokus."},
+  {"q": "Aturan 180 derajat dalam film bertujuan untuk...", "o": ["menjaga arah pandang dan posisi tokoh agar penonton tidak bingung", "menambah durasi film", "memutar kamera 180 derajat setiap shot", "menurunkan biaya"], "a": 0, "e": "Kamera tetap berada di satu sisi garis imajiner antar-tokoh."},
+  {"q": "Pencahayaan tiga titik (three-point lighting) terdiri atas...", "o": ["tiga lampu yang sama terangnya dari depan", "key light, fill light, dan back light", "lampu atas, bawah, dan samping tanpa fungsi", "spot, flash, dan lampu meja"], "a": 1, "e": "Key utama, fill melunakkan bayangan, back memisahkan objek dari latar."},
+  {"q": "Suhu warna cahaya matahari siang hari (daylight) yang umum dipakai sebagai acuan white balance adalah sekitar...", "o": ["1000 K", "12000 K", "5600 K", "3200 K"], "a": 2, "e": "Daylight sekitar 5600 K; lampu tungsten sekitar 3200 K."},
+  {"q": "Mikrofon yang menempel pada pakaian narasumber dan berukuran kecil disebut...", "o": ["kondensor studio", "boom pole", "shotgun", "lavalier"], "a": 3, "e": "Lavalier (clip-on) dekat ke sumber suara dan tidak terlihat besar."},
+  {"q": "Mikrofon shotgun biasanya dipasang pada tiang boom dan bersifat...", "o": ["sangat terarah ke depan", "hanya merekam gambar", "menangkap suara dari semua arah sama kuat", "tanpa kabel selalu"], "a": 0, "e": "Pola terarah menangkap suara dari objek yang dituju dan menolak suara samping."},
+  {"q": "Rekaman suara yang pecah dan terdistorsi akibat level terlalu tinggi disebut...", "o": ["clipping", "foley", "dubbing", "room tone"], "a": 0, "e": "Level melampaui batas maksimum menyebabkan puncak gelombang terpotong."},
+  {"q": "Rekaman suasana hening ruangan di lokasi tanpa percakapan (room tone) berguna untuk...", "o": ["menambah bunyi tepuk tangan", "merekam musik latar", "mengisi jeda dan menyamarkan sambungan suara saat penyuntingan", "menggantikan dialog"], "a": 2, "e": "Room tone menjaga kesinambungan latar suara pada pasca-produksi."},
+  {"q": "Urutan umum tahap penyuntingan yang benar adalah...", "o": ["fine cut, ingest, export, rough cut", "ingest, rough cut, fine cut, picture lock, mixing dan color grading, export", "export, rough cut, ingest, picture lock", "color grading, ingest, fine cut, rough cut"], "a": 1, "e": "Materi diimpor, dirakit kasar, dirapikan, dikunci, lalu disempurnakan dan diekspor."},
+  {"q": "Teknik transisi yang perlahan memudarkan gambar menjadi layar hitam disebut...", "o": ["zoom in", "cut", "wipe", "fade out"], "a": 3, "e": "Fade out menghilangkan gambar bertahap menuju hitam."},
+  {"q": "Pada teknik L-cut...", "o": ["suara dihilangkan sepenuhnya", "suara adegan berikutnya terdengar sebelum gambar berganti", "suara adegan sebelumnya terus terdengar saat gambar adegan berikutnya sudah tampil", "gambar dan suara dipotong di waktu yang sama"], "a": 2, "e": "L-cut memperpanjang audio ke dalam gambar berikutnya; J-cut kebalikannya."},
+  {"q": "Proses menyamakan dan memperindah warna gambar pada pasca-produksi disebut...", "o": ["focus pulling", "clipping", "blocking", "color grading"], "a": 3, "e": "Color grading mengatur warna dan suasana visual."},
+  {"q": "Rasio layar yang umum untuk televisi digital dan video daring adalah...", "o": ["4:1", "16:9", "2:7", "1:1 saja"], "a": 1, "e": "16:9 adalah rasio standar layar lebar untuk televisi dan video HD."},
+  {"q": "Video 25 frame per detik berdurasi 10 detik terdiri dari...", "o": ["250 frame", "25 frame", "100 frame", "35 frame"], "a": 0, "e": "Jumlah frame = 25 x 10 = 250."},
+  {"q": "Resolusi Full HD adalah...", "o": ["1920 x 1080 piksel", "3840 x 2160 piksel", "720 x 576 piksel", "1280 x 480 piksel"], "a": 0, "e": "Full HD berukuran 1920 x 1080; 3840 x 2160 adalah 4K UHD."},
+  {"q": "Pengatur aba-aba dan kegiatan di lantai studio saat siaran televisi adalah...", "o": ["distributor", "floor director", "teleprompter", "penulis naskah"], "a": 1, "e": "Floor director menjadi penghubung antara sutradara di ruang kontrol dan orang di studio."},
+  {"q": "Alat yang memilih dan mengganti gambar dari beberapa kamera saat produksi multikamera adalah...", "o": ["tripod", "clapperboard", "lensa zoom", "video switcher (vision mixer)"], "a": 3, "e": "Switcher memilih sumber gambar yang disiarkan."},
+  {"q": "Alat yang menampilkan teks naskah di depan lensa kamera agar penyiar tetap menatap kamera adalah...", "o": ["slider", "boom mic", "teleprompter", "prompter manual di lantai saja"], "a": 2, "e": "Teleprompter menampilkan teks yang terbaca sambil menatap lensa."},
+  {"q": "Susunan urutan acara beserta durasi dan keterangan teknis pada program siaran disebut...", "o": ["rundown", "storyboard film", "skenario film panjang", "credit title"], "a": 0, "e": "Rundown menjadi pedoman tim selama siaran berlangsung."},
+  {"q": "Unsur berita yang dikenal dengan 5W + 1H adalah...", "o": ["what, who, while, where, why, how", "who, whom, which, where, why, how", "what, who, when, where, why, how", "what, who, when, where, whose, how"], "a": 2, "e": "Unsur berita: apa, siapa, kapan, di mana, mengapa, dan bagaimana."},
+  {"q": "Siaran langsung (live) berbeda dengan siaran rekaman karena...", "o": ["selalu tanpa suara", "tidak memerlukan kamera", "selalu berkualitas lebih rendah", "tidak ada kesempatan menyunting sebelum ditayangkan"], "a": 3, "e": "Pada siaran langsung, kesalahan tidak dapat diperbaiki lewat penyuntingan."}
+ ]
+}

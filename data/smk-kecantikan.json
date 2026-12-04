@@ -1,0 +1,91 @@
+{
+ "id": "smk-kecantikan",
+ "title": "SMK Tata Kecantikan (42 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Pariwisata"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Tata Kecantikan: sanitasi dan K3 salon, anatomi kulit dan rambut, perawatan wajah, tata rias, perawatan rambut, perawatan tubuh dan spa, serta kosmetika dan pelayanan salon. Soal latihan orisinal: Sanitasi, hygiene, dan K3 salon, Anatomi dan fisiologi kulit serta rambut, Perawatan kulit wajah, Tata rias wajah, Perawatan rambut dan tata rambut, Perawatan tubuh, tangan, kaki, dan spa, Kosmetika dan pelayanan salon.",
+ "minutes": 55,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Sanitasi, hygiene, dan K3 salon",
+   0
+  ],
+  [
+   "Anatomi dan fisiologi kulit serta rambut",
+   6
+  ],
+  [
+   "Perawatan kulit wajah",
+   12
+  ],
+  [
+   "Tata rias wajah",
+   18
+  ],
+  [
+   "Perawatan rambut dan tata rambut",
+   24
+  ],
+  [
+   "Perawatan tubuh, tangan, kaki, dan spa",
+   30
+  ],
+  [
+   "Kosmetika dan pelayanan salon",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Cara yang paling tepat untuk memusnahkan seluruh mikroorganisme termasuk spora pada alat salon logam adalah...", "o": ["mengelap dengan tisu kering", "menjemur di dekat jendela", "sterilisasi dengan autoklaf (uap bertekanan)", "mencuci dengan air dingin"], "a": 2, "e": "Autoklaf memakai uap bertekanan tinggi yang mampu membunuh spora."},
+  {"q": "Sebelum dan sesudah melayani pelanggan, kapster sebaiknya...", "o": ["memakai cincin agar rapi", "hanya memakai parfum", "mengelap tangan dengan celemek", "mencuci tangan dengan sabun dan air mengalir"], "a": 3, "e": "Cuci tangan memutus penularan kuman antarpelanggan."},
+  {"q": "Jarum, silet, atau benda tajam bekas pakai di salon dibuang ke...", "o": ["wadah tahan tusuk (safety box)", "tempat sampah dapur", "saluran air", "kantong plastik biasa"], "a": 0, "e": "Limbah tajam harus ditampung di wadah khusus agar tidak melukai petugas."},
+  {"q": "Alat gunting dan sisir yang tidak tahan panas tinggi biasanya didisinfeksi dengan...", "o": ["bedak tabur", "larutan alkohol 70 persen", "air gula", "minyak goreng"], "a": 1, "e": "Alkohol 70 persen lazim dipakai sebagai desinfektan permukaan alat."},
+  {"q": "Pelanggan memiliki kulit wajah yang sedang terinfeksi dan bernanah. Tindakan kapster yang benar adalah...", "o": ["tetap melakukan pijat wajah kuat", "menunda perawatan dan menyarankan pemeriksaan ke dokter", "melakukan scrub keras", "menutup dengan riasan tebal"], "a": 1, "e": "Perawatan pada infeksi aktif dapat menyebarkan kuman dan memperparah kondisi."},
+  {"q": "Alat pelindung diri yang sesuai saat mencampur dan mengaplikasikan cairan pewarna rambut adalah...", "o": ["sarung tangan dan celemek pelindung", "tidak diperlukan APD", "sandal terbuka tanpa sarung tangan", "hanya masker kain tipis tanpa sarung tangan"], "a": 0, "e": "Sarung tangan mencegah iritasi dan kontak bahan kimia ke kulit kapster."},
+  {"q": "Lapisan kulit paling luar adalah...", "o": ["dermis", "hipodermis", "epidermis", "korium"], "a": 2, "e": "Susunan kulit dari luar ke dalam: epidermis, dermis, hipodermis."},
+  {"q": "Pigmen yang menentukan warna kulit dihasilkan oleh sel...", "o": ["sel darah merah", "fibroblas", "sel lemak", "melanosit"], "a": 3, "e": "Melanosit pada lapisan basal epidermis membentuk melanin."},
+  {"q": "Kelenjar yang menghasilkan minyak (sebum) pada kulit adalah...", "o": ["kelenjar sebasea", "kelenjar keringat ekrin", "kelenjar tiroid", "kelenjar ludah"], "a": 0, "e": "Sebum dari kelenjar sebasea melapisi dan melindungi kulit serta rambut."},
+  {"q": "Fase pertumbuhan aktif rambut disebut...", "o": ["dermis", "katagen", "telogen", "anagen"], "a": 3, "e": "Siklus rambut: anagen (tumbuh), katagen (peralihan), telogen (istirahat)."},
+  {"q": "Bagian rambut yang mengandung pigmen warna dan berperan besar pada kekuatan serta elastisitas adalah...", "o": ["medula luar saja", "kutikula", "korteks", "akar rambut"], "a": 2, "e": "Korteks berisi keratin dan pigmen melanin sehingga menentukan warna dan kekuatan rambut."},
+  {"q": "Rambut tumbuh rata-rata sekitar...", "o": ["10 cm per bulan", "1 cm per bulan", "1 cm per hari", "1 cm per tahun"], "a": 1, "e": "Pertumbuhan rambut rata-rata sekitar satu sentimeter per bulan."},
+  {"q": "Kulit wajah yang berminyak di dahi, hidung, dan dagu (zona T) tetapi normal atau kering di pipi termasuk jenis kulit...", "o": ["sensitif", "kering", "kombinasi", "normal"], "a": 2, "e": "Kulit kombinasi memiliki daerah berminyak dan daerah normal atau kering."},
+  {"q": "Urutan perawatan wajah (facial) yang lazim adalah...", "o": ["pelembap, masker, pembersihan, ekstraksi", "ekstraksi, masker, penguapan, pembersihan", "masker, pemijatan, pembersihan, penguapan", "pembersihan, penguapan, ekstraksi komedo, pemijatan, masker, toner dan pelembap"], "a": 3, "e": "Wajah harus bersih lebih dahulu sebelum diuap, diekstraksi, dipijat, dimasker, lalu ditutup toner dan pelembap."},
+  {"q": "Tujuan penguapan (steaming) pada facial adalah...", "o": ["melunakkan kotoran dan membuka pori agar mudah dibersihkan", "mengencangkan kulit seketika", "menghilangkan melanin", "menghitamkan komedo"], "a": 0, "e": "Uap hangat membantu melunakkan sebum dan kotoran di pori."},
+  {"q": "Tujuan eksfoliasi (scrub) pada perawatan wajah adalah...", "o": ["mewarnai kulit", "mengangkat sel kulit mati pada permukaan kulit", "menambah minyak kulit", "memperlebar pori"], "a": 1, "e": "Eksfoliasi mengangkat sel tanduk sehingga kulit tampak lebih halus."},
+  {"q": "SPF pada tabir surya menunjukkan kemampuan perlindungan terhadap sinar...", "o": ["inframerah", "UVB penyebab kulit terbakar", "sinar gamma", "gelombang radio"], "a": 1, "e": "SPF mengukur perlindungan dari UVB; UVA memerlukan label tambahan seperti PA."},
+  {"q": "Kulit berjerawat sebaiknya tidak dipencet sembarangan karena...", "o": ["membantu jerawat cepat hilang", "menambah kolagen", "dapat memperparah peradangan, menyebarkan bakteri, dan meninggalkan bekas", "membuat kulit lebih halus"], "a": 2, "e": "Memencet jerawat meradang mendorong infeksi ke jaringan lebih dalam dan memicu bekas luka."},
+  {"q": "Warna dasar (foundation) yang paling tepat dipilih dengan mencocokkan pada...", "o": ["garis rahang atau leher pelanggan", "punggung tangan siapa saja", "warna lipstik", "warna baju"], "a": 0, "e": "Dicoba pada rahang atau leher agar menyatu dengan warna kulit wajah dan leher."},
+  {"q": "Kosmetik yang dipakai untuk menutupi noda, lingkar mata, atau bekas jerawat adalah...", "o": ["eyeliner", "maskara", "lipstik", "concealer"], "a": 3, "e": "Concealer berpigmen pekat untuk menyamarkan area tertentu."},
+  {"q": "Warna primer dalam teori warna pigmen adalah...", "o": ["merah, kuning, dan biru", "hitam, putih, dan abu-abu", "hijau, ungu, dan oranye", "merah, hijau, dan biru muda"], "a": 0, "e": "Warna primer pigmen tidak dapat dibuat dari campuran warna lain."},
+  {"q": "Pemulas pipi (blush on) pada umumnya diaplikasikan di...", "o": ["dahi bagian tengah", "tulang dagu", "kelopak mata bawah", "tulang pipi menuju pelipis"], "a": 3, "e": "Blush on memberi kesan segar pada area tulang pipi."},
+  {"q": "Teknik shading dalam tata rias digunakan untuk...", "o": ["menghapus riasan", "menyamarkan atau menirus bagian wajah dengan warna lebih gelap", "menonjolkan dengan warna terang", "menutupi bibir"], "a": 1, "e": "Shading memberi bayangan, highlight memberi kesan menonjol."},
+  {"q": "Kuas rias yang dipakai bersama sebaiknya...", "o": ["dipakai tanpa dibersihkan", "dibasahi air liur", "dibersihkan dan didisinfeksi di antara pelanggan", "dicuci seminggu sekali saja"], "a": 2, "e": "Kebersihan kuas mencegah penularan penyakit kulit dan mata."},
+  {"q": "Tahap rebonding yang meluruskan rambut bekerja dengan memecah...", "o": ["ikatan hidrogen pada air", "pigmen warna rambut", "akar rambut", "ikatan disulfida pada keratin lalu menyambungnya kembali dalam bentuk lurus"], "a": 3, "e": "Zat pereduksi memecah ikatan disulfida; neutralizer menyambungnya dalam posisi baru."},
+  {"q": "Pada pengeritingan permanen, larutan yang dipakai setelah rambut digulung dan dilunakkan adalah...", "o": ["minyak kelapa", "sampo anti ketombe", "neutralizer atau fixative", "alkohol saja"], "a": 2, "e": "Neutralizer menyetel kembali ikatan sehingga bentuk keriting tetap."},
+  {"q": "Zat yang lazim dipakai sebagai oksidator (developer) pada pewarnaan rambut adalah...", "o": ["hidrogen peroksida", "natrium klorida", "minyak zaitun", "asam sitrat murni"], "a": 0, "e": "Hidrogen peroksida membuka kutikula dan mengoksidasi pigmen."},
+  {"q": "Sebelum memakai pewarna rambut kimia pada pelanggan baru, perlu dilakukan...", "o": ["pemijatan kepala", "uji alergi (patch test)", "pemotongan rambut", "keramas dengan air panas"], "a": 1, "e": "Patch test mengecek reaksi alergi terhadap bahan pewarna."},
+  {"q": "Creambath pada rambut bertujuan...", "o": ["mewarnai rambut", "meluruskan rambut", "membotaki rambut", "melembapkan rambut dan menutrisi kulit kepala sambil dipijat"], "a": 3, "e": "Krim perawatan dan pijat membuat rambut lebih sehat dan kepala rileks."},
+  {"q": "Sampo untuk rambut berketombe ringan sebaiknya mengandung zat...", "o": ["antijamur seperti zinc pyrithione atau ketokonazol", "alkohol pekat", "pewarna permanen", "pemutih"], "a": 0, "e": "Ketombe sering dikaitkan dengan jamur Malassezia sehingga bahan antijamur membantu."},
+  {"q": "Perawatan kuku tangan disebut...", "o": ["creambath", "facial", "manicure", "pedicure"], "a": 2, "e": "Manicure untuk tangan, pedicure untuk kaki."},
+  {"q": "Gerakan pemijatan berupa usapan ringan panjang searah disebut...", "o": ["petrissage", "effleurage", "tapotement", "friction"], "a": 1, "e": "Effleurage adalah usapan, petrissage meremas, tapotement menepuk, friction menggosok."},
+  {"q": "Gerakan pemijatan yang bersifat meremas dan mengangkat otot adalah...", "o": ["effleurage", "petrissage", "vibrasi", "tapotement"], "a": 1, "e": "Petrissage meremas otot untuk melancarkan peredaran darah."},
+  {"q": "Lulur tradisional bertujuan terutama untuk...", "o": ["mengangkat sel kulit mati dan melembutkan kulit tubuh", "menambah tinggi badan", "menghitamkan kulit", "menumbuhkan rambut"], "a": 0, "e": "Lulur bersifat mengelupas halus dan melembapkan."},
+  {"q": "Minyak esensial yang dipakai dalam aromaterapi spa berfungsi...", "o": ["menggantikan obat resep", "menggemukkan badan", "mewarnai kuku", "memberi efek relaksasi atau penyegar lewat aroma dan pijat"], "a": 3, "e": "Aromaterapi memanfaatkan aroma tanaman untuk menenangkan atau menyegarkan."},
+  {"q": "Pijat tidak boleh dilakukan secara langsung pada bagian tubuh yang...", "o": ["berotot kencang", "sedang diolesi minyak pijat", "luka terbuka atau infeksi kulit", "sehat dan bersih"], "a": 2, "e": "Pijat pada luka atau infeksi dapat menyebarkan kuman dan memperparah luka."},
+  {"q": "Kosmetik yang aman dipakai di Indonesia harus telah...", "o": ["hanya terlihat bagus", "dijual murah", "terdaftar dan memiliki nomor notifikasi BPOM", "diiklankan di media sosial"], "a": 2, "e": "Notifikasi BPOM menandakan produk memenuhi persyaratan keamanan."},
+  {"q": "Bahan berbahaya yang dilarang pada krim pemutih wajah adalah...", "o": ["merkuri (air raksa)", "vitamin E", "air", "gliserin"], "a": 0, "e": "Merkuri bersifat toksik dan dilarang dalam kosmetik."},
+  {"q": "Penyimpanan kosmetik yang baik adalah...", "o": ["dijemur agar steril", "dibuka dan dibiarkan tanpa tutup", "dicampur antarproduk", "di tempat sejuk, kering, tertutup rapat, dan jauh dari sinar matahari langsung"], "a": 3, "e": "Panas, lembap, dan udara mempercepat kerusakan serta kontaminasi produk."},
+  {"q": "Serum 100 ml seharga Rp300.000 dipakai habis untuk 10 kali perawatan dengan takaran sama. Biaya serum per perawatan adalah...", "o": ["Rp300.000", "Rp30.000", "Rp3.000", "Rp10.000"], "a": 1, "e": "300.000 / 10 = 30.000 per perawatan."},
+  {"q": "Biaya bahan per facial Rp30.000 dan biaya jasa Rp70.000. Tarif facial yang menutup biaya tersebut adalah...", "o": ["Rp40.000", "Rp30.000", "Rp70.000", "Rp100.000"], "a": 3, "e": "Tarif minimum = bahan + jasa = 30.000 + 70.000 = 100.000."},
+  {"q": "Konsultasi awal dengan pelanggan sebelum perawatan bertujuan...", "o": ["mempercepat selesainya layanan", "menaikkan harga", "mengetahui kondisi kulit, riwayat alergi, dan keinginan pelanggan", "membatasi pelanggan"], "a": 2, "e": "Informasi awal menentukan perawatan yang aman dan sesuai kebutuhan."}
+ ]
+}
