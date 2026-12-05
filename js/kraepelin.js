@@ -23,11 +23,15 @@ export function kraepelinPage(main) {
     main.innerHTML = `<section class="wrap narrow"><h1>Simulator Kraepelin</h1>
       <p class="lead">Jumlahkan dua angka yang disorot, ketik angka satuannya saja. 8 + 7 = 15, ketik <b>5</b>. Hitungan bergerak dari bawah ke atas.</p>
       <p><a href="#/tutorial/kraepelin">Baca tips mengerjakannya</a></p>
-      <form class="card" id="kr-setup">
+      <h2>Pilih latihan</h2>
+      <ul class="presets">${[['Latihan ringan', 5, 15, 'Kenalan dulu dengan pola hitungannya.'], ['Standar', 10, 30, 'Sekitar 5 menit, cukup buat melihat ritmemu.'], ['Seperti tes asli', 40, 15, '10 menit penuh, seperti tes kerja.']].map(([t, c, w, d]) => `<li><button type="button" class="preset" data-c="${c}" data-s="${w}"><b>${t}</b><span>${c} lajur · ${w} detik</span><small>${d}</small></button></li>`).join('')}</ul>
+      <details class="card"><summary>Atur sendiri</summary>
+      <form id="kr-setup">
         <fieldset><legend>Jumlah lajur</legend><div class="seg">${[5, 10, 20, 40].map(n => `<label><input type="radio" name="cols" value="${n}" ${n === 10 ? 'checked' : ''}><span>${n}</span></label>`).join('')}</div></fieldset>
         <fieldset><legend>Waktu per lajur</legend><div class="seg">${[15, 30, 60].map(n => `<label><input type="radio" name="secs" value="${n}" ${n === 30 ? 'checked' : ''}><span>${n} detik</span></label>`).join('')}</div></fieldset>
         <button class="btn primary">Mulai</button>
-      </form></section>`;
+      </form></details></section>`;
+    main.querySelectorAll('.preset').forEach(b => { b.onclick = () => run(+b.dataset.c, +b.dataset.s); });
     main.querySelector('form').onsubmit = e => { e.preventDefault(); const f = new FormData(e.target); run(+f.get('cols'), +f.get('secs')); };
   }
 

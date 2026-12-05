@@ -106,12 +106,13 @@ export function cvPage(main) {
     <div class="cv-title"><h1>Pembuat CV ATS</h1><p class="lead">Ketik datamu, lihat hasilnya, unduh sebagai PDF atau Word. Data disimpan hanya di browser ini dan tidak dikirim ke mana pun.</p></div>
     <div class="cv">
       <form class="cv-form" autocomplete="on"></form>
-      <div class="cv-preview">
+      <div class="cv-preview" id="cv-prev">
         <div class="cv-actions"><button type="button" class="btn primary" data-act="pdf">Unduh PDF</button><button type="button" class="btn primary" data-act="word">Unduh Word</button><button type="button" class="btn" data-act="sample">Isi contoh</button><button type="button" class="btn" data-act="reset">Hapus semua</button></div>
         <p class="cv-tip note" role="status"></p>
         <div class="paper-frame"><article class="paper" aria-label="Pratinjau CV"></article></div>
       </div>
-    </div></section>`;
+    </div>
+    <div class="cv-bar"><a class="btn" href="#cv-prev" data-scroll>Lihat pratinjau</a><button type="button" class="btn primary" data-act="pdf">Unduh PDF</button></div></section>`;
   const root = main.firstElementChild, form = root.querySelector('form'), frame = root.querySelector('.paper-frame'), paper = root.querySelector('.paper'), tip = root.querySelector('.cv-tip');
   const pageStyle = document.head.appendChild(document.createElement('style'));
   let saveFailed = false;
@@ -176,7 +177,7 @@ export function cvPage(main) {
       setTimeout(() => URL.revokeObjectURL(a.href), 10000);
     }
   };
-  root.onclick = e => { const b = e.target.closest('[data-act]'); if (b) actions[b.dataset.act](b.dataset); };
+  root.onclick = e => { if (e.target.closest('[data-scroll]')) { e.preventDefault(); root.querySelector('#cv-prev').scrollIntoView({ behavior: 'smooth' }); return; } const b = e.target.closest('[data-act]'); if (b) actions[b.dataset.act](b.dataset); };
 
   const observer = new ResizeObserver(fit);
   observer.observe(frame);

@@ -10,7 +10,7 @@ export const GAMES = [
   { id: 'pasangan', title: 'Cari Pasangan', level: 'TK dan SD', icon: '🃏', desc: 'Buka kartu, ingat letaknya' },
   { id: 'hitungcepat', title: 'Jago Hitung', level: 'SD', icon: '✖️', desc: 'Tambah, kurang, dan kali' }
 ];
-export const gameTiles = () => `<ul class="games">${GAMES.map(g => `<li><a href="#/bermain/${g.id}" class="game g-${g.id}"><span aria-hidden="true">${g.icon}</span><b>${g.title}</b><small>${g.level} · ${g.desc}</small></a></li>`).join('')}</ul>`;
+export const gameTiles = (lv = '') => `<ul class="games">${GAMES.filter(g => !lv || g.level.includes(lv)).map(g => `<li><a href="#/bermain/${g.id}" class="game g-${g.id}"><span aria-hidden="true">${g.icon}</span><b>${g.title}</b><small>${g.level} · ${g.desc}</small></a></li>`).join('')}</ul>`;
 
 const ROUNDS = 8;
 const muted = () => store.get('ah-mute', false);
@@ -35,7 +35,7 @@ export function tone(notes) {
 }
 export const say = text => { if (!muted()) ucap(String(text)); };
 export const acak = list => list[Math.floor(Math.random() * list.length)];
-const namaPaket = b => b.level !== 'TK' && b.kelas?.length === 1 ? `Kelas ${b.kelas[0]}` : b.title.replace(/^[^:]+: (.)/, (_, c) => c.toUpperCase());
+const namaPaket = b => b.level !== 'TK' && b.kelas?.length === 1 ? `Kelas ${b.kelas[0]}` : b.id === 'sd-dasar' ? 'Matematika, IPA, B. Indonesia' : b.title.replace(/^[^:]+: (.)/, (_, c) => c.toUpperCase());
 export function confetti(host) {
   const box = document.createElement('div');
   box.className = 'confetti';
@@ -177,14 +177,28 @@ export function anakPage(main, game, bank, banks, bergambar = '') {
     if (!g) {
       const stars = store.get('ah-stars', {});
       const total = Object.values(stars).reduce((a, b) => a + b, 0);
+      const tab = store.get('ah-anak-tab', 'TK');
+      const pil = l => `<div class="row">${banks.filter(b => b.level === l && !b.kur).map(b => `<a class="btn big" href="#/bermain/paket/${b.id}">${esc(namaPaket(b))}</a>`).join('')}</div>`;
       main.innerHTML = `<section class="wrap kids"><h1>Taman bermain</h1>
-        ${buddy('hai', `Halo, aku Festi si Kancil! Mau main apa hari ini?${total ? ` Bintangmu: ★ ${total}.` : ''}`)}
-        ${bergambar}
-        <h2>Permainan cepat</h2>
-        ${gameTiles()}
-        ${['TK', 'SD'].map(l => `<h2>Soal ${l} mode anak</h2>
-        <div class="row">${banks.filter(b => b.level === l).map(b => `<a class="btn big" href="#/bermain/paket/${b.id}">${esc(namaPaket(b))}</a>`).join('')}</div>`).join('')}
+        ${buddy('hai', `Halo, aku Festi si Kancil! Kamu kelas berapa?${total ? ` Bintangmu: ★ ${total}.` : ''}`)}
+        <div class="tabs" role="tablist" aria-label="Pilih jenjang">${['TK', 'SD'].map(l => `<button type="button" role="tab" data-l="${l}" aria-selected="${l === tab}">Aku ${l}</button>`).join('')}</div>
+        <div data-p="TK" ${tab === 'TK' ? '' : 'hidden'}>
+          <h2>Main cepat</h2>${gameTiles('TK')}
+          ${bergambar}
+          <h2>Soal TK mode anak</h2>${pil('TK')}
+        </div>
+        <div data-p="SD" ${tab === 'SD' ? '' : 'hidden'}>
+          <h2>Main cepat</h2>${gameTiles('SD')}
+          <h2>Soal SD mode anak</h2>${pil('SD')}
+          <a class="card promo act-link" href="#/bermain/lembar"><span><b>Lembar bergambar kelas 1</b><span>Tarik garis, pilih gambar, mewarnai, dan menyusun. Sama dengan lembar TK.</span></span></a>
+        </div>
         <p class="meta">Untuk orang tua dan guru: <a href="#/rekam">ganti suara Festi dengan rekaman suara asli</a>.</p></section>`;
+      main.querySelector('.tabs').onclick = e => {
+        const l = e.target.closest('button')?.dataset.l; if (!l) return;
+        store.set('ah-anak-tab', l);
+        main.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-selected', String(x.dataset.l === l)));
+        main.querySelectorAll('[data-p]').forEach(x => { x.hidden = x.dataset.p !== l; });
+      };
     } else {
       const stage = shell(main, g.title, '#/bermain');
       if (g.id === 'pasangan') memory(stage);
