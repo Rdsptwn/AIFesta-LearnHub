@@ -1,0 +1,77 @@
+{
+ "id": "toefl-ibt-complete-words",
+ "title": "TOEFL iBT 2026: Complete the Words",
+ "category": "toefl",
+ "desc": "Latihan Complete the Words format TOEFL iBT 2026: lengkapi huruf yang hilang di akhir kata dalam kalimat akademik singkat.",
+ "minutes": 48,
+ "source": "AIFesta LearnHub",
+ "sek": "reading",
+ "topik": [
+  [
+   "Sains",
+   0
+  ],
+  [
+   "Sejarah",
+   8
+  ],
+  [
+   "Kehidupan kampus",
+   15
+  ],
+  [
+   "Lingkungan",
+   22
+  ],
+  [
+   "Ekonomi",
+   28
+  ],
+  [
+   "Kesehatan dan seni",
+   34
+  ]
+ ],
+ "questions": [
+  {"q": "Plants absorb carbon dioxide from the atmos___ during photosynthesis.", "a": "phere", "e": "Kata lengkap: 'atmosphere'. Konteks: gas yang diserap tumbuhan dari udara di sekitar bumi."},
+  {"q": "The chemist carefully measured the liquid with a glass cylin___ before adding it to the mixture.", "a": "der", "e": "Kata lengkap: 'cylinder'. Konteks: alat laboratorium kaca untuk mengukur cairan."},
+  {"q": "Astronomers discovered a new planet orbiting a distant st___.", "a": "ar", "e": "Kata lengkap: 'star'. Konteks: planet mengorbit bintang yang jauh (tunggal, karena 'a distant')."},
+  {"q": "Volcanic eruptions can release ash and gas that temporarily cool the global clim___.", "a": "ate", "e": "Kata lengkap: 'climate'. Konteks: yang didinginkan oleh abu vulkanik adalah iklim global."},
+  {"q": "The biologist observed how bacteria multi___ rapidly in warm conditions.", "a": "ply", "e": "Kata lengkap: 'multiply'. Konteks: bakteri berkembang biak dengan cepat; subjek jamak sehingga verb dasar."},
+  {"q": "Water boils at a lower temper___ at high altitudes.", "a": "ature", "e": "Kata lengkap: 'temperature'. Konteks: titik didih air bergantung pada suhu di ketinggian."},
+  {"q": "Scientists use powerful micro___ to study cells too small to see with the naked eye.", "a": "scopes", "e": "Kata lengkap: 'microscopes'. Konteks: alat untuk melihat sel yang sangat kecil; bentuk jamak setelah 'powerful'."},
+  {"q": "Magnets attract objects made of iron, but not those made of wood or plas___.", "a": "tic", "e": "Kata lengkap: 'plastic'. Konteks: bahan yang tidak ditarik magnet, sejajar dengan 'wood'."},
+  {"q": "The ancient Romans built long aque___ to carry water to their cities.", "a": "ducts", "e": "Kata lengkap: 'aqueducts'. Konteks: saluran air panjang buatan bangsa Romawi."},
+  {"q": "The invention of the printing press helped spread knowl___ across Europe.", "a": "edge", "e": "Kata lengkap: 'knowledge'. Konteks: mesin cetak menyebarkan pengetahuan."},
+  {"q": "Historians often rely on letters and diaries as primary sou___.", "a": "rces", "e": "Kata lengkap: 'sources'. Konteks: istilah 'primary sources' (sumber primer) dalam penelitian sejarah."},
+  {"q": "The empire expanded quickly, but it eventually collap___ after years of internal conflict.", "a": "sed", "e": "Kata lengkap: 'collapsed'. Konteks: kejadian lampau (eventually ... after years), jadi bentuk past tense."},
+  {"q": "Archaeologists unearthed pottery made nearly three thousand years ago by a lost civili___.", "a": "zation", "e": "Kata lengkap: 'civilization'. Konteks: pembuat tembikar kuno adalah sebuah peradaban yang hilang."},
+  {"q": "Trade routes such as the Silk Road allowed merchants to exchange goods and id___ between distant regions.", "a": "eas", "e": "Kata lengkap: 'ideas'. Konteks: yang dipertukarkan selain barang adalah gagasan."},
+  {"q": "The treaty ended the war and established a lasting peace between the two nat___.", "a": "ions", "e": "Kata lengkap: 'nations'. Konteks: perjanjian damai antara dua negara ('the two' menuntut jamak)."},
+  {"q": "Students must register for classes before the dead___ on Friday.", "a": "line", "e": "Kata lengkap: 'deadline'. Konteks: batas waktu pendaftaran kelas."},
+  {"q": "The university library extended its opening hours during the final exam peri___.", "a": "od", "e": "Kata lengkap: 'period'. Konteks: masa ujian akhir."},
+  {"q": "Professor Lin asked everyone to submit their assign___ by midnight.", "a": "ments", "e": "Kata lengkap: 'assignments'. Konteks: tugas yang dikumpulkan sebelum tengah malam; 'their' dan 'everyone' mengarah ke jamak."},
+  {"q": "Freshmen are required to attend an orien___ session before the semester begins.", "a": "tation", "e": "Kata lengkap: 'orientation'. Konteks: sesi pengenalan bagi mahasiswa baru."},
+  {"q": "She applied for a schol___ to cover her tuition fees.", "a": "arship", "e": "Kata lengkap: 'scholarship'. Konteks: bantuan yang menutupi biaya kuliah."},
+  {"q": "The department will hold a seminar on research meth___ next week.", "a": "ods", "e": "Kata lengkap: 'methods'. Konteks: 'research methods' adalah topik seminar, bentuk jamak."},
+  {"q": "To graduate, you need to complete at least one hundred and twenty cred___.", "a": "its", "e": "Kata lengkap: 'credits'. Konteks: syarat lulus dihitung dalam satuan kredit (SKS), jamak setelah angka."},
+  {"q": "Rising sea levels pose a serious threat to coastal commun___.", "a": "ities", "e": "Kata lengkap: 'communities'. Konteks: ancaman bagi permukiman pesisir; bentuk jamak dari 'community'."},
+  {"q": "Many cities are trying to reduce pollution and lower greenhouse gas emis___.", "a": "sions", "e": "Kata lengkap: 'emissions'. Konteks: 'greenhouse gas emissions' adalah kolokasi baku."},
+  {"q": "Farmers in the region switched to drought-resis___ crops after three dry summers.", "a": "tant", "e": "Kata lengkap: 'resistant'. Konteks: tanaman yang tahan kekeringan setelah tiga musim kering."},
+  {"q": "Recycling helps conserve natural resou___ and reduces landfill waste.", "a": "rces", "e": "Kata lengkap: 'resources'. Konteks: 'natural resources' yang dihemat lewat daur ulang."},
+  {"q": "A healthy ecosystem depends on a wide variety of species, a quality known as biodiver___.", "a": "sity", "e": "Kata lengkap: 'biodiversity'. Konteks: istilah untuk keragaman jenis makhluk hidup."},
+  {"q": "Heavy rainfall caused the river to overf___ its banks.", "a": "low", "e": "Kata lengkap: 'overflow'. Konteks: sungai meluap melewati tepinya; verb dasar setelah 'to'."},
+  {"q": "The price of oil fluctu___ depending on global supply and demand.", "a": "ates", "e": "Kata lengkap: 'fluctuates'. Konteks: subjek tunggal 'The price' dalam present simple, jadi verb dengan -s."},
+  {"q": "Inflation occurs when the general level of pri___ rises over time.", "a": "ces", "e": "Kata lengkap: 'prices'. Konteks: inflasi adalah kenaikan tingkat harga ('level of prices')."},
+  {"q": "Small businesses often struggle to compete with large multinational corpor___.", "a": "ations", "e": "Kata lengkap: 'corporations'. Konteks: pesaing usaha kecil adalah korporasi multinasional, jamak."},
+  {"q": "Economists predict that unemployment will decl___ slightly next year.", "a": "ine", "e": "Kata lengkap: 'decline'. Konteks: pengangguran turun sedikit; verb dasar setelah 'will'."},
+  {"q": "Online shopping has changed the way consumers purch___ everyday goods.", "a": "ase", "e": "Kata lengkap: 'purchase'. Konteks: cara konsumen membeli barang sehari-hari."},
+  {"q": "A country's gross domestic product is a common indicator of its economic perform___.", "a": "ance", "e": "Kata lengkap: 'performance'. Konteks: PDB menjadi indikator kinerja ekonomi."},
+  {"q": "Doctors recommend that adults get at least seven hours of sl___ each night.", "a": "eep", "e": "Kata lengkap: 'sleep'. Konteks: rekomendasi durasi tidur tiap malam."},
+  {"q": "The vaccine was tested on thousands of volun___ before it was approved.", "a": "teers", "e": "Kata lengkap: 'volunteers'. Konteks: peserta uji coba vaksin adalah sukarelawan, jamak."},
+  {"q": "A balanced diet should include plenty of fruits, vegeta___, and whole grains.", "a": "bles", "e": "Kata lengkap: 'vegetables'. Konteks: daftar makanan sehat sejajar dengan 'fruits' dan 'whole grains'."},
+  {"q": "The novelist spent ten years writing her first book, which critics described as a masterp___.", "a": "iece", "e": "Kata lengkap: 'masterpiece'. Konteks: karya agung yang dipuji kritikus ('a' menuntut bentuk tunggal)."},
+  {"q": "The orchestra performed a symphony that the compo___ had written two centuries ago.", "a": "ser", "e": "Kata lengkap: 'composer'. Konteks: orang yang menulis simfoni adalah komponis."},
+  {"q": "Learning a second language can improve memory and strengthen concentr___.", "a": "ation", "e": "Kata lengkap: 'concentration'. Konteks: dua manfaat kognitif sejajar: memori dan konsentrasi."}
+ ]
+}

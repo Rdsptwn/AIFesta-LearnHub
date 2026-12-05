@@ -623,3 +623,17 @@ body[data-zone] .chips a[aria-current] { background: var(--zone); color: #fff; }
 .preset b { font: 800 1.1rem var(--font-h); }
 .preset span { font-weight: 700; color: var(--zone); }
 .preset small { color: var(--muted); font-size: .88rem; }
+
+/* TOEFL 2026 */
+.say{margin:0 0 1rem;padding:.75rem 1rem;border:1px dashed var(--zone);border-radius:var(--r)}
+.say small{display:block;margin-top:.4rem;color:var(--muted,#667)}
+.recbox{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.5rem 0}.recbox audio{max-width:100%}
+.skorgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.75rem;margin:1rem 0}
+.skorgrid label{display:grid;gap:.25rem;font-weight:600}.skorgrid input{font-size:1.1rem;padding:.5rem}
+.toefl .lines{padding-left:1.25rem}.toefl .lines li{margin:1rem 0}
+.toefl table{width:100%;font-size:.9rem}
+.toefl .tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:.5rem 0 1rem}
+.toefl .tabs a{padding:.4rem .8rem;border:1px solid var(--zone);border-radius:999px;text-decoration:none;font-weight:600}
+.toefl .tabs a[aria-current]{background:var(--zone);color:#fff}
+.toefl .preset[aria-pressed=true]{background:var(--zone);color:#fff}
+.toefl .presets{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}

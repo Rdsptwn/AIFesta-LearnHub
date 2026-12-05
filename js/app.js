@@ -7,6 +7,7 @@ import { kraepelinPage } from './kraepelin.js';
 import { anakPage, gameTiles } from './anak.js';
 import { mascot } from './mascot.js';
 import { rekamPage } from './rekam.js';
+import { toeflPage, sayHtml, estimasiHtml } from './toefl.js';
 import { arab } from './arab.js';
 import { lembarPage, lembarTiles } from './lembar.js';
 
@@ -123,6 +124,7 @@ function catalog(cat, level, kelas, jur = '') {
     ${cat === 'sekolah' && KELAS[level] ? `<nav class="chips sub" aria-label="Kelas">${[0, ...KELAS[level]].map(k => chip(`/${level}${k || jur ? '/' + k : ''}${jur ? '/' + encodeURIComponent(jur) : ''}`, k ? `Kelas ${k}` : 'Semua kelas', k === (kelas || 0))).join('')}</nav>` : ''}
     ${cat === 'sekolah' && JUR[level] ? `<div class="jurgrid" role="group" aria-label="${level === 'SMK' ? 'Bidang keahlian' : 'Jurusan'}">${['', 'Umum', ...JUR[level]].map(j => { const n = list().filter(b => (GRUP[level] || [level]).includes(b.level) && (!kelas || b.kelas?.includes(kelas)) && (!j || (j === 'Umum' ? !b.jur?.length : b.jur?.includes(j)))).length; return `<a href="#/latihan/sekolah${`/${level}${j ? `/${kelas || 0}/${encodeURIComponent(j)}` : kelas ? '/' + kelas : ''}`}" ${j === jur ? 'aria-current="page"' : ''}><b>${j || (level === 'SMK' ? 'Semua bidang' : 'Semua jurusan')}</b><small>${n} paket</small></a>`; }).join('')}</div>` : ''}
     ${level === 'TK' || kelas === 1 ? aktivitasLink() : ''}
+    ${cat === 'toefl' ? `<div class="jurgrid" role="group" aria-label="Latihan TOEFL"><a href="#/toefl/bicara"><b>Latihan Speaking</b><small>Listen and Repeat, Interview</small></a><a href="#/toefl/menulis"><b>Latihan Writing</b><small>Email dan Academic Discussion</small></a><a href="#/toefl/skor"><b>Perkiraan skor</b><small>iBT band 1–6 dan ITP</small></a></div>` : ''}
     <ul class="packs" id="packs"></ul>
   </section>`, cat ? CATS[cat] : 'Latihan');
   // paket TK yang ditandai kelas 1 ikut tampil di SD
@@ -134,7 +136,7 @@ function catalog(cat, level, kelas, jur = '') {
     const t = term.toLowerCase();
     const found = rows.filter(b => `${b.title} ${b.desc} ${b.kur || ''} ${b.jur?.join(' ') || ''}`.toLowerCase().includes(t));
     const head = t => `<li class="group-h">${t}</li>`;
-    const jalur = b => cat === 'toefl' ? (/^TOEFL Dasar/.test(b.title) ? 'Jalur 1: Dasar bahasa Inggris (mulai dari nol)' : /Kosakata|Vocab/i.test(b.title) ? 'Jalur 3: Kosakata akademik' : 'Jalur 2: TOEFL ITP (Structure, Written Expression, Reading)')
+    const jalur = b => cat === 'toefl' ? (/^TOEFL Dasar/.test(b.title) ? 'Jalur 1: Dasar bahasa Inggris (mulai dari nol)' : /Kosakata|Vocab/i.test(b.title) ? 'Jalur 4: Kosakata akademik' : b.sek ? 'Jalur 2: TOEFL iBT 2026 (format terbaru, ada Listening)' : 'Jalur 3: TOEFL ITP (Structure, Written Expression, Reading)')
       : /lengkap|simulasi/i.test(b.title) ? 'Paket lengkap, berwaktu seperti aslinya' : found.some(x => /lengkap|simulasi/i.test(x.title)) ? 'Latihan per bagian' : '';
     const urut = [...new Set(found.map(jalur))].sort();
     found.sort((x, y) => urut.indexOf(jalur(x)) - urut.indexOf(jalur(y)));
@@ -260,6 +262,7 @@ function optionsHtml(q, v, reveal) {
 
 function questionHtml(q, v, reveal) {
   return `${q.p ? `<details class="passage" open><summary>Bacaan</summary><p>${esc(q.p)}</p></details>` : ''}
+    ${sayHtml(q, reveal)}
     <p class="qtext">${teks(q.q)}</p>
     ${q.img ? `<img class="qimg" src="${esc(q.img)}" alt="Gambar soal beserta pilihan jawabannya">` : ''}
     ${Array.isArray(q.a) ? `<p class="hint">Pilih ${q.a.length} jawaban.</p>` : ''}
@@ -401,6 +404,7 @@ function resultPage() {
     <p class="lead">${scored.length === qs.length ? `${right} benar dari ${qs.length} soal` : `${r.got} dari ${r.max} poin`}${empty ? ` · ${empty} kosong` : ''} · waktu ${clock(r.used)}</p>
     ${r.nama ? `<table class="rank me-only"><thead><tr><th>Nama</th><th>Asal</th>${Object.keys(rsec).map(k => `<th class="num">${esc(k)}</th>`).join('')}<th class="num">${Object.keys(rsec).length ? 'Total' : 'Nilai'}</th><th class="num">Waktu</th></tr></thead><tbody><tr class="me"><td><b>${esc(r.nama)}</b></td><td>${esc(r.asal)}</td>${Object.values(rsec).map(v => `<td class="num">${v}</td>`).join('')}<td class="num tot">${Object.keys(rsec).length ? r.got : r.pct + '%'}</td><td class="num">${clock(r.used)}</td></tr></tbody></table>` : ''}
     ${table}
+    ${estimasiHtml(banks.get(r.id), r.pct)}
     <div id="rank">${r.rec ? '<p class="meta">Mengirim skor ke peringkat...</p>' : ''}</div>
     ${analisis(r, qs, banks)}
     <div class="row">
@@ -482,14 +486,15 @@ function route() {
   if (page === 'main') return; // tautan "lewati ke isi"
   const bank = page === 'paket' ? banks.get(a) : page === 'kerjakan' ? banks.get(store.get('ah-session', null)?.id) : page === 'hasil' ? banks.get(store.get('ah-result', null)?.id) : null;
   const sekolah = page === 'latihan' ? (a === 'sekolah' || !a) : bank?.category === 'sekolah';
-  const zone = { '': '', bermain: 'anak', rekam: 'anak', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier' }[page] ?? (page === 'latihan' || bank
+  const zone = { '': '', bermain: 'anak', rekam: 'anak', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier', toefl: 'ujian' }[page] ?? (page === 'latihan' || bank
     ? (['TK', 'SD'].includes(b) || ['TK', 'SD'].includes(bank?.level) ? 'anak' : sekolah ? 'pelajar' : 'ujian') : '');
   document.body.dataset.zone = zone;
-  const navKey = { bermain: 'bermain', rekam: 'bermain', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier', riwayat: 'riwayat' }[page] ?? (zone === 'anak' ? 'bermain' : { pelajar: 'belajar', ujian: 'ujian' }[zone] || '');
+  const navKey = { bermain: 'bermain', rekam: 'bermain', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier', toefl: 'ujian', riwayat: 'riwayat' }[page] ?? (zone === 'anak' ? 'bermain' : { pelajar: 'belajar', ujian: 'ujian' }[zone] || '');
   document.querySelectorAll('[data-nav]').forEach(n => n.toggleAttribute('data-on', n.dataset.nav === navKey));
   const pages = {
     '': home, latihan: () => catalog(CATS[a] ? a : '', b, +c || 0, decodeURIComponent(d || '')), paket: () => pack(a), kerjakan: runner, hasil: resultPage,
     ujian: ujianHub, karier: karierHub, riwayat: historyPage, peringkat: () => rankPage(a), tutorial: () => tutorials(a),
+    toefl: () => { cleanup = toeflPage(main, a) || cleanup; },
     cv: () => { document.title = 'Pembuat CV ATS · AIFesta LearnHub'; cleanup = cvPage(main) || cleanup; },
     bermain: () => {
       if (a === 'lembar') {

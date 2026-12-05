@@ -1,0 +1,476 @@
+{
+ "repeat": [
+  {
+   "judul": "Set 1: Kampus",
+   "kalimat": [
+    "The library opens at eight.",
+    "Students must bring their cards to class.",
+    "The professor asked us to submit the report online.",
+    "Registration for the next semester will begin on Monday morning.",
+    "Many students prefer studying in the quiet room on the second floor.",
+    "If you miss the deadline, you should email your instructor as soon as possible.",
+    "Although the lecture was long, the professor made sure everyone understood the main ideas."
+   ]
+  },
+  {
+   "judul": "Set 2: Kafe dan Makanan",
+   "kalimat": [
+    "The coffee smells really good.",
+    "I usually order a small tea.",
+    "This cafe is busy on weekend afternoons.",
+    "My friend recommended the chicken sandwich with a side salad.",
+    "The waiter told us that the soup of the day was already sold out.",
+    "Because the restaurant was crowded, we decided to eat at a smaller place nearby.",
+    "Although the dessert looked expensive, we shared one piece and agreed that it was worth the price."
+   ]
+  },
+  {
+   "judul": "Set 3: Perjalanan",
+   "kalimat": [
+    "The train leaves at noon.",
+    "We booked two tickets yesterday.",
+    "Please keep your passport in a safe place.",
+    "The bus to the airport runs every twenty minutes.",
+    "Our flight was delayed because of heavy rain over the city.",
+    "When we arrived at the hotel, the receptionist gave us a map of the area.",
+    "Before you travel abroad, it is wise to check the weather and pack suitable clothes."
+   ]
+  },
+  {
+   "judul": "Set 4: Kesehatan dan Olahraga",
+   "kalimat": [
+    "I walk every morning.",
+    "She drinks water after class.",
+    "The gym is open until ten.",
+    "Doctors say that sleeping well helps you focus.",
+    "My brother joined a swimming club near the university last month.",
+    "If you feel tired during exercise, you should stop and rest for a moment.",
+    "Regular exercise can reduce stress, so many students go jogging before their evening classes."
+   ]
+  },
+  {
+   "judul": "Set 5: Teknologi",
+   "kalimat": [
+    "My laptop needs charging.",
+    "The app updates every week.",
+    "Please turn off your phone during the test.",
+    "The new software makes it easier to share files.",
+    "Many people now use video calls to talk with their families abroad.",
+    "The technician explained that the problem was caused by an old network cable.",
+    "Although online classes are convenient, some students still think that meeting in person is more effective."
+   ]
+  },
+  {
+   "judul": "Set 6: Pekerjaan",
+   "kalimat": [
+    "The meeting starts soon.",
+    "My manager sent me an email.",
+    "I finished the report this morning.",
+    "She works part time at a bookstore downtown.",
+    "Our team has to present the project plan on Thursday.",
+    "After the interview, the company told him that they would call within a week.",
+    "Good communication is important at work because it helps colleagues avoid mistakes and solve problems quickly."
+   ]
+  }
+ ],
+ "wawancara": [
+  {
+   "tema": "Kehidupan kampus",
+   "tanya": "What is your favorite place to study on campus, and why?",
+   "contoh": "My favorite place is the library on the third floor. It is quiet, and the desks are big enough for my books and laptop. I also like that I can borrow materials right away. When I study there, I feel less distracted, so I finish my work faster.",
+   "tips": "Sebutkan satu tempat, lalu beri dua alasan yang spesifik agar jawaban terasa utuh."
+  },
+  {
+   "tema": "Hobi",
+   "tanya": "What do you like to do in your free time?",
+   "contoh": "In my free time, I enjoy cooking simple meals for my family. I started a few years ago because I wanted to save money, but now it relaxes me. Last weekend I tried a new pasta recipe, and everyone liked it. I hope to learn more dishes.",
+   "tips": "Tambahkan contoh nyata, misalnya kegiatan akhir pekan lalu, supaya jawaban tidak terdengar umum."
+  },
+  {
+   "tema": "Makanan",
+   "tanya": "Do you prefer eating at home or at restaurants? Why?",
+   "contoh": "I prefer eating at home because it is cheaper and healthier. I can choose the ingredients and control how much oil I use. However, I sometimes go to restaurants with friends, since it is a good way to spend time together and try new food.",
+   "tips": "Pilih satu sisi dengan jelas, lalu akui sisi lain sebentar agar jawaban seimbang."
+  },
+  {
+   "tema": "Transportasi",
+   "tanya": "How do you usually get to school or work?",
+   "contoh": "I usually take the bus because it stops near my house. The trip takes about thirty minutes, and I use that time to review my notes. Sometimes I ride a bike when the weather is nice. Overall, public transport is convenient and saves me money.",
+   "tips": "Gunakan kata penghubung seperti because, sometimes, dan overall agar alurnya lancar."
+  },
+  {
+   "tema": "Teknologi",
+   "tanya": "How often do you use your phone for studying?",
+   "contoh": "I use my phone for studying almost every day. I read articles, check my schedule, and listen to English podcasts while walking. It is very helpful, but I try to avoid social media during study time. Otherwise, I lose focus and waste a lot of time.",
+   "tips": "Berikan sisi positif dan batasan penggunaan agar menunjukkan sudut pandang yang matang."
+  },
+  {
+   "tema": "Kota asal",
+   "tanya": "Can you describe the town or city where you grew up?",
+   "contoh": "I grew up in a medium-sized city near the coast. It is not very busy, and people are friendly. The best part is the night market, where you can find cheap and delicious snacks. I miss the fresh sea air whenever I am away.",
+   "tips": "Deskripsikan dengan satu detail indrawi, seperti suasana atau rasa, agar jawaban hidup."
+  },
+  {
+   "tema": "Olahraga",
+   "tanya": "Do you think exercise is important for students? Why?",
+   "contoh": "Yes, I think exercise is very important for students. It gives you more energy and helps you sleep better. Also, it reduces stress before exams. Even a short walk after class can improve your mood, so students should make time for it every week.",
+   "tips": "Jawab langsung dengan Yes atau No di kalimat pertama, lalu dukung dengan dua alasan."
+  },
+  {
+   "tema": "Belajar bahasa",
+   "tanya": "What is the hardest part of learning English for you?",
+   "contoh": "For me, the hardest part is speaking quickly without worrying about mistakes. I know many words, but sometimes I freeze when I talk to native speakers. To improve, I practice with a friend twice a week and record my voice to hear my progress.",
+   "tips": "Jujur menyebut kesulitan, lalu tutup dengan langkah yang kamu lakukan untuk memperbaikinya."
+  },
+  {
+   "tema": "Liburan",
+   "tanya": "Where would you like to travel next, and what would you do there?",
+   "contoh": "I would love to visit Japan next. I want to see old temples in Kyoto and try local food in small restaurants. I also hope to take the train through the countryside. I think the trip would be relaxing and teach me a lot about another culture.",
+   "tips": "Gunakan would dan want to untuk rencana, lalu sebutkan minimal dua kegiatan konkret."
+  },
+  {
+   "tema": "Teman",
+   "tanya": "What qualities do you value most in a good friend?",
+   "contoh": "I value honesty and kindness most in a friend. A good friend tells you the truth politely and supports you when things are difficult. My best friend always listens without judging me, and that makes me trust her. Those qualities matter more than having similar interests.",
+   "tips": "Sebut kualitas utama, jelaskan, lalu hubungkan dengan pengalaman pribadi."
+  },
+  {
+   "tema": "Pekerjaan paruh waktu",
+   "tanya": "Do you think students should work part time while studying?",
+   "contoh": "I think it can be a good idea if the job is not too demanding. Working part time teaches responsibility and gives students some income. However, if the schedule is too heavy, grades may suffer. So, students should choose a job with flexible hours.",
+   "tips": "Boleh memberi jawaban bersyarat, selama alasanmu jelas dan terstruktur."
+  },
+  {
+   "tema": "Cuaca",
+   "tanya": "What kind of weather do you enjoy the most?",
+   "contoh": "I enjoy cool and cloudy weather the most. It is comfortable for walking outside, and I do not get tired easily. On days like that, I like to visit a park with a book. Hot weather makes me sleepy, so I prefer mild temperatures.",
+   "tips": "Bandingkan dengan cuaca yang tidak kamu suka agar jawabanmu punya kontras yang jelas."
+  },
+  {
+   "tema": "Membaca",
+   "tanya": "Do you prefer reading books on paper or on a screen?",
+   "contoh": "I prefer paper books because they are easier on my eyes. I can also take notes in the margin and remember the page where an idea appeared. Still, I use my tablet when I travel, since it is lighter. Each option has its own advantages.",
+   "tips": "Gunakan frasa Still atau However untuk menunjukkan bahwa kamu mempertimbangkan sisi lain."
+  },
+  {
+   "tema": "Musik",
+   "tanya": "How does music affect your daily life?",
+   "contoh": "Music affects my mood a lot. In the morning, I play upbeat songs to wake up, and in the evening I choose calm music to relax. While studying, I listen to instrumental tracks because lyrics distract me. Without music, my days would feel much quieter and less motivating.",
+   "tips": "Bagi jawaban berdasarkan waktu, misalnya pagi dan malam, untuk memberi struktur alami."
+  },
+  {
+   "tema": "Tempat tinggal",
+   "tanya": "Would you rather live in a big city or a small town?",
+   "contoh": "I would rather live in a small town. It is quieter, and housing costs less. People also know each other, so the community feels warm. However, big cities have more jobs, so I might move there for work and return later.",
+   "tips": "Pilih satu pilihan dan jelaskan dengan perbandingan langsung dengan pilihan lainnya."
+  },
+  {
+   "tema": "Waktu belajar",
+   "tanya": "Are you a morning person or a night person?",
+   "contoh": "I am definitely a morning person. My mind feels clear after I wake up, so I do difficult tasks before ten. At night, I get tired quickly and make more mistakes. Because of this, I usually go to bed early and rise at five.",
+   "tips": "Berikan satu kebiasaan yang membuktikan jawabanmu, seperti jam bangun atau tidur."
+  },
+  {
+   "tema": "Belanja",
+   "tanya": "Do you like shopping online or in stores?",
+   "contoh": "I like shopping online because it saves time and offers more choices. I can compare prices in a few minutes and read reviews from other buyers. But for clothes, I prefer going to stores, since I need to try them on before buying.",
+   "tips": "Jawaban campuran boleh, asalkan kamu menjelaskan kapan memilih masing-masing."
+  },
+  {
+   "tema": "Kebiasaan sehat",
+   "tanya": "What is one healthy habit you would like to start?",
+   "contoh": "I would like to start drinking more water and eating breakfast every day. Right now I often skip breakfast because I am in a hurry. I plan to prepare simple food the night before. I believe this habit will give me more energy during morning classes.",
+   "tips": "Jelaskan kondisi saat ini, rencana, dan manfaat yang diharapkan dalam tiga kalimat singkat."
+  },
+  {
+   "tema": "Tugas kelompok",
+   "tanya": "Do you enjoy working in groups? Why or why not?",
+   "contoh": "I enjoy group work most of the time. Different people bring different ideas, and we can divide the tasks fairly. The problem is that some members do not contribute equally. To avoid this, I think the group should set clear roles from the start.",
+   "tips": "Sebut kelebihan dan kekurangan, lalu akhiri dengan solusi singkat."
+  },
+  {
+   "tema": "Film",
+   "tanya": "What kind of movies do you like, and why?",
+   "contoh": "I like documentaries because I can learn something new while being entertained. Last month, I watched one about deep sea animals, and I was amazed by how many species we still do not know. Fiction is fun too, but documentaries stay in my memory longer.",
+   "tips": "Sebut judul atau contoh spesifik untuk membuat jawabanmu lebih meyakinkan."
+  },
+  {
+   "tema": "Mimpi karier",
+   "tanya": "What job would you like to have in the future?",
+   "contoh": "I would like to become a data analyst. I enjoy finding patterns in numbers and explaining them in a simple way. This job also offers many opportunities to learn new tools. In five years, I hope to work for a company that values creativity.",
+   "tips": "Gunakan would like to, lalu tambahkan alasan dan target waktu agar terdengar terencana."
+  },
+  {
+   "tema": "Manajemen waktu",
+   "tanya": "How do you plan your week when you are very busy?",
+   "contoh": "When I am busy, I write a list every Sunday night. I put urgent tasks first and leave short breaks between them. I also turn off notifications while working. This system is simple, but it helps me finish important assignments without feeling overwhelmed.",
+   "tips": "Jelaskan langkah demi langkah dengan kata urutan seperti first, then, dan also."
+  },
+  {
+   "tema": "Tradisi",
+   "tanya": "Is there a tradition in your family that is special to you?",
+   "contoh": "Every holiday, my family cooks a big meal together. My grandmother teaches us her recipes, and we talk while we cook. It is special to me because everyone is together and happy. I want to continue this tradition with my own family someday.",
+   "tips": "Ceritakan tradisi dan perasaanmu, lalu tutup dengan harapan masa depan."
+  },
+  {
+   "tema": "Lingkungan",
+   "tanya": "What can students do to protect the environment?",
+   "contoh": "Students can do many small things. They can bring reusable bottles, use public transport, and avoid printing unnecessary papers. Also, they can join campus clean-up days. If many students do these simple actions every day, the total effect will be large.",
+   "tips": "Berikan tiga contoh tindakan konkret, lalu simpulkan dengan satu kalimat dampak."
+  }
+ ],
+ "email": [
+  {
+   "judul": "Meminta perpanjangan tugas",
+   "situasi": "You are a student in a history class. You have been sick for three days and cannot finish your essay before Friday. Your professor, Dr. Lewis, has strict rules about late work.",
+   "tugas": "Write an email to Dr. Lewis. Explain your situation, ask for an extension, and suggest a new deadline. (About 100 words)",
+   "contoh": "Dear Dr. Lewis,\n\nI am writing to ask for a short extension on my history essay, which is due this Friday. I have been sick with the flu for the past three days, and my doctor told me to rest. Because of this, I could not complete the final section. I have already finished the outline and most of the research. Would it be possible to submit the essay next Tuesday instead? I can send you a doctor's note if you need one. Thank you for your understanding. I would be glad to provide any further details you may need. Please let me know if there is anything else I should prepare in the meantime.\n\nSincerely,\nAnna Putri",
+   "cek": [
+    "Salam pembuka dan penutup formal digunakan",
+    "Alasan jelas dan singkat disebutkan",
+    "Ada permintaan spesifik beserta tenggat baru",
+    "Nada sopan dan tidak terkesan memaksa"
+   ]
+  },
+  {
+   "judul": "Melaporkan masalah di asrama",
+   "situasi": "You live in a university dormitory. For two days, the heater in your room has not worked, and the weather is very cold. You have already told your roommate, but nobody has fixed it.",
+   "tugas": "Write an email to the dormitory manager. Describe the problem, explain how it affects you, and ask for action. (About 100 words)",
+   "contoh": "Dear Mr. Carter,\n\nI am a resident of Room 214 in Oak Hall. For the past two days, the heater in my room has not worked at all. The room is extremely cold at night, and it is difficult to sleep or study. I have checked the switch and the power outlet, but the problem continues. Could you please send a technician as soon as possible? I am available after 3 p.m. every day. I would also appreciate it if you could tell me when the repair will be finished. I would be glad to provide any further details you may need. Please let me know if there is anything else I should prepare in the meantime.\n\nBest regards,\nDaniel Lee",
+   "cek": [
+    "Menyebut nomor kamar atau identitas penulis",
+    "Masalah dan dampaknya dijelaskan dengan jelas",
+    "Ada permintaan tindakan dan waktu yang tersedia",
+    "Bahasa tetap sopan meski sedang mengeluh"
+   ]
+  },
+  {
+   "judul": "Menanyakan beasiswa",
+   "situasi": "You want to apply for a scholarship offered by your university. The website lists the deadline but does not explain which documents are required for international students.",
+   "tugas": "Write an email to the scholarship office. Introduce yourself, ask two specific questions, and thank them. (About 100 words)",
+   "contoh": "Dear Scholarship Office,\n\nMy name is Maria Santos, and I am a second-year engineering student from Brazil. I am interested in applying for the Global Leaders Scholarship. I have two questions. First, do international students need to submit a letter from their home university? Second, can the application be submitted online after the deadline if I have technical problems? Any information would be very helpful for my preparation. Thank you very much for your time and assistance. I would be glad to provide any further details you may need. Please let me know if there is anything else I should prepare in the meantime.\n\nKind regards,\nMaria Santos",
+   "cek": [
+    "Memperkenalkan diri dengan singkat",
+    "Mengajukan dua pertanyaan yang spesifik",
+    "Menggunakan bahasa formal dan efisien",
+    "Menutup dengan ucapan terima kasih"
+   ]
+  },
+  {
+   "judul": "Menolak undangan dengan sopan",
+   "situasi": "A classmate invited you to a group study session on Saturday morning. You already have a family event at the same time, but you still want to help with the project.",
+   "tugas": "Write an email to your classmate. Decline politely, explain why, and offer another way to contribute. (About 100 words)",
+   "contoh": "Hi Jordan,\n\nThank you for inviting me to the study session on Saturday. Unfortunately, I cannot come because I have a family event that morning. I am sorry about that, since I know the project is important. However, I would like to help in another way. I can write the summary section tonight and send it to you by Friday afternoon. Also, I can join a short video call on Sunday if you want to review everything together. Let me know what works best. I would be glad to provide any further details you may need. Please let me know if there is anything else I should prepare in the meantime.\n\nBest,\nSam",
+   "cek": [
+    "Menolak dengan sopan dan menyampaikan permintaan maaf",
+    "Menyebutkan alasan secara singkat",
+    "Menawarkan solusi alternatif yang konkret",
+    "Nada ramah sesuai hubungan dengan teman"
+   ]
+  },
+  {
+   "judul": "Meminta surat rekomendasi",
+   "situasi": "You are applying to a graduate program, and you need a recommendation letter. You took two courses with Professor Green last year and received good grades in both.",
+   "tugas": "Write an email to Professor Green. Remind them who you are, make your request, and mention the deadline. (About 100 words)",
+   "contoh": "Dear Professor Green,\n\nI hope you are well. I was in your Marketing Basics and Consumer Behavior classes last year. I am now applying to a master's program in business, and I would be grateful if you could write a recommendation letter for me. The deadline is January 15, and the form is submitted online. I can send you my resume and a short statement of my goals to help you. Please let me know if you are able to support me. Thank you for considering my request. I would be glad to provide any further details you may need. Please let me know if there is anything else I should prepare in the meantime.\n\nSincerely,\nLina Hartono",
+   "cek": [
+    "Mengingatkan dosen tentang identitas dan mata kuliah",
+    "Permintaan disampaikan secara jelas dan sopan",
+    "Menyebutkan tenggat waktu",
+    "Menawarkan bahan pendukung seperti resume"
+   ]
+  },
+  {
+   "judul": "Mengganti jadwal kerja paruh waktu",
+   "situasi": "You work part time at a campus bookstore. Next Wednesday you have a final exam during your usual shift, and you want to swap your hours with another day.",
+   "tugas": "Write an email to your supervisor. Explain the conflict, propose a solution, and ask for confirmation. (About 100 words)",
+   "contoh": "Dear Ms. Alvarez,\n\nI am writing about my schedule next week. I have a final exam on Wednesday from 2 to 4 p.m., which overlaps with my regular shift. Would it be possible to change that shift to Thursday afternoon instead? I am free from 1 p.m. to 6 p.m. on that day. If Thursday is not convenient, I can also work an extra hour on Friday. Please let me know which option is better for you. I apologize for any inconvenience and appreciate your flexibility. I would be glad to provide any further details you may need. Please let me know if there is anything else I should prepare in the meantime.\n\nThank you,\nKevin Tan",
+   "cek": [
+    "Konflik jadwal dijelaskan dengan jelas",
+    "Mengusulkan solusi dengan waktu spesifik",
+    "Meminta konfirmasi dari atasan",
+    "Menyertakan permintaan maaf dan terima kasih"
+   ]
+  },
+  {
+   "judul": "Memberi saran untuk kafetaria kampus",
+   "situasi": "The campus cafeteria often has long lines at noon, and there are few healthy food choices. The cafeteria manager has asked students to send suggestions by email.",
+   "tugas": "Write an email to the manager. Describe two problems and give two practical suggestions. (About 100 words)",
+   "contoh": "Dear Mr. Thompson,\n\nThank you for asking for student feedback. I would like to share two concerns. First, the lines at noon are very long, and many students arrive late to class. Second, there are few healthy options, such as fresh salads. I suggest opening one more payment counter during lunch hours. Also, you could add a small vegetarian menu each day. I believe these changes would make students happier and save everyone's time. I would be glad to provide any further details you may need. Please let me know if there is anything else I should prepare in the meantime.\n\nSincerely,\nAisha Rahman",
+   "cek": [
+    "Menyebutkan dua masalah dengan jelas",
+    "Memberi dua saran yang praktis",
+    "Menggunakan frasa saran seperti I suggest",
+    "Mengucapkan terima kasih atas kesempatan memberi masukan"
+   ]
+  },
+  {
+   "judul": "Menanyakan kursus bahasa",
+   "situasi": "You want to join a summer English course at a language center near your university. The website gives the price but does not say the class size or the schedule.",
+   "tugas": "Write an email to the language center. Ask about class size, schedule, and registration. (About 100 words)",
+   "contoh": "Dear Sir or Madam,\n\nI am interested in your summer English course for intermediate learners. Could you please tell me how many students are usually in each class? I would also like to know the weekly schedule, especially whether there are evening sessions. Finally, could you explain how to register and when the payment is due? I am a university student, so classes after 5 p.m. would suit me best. Thank you in advance for your help. I would be glad to provide any further details you may need. Please let me know if there is anything else I should prepare in the meantime.\n\nYours faithfully,\nBudi Santoso",
+   "cek": [
+    "Salam formal untuk penerima yang tidak dikenal",
+    "Tiga pertanyaan ditulis jelas dan terpisah",
+    "Menyebutkan preferensi pribadi singkat",
+    "Menutup dengan terima kasih"
+   ]
+  },
+  {
+   "judul": "Mengucapkan terima kasih setelah wawancara",
+   "situasi": "Yesterday you had an interview for a summer internship at a local company. The interviewer, Ms. Brooks, was kind and explained the work in detail.",
+   "tugas": "Write a thank-you email to Ms. Brooks. Mention something specific from the interview and show your interest. (About 100 words)",
+   "contoh": "Dear Ms. Brooks,\n\nThank you for taking the time to interview me yesterday. I really enjoyed learning about your team and the new community project. I was especially interested in how interns help prepare the monthly reports, because I enjoy working with data. The interview made me even more excited about this opportunity. I believe my experience in the student research club would help me contribute quickly. Please let me know if you need any additional information from me. I would be glad to provide any further details you may need. Please let me know if there is anything else I should prepare in the meantime.\n\nBest regards,\nNadia Wijaya",
+   "cek": [
+    "Berterima kasih di kalimat awal",
+    "Menyebut detail spesifik dari wawancara",
+    "Menunjukkan minat dan kesiapan",
+    "Penutup profesional dengan tawaran informasi tambahan"
+   ]
+  },
+  {
+   "judul": "Memberi tahu tentang barang tertinggal",
+   "situasi": "You left your blue backpack in a lecture hall after your class ended on Tuesday. It contains your notebook, a calculator, and a student card.",
+   "tugas": "Write an email to the university lost-and-found office. Describe the item, say where you left it, and ask how to get it back. (About 100 words)",
+   "contoh": "Dear Lost and Found Office,\n\nI think I left my backpack in Lecture Hall B after my economics class on Tuesday at 4 p.m. It is blue with a small black zipper, and my name is written inside. It contains a notebook, a calculator, and my student card. Could you please check whether someone has turned it in? If it is there, I would like to know your opening hours and what I should bring to collect it. Thank you very much for your help. I would be glad to provide any further details you may need. Please let me know if there is anything else I should prepare in the meantime.\n\nSincerely,\nOliver Chen",
+   "cek": [
+    "Menjelaskan ciri barang dengan rinci",
+    "Menyebut lokasi dan waktu kejadian",
+    "Menanyakan prosedur pengambilan",
+    "Bahasa singkat, sopan, dan jelas"
+   ]
+  }
+ ],
+ "diskusi": [
+  {
+   "judul": "Siswa harus memakai seragam",
+   "dosen": "This week we are discussing school policies. Some schools require students to wear uniforms, while others allow free choice of clothing. Do you think uniforms are a good idea? Please explain your opinion.",
+   "a": "I think uniforms are helpful because they reduce pressure about fashion. Students do not need to worry about looking expensive or trendy.",
+   "b": "I disagree. Clothes are a way to express personality, and uniforms take that freedom away. Also, families must buy extra clothes.",
+   "contoh": "I agree more with Student A, although Student B raises a fair point about cost. Uniforms can make school life simpler because students spend less time worrying about what to wear. They also help create a sense of belonging, which may improve cooperation. However, schools should make uniforms affordable, perhaps by lending them to families who need help. In my own school, we wore uniforms, and I never felt that my creativity was limited. I expressed myself through my hobbies and projects instead. Overall, I think uniforms are a good idea when schools handle the costs carefully.",
+   "cek": [
+    "Menyatakan posisi dengan jelas di awal",
+    "Merujuk pada pendapat salah satu mahasiswa",
+    "Menambahkan ide baru, bukan hanya mengulang",
+    "Memakai contoh pribadi atau alasan konkret"
+   ]
+  },
+  {
+   "judul": "Belajar online atau tatap muka",
+   "dosen": "Many universities now offer both online and in-person classes. Each format has advantages and disadvantages. Which do you think is better for most students, and why?",
+   "a": "Online classes are better because students can study from home and save travel time. They can also review recorded lectures many times.",
+   "b": "In-person classes are more effective. It is easier to ask questions, and students stay more motivated when they meet classmates.",
+   "contoh": "I think in-person classes are better for most students, although online classes have real benefits. As Student B said, it is easier to stay motivated when you see classmates and teachers every day. In a classroom, questions can be answered immediately, and discussions feel more natural. Still, I agree with Student A that recordings are useful. A mix of both could work well, with recorded lectures for review and meetings for practice. For most students, though, face-to-face learning builds stronger habits and relationships, so I would choose it as the main format.",
+   "cek": [
+    "Menyebut kedua pendapat sebelum memberi posisi",
+    "Alasan disusun logis dan mudah diikuti",
+    "Menggunakan kata penghubung seperti although dan still",
+    "Panjang jawaban sekitar 100 kata"
+   ]
+  },
+  {
+   "judul": "Media sosial dan remaja",
+   "dosen": "Social media has become a major part of teenagers' lives. Some people believe it helps them connect, while others think it causes harm. What is your view on this issue?",
+   "a": "Social media helps teenagers stay in touch with friends and learn new things. For example, many students find study tips online.",
+   "b": "It can be harmful because teenagers compare themselves with others. Also, it takes time away from sleep and homework.",
+   "contoh": "I believe social media has both benefits and risks, but the risks need more attention. Student A is right that it helps teenagers stay connected and learn, especially when they follow educational accounts. However, Student B points out an important problem, which is constant comparison. Many teenagers feel unhappy when they see only the best moments of other people's lives. I think the solution is balance. Parents and schools should teach teenagers to set time limits and follow positive content. With these habits, social media can be a useful tool rather than a harmful distraction.",
+   "cek": [
+    "Mengakui kedua sisi lalu memilih sikap",
+    "Memberi alasan tambahan di luar komentar mahasiswa",
+    "Menawarkan solusi atau jalan tengah",
+    "Bahasa jelas dengan struktur paragraf rapi"
+   ]
+  },
+  {
+   "judul": "Perpustakaan atau ruang komputer",
+   "dosen": "The university has extra money to improve student facilities. It can either expand the library or build a larger computer lab. Which option should the university choose?",
+   "a": "The library should be expanded. Students need quiet places to study, and many books are not available online.",
+   "b": "A computer lab is more useful. Many assignments require special software that students cannot afford to buy.",
+   "contoh": "I think the university should build a larger computer lab. Student B makes a strong point that expensive software is a real barrier for many students. Without access to it, they cannot complete important assignments. I understand Student A's concern about quiet study space, but the current library is usually not full, while the computer lab often has long waiting times. Expanding the lab would help more students immediately. Later, the university could improve the library when more funds are available. Therefore, the lab is the more urgent need.",
+   "cek": [
+    "Posisi dinyatakan jelas sejak awal",
+    "Alasan menggunakan fakta atau situasi kampus",
+    "Membahas alasan mahasiswa lain secara adil",
+    "Menyimpulkan dengan kalimat penutup yang tegas"
+   ]
+  },
+  {
+   "judul": "Tugas rumah",
+   "dosen": "Teachers often give homework to help students review lessons. However, some educators say that too much homework creates stress. Should schools reduce the amount of homework?",
+   "a": "I think homework should be reduced. Students need time for rest, family, and hobbies, or they will burn out.",
+   "b": "Homework is necessary. It builds good study habits, and students learn to manage their own time.",
+   "contoh": "I think schools should reduce homework but not remove it completely. Student A is right that students need time to rest and enjoy other activities. Too much work can make them tired and less interested in learning. However, Student B is also correct that homework builds responsibility. A good compromise would be shorter assignments that focus on quality rather than quantity. For example, teachers could give one meaningful task instead of ten repetitive exercises. This way, students still practice, but they also have time to relax and grow in other areas.",
+   "cek": [
+    "Memberi posisi tengah atau kompromi dengan jelas",
+    "Menanggapi kedua mahasiswa secara seimbang",
+    "Menyertakan contoh konkret",
+    "Tata bahasa dan kosakata bervariasi"
+   ]
+  },
+  {
+   "judul": "Transportasi umum gratis",
+   "dosen": "Some cities are considering free public transportation for all residents. Supporters say it would help people and the environment, but critics worry about costs. Do you support this plan?",
+   "a": "I support it. Free buses would reduce traffic and pollution, and low-income families would save money.",
+   "b": "It is not realistic. Someone has to pay for it, and taxes might increase for everyone.",
+   "contoh": "I support free public transportation, but I think it should start as a trial. Student A is correct that it could reduce traffic and help families with low income. Cleaner air is also a long-term benefit. At the same time, Student B raises a valid concern about funding. A city could test the plan in a few busy areas first and measure the results. If more people leave their cars at home, the savings in road repairs and health costs might balance the expense. In this way, the city can make a careful decision.",
+   "cek": [
+    "Menyatakan dukungan dengan syarat yang jelas",
+    "Menanggapi kekhawatiran biaya secara langsung",
+    "Menawarkan ide praktis seperti uji coba",
+    "Menutup dengan simpulan yang logis"
+   ]
+  },
+  {
+   "judul": "Belajar di luar negeri",
+   "dosen": "Studying abroad can be an exciting experience, but it is also expensive and challenging. Some students think it is worth it, while others prefer to stay in their home country. What do you think?",
+   "a": "Studying abroad is worth it. You learn a new language and meet people from many cultures.",
+   "b": "I would rather study at home. It is cheaper, and you do not feel lonely or far from your family.",
+   "contoh": "I think studying abroad is worth it for students who are prepared. Student A is right that living in another country teaches you language skills and cultural understanding that books cannot provide. However, Student B mentions cost and loneliness, which are serious issues. To manage them, students can apply for scholarships and join international clubs. In my opinion, the challenges help you become more independent and confident. Even so, students who cannot afford it should not feel they are missing everything, because many excellent universities exist everywhere.",
+   "cek": [
+    "Posisi jelas dengan syarat atau batasan",
+    "Menghubungkan jawaban dengan komentar kedua mahasiswa",
+    "Memberi solusi untuk kekurangan yang disebut",
+    "Memakai bahasa positif dan seimbang"
+   ]
+  },
+  {
+   "judul": "Buku cetak atau e-book",
+   "dosen": "More students are choosing e-books instead of printed textbooks. E-books are cheaper and easier to carry, but some people still prefer paper. Which format do you think is better for studying?",
+   "a": "E-books are better because they are lighter, searchable, and often cheaper than printed books.",
+   "b": "Printed books are better for focus. On a screen, I get distracted by notifications and my eyes feel tired.",
+   "contoh": "I think e-books are better for most students, with one condition. Student A is right that digital books are cheaper and easy to search, which saves time during review. Student B makes a fair point about focus, but this can be solved by turning off notifications or using a simple reading device. Also, carrying many textbooks every day is heavy and inconvenient. For subjects with a lot of notes and diagrams, printed books might still help. Overall, e-books are a practical choice for the majority of students.",
+   "cek": [
+    "Pendapat utama dinyatakan dengan jelas",
+    "Kedua sudut pandang dibahas",
+    "Ada solusi untuk keberatan lawan bicara",
+    "Jawaban memiliki pembuka, isi, dan penutup"
+   ]
+  },
+  {
+   "judul": "Olahraga wajib di kampus",
+   "dosen": "Some universities require all students to take a physical education course. Supporters say it improves health, while opponents believe students should decide for themselves. Should exercise be mandatory?",
+   "a": "It should be mandatory. Many students sit all day, and regular activity improves both health and concentration.",
+   "b": "It should be optional. Adults can choose how to take care of themselves, and not everyone enjoys sports.",
+   "contoh": "I think universities should offer physical education as a required course, but with flexible choices. Student A is right that many students sit for long hours and need regular movement. Exercise also improves concentration, which helps academic performance. On the other hand, Student B is correct that not everyone enjoys competitive sports. To solve this, universities could provide different options, such as yoga, walking clubs, or dance. In that way, every student can find something comfortable. A flexible requirement protects health while respecting personal preferences.",
+   "cek": [
+    "Menyatakan posisi dan syarat pelaksanaannya",
+    "Menanggapi kedua mahasiswa dengan adil",
+    "Memberi solusi yang realistis",
+    "Bahasa sopan dan tidak menyerang pendapat lain"
+   ]
+  },
+  {
+   "judul": "Kerja kelompok atau mandiri",
+   "dosen": "Professors often assign projects that students can complete either in groups or individually. Each approach teaches different skills. Which type of project do you think is more valuable, and why?",
+   "a": "Group projects are more valuable because students learn teamwork and hear different ideas. These skills are important in real jobs.",
+   "b": "Individual projects are fairer. Everyone is graded on their own effort, and nobody has to depend on lazy teammates.",
+   "contoh": "I think group projects are more valuable, as long as the teacher guides them well. Student A is right that teamwork is a key skill in most careers, and listening to different ideas often leads to better results. Student B raises a serious concern about unfair grading. This can be reduced if each member has a clear role and the teacher checks individual contributions. In my experience, my group once solved a difficult problem faster than I could have alone. Therefore, with fair rules, group work gives students more benefits than individual work.",
+   "cek": [
+    "Menyatakan pilihan dengan syarat yang jelas",
+    "Menanggapi kekhawatiran tentang keadilan nilai",
+    "Memakai pengalaman pribadi sebagai contoh",
+    "Menutup dengan kesimpulan singkat"
+   ]
+  }
+ ]
+}

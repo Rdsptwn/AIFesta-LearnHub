@@ -246,6 +246,27 @@ export const TUTORIALS = [
 <p><a class="btn primary" href="#/latihan/toefl">Mulai latihan TOEFL</a></p>`
   },
   {
+    slug: 'toefl-2026', group: 'Bahasa', title: 'Format TOEFL iBT 2026 dan cara membaca skor',
+    desc: 'Jenis soal tiap bagian, lama tes, tabel band 1–6 ke 0–30, dan latihan yang tersedia di sini.',
+    body: `
+<p>Tes iBT versi baru berlangsung sekitar 1 jam 23 sampai 29 menit. Reading dan Listening bersifat adaptif: soal tahap kedua menyesuaikan hasil tahap pertama. Writing dan Speaking tidak adaptif. Rincian bisa direvisi ETS, jadi cek <a href="https://www.in.ets.org/toefl/test-takers/ibt/upcoming-updates-jan-2026.html" rel="noopener">halaman resmi ETS</a>.</p>
+<h2>Isi tiap bagian</h2>
+<table><thead><tr><th>Bagian</th><th>Jenis tugas</th><th>Latihan di sini</th></tr></thead><tbody>
+<tr><td>Reading</td><td>Complete the Words, Read in Daily Life, Read an Academic Passage</td><td><a href="#/paket/toefl-ibt-complete-words">Complete the Words</a>, <a href="#/paket/toefl-ibt-read-daily-life">Daily Life</a>, <a href="#/paket/toefl-reading">bacaan akademik</a></td></tr>
+<tr><td>Listening</td><td>Listen and Choose a Response, Conversation, Announcement, Academic Talk</td><td><a href="#/paket/toefl-ibt-listen-response">Response</a>, <a href="#/paket/toefl-ibt-listen-conversation">Conversation</a>, <a href="#/paket/toefl-ibt-listen-announcement">Announcement</a>, <a href="#/paket/toefl-ibt-listen-talk">Talk</a></td></tr>
+<tr><td>Writing</td><td>Build a Sentence, Write an Email, Write for an Academic Discussion (sekitar 23 menit)</td><td><a href="#/paket/toefl-ibt-build-sentence">Build a Sentence</a>, <a href="#/toefl/menulis">Email dan Discussion</a></td></tr>
+<tr><td>Speaking</td><td>Listen and Repeat (7 kalimat), Take an Interview (4 pertanyaan), sekitar 8 menit</td><td><a href="#/toefl/bicara">Latihan Speaking</a></td></tr></tbody></table>
+<h2>Membaca skor</h2>
+<p>Skor bagian dan total memakai band 1 sampai 6 dalam kelipatan 0,5. Skor total adalah rata-rata empat bagian yang dibulatkan ke 0,5. Band 5 di bagian mana pun setara level C1.</p>
+<table><thead><tr><th>Band</th><th>Reading</th><th>Listening</th><th>Writing</th><th>Speaking</th><th>Padanan 0–120</th></tr></thead><tbody>
+<tr><td>6</td><td>29–30</td><td>28–30</td><td>29–30</td><td>28–30</td><td>114+</td></tr><tr><td>5</td><td>24–26</td><td>22–25</td><td>24–26</td><td>25–26</td><td>95+</td></tr><tr><td>4</td><td>18–21</td><td>17–19</td><td>17–20</td><td>20–22</td><td>72+</td></tr><tr><td>3</td><td>6–11</td><td>9–12</td><td>13–14</td><td>16–17</td><td>44+</td></tr></tbody></table>
+<p>Tabel lengkap (semua band setengah) dipakai di <a href="#/toefl/skor">kalkulator perkiraan skor</a>.</p>
+<h2>Tips per tugas</h2>
+<ul><li><b>Complete the Words:</b> baca seluruh kalimat dulu, tebak kata dari konteks, lalu cek ejaan.</li><li><b>Listen and Choose a Response:</b> pilih jawaban yang menanggapi maksud pembicara, bukan yang mengulang kata-katanya.</li><li><b>Build a Sentence:</b> cari kata kerja dan subjeknya dulu, lalu susun sisanya.</li><li><b>Email:</b> jawab semua poin tugas, buka dengan salam, tutup dengan permintaan atau terima kasih.</li><li><b>Academic Discussion:</b> ambil posisi jelas, tanggapi satu pendapat teman, tambah satu alasan atau contoh sendiri.</li><li><b>Listen and Repeat:</b> ulangi seluruh kalimat dengan urutan yang sama, jangan berhenti di tengah.</li><li><b>Interview:</b> jawab langsung di kalimat pertama, lalu beri alasan dan contoh.</li></ul>
+<p class="note">Soal di situs ini orisinal buatan kami, bukan soal ETS. Suara Listening berasal dari suara bawaan perangkatmu, jadi aksennya bisa berbeda dari tes asli.</p>
+<p><a class="btn" href="#/toefl/skor">Hitung skor</a> <a class="btn primary" href="#/latihan/toefl">Latihan TOEFL</a></p>`
+  },
+  {
     slug: 'toefl-ibt', group: 'Bahasa', title: 'TOEFL iBT: bedanya dan cara daftar',
     desc: 'Beda iBT dengan ITP, perubahan format Januari 2026, dan hal yang perlu disiapkan saat mendaftar.',
     body: `
