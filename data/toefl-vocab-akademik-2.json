@@ -1,0 +1,84 @@
+{
+ "id": "toefl-vocab-akademik-2",
+ "title": "TOEFL: Kosakata akademik 2",
+ "category": "toefl",
+ "desc": "Latihan kosakata akademik lanjutan: sinonim adjektiva dan verba, word form, kata kerja akademik, makna kata, dan kosakata sosial.",
+ "minutes": 48,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Sinonim: kata sifat",
+   0
+  ],
+  [
+   "Sinonim: kata kerja",
+   5
+  ],
+  [
+   "Word form: noun dan adjective",
+   10
+  ],
+  [
+   "Word form: verba dan adverbia",
+   15
+  ],
+  [
+   "Kata kerja akademik",
+   20
+  ],
+  [
+   "Kata sifat akademik",
+   25
+  ],
+  [
+   "Makna kata",
+   30
+  ],
+  [
+   "Kosakata sosial",
+   35
+  ]
+ ],
+ "questions": [
+  {"q": "In the sentence 'The firm reported modest growth last year,' the word 'modest' is closest in meaning to", "o": ["sudden", "illegal", "enormous", "moderate"], "a": 3, "e": "Modest di sini = sedang/tidak besar, sepadan dengan moderate."},
+  {"q": "In the sentence 'Fresh fruit is abundant in the region,' the word 'abundant' is closest in meaning to", "o": ["expensive", "seasonal", "plentiful", "nutritious"], "a": 2, "e": "Abundant = melimpah, sinonim plentiful."},
+  {"q": "In the sentence 'Many farmers were reluctant to adopt the new method,' the word 'reluctant' is closest in meaning to", "o": ["eager", "unwilling", "qualified", "forced"], "a": 1, "e": "Reluctant = enggan, sinonim unwilling. Eager = antonimnya."},
+  {"q": "In the sentence 'Clean water is crucial for public health,' the word 'crucial' is closest in meaning to", "o": ["essential", "affordable", "optional", "available"], "a": 0, "e": "Crucial = sangat penting/menentukan, sinonim essential."},
+  {"q": "In the sentence 'The instructions were ambiguous, so the students asked for help,' the word 'ambiguous' is closest in meaning to", "o": ["outdated", "lengthy", "detailed", "unclear"], "a": 3, "e": "Ambiguous = bermakna ganda/tidak jelas, sinonim unclear."},
+  {"q": "In the sentence 'The new design should enhance the performance of the engine,' the word 'enhance' is closest in meaning to", "o": ["improve", "repeat", "measure", "replace"], "a": 0, "e": "Enhance = meningkatkan kualitas, sinonim improve."},
+  {"q": "In the sentence 'Heavy traffic can hinder the delivery of goods,' the word 'hinder' is closest in meaning to", "o": ["arrange", "obstruct", "accelerate", "record"], "a": 1, "e": "Hinder = menghalangi/menghambat, sinonim obstruct."},
+  {"q": "In the sentence 'The study did not reveal any link between the two diseases,' the word 'reveal' is closest in meaning to", "o": ["compare", "develop", "disclose", "prevent"], "a": 2, "e": "Reveal = mengungkapkan/menunjukkan, sinonim disclose."},
+  {"q": "In the sentence 'The recipe was altered to reduce the amount of sugar,' the word 'altered' is closest in meaning to", "o": ["ignored", "protected", "prepared", "changed"], "a": 3, "e": "Alter = mengubah, sinonim change."},
+  {"q": "In the sentence 'Public interest in the issue began to diminish after the election,' the word 'diminish' is closest in meaning to", "o": ["decrease", "reappear", "continue", "expand"], "a": 0, "e": "Diminish = berkurang/menyusut, sinonim decrease."},
+  {"q": "The ___ of the new software took three months because the staff had to be trained first.", "o": ["implemented", "implementation", "implementing", "implement"], "a": 1, "e": "Setelah 'The' dibutuhkan noun. Implementation = pelaksanaan/penerapan."},
+  {"q": "The new irrigation system proved ___ to small farmers because it lowered their costs.", "o": ["benefited", "benefit", "beneficial", "beneficially"], "a": 2, "e": "Setelah 'proved' dipakai adjective. Beneficial = bermanfaat."},
+  {"q": "Competition among online shops has become ___, so many of them offer free delivery.", "o": ["intensity", "intensely", "intense", "intensify"], "a": 2, "e": "Setelah 'has become' dipakai adjective. Intense = sengit/ketat."},
+  {"q": "The ___ of the data was questioned because the sample was very small.", "o": ["reliable", "reliability", "rely", "reliably"], "a": 1, "e": "Noun dibutuhkan setelah 'The' dan sebelum 'of'. Reliability = keandalan."},
+  {"q": "Her ___ in the discussion helped the group reach a decision quickly.", "o": ["participate", "participant", "participated", "participation"], "a": 3, "e": "Setelah possessive 'Her' dibutuhkan noun. Participation = keikutsertaan/peran serta."},
+  {"q": "The vaccine has been shown to work ___ against the new virus.", "o": ["effectively", "effectiveness", "effect", "effective"], "a": 0, "e": "'Work' adalah verb sehingga diterangkan adverb: effectively."},
+  {"q": "The theory rests on the ___ that all participants answered honestly.", "o": ["assumed", "assumingly", "assume", "assumption"], "a": 3, "e": "Setelah 'the' dibutuhkan noun. Assumption = anggapan/asumsi."},
+  {"q": "There is considerable ___ in rainfall from one year to the next.", "o": ["variation", "vary", "various", "variously"], "a": 0, "e": "Setelah 'considerable' dibutuhkan noun. Variation = variasi/perbedaan."},
+  {"q": "The ___ of food to remote villages remains a serious problem.", "o": ["distributive", "distribution", "distributor's", "distribute"], "a": 1, "e": "Setelah 'The' dan sebelum 'of' dibutuhkan noun abstrak. Distribution = pembagian/penyaluran."},
+  {"q": "People's ___ of risk often differs from the actual statistics.", "o": ["perceive", "perceptively", "perception", "perceptive"], "a": 2, "e": "Setelah possessive 'People's' dibutuhkan noun. Perception = persepsi/cara memandang."},
+  {"q": "The university will ___ more funds to the science department next year.", "o": ["alleviate", "allocate", "abbreviate", "alternate"], "a": 1, "e": "Allocate = mengalokasikan, membagi dana atau sumber daya untuk tujuan tertentu."},
+  {"q": "Researchers spent two years trying to ___ data from hundreds of old records into a single database.", "o": ["compile", "compete", "complain", "comply"], "a": 0, "e": "Compile = menghimpun/menyusun data dari berbagai sumber menjadi satu."},
+  {"q": "Could you ___ on your second point? I did not quite follow your argument.", "o": ["emigrate", "eliminate", "evacuate", "elaborate"], "a": 3, "e": "Elaborate on = menjelaskan lebih rinci."},
+  {"q": "The professor used a simple diagram to ___ how the heart pumps blood.", "o": ["irritate", "isolate", "illustrate", "imitate"], "a": 2, "e": "Illustrate = menggambarkan atau menjelaskan dengan contoh/gambar."},
+  {"q": "Before publishing, the editor must ___ that every statistic in the article is correct.", "o": ["vanish", "vary", "verify", "violate"], "a": 2, "e": "Verify = memastikan kebenaran sesuatu dengan memeriksanya."},
+  {"q": "The report offers a ___ review of the research on childhood nutrition, covering more than 200 studies.", "o": ["comfortable", "comprehensive", "compatible", "compulsory"], "a": 1, "e": "Comprehensive = menyeluruh/lengkap. Cakupan lebih dari 200 studi menunjukkan ulasan menyeluruh."},
+  {"q": "With the rapid growth of technology, some job losses seem ___.", "o": ["incredible", "invisible", "irregular", "inevitable"], "a": 3, "e": "Inevitable = tak terelakkan, pasti terjadi."},
+  {"q": "The room was not ___ for a class of fifty students; many had to stand.", "o": ["adequate", "adjacent", "admirable", "accidental"], "a": 0, "e": "Adequate = memadai/cukup. Ruangan tidak memadai untuk lima puluh siswa."},
+  {"q": "A ___ tool such as a smartphone can be used for many different tasks.", "o": ["variable", "versatile", "vulnerable", "verbal"], "a": 1, "e": "Versatile = serbaguna, dapat dipakai untuk banyak fungsi."},
+  {"q": "The discovery had a ___ effect on medicine and changed how doctors treat infections.", "o": ["prompt", "partial", "profound", "private"], "a": 2, "e": "Profound = mendalam/besar pengaruhnya, sesuai dengan 'changed how doctors treat'."},
+  {"q": "What does 'prevalent' mean in 'Obesity is becoming prevalent in many countries'?", "o": ["umum atau tersebar luas", "berbahaya bagi hewan", "sudah sembuh", "jarang terjadi"], "a": 0, "e": "Prevalent = lazim/tersebar luas pada waktu dan tempat tertentu."},
+  {"q": "What does 'obsolete' mean in 'The old computers are now obsolete'?", "o": ["mudah dibawa", "sangat mahal", "baru dibeli", "sudah usang dan tidak dipakai lagi"], "a": 3, "e": "Obsolete = usang, sudah tidak dipakai karena ada yang lebih baru."},
+  {"q": "What does 'trivial' mean in 'They argued over a trivial matter'?", "o": ["sepele atau tidak penting", "sangat serius", "rahasia", "mendesak"], "a": 0, "e": "Trivial = remeh, tidak penting."},
+  {"q": "What does 'tangible' mean in 'The project brought tangible benefits to the village'?", "o": ["tidak terduga", "nyata dan dapat dirasakan", "tersembunyi", "sementara"], "a": 1, "e": "Tangible = nyata/berwujud, dapat dirasakan atau diukur."},
+  {"q": "What does 'inherent' mean in 'Some risk is inherent in any investment'?", "o": ["dilarang hukum", "dapat dihindari", "ditambahkan kemudian", "melekat sebagai bagian yang tak terpisahkan"], "a": 3, "e": "Inherent = melekat/bawaan, merupakan bagian dari sesuatu."},
+  {"q": "Despite many failures, the team was ___ and kept testing new ideas until one worked.", "o": ["partial", "primitive", "persistent", "passive"], "a": 2, "e": "Persistent = gigih, tidak menyerah."},
+  {"q": "Children and the elderly are especially ___ to extreme heat, so they need extra care.", "o": ["valuable", "visible", "vulnerable", "variable"], "a": 2, "e": "Vulnerable = rentan terhadap bahaya atau kerugian."},
+  {"q": "The city is ___, with residents from more than a hundred different cultural backgrounds.", "o": ["dense", "diverse", "dim", "distant"], "a": 1, "e": "Diverse = beragam, terdiri atas banyak jenis latar belakang."},
+  {"q": "Rumors on social media can ___ people's trust in public institutions.", "o": ["underline", "undertake", "undergo", "undermine"], "a": 3, "e": "Undermine = melemahkan atau merusak secara perlahan."},
+  {"q": "Good teachers ___ curiosity by encouraging students to ask questions.", "o": ["foster", "forecast", "forbid", "forfeit"], "a": 0, "e": "Foster = menumbuhkan/memupuk, misalnya rasa ingin tahu."}
+ ]
+}

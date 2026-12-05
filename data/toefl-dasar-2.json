@@ -1,0 +1,89 @@
+{
+ "id": "toefl-dasar-2",
+ "title": "TOEFL Dasar: Grammar 2 (perfect, passive, modal)",
+ "category": "toefl",
+ "desc": "Latihan grammar TOEFL dasar lanjutan: perfect tenses, passive voice, modal, conditional, perbandingan, gerund/infinitive, dan relative clause.",
+ "minutes": 54,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Present perfect",
+   0
+  ],
+  [
+   "Past perfect",
+   6
+  ],
+  [
+   "Passive voice",
+   11
+  ],
+  [
+   "Modals",
+   17
+  ],
+  [
+   "Conditionals (tipe 0 sampai 3)",
+   23
+  ],
+  [
+   "Comparatives dan superlatives",
+   29
+  ],
+  [
+   "Gerund dan infinitive",
+   35
+  ],
+  [
+   "Relative clauses",
+   40
+  ]
+ ],
+ "questions": [
+  {"q": "Dewi ___ in this company since 2018.", "o": ["is working", "has worked", "works", "worked"], "a": 1, "e": "'Since' + titik waktu di masa lalu yang berlanjut sampai sekarang memakai present perfect: 'has worked'."},
+  {"q": "They have ___ the project, so we can start the next one.", "o": ["finished", "finishes", "finishing", "finish"], "a": 0, "e": "Present perfect = have/has + past participle. V3 dari finish adalah 'finished'."},
+  {"q": "I ___ that film three times, and I want to see it again.", "o": ["saw", "see", "am seeing", "have seen"], "a": 3, "e": "Pengalaman yang waktunya tidak ditentukan dan masih relevan sekarang memakai present perfect."},
+  {"q": "My cousin ___ to Bali twice this year.", "o": ["had be", "was", "has been", "is"], "a": 2, "e": "'This year' (periode yang belum selesai) bersama jumlah kejadian memakai present perfect 'has been'."},
+  {"q": "(A)We (B)have (C)met (D)last week at the seminar.", "o": ["(D) at the seminar", "(C) met", "(B) have met", "(A) We"], "a": 2, "e": "Keterangan waktu lampau yang pasti ('last week') tidak dipakai dengan present perfect; gunakan simple past 'met'."},
+  {"q": "(A)How long (B)have you (C)know (D)your roommate?", "o": ["(C) know", "(A) How long", "(D) your roommate", "(B) have you"], "a": 0, "e": "Setelah 'have' diperlukan past participle, jadi 'know' harus 'known'."},
+  {"q": "When we reached the station, the train ___.", "o": ["already left to", "has already left", "already leaves", "had already left"], "a": 3, "e": "Dari dua kejadian lampau, yang lebih dulu terjadi memakai past perfect: 'had already left'."},
+  {"q": "She ___ her keys before she realized the door was locked.", "o": ["has lost", "had lost", "loses", "was lose"], "a": 1, "e": "Kejadian yang lebih awal (kehilangan kunci) ditulis dengan past perfect 'had lost'."},
+  {"q": "By the time the lecture began, most students ___ their seats.", "o": ["had taken", "take", "were taking to", "have taken"], "a": 0, "e": "Pola 'By the time + simple past' meminta past perfect pada kejadian yang lebih dahulu."},
+  {"q": "After he ___ the letter, he mailed it to his friend.", "o": ["writes", "has written", "was written", "had written"], "a": 3, "e": "'After' dengan kejadian yang selesai lebih dahulu memakai past perfect: 'had written'."},
+  {"q": "(A)I (B)didn't (C)see him because he (D)has already left.", "o": ["(A) I", "(C) see him", "(D) has already left", "(B) didn't"], "a": 2, "e": "Meninggalkan terjadi lebih dulu daripada 'didn't see', maka seharusnya 'had already left'."},
+  {"q": "The new bridge ___ by a local company last year.", "o": ["is building", "was built", "built", "has build"], "a": 1, "e": "Subjek menerima aksi dan waktunya lampau: was/were + past participle, yaitu 'was built'."},
+  {"q": "English ___ in many countries around the world.", "o": ["speaks", "is speaking", "is spoken", "has spoke"], "a": 2, "e": "Pasif present: is/are + past participle. 'Spoken' adalah V3 dari speak."},
+  {"q": "The results ___ next week.", "o": ["will be announce", "will be announced", "are announce", "will announce"], "a": 1, "e": "Pasif future: will be + past participle, yaitu 'will be announced'."},
+  {"q": "The windows ___ since this morning.", "o": ["have not been cleaned", "have not cleaned", "are not cleaned", "has not been cleaned"], "a": 0, "e": "Pasif present perfect: have/has been + past participle. 'Windows' jamak, maka 'have not been cleaned'."},
+  {"q": "(A)The thief (B)was (C)catch (D)by the police.", "o": ["(B) was", "(A) The thief", "(D) by the police", "(C) catch"], "a": 3, "e": "Pasif memerlukan past participle setelah 'was', jadi 'catch' harus 'caught'."},
+  {"q": "(A)Many houses (B)destroyed (C)by the flood (D)last month.", "o": ["(B) destroyed", "(C) by the flood", "(A) Many houses", "(D) last month"], "a": 0, "e": "Kalimat pasif membutuhkan verba bantu: 'were destroyed'. Tanpa 'were', kalimat tidak lengkap."},
+  {"q": "You ___ wear a helmet when you ride a motorcycle; it is the law.", "o": ["would like", "might", "must", "may"], "a": 2, "e": "'Must' menyatakan kewajiban atau aturan yang kuat."},
+  {"q": "When I was young, I ___ swim across the river easily.", "o": ["will", "must", "can", "could"], "a": 3, "e": "Kemampuan di masa lampau dinyatakan dengan 'could'."},
+  {"q": "Visitors ___ feed the animals; a sign at the gate forbids it.", "o": ["must", "must not", "would", "may"], "a": 1, "e": "'Must not' menyatakan larangan. 'Must' saja berarti wajib, dan 'may' berarti diizinkan."},
+  {"q": "You ___ have told me earlier; now it is too late to change the plan.", "o": ["should", "can", "will", "must"], "a": 0, "e": "'Should have + V3' menyatakan penyesalan atau hal yang seharusnya dilakukan di masa lalu."},
+  {"q": "(A)She (B)can (C)to (D)speak three languages.", "o": ["(B) can", "(C) to", "(A) She", "(D) speak three languages"], "a": 1, "e": "Setelah modal dipakai verba dasar tanpa 'to'. Jadi 'to' salah."},
+  {"q": "(A)The students (B)must (C)finished (D)the test before noon.", "o": ["(D) the test before noon", "(A) The students", "(C) finished", "(B) must"], "a": 2, "e": "Setelah modal 'must' dipakai verba dasar, jadi 'finished' harus 'finish'."},
+  {"q": "If you heat ice, it ___.", "o": ["would have melted", "would melt", "will melt", "melts"], "a": 3, "e": "Conditional tipe 0 (fakta umum): if + present, present. Maka 'melts'."},
+  {"q": "If it rains tomorrow, we ___ the picnic.", "o": ["cancelled", "would have cancelled", "would cancel", "will cancel"], "a": 3, "e": "Conditional tipe 1: if + simple present, will + verba dasar."},
+  {"q": "If I had more free time, I ___ a new language.", "o": ["would have learned", "would learn", "learned", "will learn"], "a": 1, "e": "Conditional tipe 2 (khayalan): if + simple past, would + verba dasar."},
+  {"q": "If she had studied harder, she ___ the exam.", "o": ["would have passed", "had passed", "will pass", "would pass"], "a": 0, "e": "Conditional tipe 3 (penyesalan): if + past perfect, would have + V3."},
+  {"q": "If I ___ you, I would accept the offer.", "o": ["will be", "am", "were", "would be"], "a": 2, "e": "Pada pengandaian tipe 2, 'were' dipakai untuk semua subjek, termasuk 'I'."},
+  {"q": "(A)If the weather (B)will be nice (C)tomorrow, we (D)will go hiking.", "o": ["(D) will go hiking", "(B) will be nice", "(A) If the weather", "(C) tomorrow, we"], "a": 1, "e": "Pada klausa if tipe 1, tidak dipakai 'will'; gunakan present, yaitu 'is nice'."},
+  {"q": "This exercise is ___ than the previous one.", "o": ["easy", "more easy", "the easiest", "easier"], "a": 3, "e": "Adjektiva satu-dua suku kata berakhir -y membentuk komparatif dengan -ier: 'easier'."},
+  {"q": "Of all the students in the class, Bima is ___.", "o": ["the tallest", "more tall", "taller", "tallest than"], "a": 0, "e": "Perbandingan lebih dari dua orang memakai superlatif: the + adjektiva-est."},
+  {"q": "This laptop is ___ than the one I bought last year.", "o": ["the more expensive", "most expensive", "more expensive", "expensiver"], "a": 2, "e": "Adjektiva panjang memakai 'more' untuk komparatif: 'more expensive'."},
+  {"q": "Her presentation was ___ interesting as his.", "o": ["so than", "than", "as", "more"], "a": 2, "e": "Pola kesetaraan: as + adjektiva + as. Kata pertama yang diperlukan adalah 'as'."},
+  {"q": "(A)The (B)more (C)you practice, the (D)good you become.", "o": ["(D) good", "(A) The", "(C) you practice", "(B) more"], "a": 0, "e": "Pola 'the + komparatif, the + komparatif'; 'good' harus menjadi 'better'."},
+  {"q": "(A)This is (B)the (C)most (D)bigger building in the city.", "o": ["(A) This is", "(C) most", "(B) the", "(D) bigger"], "a": 3, "e": "Setelah 'the most' dipakai bentuk dasar adjektiva ('big'), atau 'the biggest'; 'bigger' salah."},
+  {"q": "She enjoys ___ novels in her free time.", "o": ["to read", "reading", "read", "to reading"], "a": 1, "e": "'Enjoy' diikuti gerund (verba-ing)."},
+  {"q": "We decided ___ the trip because of the storm.", "o": ["to postponing", "postponing", "postpone", "to postpone"], "a": 3, "e": "'Decide' diikuti infinitive dengan 'to'."},
+  {"q": "The manager asked the staff ___ the files before five.", "o": ["submitted", "to submit", "submitting", "submit"], "a": 1, "e": "'Ask someone + to + verba' adalah pola infinitive."},
+  {"q": "(A)My parents (B)stopped (C)to travel (D)abroad because of the pandemic.", "o": ["(C) to travel", "(D) abroad", "(A) My parents", "(B) stopped"], "a": 0, "e": "Untuk berhenti melakukan kegiatan, dipakai gerund ('stopped traveling'); 'to travel' berarti berhenti untuk bepergian."},
+  {"q": "(A)I look forward (B)to (C)see (D)you next month.", "o": ["(A) I look forward", "(D) you next month", "(C) see", "(B) to"], "a": 2, "e": "'Look forward to' diikuti gerund ('to' adalah preposisi), jadi 'see' harus 'seeing'."},
+  {"q": "The woman ___ lives next door is a doctor.", "o": ["who", "whose", "which", "whom"], "a": 0, "e": "'Who' dipakai untuk orang sebagai subjek klausa relatif."},
+  {"q": "This is the book ___ I borrowed from the library.", "o": ["whose", "who", "that", "where"], "a": 2, "e": "'That' atau 'which' dipakai untuk benda; 'that' benar di sini."},
+  {"q": "The man ___ car was stolen called the police.", "o": ["whom", "whose", "which", "who"], "a": 1, "e": "'Whose' menyatakan kepemilikan: car milik si pria."},
+  {"q": "That is the café ___ we first met.", "o": ["whose", "who", "whom", "where"], "a": 3, "e": "'Where' dipakai untuk tempat sebagai keterangan tempat dalam klausa relatif."},
+  {"q": "(A)The students (B)who (C)they won the prize (D)were invited to the ceremony.", "o": ["(C) they won", "(A) The students", "(B) who", "(D) were invited"], "a": 0, "e": "'Who' sudah menjadi subjek klausa relatif, sehingga pronoun 'they' berlebihan. Seharusnya 'who won'."}
+ ]
+}

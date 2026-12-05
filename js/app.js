@@ -134,12 +134,13 @@ function catalog(cat, level, kelas, jur = '') {
     const t = term.toLowerCase();
     const found = rows.filter(b => `${b.title} ${b.desc} ${b.kur || ''} ${b.jur?.join(' ') || ''}`.toLowerCase().includes(t));
     const head = t => `<li class="group-h">${t}</li>`;
-    const lengkap = b => /lengkap|simulasi/i.test(b.title);
-    found.sort((x, y) => lengkap(y) - lengkap(x));
-    const penuh = found.filter(lengkap).length;
+    const jalur = b => cat === 'toefl' ? (/^TOEFL Dasar/.test(b.title) ? 'Jalur 1: Dasar bahasa Inggris (mulai dari nol)' : /Kosakata|Vocab/i.test(b.title) ? 'Jalur 3: Kosakata akademik' : 'Jalur 2: TOEFL ITP (Structure, Written Expression, Reading)')
+      : /lengkap|simulasi/i.test(b.title) ? 'Paket lengkap, berwaktu seperti aslinya' : found.some(x => /lengkap|simulasi/i.test(x.title)) ? 'Latihan per bagian' : '';
+    const urut = [...new Set(found.map(jalur))].sort();
+    found.sort((x, y) => urut.indexOf(jalur(x)) - urut.indexOf(jalur(y)));
     document.getElementById('packs').innerHTML = found.map((b, i) => {
       const best = bestOf(b.id);
-      const h = penuh && penuh < found.length ? (i === 0 ? head('Paket lengkap, berwaktu seperti aslinya') : i === penuh ? head('Latihan per bagian') : '') : '';
+      const h = jalur(b) && (i === 0 || jalur(b) !== jalur(found[i - 1])) && urut.length > 1 ? head(jalur(b)) : '';
       return `${h}<li><a href="#/paket/${b.id}" data-cat="${b.category}">
         <div><small>${CATS[b.category]}${b.level ? ' · ' + b.level : ''}${b.kur ? ' · ' + esc(b.kur) : ''}${b.jur?.length ? ' · ' + esc(b.jur.join(' / ')) : ''}${b.kelas ? `${b.level === 'TK' ? ' · SD' : ' ·'} kelas ${rentang(b.kelas)}` : ''}</small>
         <b>${esc(b.title)}</b><span>${esc(b.desc)}</span></div>

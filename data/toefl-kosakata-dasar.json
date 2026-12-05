@@ -1,0 +1,83 @@
+{
+ "id": "toefl-kosakata-dasar",
+ "title": "TOEFL Dasar: Kosakata sehari-hari",
+ "category": "toefl",
+ "desc": "Latihan kosakata dasar TOEFL tentang rumah, kampus, kerja, kesehatan, belanja, perjalanan, serta sinonim dan antonim.",
+ "minutes": 52,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Rumah dan tempat tinggal",
+   0
+  ],
+  [
+   "Kampus dan sekolah",
+   6
+  ],
+  [
+   "Pekerjaan",
+   12
+  ],
+  [
+   "Kesehatan",
+   18
+  ],
+  [
+   "Belanja",
+   24
+  ],
+  [
+   "Perjalanan",
+   30
+  ],
+  [
+   "Sinonim dan antonim dasar",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "We keep the milk and vegetables in the ___ so that they stay fresh.", "o": ["doorbell", "curtain", "refrigerator", "cupboard"], "a": 2, "e": "Refrigerator = kulkas, tempat menyimpan makanan agar segar. Cupboard = lemari dapur, curtain = tirai."},
+  {"q": "The tenant has to pay the ___ to the landlord on the first day of every month.", "o": ["reply", "rain", "route", "rent"], "a": 3, "e": "Rent = uang sewa, dibayar penyewa (tenant) kepada pemilik (landlord)."},
+  {"q": "Our apartment is on the fifth floor, so we take the ___ every day.", "o": ["elevator", "fence", "drawer", "ceiling"], "a": 0, "e": "Elevator = lift. Ceiling = langit-langit, fence = pagar, drawer = laci."},
+  {"q": "What does 'neighborhood' mean?", "o": ["perabot rumah", "lingkungan sekitar rumah", "tukang kebun", "pagar rumah"], "a": 1, "e": "Neighborhood = lingkungan tempat tinggal, yaitu area di sekitar rumah dan para tetangga."},
+  {"q": "Please turn off the ___ in the living room when you leave; it wastes electricity.", "o": ["lamp", "sink", "doormat", "stairs"], "a": 0, "e": "Lamp = lampu, yang dinyalakan dan dimatikan dan memakai listrik. Sink = bak cuci."},
+  {"q": "Which word means 'tempat untuk menyimpan mobil di samping rumah'?", "o": ["balcony", "attic", "basement", "garage"], "a": 3, "e": "Garage = garasi. Attic = loteng, balcony = balkon, basement = ruang bawah tanah."},
+  {"q": "Students must hand in the ___ before Friday, or they will lose points.", "o": ["appointment", "advertisement", "assignment", "argument"], "a": 2, "e": "Assignment = tugas yang diberikan dosen/guru. Appointment = janji temu."},
+  {"q": "She received a ___ that paid for her tuition for two years.", "o": ["souvenir", "scholarship", "semester", "schedule"], "a": 1, "e": "Scholarship = beasiswa. Semester = satu periode perkuliahan, schedule = jadwal."},
+  {"q": "The professor will ___ the exam papers next week.", "o": ["guess", "grade", "graduate", "gather"], "a": 1, "e": "Grade (kata kerja) = menilai/memberi nilai. Graduate = lulus."},
+  {"q": "What does 'enroll' mean?", "o": ["mendaftar sebagai peserta", "mengundurkan diri", "menyontek", "menghafal"], "a": 0, "e": "Enroll = mendaftar/terdaftar sebagai siswa atau peserta suatu program."},
+  {"q": "You need to return these books to the ___ by the end of the month.", "o": ["cafeteria", "laboratory", "library", "gymnasium"], "a": 2, "e": "Library = perpustakaan, tempat meminjam buku. Laboratory = laboratorium, cafeteria = kantin."},
+  {"q": "A student who studies at a university but has not yet received a bachelor's degree is an ___ student.", "o": ["absent", "outdoor", "ordinary", "undergraduate"], "a": 3, "e": "Undergraduate = mahasiswa S1 yang belum lulus dan memperoleh gelar sarjana."},
+  {"q": "He sent his ___ and a cover letter to apply for the position.", "o": ["recipe", "resume", "receipt", "reserve"], "a": 1, "e": "Resume = daftar riwayat hidup untuk melamar pekerjaan. Receipt = struk, recipe = resep."},
+  {"q": "My ___ asked me to work overtime this week.", "o": ["tourist", "passenger", "customer", "supervisor"], "a": 3, "e": "Supervisor = atasan atau penyelia yang memberi tugas kepada karyawan."},
+  {"q": "What does 'salary' mean?", "o": ["jam kerja", "promosi jabatan", "gaji tetap", "liburan"], "a": 2, "e": "Salary = gaji yang dibayarkan secara tetap, biasanya bulanan."},
+  {"q": "The company plans to ___ ten new employees next month.", "o": ["hire", "heal", "hide", "hurry"], "a": 0, "e": "Hire = merekrut atau mempekerjakan. Heal = menyembuhkan, hide = bersembunyi."},
+  {"q": "She was ___ because the company closed its branch in her city.", "o": ["left over", "laid off", "let in", "laid out"], "a": 1, "e": "Laid off = diberhentikan dari pekerjaan, biasanya karena kondisi perusahaan."},
+  {"q": "An ___ is a person who is paid by a company to work for it.", "o": ["employee", "employer", "emotion", "empire"], "a": 0, "e": "Employee = karyawan, sedangkan employer = pemberi kerja/pengusaha."},
+  {"q": "I have a terrible ___; my head hurts all day.", "o": ["heartbeat", "handshake", "headache", "harvest"], "a": 2, "e": "Headache = sakit kepala."},
+  {"q": "The doctor gave him a ___ for the antibiotics.", "o": ["protection", "description", "production", "prescription"], "a": 3, "e": "Prescription = resep obat dari dokter."},
+  {"q": "You should get plenty of rest to ___ from the flu.", "o": ["remove", "recover", "refuse", "reduce"], "a": 1, "e": "Recover = sembuh/pulih dari penyakit."},
+  {"q": "What does 'allergic' mean?", "o": ["peka terhadap zat tertentu hingga timbul reaksi", "sangat lapar", "sangat kuat", "bertubuh gemuk"], "a": 0, "e": "Allergic = alergi, yaitu tubuh bereaksi berlebihan terhadap zat tertentu."},
+  {"q": "The nurse took my ___ and said it was normal: 36.8 degrees.", "o": ["training", "tension", "treatment", "temperature"], "a": 3, "e": "Temperature = suhu tubuh. Pengukuran 36,8 derajat menunjukkan kondisi normal."},
+  {"q": "A person who is in good ___ eats well, exercises, and rarely gets sick.", "o": ["death", "wealth", "health", "stealth"], "a": 2, "e": "Health = kesehatan. 'In good health' berarti sehat."},
+  {"q": "The shirt was too expensive, so I waited until it went on ___.", "o": ["sell", "seal", "sale", "sail"], "a": 2, "e": "On sale = sedang diobral/diskon. Sail = berlayar, seal = segel."},
+  {"q": "Please keep your ___ in case you want to return the product.", "o": ["reception", "receipt", "reaction", "recipe"], "a": 1, "e": "Receipt = struk atau bukti pembelian, yang diperlukan saat mengembalikan barang."},
+  {"q": "What does 'discount' mean?", "o": ["toko besar", "harga naik", "kartu kredit", "potongan harga"], "a": 3, "e": "Discount = potongan harga."},
+  {"q": "I'd like to ___ this jacket for a larger size. It's too tight.", "o": ["exchange", "expand", "explain", "expect"], "a": 0, "e": "Exchange = menukar barang, dalam hal ini dengan ukuran yang lebih besar."},
+  {"q": "The store has a lot of ___ at the end of the year, so prices are lower.", "o": ["passengers", "patients", "promotions", "pressures"], "a": 2, "e": "Promotions = promosi/penawaran khusus yang menurunkan harga."},
+  {"q": "You can pay by cash or by credit ___.", "o": ["cart", "card", "case", "cord"], "a": 1, "e": "Credit card = kartu kredit. Cart = keranjang dorong."},
+  {"q": "Passengers must show their ___ at the airport before they board the plane.", "o": ["passport", "payroll", "platform", "pastry"], "a": 0, "e": "Passport = paspor, dokumen wajib untuk perjalanan antarnegara."},
+  {"q": "Our flight was ___ because of the heavy fog, so we arrived two hours late.", "o": ["deleted", "defended", "decided", "delayed"], "a": 3, "e": "Delayed = tertunda, sehingga tiba terlambat."},
+  {"q": "What does 'luggage' mean?", "o": ["petugas hotel", "barang bawaan perjalanan", "peta kota", "tiket pesawat"], "a": 1, "e": "Luggage = bagasi atau barang bawaan seperti koper dan tas."},
+  {"q": "We booked a hotel ___ for three nights in Yogyakarta.", "o": ["relation", "resolution", "reputation", "reservation"], "a": 3, "e": "Reservation = pemesanan (booking) kamar hotel."},
+  {"q": "A ___ ticket allows you to travel to a place and come back.", "o": ["round-trip", "one-time", "short-cut", "half-day"], "a": 0, "e": "Round-trip = tiket pulang-pergi."},
+  {"q": "We asked a local person for ___ because we were lost.", "o": ["decisions", "discussions", "directions", "deductions"], "a": 2, "e": "Directions = petunjuk arah. 'Ask for directions' = bertanya arah."},
+  {"q": "Which word is closest in meaning to 'begin'?", "o": ["finish", "stop", "start", "continue"], "a": 2, "e": "'Begin' bersinonim dengan 'start' (memulai)."},
+  {"q": "Which word is closest in meaning to 'huge'?", "o": ["narrow", "tiny", "common", "enormous"], "a": 3, "e": "'Huge' = sangat besar, bersinonim dengan 'enormous'. 'Tiny' = sangat kecil."},
+  {"q": "Which word is the opposite of 'ancient'?", "o": ["old", "modern", "historic", "broken"], "a": 1, "e": "'Ancient' = kuno, antonimnya 'modern' (modern)."},
+  {"q": "Which word is closest in meaning to 'purchase'?", "o": ["buy", "borrow", "return", "sell"], "a": 0, "e": "'Purchase' = membeli, bersinonim dengan 'buy'."},
+  {"q": "Which word is the opposite of 'generous'?", "o": ["kind", "wealthy", "selfish", "friendly"], "a": 2, "e": "'Generous' = dermawan, antonimnya 'selfish' (egois/pelit)."},
+  {"q": "Which word is closest in meaning to 'rapid'?", "o": ["fast", "slow", "brief", "quiet"], "a": 0, "e": "'Rapid' = cepat, bersinonim dengan 'fast'."},
+  {"q": "Which word is the opposite of 'permit'?", "o": ["allow", "forbid", "accept", "offer"], "a": 1, "e": "'Permit' = mengizinkan, antonimnya 'forbid' = melarang."}
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "toefl-written-2",
+ "title": "TOEFL ITP: Written Expression lanjutan",
+ "category": "toefl",
+ "desc": "Latihan Written Expression: temukan bagian yang salah pada subject-verb agreement, tenses, word form, articles, preposition, parallelism, pronoun, dan redundancy.",
+ "minutes": 50,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Subject-verb agreement",
+   0
+  ],
+  [
+   "Tenses",
+   6
+  ],
+  [
+   "Word form (adjective vs adverb)",
+   12
+  ],
+  [
+   "Articles dan plural",
+   17
+  ],
+  [
+   "Preposition",
+   22
+  ],
+  [
+   "Parallelism",
+   27
+  ],
+  [
+   "Pronoun reference",
+   32
+  ],
+  [
+   "Redundancy",
+   37
+  ]
+ ],
+ "questions": [
+  {"q": "Which part is incorrect?\nThe (A) number of applicants (B) for the scholarship (C) have increased (D) sharply this year.", "o": ["(B) for the scholarship", "(D) sharply this year", "(C) have increased", "(A) number of applicants"], "a": 2, "e": "'The number of' diikuti verb tunggal, jadi 'has increased'. Beda dengan 'a number of' yang diikuti verb jamak."},
+  {"q": "Which part is incorrect?\nNeither the teacher (A) nor (B) the students (C) was (D) aware of the change.", "o": ["(C) was", "(D) aware of the change", "(B) the students", "(A) nor"], "a": 0, "e": "Pada 'neither ... nor', verb mengikuti subjek terdekat. 'The students' jamak, maka 'were'."},
+  {"q": "Which part is incorrect?\nA variety of (A) birds (B) is (C) found in (D) the wetlands of Kalimantan.", "o": ["(D) the wetlands of Kalimantan", "(C) found in", "(A) birds", "(B) is"], "a": 3, "e": "'A variety of' + noun jamak berfungsi seperti 'many', sehingga verb jamak: 'are found'."},
+  {"q": "Which part is incorrect?\nEveryone in the (A) two classes (B) have (C) completed (D) the survey.", "o": ["(C) completed", "(B) have", "(D) the survey", "(A) two classes"], "a": 1, "e": "'Everyone' adalah pronoun tunggal, jadi verbnya 'has completed'."},
+  {"q": "Which part is incorrect?\nThe books that (A) I borrowed (B) from the library (C) is (D) due tomorrow.", "o": ["(C) is", "(D) due tomorrow", "(B) from the library", "(A) I borrowed"], "a": 0, "e": "Subjek sebenarnya 'The books' (jamak), maka 'are due'. Klausa relatif tidak mengubah subjek utama."},
+  {"q": "Which part is incorrect?\nMathematics (A) are (B) a subject that (C) many students (D) find difficult.", "o": ["(D) find difficult", "(C) many students", "(B) a subject that", "(A) are"], "a": 3, "e": "Nama bidang ilmu berakhiran -ics seperti mathematics diperlakukan tunggal: 'Mathematics is'."},
+  {"q": "Which part is incorrect?\nBy the time the rescue team (A) arrived, the climbers (B) already (C) waited (D) for two days.", "o": ["(D) for two days", "(C) waited", "(B) already", "(A) arrived"], "a": 1, "e": "Tindakan menunggu terjadi sebelum tim tiba dan berlangsung dua hari, sehingga perlu past perfect (continuous): 'had waited / had been waiting'."},
+  {"q": "Which part is incorrect?\nDr. Hasan (A) has taught (B) at this university (C) since (D) ten years.", "o": ["(D) ten years", "(B) at this university", "(C) since", "(A) has taught"], "a": 2, "e": "Untuk rentang waktu (ten years) dipakai 'for', bukan 'since'. 'Since' dipakai dengan titik awal waktu, misalnya 'since 2014'."},
+  {"q": "Which part is incorrect?\nIf the weather (A) will be (B) good tomorrow, we (C) will hold (D) the ceremony outside.", "o": ["(C) will hold", "(D) the ceremony outside", "(B) good tomorrow", "(A) will be"], "a": 3, "e": "Klausa if pada first conditional memakai simple present: 'If the weather is good'. 'Will' hanya di klausa utama."},
+  {"q": "Which part is incorrect?\nThe earthquake (A) occurs (B) at midnight, and (C) most residents (D) were asleep.", "o": ["(C) most residents", "(A) occurs", "(B) at midnight", "(D) were asleep"], "a": 1, "e": "Peristiwa lampau yang sudah selesai memakai simple past: 'occurred', sejajar dengan 'were asleep'."},
+  {"q": "Which part is incorrect?\nYesterday, the committee (A) has announced (B) the winners (C) of the (D) essay contest.", "o": ["(A) has announced", "(C) of the", "(D) essay contest", "(B) the winners"], "a": 0, "e": "Keterangan waktu lampau 'yesterday' memerlukan simple past: 'announced', bukan present perfect."},
+  {"q": "Which part is incorrect?\nI (A) am knowing (B) the director (C) personally, so I (D) can introduce you.", "o": ["(B) the director", "(D) can introduce you", "(A) am knowing", "(C) personally"], "a": 2, "e": "'Know' adalah stative verb dan tidak dipakai dalam bentuk continuous. Yang benar: 'I know the director'."},
+  {"q": "Which part is incorrect?\nThe new engine runs (A) remarkably (B) quiet (C) compared with (D) the old one.", "o": ["(D) the old one", "(C) compared with", "(B) quiet", "(A) remarkably"], "a": 2, "e": "Kata 'runs' diterangkan oleh adverb, sehingga 'quietly'. Adjective tidak dipakai untuk menerangkan verb."},
+  {"q": "Which part is incorrect?\nShe was (A) extreme (B) disappointed (C) by the (D) results.", "o": ["(B) disappointed", "(C) by the", "(D) results", "(A) extreme"], "a": 3, "e": "Adjective 'disappointed' diterangkan oleh adverb: 'extremely disappointed'."},
+  {"q": "Which part is incorrect?\nThe lecture was (A) surprisingly (B) interesting, and the students listened (C) attentive (D) throughout.", "o": ["(D) throughout", "(C) attentive", "(A) surprisingly", "(B) interesting"], "a": 1, "e": "'Listened' adalah verb, jadi perlu adverb 'attentively'."},
+  {"q": "Which part is incorrect?\nThe (A) economic (B) of the region (C) depends on (D) agriculture and tourism.", "o": ["(A) economic", "(D) agriculture and tourism", "(B) of the region", "(C) depends on"], "a": 0, "e": "Setelah 'The' dan sebelum 'of' dibutuhkan noun: 'The economy of the region'. 'Economic' adalah adjective."},
+  {"q": "Which part is incorrect?\nThe patient is (A) recovering (B) steady and (C) should leave (D) the hospital soon.", "o": ["(D) the hospital soon", "(C) should leave", "(B) steady", "(A) recovering"], "a": 2, "e": "'Recovering' adalah verb, maka diterangkan oleh adverb: 'steadily'."},
+  {"q": "Which part is incorrect?\n(A) The honesty is (B) an important (C) quality (D) in a leader.", "o": ["(A) The honesty is", "(B) an important", "(D) in a leader", "(C) quality"], "a": 0, "e": "Noun abstrak yang bermakna umum tidak memakai 'the': 'Honesty is an important quality'."},
+  {"q": "Which part is incorrect?\nShe gave me (A) a (B) useful advice (C) about writing (D) a thesis.", "o": ["(C) about writing", "(A) a", "(D) a thesis", "(B) useful advice"], "a": 1, "e": "'Advice' tidak dapat dihitung sehingga tidak didahului 'a'. Yang benar 'some useful advice' atau 'useful advice'."},
+  {"q": "Which part is incorrect?\nThe professor assigned (A) several (B) article (C) for the students (D) to read.", "o": ["(D) to read", "(A) several", "(C) for the students", "(B) article"], "a": 3, "e": "'Several' diikuti noun jamak: 'articles'."},
+  {"q": "Which part is incorrect?\nHe is (A) an university (B) professor who has (C) written (D) several books.", "o": ["(D) several books", "(A) an university", "(C) written", "(B) professor who has"], "a": 1, "e": "'University' diawali bunyi konsonan /y/, jadi memakai 'a', bukan 'an'."},
+  {"q": "Which part is incorrect?\nThe company bought (A) two (B) new (C) equipments (D) for the laboratory.", "o": ["(B) new", "(A) two", "(D) for the laboratory", "(C) equipments"], "a": 3, "e": "'Equipment' tidak dapat dihitung dan tidak berbentuk jamak. Gunakan 'pieces of equipment'."},
+  {"q": "Which part is incorrect?\nShe is (A) responsible (B) of (C) organizing (D) the annual festival.", "o": ["(B) of", "(C) organizing", "(A) responsible", "(D) the annual festival"], "a": 0, "e": "Kolokasi yang benar adalah 'responsible for', bukan 'responsible of'."},
+  {"q": "Which part is incorrect?\nThe students were (A) very (B) interested (C) at (D) the new experiment.", "o": ["(B) interested", "(D) the new experiment", "(C) at", "(A) very"], "a": 2, "e": "'Interested' berpasangan dengan 'in': 'interested in'."},
+  {"q": "Which part is incorrect?\nWe arrived (A) to the airport (B) just before (C) the flight (D) was announced.", "o": ["(B) just before", "(D) was announced", "(A) to the airport", "(C) the flight"], "a": 2, "e": "Verb 'arrive' memakai 'at' untuk tempat tertentu seperti bandara: 'arrived at the airport'."},
+  {"q": "Which part is incorrect?\nThe workshop starts (A) in 9 a.m. (B) and (C) ends (D) at noon.", "o": ["(A) in 9 a.m.", "(C) ends", "(D) at noon", "(B) and"], "a": 0, "e": "Waktu jam tertentu memakai 'at': 'at 9 a.m.'."},
+  {"q": "Which part is incorrect?\nShe prefers tea (A) than (B) coffee (C) in the (D) morning.", "o": ["(C) in the", "(D) morning", "(B) coffee", "(A) than"], "a": 3, "e": "'Prefer' berpasangan dengan 'to': 'prefers tea to coffee'. 'Than' dipakai pada comparative."},
+  {"q": "Which part is incorrect?\nThe new phone is (A) lightweight, (B) affordable, and (C) with a long (D) battery life.", "o": ["(A) lightweight", "(C) with a long", "(B) affordable", "(D) battery life"], "a": 1, "e": "Daftar harus sejajar. 'Lightweight' dan 'affordable' adjective, jadi item ketiga juga adjective, misalnya 'long-lasting'."},
+  {"q": "Which part is incorrect?\nThe program aims (A) to improve (B) literacy, (C) reduce poverty, and (D) promoting health.", "o": ["(D) promoting health", "(A) to improve", "(C) reduce poverty", "(B) literacy"], "a": 0, "e": "Daftar infinitif harus sejajar: 'to improve, (to) reduce, and (to) promote'."},
+  {"q": "Which part is incorrect?\nShe enjoys (A) hiking, (B) to swim, and (C) reading (D) in her free time.", "o": ["(A) hiking", "(B) to swim", "(C) reading", "(D) in her free time"], "a": 1, "e": "'Enjoy' diikuti gerund. Item daftar sejajar: 'hiking, swimming, and reading'."},
+  {"q": "Which part is incorrect?\nThe manager is known (A) for his (B) intelligence, (C) kindness, and (D) he is honest.", "o": ["(C) kindness", "(B) intelligence", "(A) for his", "(D) he is honest"], "a": 3, "e": "Daftar noun: 'intelligence, kindness, and honesty'. Klausa 'he is honest' tidak sejajar."},
+  {"q": "Which part is incorrect?\nStudents can (A) either (B) take the course in person (C) and (D) online.", "o": ["(B) take the course in person", "(D) online", "(C) and", "(A) either"], "a": 2, "e": "Pasangan baku adalah 'either ... or', bukan 'either ... and'."},
+  {"q": "Which part is incorrect?\nThe prize was shared (A) between (B) Dewi (C) and (D) I last year.", "o": ["(C) and", "(D) I", "(B) Dewi", "(A) between"], "a": 1, "e": "Setelah preposisi 'between' dipakai object pronoun: 'between Dewi and me'."},
+  {"q": "Which part is incorrect?\nHe (A) taught (B) hisself (C) to play (D) the guitar.", "o": ["(D) the guitar", "(C) to play", "(B) hisself", "(A) taught"], "a": 2, "e": "Bentuk reflexive baku adalah 'himself'. 'Hisself' tidak baku."},
+  {"q": "Which part is incorrect?\nThe researchers published (A) its (B) findings (C) in a (D) leading journal.", "o": ["(C) in a", "(D) leading journal", "(B) findings", "(A) its"], "a": 3, "e": "'The researchers' jamak, maka possessive-nya 'their', bukan 'its'."},
+  {"q": "Which part is incorrect?\nThe (A) prices of (B) goods in the city are (C) higher than (D) that in the village.", "o": ["(D) that in the village", "(C) higher than", "(A) prices of", "(B) goods in the city"], "a": 0, "e": "'Prices' jamak, jadi pronoun pengganti adalah 'those': 'higher than those in the village'."},
+  {"q": "Which part is incorrect?\nThe woman (A) whom (B) won the (C) prize (D) is my neighbor.", "o": ["(C) prize", "(B) won the", "(D) is my neighbor", "(A) whom"], "a": 3, "e": "Pronoun relatif di sini menjadi subjek 'won', jadi memakai 'who', bukan 'whom'."},
+  {"q": "Which part is incorrect?\nThe students were asked to (A) return (B) back (C) the books (D) to the library.", "o": ["(B) back", "(C) the books", "(D) to the library", "(A) return"], "a": 0, "e": "'Return' sudah berarti 'kembali', sehingga 'back' berlebihan."},
+  {"q": "Which part is incorrect?\nThe (A) reason (B) the road closed (C) was because (D) of flooding.", "o": ["(A) reason", "(C) was because", "(D) of flooding", "(B) the road closed"], "a": 1, "e": "'Reason' dan 'because' bermakna sama. Yang baku: 'The reason ... was flooding' atau 'was that ...'."},
+  {"q": "Which part is incorrect?\nThis laptop is (A) much (B) more superior (C) to that (D) one.", "o": ["(C) to that", "(A) much", "(B) more superior", "(D) one"], "a": 2, "e": "'Superior' sudah berarti lebih unggul, jadi tidak diberi 'more'. Yang benar 'much superior to'."},
+  {"q": "Which part is incorrect?\nThe speaker (A) repeated (B) the instructions (C) again (D) for the audience.", "o": ["(A) repeated", "(B) the instructions", "(C) again", "(D) for the audience"], "a": 2, "e": "'Repeat' sudah berarti mengulang sehingga 'again' berlebihan."},
+  {"q": "Which part is incorrect?\nThe scientists (A) collaborated (B) together (C) on (D) the project.", "o": ["(C) on", "(B) together", "(A) collaborated", "(D) the project"], "a": 1, "e": "'Collaborate' sudah mengandung makna 'bersama-sama', jadi 'together' mubazir."}
+ ]
+}

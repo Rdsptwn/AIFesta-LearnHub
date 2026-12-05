@@ -223,6 +223,44 @@ export const TUTORIALS = [
 <p><a class="btn primary" href="#/cv">Buat CV sekarang</a></p>`
   },
   {
+    slug: 'toefl-peta', group: 'Bahasa', title: 'Peta belajar TOEFL dari nol',
+    desc: 'Urutan belajar dari dasar sampai siap tes, dan paket mana yang dikerjakan dulu.',
+    body: `
+<p>TOEFL bukan cuma hafalan. Ada tiga hal yang dilatih: tata bahasa, kosakata, dan membaca cepat. Kerjakan berurutan supaya tidak kewalahan.</p>
+<h2>Jalur 1: Dasar bahasa Inggris</h2>
+<p>Untuk yang masih sering ragu soal <i>to be</i>, tense, dan artikel. Kerjakan <a href="#/latihan/toefl">TOEFL Dasar: Grammar 1, Grammar 2, dan Kosakata sehari-hari</a>. Targetnya benar 80% sebelum lanjut.</p>
+<h2>Jalur 2: TOEFL ITP</h2>
+<p>ITP adalah tes kertas yang dipakai banyak kampus dan lembaga di Indonesia. Isinya tiga bagian:</p>
+<ul><li><b>Listening</b> (50 soal): percakapan pendek, percakapan panjang, lalu talk satu orang.</li><li><b>Structure and Written Expression</b> (40 soal): melengkapi kalimat dan mencari bagian yang salah.</li><li><b>Reading</b> (50 soal): bacaan akademik.</li></ul>
+<p>Mulai dari Structure dan Written Expression karena paling bisa dilatih lewat aturan. Lalu Reading. Listening butuh audio dan belum ada di situs ini, jadi latih lewat rekaman bahasa Inggris sendiri.</p>
+<h2>Jalur 3: Kosakata akademik</h2>
+<p>Kosakata dibaca dari konteks. Kerjakan paket kosakata akademik selang-seling dengan Reading, jangan sekaligus.</p>
+<h2>Rencana 4 minggu</h2>
+<div class="table-scroll"><table><thead><tr><th>Minggu</th><th>Kerjakan</th></tr></thead><tbody>
+<tr><td>1</td><td>Grammar 1 dan 2, Kosakata sehari-hari</td></tr>
+<tr><td>2</td><td>Structure dan Structure lanjutan</td></tr>
+<tr><td>3</td><td>Written Expression dan Written Expression lanjutan</td></tr>
+<tr><td>4</td><td>Reading akademik 1 dan 2, Kosakata akademik 1 dan 2</td></tr>
+</tbody></table></div>
+<p>Tiap selesai satu paket, baca pembahasan soal yang salah dan catat aturannya. Ulangi paket itu 3 hari kemudian.</p>
+<p><a class="btn primary" href="#/latihan/toefl">Mulai latihan TOEFL</a></p>`
+  },
+  {
+    slug: 'toefl-ibt', group: 'Bahasa', title: 'TOEFL iBT: bedanya dan cara daftar',
+    desc: 'Beda iBT dengan ITP, perubahan format Januari 2026, dan hal yang perlu disiapkan saat mendaftar.',
+    body: `
+<h2>iBT dan ITP beda</h2>
+<ul><li><b>iBT</b> (Internet-based Test) dilaksanakan resmi oleh ETS di pusat tes. Dipakai untuk daftar kuliah dan beasiswa luar negeri.</li><li><b>ITP</b> (Institutional Testing Program) diselenggarakan institusi, biasanya kampus, dan hasilnya umumnya berlaku untuk keperluan institusi itu.</li></ul>
+<p>Cek dulu ke kampus atau pemberi beasiswa mana yang mereka terima.</p>
+<h2>Perubahan iBT mulai 21 Januari 2026</h2>
+<ul><li>Format baru berlaku di seluruh dunia mulai 21 Januari 2026.</li><li>Tes memakai teknologi adaptif yang menyesuaikan tingkat kemampuanmu saat mengerjakan.</li><li>Topiknya lebih modern, misalnya cuplikan majalah dan situs, serta percakapan sehari-hari di kampus.</li><li>Skor memakai skala 1 sampai 6 yang selaras dengan CEFR. ETS menyebut hasil yang sebanding dengan skala 0 sampai 120 tetap disediakan selama dua tahun.</li></ul>
+<p>Detail jenis soal per bagian dan lama tes bisa berubah, jadi lihat halaman resmi ETS sebelum belajar dari buku lama. Banyak buku persiapan dari 2009 sampai 2014 masih berguna untuk melatih dasar, tetapi bentuk soalnya bukan format iBT yang sekarang.</p>
+<h2>Saat mendaftar</h2>
+<ul><li>Nama di profil harus sama persis dengan nama di dokumen identitas yang dibawa ke tempat tes.</li><li>Daftar jauh hari supaya dapat jadwal dan lokasi yang kamu mau. Panduan resmi lama menyarankan sekitar empat bulan sebelumnya.</li><li>Siapkan data penerima skor (kampus tujuan) dan cara pembayaran sebelum mulai mengisi.</li><li>Jangan klik tombol pembayaran dua kali.</li></ul>
+<p>Panduan pendaftaran yang kami pakai sebagai acuan terbit tahun 2007, jadi langkah dan biayanya mungkin sudah berbeda. Daftar dan cek biaya hanya lewat situs resmi ETS.</p>
+<p><a class="btn" href="#/tutorial/toefl-peta">Peta belajar</a> <a class="btn primary" href="#/latihan/toefl">Latihan TOEFL</a></p>`
+  },
+  {
     slug: 'toefl', group: 'Bahasa', title: 'Strategi TOEFL ITP',
     desc: 'Format tes dan cara menghadapi tiap bagian.',
     body: `

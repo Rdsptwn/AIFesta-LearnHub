@@ -1,0 +1,89 @@
+{
+ "id": "toefl-dasar-1",
+ "title": "TOEFL Dasar: Grammar 1 (to be, tenses, artikel)",
+ "category": "toefl",
+ "desc": "Latihan dasar grammar TOEFL: to be, tenses sederhana, artikel, plural, pronoun, preposition, dan bentuk pertanyaan.",
+ "minutes": 54,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "To be",
+   0
+  ],
+  [
+   "Simple present, past, dan future",
+   6
+  ],
+  [
+   "Present continuous",
+   14
+  ],
+  [
+   "Articles a, an, the",
+   19
+  ],
+  [
+   "Plural dan countable/uncountable",
+   24
+  ],
+  [
+   "Pronoun",
+   29
+  ],
+  [
+   "Preposition of time dan place",
+   34
+  ],
+  [
+   "Bentuk pertanyaan",
+   40
+  ]
+ ],
+ "questions": [
+  {"q": "My neighbors ___ very friendly to everyone on our street.", "o": ["am", "are", "be", "is"], "a": 1, "e": "Subjek 'My neighbors' jamak, jadi memakai 'are'. 'Is' hanya untuk tunggal."},
+  {"q": "I ___ not ready for the quiz this morning.", "o": ["is", "are", "am", "were"], "a": 2, "e": "Subjek 'I' berpasangan dengan 'am' pada present tense."},
+  {"q": "The documents ___ on the desk when I left the office yesterday.", "o": ["are", "was", "is", "were"], "a": 3, "e": "Kata 'yesterday' menunjukkan masa lampau dan 'documents' jamak, sehingga dipakai 'were'."},
+  {"q": "There ___ three empty chairs in the waiting room.", "o": ["are", "be", "is", "was"], "a": 0, "e": "Pada 'There + to be', verba mengikuti kata benda sesudahnya. 'Three empty chairs' jamak, maka 'are'."},
+  {"q": "Neither Rina nor her brothers ___ at home last night.", "o": ["are", "was", "were", "is"], "a": 2, "e": "Pada 'neither...nor', verba menyesuaikan subjek terdekat ('her brothers', jamak). Karena lampau, dipakai 'were'."},
+  {"q": "(A)Both of my parents (B)is (C)teachers at a (D)public school.", "o": ["(B) is", "(C) teachers", "(D) public school", "(A) Both of my parents"], "a": 0, "e": "'Both of my parents' jamak, sehingga verbanya harus 'are', bukan 'is'. Bagian B yang salah."},
+  {"q": "My sister usually ___ to work by bus.", "o": ["gone", "go", "going", "goes"], "a": 3, "e": "Subjek orang ketiga tunggal pada simple present memerlukan verba dengan -s/-es, yaitu 'goes'."},
+  {"q": "Water ___ at 100 degrees Celsius at sea level.", "o": ["boiling", "boils", "boil", "is boiled"], "a": 1, "e": "Fakta ilmiah memakai simple present. Subjek 'water' tunggal, sehingga 'boils'."},
+  {"q": "Last summer, we ___ a small village near the coast.", "o": ["visiting", "visit", "visited", "have visited"], "a": 2, "e": "Keterangan 'Last summer' menandakan simple past, yaitu 'visited'."},
+  {"q": "Did the teacher ___ the exam results yesterday?", "o": ["announce", "announced", "announcing", "announces"], "a": 0, "e": "Setelah 'did', verba kembali ke bentuk dasar tanpa -ed, yaitu 'announce'."},
+  {"q": "Look at those dark clouds. It ___ rain soon.", "o": ["is going", "is going to", "will to", "goes to"], "a": 1, "e": "Prediksi berdasarkan bukti yang terlihat memakai 'be going to', jadi 'is going to'."},
+  {"q": "I promise I ___ you as soon as I arrive at the airport.", "o": ["call to", "calling", "am calling to", "will call"], "a": 3, "e": "Janji dinyatakan dengan 'will + verba dasar', jadi 'will call'."},
+  {"q": "(A)She (B)don't (C)like (D)spicy food.", "o": ["(B) don't", "(D) spicy food", "(C) like", "(A) She"], "a": 0, "e": "Subjek 'She' memerlukan 'doesn't'. 'Don't' dipakai untuk I, you, we, they."},
+  {"q": "(A)Yesterday, the manager (B)sent the report and (C)then (D)asks us to read it.", "o": ["(B) sent the report", "(D) asks us to read it", "(C) then", "(A) Yesterday, the manager"], "a": 1, "e": "Kalimat berada di masa lampau ('Yesterday', 'sent'), sehingga 'asks' harus 'asked'."},
+  {"q": "Please be quiet. The baby ___ right now.", "o": ["sleep", "sleeps", "is sleeping", "has slept"], "a": 2, "e": "'Right now' menandakan kegiatan yang sedang berlangsung, sehingga memakai present continuous 'is sleeping'."},
+  {"q": "Look! The students ___ in the garden.", "o": ["play", "is playing", "plays", "are playing"], "a": 3, "e": "Subjek jamak 'students' dengan kegiatan yang sedang terjadi memerlukan 'are playing'."},
+  {"q": "I ___ for a new apartment this month because my lease ends soon.", "o": ["looks", "am looking", "look", "am look"], "a": 1, "e": "Present continuous dapat dipakai untuk kegiatan sementara pada periode sekarang, yaitu 'am looking'."},
+  {"q": "Which sentence is correct?", "o": ["He is not working today.", "He does not working today.", "He is not work today.", "He not working today."], "a": 0, "e": "Negatif present continuous: subjek + am/is/are + not + verba-ing."},
+  {"q": "(A)At the moment, my cousin (B)is (C)study (D)for the entrance test.", "o": ["(D) for the entrance test", "(A) At the moment, my cousin", "(C) study", "(B) is"], "a": 2, "e": "Setelah 'is' pada present continuous diperlukan verba-ing, jadi 'study' harus 'studying'."},
+  {"q": "My uncle works as ___ engineer in a large company.", "o": ["a", "the", "each", "an"], "a": 3, "e": "'Engineer' diawali bunyi vokal, sehingga memakai 'an'. Pekerjaan disebut dengan artikel tak tentu."},
+  {"q": "She bought a jacket and a scarf. ___ jacket was expensive.", "o": ["Some", "An", "A", "The"], "a": 3, "e": "Jacket sudah disebut sebelumnya, sehingga kini menjadi tertentu dan memakai 'The'."},
+  {"q": "It took me ___ hour to finish the assignment.", "o": ["one of", "an", "the", "a"], "a": 1, "e": "'Hour' diawali huruf h yang tidak dibunyikan, jadi bunyi awalnya vokal dan memakai 'an'."},
+  {"q": "___ sun rises in the east every morning.", "o": ["The", "An", "A", "Some"], "a": 0, "e": "Benda unik seperti matahari memakai 'the'."},
+  {"q": "(A)My brother wants to be (B)an (C)university (D)professor.", "o": ["(D) professor", "(C) university", "(B) an", "(A) My brother wants"], "a": 2, "e": "'University' diawali bunyi /y/ (konsonan), sehingga artikelnya 'a university'. Maka 'an' pada B salah."},
+  {"q": "The farmer sold five ___ at the market.", "o": ["sheepes", "sheeps", "a sheep", "sheep"], "a": 3, "e": "'Sheep' adalah bentuk jamak tak beraturan; bentuk tunggal dan jamaknya sama."},
+  {"q": "We need some ___ to write this report.", "o": ["informations", "information", "an information", "many informations"], "a": 1, "e": "'Information' tidak dapat dihitung (uncountable), tidak berbentuk jamak dan tidak memakai 'a/an'."},
+  {"q": "How ___ money did you spend on books this semester?", "o": ["much", "many", "a number of", "few"], "a": 0, "e": "Money tak dapat dihitung, sehingga memakai 'much' dalam pertanyaan, bukan 'many'."},
+  {"q": "There are only a ___ seats left in the theater.", "o": ["amount of", "little", "few", "much"], "a": 2, "e": "'Seats' dapat dihitung dan jamak, sehingga memakai 'a few', bukan 'a little'."},
+  {"q": "(A)The children (B)played with (C)their toys until (D)the babys fell asleep.", "o": ["(D) the babys", "(C) their toys", "(A) The children", "(B) played with"], "a": 0, "e": "Jamak dari 'baby' (konsonan + y) adalah 'babies'. 'Babys' salah."},
+  {"q": "My friend and ___ went to the library after class.", "o": ["me", "I", "mine", "myself"], "a": 1, "e": "'My friend and ___' berfungsi sebagai subjek, jadi memakai pronoun subjek 'I'."},
+  {"q": "The teacher gave ___ a new assignment.", "o": ["ourselves", "our", "we", "us"], "a": 3, "e": "Setelah verba 'gave' diperlukan pronoun objek, yaitu 'us'."},
+  {"q": "This book is not mine. Is it ___?", "o": ["yourself", "you", "yours", "your"], "a": 2, "e": "'Yours' adalah possessive pronoun yang berdiri sendiri tanpa kata benda sesudahnya."},
+  {"q": "The girl hurt ___ while she was climbing the tree.", "o": ["hers", "herself", "she", "her"], "a": 1, "e": "Subjek dan objek orang yang sama memerlukan reflexive pronoun, yaitu 'herself'."},
+  {"q": "(A)Maria forgot (B)she's umbrella, so (C)her sister lent (D)her one.", "o": ["(A) Maria forgot", "(D) her one", "(C) her sister lent", "(B) she's"], "a": 3, "e": "Sebelum kata benda ('umbrella') diperlukan possessive adjective 'her', bukan 'she's' (she is)."},
+  {"q": "The meeting starts ___ 9 o'clock tomorrow.", "o": ["by the", "in", "at", "on"], "a": 2, "e": "Waktu yang tepat (jam) memakai 'at'."},
+  {"q": "My birthday is ___ the fifth of March.", "o": ["on", "at", "in", "during"], "a": 0, "e": "Tanggal atau hari tertentu memakai 'on'."},
+  {"q": "They moved to this city ___ 2019.", "o": ["at", "in", "for", "on"], "a": 1, "e": "Tahun, bulan, dan musim memakai 'in'."},
+  {"q": "The keys are ___ the table, next to the lamp.", "o": ["in", "between of", "on", "at"], "a": 2, "e": "Benda yang berada pada permukaan memakai 'on'."},
+  {"q": "She has lived in Surabaya ___ five years.", "o": ["since", "during", "at", "for"], "a": 3, "e": "'For' diikuti lama waktu (five years), sedangkan 'since' diikuti titik awal."},
+  {"q": "(A)I usually (B)get up (C)in 5 a.m. and (D)take a walk.", "o": ["(C) in 5 a.m.", "(D) take a walk", "(A) I usually", "(B) get up"], "a": 0, "e": "Jam tertentu memakai 'at', jadi 'at 5 a.m.' dan bukan 'in 5 a.m.'."},
+  {"q": "___ do you usually have lunch?", "o": ["Where did you", "Where", "Where does", "Where are"], "a": 1, "e": "Dalam pertanyaan dengan 'do you', kata tanya ('Where') berdiri sendiri sebelum 'do'."},
+  {"q": "___ your brother play football every weekend?", "o": ["Does", "Are", "Do", "Is"], "a": 0, "e": "Subjek 'your brother' orang ketiga tunggal, sehingga auxiliary 'Does' dan verba 'play' bentuk dasar."},
+  {"q": "What time ___ the train leave yesterday?", "o": ["was", "do", "did", "does"], "a": 2, "e": "'Yesterday' menandakan lampau, sehingga memakai 'did' + verba dasar."},
+  {"q": "Who ___ the window in the classroom?", "o": ["does break", "was break", "did break", "broke"], "a": 3, "e": "Kata tanya 'who' sebagai subjek tidak memerlukan auxiliary: 'Who broke...?'."},
+  {"q": "(A)How many (B)students (C)does (D)attend the course this semester?", "o": ["(D) attend", "(B) students", "(C) does", "(A) How many"], "a": 2, "e": "'How many students' jamak, sehingga auxiliary yang benar adalah 'do', bukan 'does'."}
+ ]
+}

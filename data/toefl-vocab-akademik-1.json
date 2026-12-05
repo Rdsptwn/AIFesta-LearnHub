@@ -1,0 +1,84 @@
+{
+ "id": "toefl-vocab-akademik-1",
+ "title": "TOEFL: Kosakata akademik 1",
+ "category": "toefl",
+ "desc": "Latihan kosakata akademik umum dalam konteks kalimat: riset, tren, sebab akibat, pendidikan, lingkungan, ekonomi, argumen, dan kata kerja akademik.",
+ "minutes": 48,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Penelitian dan sains",
+   0
+  ],
+  [
+   "Perubahan dan tren",
+   5
+  ],
+  [
+   "Sebab, akibat, dan hubungan",
+   10
+  ],
+  [
+   "Pendidikan dan belajar",
+   15
+  ],
+  [
+   "Lingkungan",
+   20
+  ],
+  [
+   "Masyarakat dan ekonomi",
+   25
+  ],
+  [
+   "Argumen dan wacana",
+   30
+  ],
+  [
+   "Kata kerja akademik umum",
+   35
+  ]
+ ],
+ "questions": [
+  {"q": "The biologist proposed a ___ that the disease spreads through contaminated water, and then designed tests to check it.", "o": ["subsidy", "hypothesis", "habitat", "curriculum"], "a": 1, "e": "Hypothesis = hipotesis, dugaan awal yang diuji lewat penelitian."},
+  {"q": "The fossils provide strong ___ that the area was once covered by sea.", "o": ["fashion", "appetite", "ceremony", "evidence"], "a": 3, "e": "Evidence = bukti. Fossil menjadi bukti bahwa daerah itu dulu tertutup laut."},
+  {"q": "The survey results ___ that most students prefer online lectures.", "o": ["indicate", "ignore", "invade", "inherit"], "a": 0, "e": "Indicate = menunjukkan. Hasil survei menunjukkan preferensi mahasiswa."},
+  {"q": "Dr. Putri will ___ a series of experiments on soil quality next month.", "o": ["confuse", "conquer", "conduct", "conceal"], "a": 2, "e": "Conduct = melaksanakan (penelitian/percobaan). Kolokasi umum: conduct an experiment/a study."},
+  {"q": "The sample was not ___ to produce reliable results, so the study was repeated with more participants.", "o": ["selective", "solitary", "sensitive", "sufficient"], "a": 3, "e": "Sufficient = cukup. Sampel yang tidak cukup membuat hasil kurang dapat diandalkan."},
+  {"q": "The price of rice tends to ___ throughout the year, rising before holidays and falling afterwards.", "o": ["formulate", "fluctuate", "fascinate", "fertilize"], "a": 1, "e": "Fluctuate = naik turun/berubah-ubah secara tidak tetap."},
+  {"q": "Sales of printed newspapers continue to ___, while online readership grows.", "o": ["deliver", "dedicate", "decline", "define"], "a": 2, "e": "Decline = menurun, kontras dengan 'grows' pada bagian lain kalimat."},
+  {"q": "The city spent a ___ amount of money on the new railway, more than any previous project.", "o": ["substantial", "slender", "superficial", "selfish"], "a": 0, "e": "Substantial = besar/cukup banyak. 'More than any previous project' menunjukkan jumlah yang besar."},
+  {"q": "A new generation of leaders began to ___ after the old government collapsed.", "o": ["emerge", "erase", "exhaust", "execute"], "a": 0, "e": "Emerge = muncul. Pemimpin baru muncul setelah pemerintah lama runtuh."},
+  {"q": "The recovery of the economy was ___ rather than sudden, taking nearly a decade.", "o": ["generous", "gloomy", "gradual", "grateful"], "a": 2, "e": "Gradual = bertahap, sedikit demi sedikit, sesuai dengan 'nearly a decade'."},
+  {"q": "One serious ___ of deforestation is the loss of fertile soil.", "o": ["colleague", "competition", "conference", "consequence"], "a": 3, "e": "Consequence = akibat. Hilangnya tanah subur adalah akibat penggundulan hutan."},
+  {"q": "Many volunteers ___ their time to help clean the river every weekend.", "o": ["constrain", "contribute", "contaminate", "contradict"], "a": 1, "e": "Contribute = menyumbangkan (waktu, tenaga, uang) untuk suatu tujuan."},
+  {"q": "Income is only one ___ that affects a family's health; education and housing also matter.", "o": ["factor", "fragment", "fiction", "feature film"], "a": 0, "e": "Factor = faktor, hal yang ikut memengaruhi suatu hasil."},
+  {"q": "Many English words are ___ from Latin and Greek.", "o": ["detached", "deleted", "derived", "deceived"], "a": 2, "e": "Be derived from = berasal dari. Banyak kata Inggris berasal dari bahasa Latin dan Yunani."},
+  {"q": "Scientists ___ the sudden increase in malaria cases to unusually warm weather.", "o": ["attach", "attribute", "attend", "attempt"], "a": 1, "e": "Attribute X to Y = mengaitkan/menganggap X disebabkan oleh Y."},
+  {"q": "The ___ of the program includes mathematics, history, and computer science.", "o": ["calendar", "cabinet", "currency", "curriculum"], "a": 3, "e": "Curriculum = kurikulum, seluruh mata pelajaran dalam suatu program."},
+  {"q": "Children ___ their first language naturally by listening to the people around them.", "o": ["acquire", "abandon", "admire", "assure"], "a": 0, "e": "Acquire = memperoleh/menguasai (bahasa atau keterampilan) secara bertahap."},
+  {"q": "Teachers use quizzes to ___ how well students understand each lesson.", "o": ["assemble", "assign", "assist", "assess"], "a": 3, "e": "Assess = menilai/mengukur. Kuis dipakai untuk menilai pemahaman siswa."},
+  {"q": "The text was so complicated that many readers could not ___ its main point.", "o": ["compromise", "comprehend", "compensate", "complicate"], "a": 1, "e": "Comprehend = memahami. Teks rumit membuat pembaca sulit memahami gagasan utamanya."},
+  {"q": "Over several years, she managed to ___ a large collection of rare books.", "o": ["accommodate", "accelerate", "accumulate", "accuse"], "a": 2, "e": "Accumulate = mengumpulkan secara bertahap hingga jumlahnya banyak."},
+  {"q": "The wetland is an important ___ for migratory birds, providing them with food and shelter.", "o": ["habitat", "harvest", "hazard sign", "handicap"], "a": 0, "e": "Habitat = tempat hidup alami makhluk hidup."},
+  {"q": "The government wants to ___ water by encouraging people to use it more carefully.", "o": ["consume", "confess", "convict", "conserve"], "a": 3, "e": "Conserve = menghemat/melestarikan. Bertujuan agar sumber daya tidak habis."},
+  {"q": "Solar and wind power are considered ___ energy sources because they will not run out.", "o": ["sociable", "sustainable", "sensational", "suitable"], "a": 1, "e": "Sustainable = berkelanjutan, dapat digunakan terus tanpa menghabiskan sumbernya."},
+  {"q": "Overfishing has begun to ___ fish stocks in the region.", "o": ["delight", "deserve", "deplete", "deposit"], "a": 2, "e": "Deplete = menguras/menghabiskan persediaan sumber daya."},
+  {"q": "Removing even one species can disturb the whole ___, since all living things in it depend on each other.", "o": ["exhibition", "economy", "ecosystem", "elevator"], "a": 2, "e": "Ecosystem = ekosistem, jaringan makhluk hidup dan lingkungannya yang saling bergantung."},
+  {"q": "More young people are moving to ___ areas in search of jobs, so cities are becoming crowded.", "o": ["urban", "tribal", "rural", "remote"], "a": 0, "e": "Urban = perkotaan. Kota menjadi padat karena orang berpindah ke sana; rural = pedesaan (kebalikannya)."},
+  {"q": "The government plans to ___ the sale of tobacco more strictly.", "o": ["recycle", "regulate", "reproduce", "resemble"], "a": 1, "e": "Regulate = mengatur dengan aturan. Penjualan tembakau diatur lebih ketat."},
+  {"q": "Farmers receive a government ___ that lowers the price of fertilizer.", "o": ["sequence", "sculpture", "scholar", "subsidy"], "a": 3, "e": "Subsidy = subsidi, bantuan dana pemerintah untuk menurunkan harga atau biaya."},
+  {"q": "The island has about 2,000 ___, most of whom work in fishing.", "o": ["inhabitants", "instruments", "inspectors", "ingredients"], "a": 0, "e": "Inhabitants = penduduk/penghuni suatu tempat."},
+  {"q": "Fresh water is ___ in the desert, so people must travel long distances to find it.", "o": ["spacious", "scarce", "sincere", "stable"], "a": 1, "e": "Scarce = langka, sulit didapat. Air bersih langka sehingga orang harus menempuh jarak jauh."},
+  {"q": "When the speaker said the budget 'might not be enough', he ___ that the project could fail.", "o": ["improved", "imitated", "implied", "inspired"], "a": 2, "e": "Imply = menyiratkan, menyampaikan makna secara tidak langsung."},
+  {"q": "The teacher wanted to ___ the importance of reading daily, so she repeated it at the end of class.", "o": ["eliminate", "evaporate", "estimate", "emphasize"], "a": 3, "e": "Emphasize = menekankan. Pengulangan di akhir kelas menandakan penekanan."},
+  {"q": "Several scientists ___ a ban on plastic bags and speak about it at public meetings.", "o": ["advocate", "abandon", "allocate", "abolish"], "a": 0, "e": "Advocate = menganjurkan/memperjuangkan suatu gagasan atau kebijakan."},
+  {"q": "The proposal remains ___ because people disagree strongly about whether it is fair.", "o": ["continuous", "controversial", "convenient", "confidential"], "a": 1, "e": "Controversial = kontroversial, menimbulkan perdebatan karena orang berbeda pendapat."},
+  {"q": "The author ___ that some of her ideas were first suggested by earlier researchers.", "o": ["accumulates", "accomplishes", "accelerates", "acknowledges"], "a": 3, "e": "Acknowledge = mengakui (kontribusi atau fakta). Penulis mengakui gagasan awal berasal dari peneliti lain."},
+  {"q": "Applicants must ___ a permit before they can start building.", "o": ["oppose", "offend", "obtain", "occupy"], "a": 2, "e": "Obtain = memperoleh, mendapatkan (izin, dokumen, informasi)."},
+  {"q": "The museum will ___ the number of visitors on weekends to protect the fragile exhibits.", "o": ["restrict", "reward", "reflect", "restore"], "a": 0, "e": "Restrict = membatasi. Jumlah pengunjung dibatasi untuk melindungi benda pameran."},
+  {"q": "The two students agreed to ___ a joint research project on climate and farming.", "o": ["undergo", "undermine", "undertake", "underline"], "a": 2, "e": "Undertake = memulai dan melaksanakan suatu tugas atau proyek."},
+  {"q": "It is often hard to ___ between the twin brothers because they look so similar.", "o": ["distribute", "disturb", "disappear", "distinguish"], "a": 3, "e": "Distinguish between = membedakan antara dua hal atau orang."},
+  {"q": "Different historians ___ the same event in different ways, depending on their sources.", "o": ["introduce", "interpret", "invest", "interrupt"], "a": 1, "e": "Interpret = menafsirkan. Sejarawan bisa menafsirkan peristiwa yang sama secara berbeda."}
+ ]
+}

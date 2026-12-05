@@ -1,0 +1,88 @@
+{
+ "id": "toefl-structure-2",
+ "title": "TOEFL ITP: Structure lanjutan",
+ "category": "toefl",
+ "desc": "Latihan Structure tingkat lanjut: inversi, paralelisme, connector, reduced clause, passive, comparative, dan subjunctive.",
+ "minutes": 53,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Subject dan verb wajib ada",
+   0
+  ],
+  [
+   "Inversi (not only, never, hardly)",
+   6
+  ],
+  [
+   "Parallel structure",
+   12
+  ],
+  [
+   "Clause dan connector",
+   18
+  ],
+  [
+   "Reduced clause dan participle phrase",
+   25
+  ],
+  [
+   "Passive",
+   31
+  ],
+  [
+   "Comparatives",
+   35
+  ],
+  [
+   "Subjunctive",
+   39
+  ]
+ ],
+ "questions": [
+  {"q": "Researchers at the institute ___ a new method for purifying seawater.", "o": ["which developed", "developing", "to develop", "have developed"], "a": 3, "e": "Kalimat butuh predikat utama. 'Have developed' adalah verb berbentuk finite; opsi lain tidak membentuk predikat yang lengkap."},
+  {"q": "___ in the Arctic Circle must adapt to extreme cold.", "o": ["Anyone living", "Anyone who live", "Being anyone", "Those lived"], "a": 0, "e": "Subjek 'Anyone' dengan reduced clause 'living in...' lalu predikat 'must adapt'. 'Anyone who live' salah karena who + verb tunggal harus 'lives'."},
+  {"q": "The new library, ___ was funded by local donors, opens next month.", "o": ["that", "and it", "which", "it"], "a": 2, "e": "Anak kalimat non-restriktif setelah koma memakai 'which' sebagai subjek. 'That' tidak dipakai setelah koma, dan 'it' membuat dua subjek."},
+  {"q": "Among the findings ___ a surprising link between sleep and memory.", "o": ["to be", "was", "that was", "being"], "a": 1, "e": "Pada inversi, verb 'was' mendahului subjek 'a surprising link'. 'Being' dan 'to be' bukan verb finite."},
+  {"q": "There ___ several reasons why the experiment failed.", "o": ["being", "has been", "were", "is"], "a": 2, "e": "Setelah 'There', verb mengikuti subjek sebenarnya yang jamak ('several reasons'), jadi 'were'."},
+  {"q": "What the committee decided ___ not yet been announced.", "o": ["has", "having", "have", "to have"], "a": 0, "e": "Noun clause 'What the committee decided' berfungsi sebagai subjek tunggal sehingga memakai 'has'."},
+  {"q": "Hardly ___ the lecture begun when the projector failed.", "o": ["has", "had", "was", "did"], "a": 1, "e": "Hardly/scarcely diikuti inversi dengan past perfect: 'Hardly had + subjek + V3 ... when'."},
+  {"q": "Never before ___ so many students applied for the scholarship.", "o": ["do", "has", "are", "have"], "a": 3, "e": "Adverbial negatif di awal kalimat membuat auxiliary mendahului subjek. 'Students' jamak dan makna present perfect, jadi 'have'."},
+  {"q": "Not only ___ the experiment fail, but it also damaged the equipment.", "o": ["was", "had", "failed", "did"], "a": 3, "e": "Not only di awal memicu inversi. Karena verb utama 'fail' berbentuk dasar, auxiliary yang cocok adalah 'did'."},
+  {"q": "Seldom ___ such a clear view of the galaxy.", "o": ["get astronomers", "astronomers get", "do astronomers get", "astronomers do get"], "a": 2, "e": "Seldom di awal kalimat menuntut inversi: auxiliary + subjek + verb dasar."},
+  {"q": "Only after the results were published ___ the error.", "o": ["the team did notice", "did the team notice", "noticed the team", "the team noticed"], "a": 1, "e": "Frasa 'Only after ...' di awal kalimat menuntut inversi pada klausa utama: 'did the team notice'."},
+  {"q": "No sooner had she opened the door ___ the alarm began to ring.", "o": ["than", "that", "when", "then"], "a": 0, "e": "Pola baku adalah 'No sooner ... than'. Pola 'hardly ... when' adalah padanannya."},
+  {"q": "The course teaches students to analyze data, write reports, and ___ their findings.", "o": ["present", "presenting", "to presenting", "presentation"], "a": 0, "e": "Item dalam daftar harus sejajar. 'Analyze, write, and present' sama-sama verb dasar setelah 'to'."},
+  {"q": "The new policy is both practical and ___.", "o": ["with affordability", "affordably", "affordability", "affordable"], "a": 3, "e": "Pola 'both X and Y' menuntut dua kata sejenis. 'Practical' adjektiva, maka Y juga adjektiva."},
+  {"q": "She is known for her honesty, her patience, and ___.", "o": ["to be generous", "being generous", "her generosity", "she is generous"], "a": 2, "e": "Daftar benda: 'her honesty, her patience, her generosity' semuanya frasa nomina."},
+  {"q": "Neither the manager ___ the assistants knew about the deadline.", "o": ["but", "nor", "and", "or"], "a": 1, "e": "Pasangan baku 'neither ... nor'."},
+  {"q": "Applicants must either submit a portfolio ___ take an entrance exam.", "o": ["nor", "and", "or", "but also"], "a": 2, "e": "Pasangan baku 'either ... or'."},
+  {"q": "Living in a large city is more expensive than ___ in a small town.", "o": ["lives", "living", "live", "to live"], "a": 1, "e": "Perbandingan harus sejajar: gerund 'living' dibandingkan dengan gerund 'living'."},
+  {"q": "___ the heavy rain, the match continued.", "o": ["However", "Because", "Although", "Despite"], "a": 3, "e": "'Despite' diikuti frasa nomina ('the heavy rain'). 'Although' dan 'because' harus diikuti klausa."},
+  {"q": "___ the road was closed, we took a longer route.", "o": ["Because", "In spite of", "Due to", "Because of"], "a": 0, "e": "Setelah slot ada klausa (subjek + verb), jadi dipakai conjunction 'Because'. 'Because of' dan 'due to' memerlukan frasa nomina."},
+  {"q": "The festival was canceled ___ the storm.", "o": ["although", "because", "whereas", "because of"], "a": 3, "e": "Setelah slot hanya ada frasa nomina 'the storm', maka 'because of' yang tepat."},
+  {"q": "___ it was expensive, the laptop sold out within hours.", "o": ["Although", "Because of", "In spite", "Despite"], "a": 0, "e": "'Although' + klausa menyatakan kontras. 'Despite' dan 'because of' tidak bisa diikuti klausa."},
+  {"q": "The company expanded rapidly; ___, its profits fell.", "o": ["because", "however", "although", "despite"], "a": 1, "e": "Setelah titik koma, kata penghubung adverbial seperti 'however' dipakai. Although/because/despite tidak bisa menghubungkan dua klausa lepas dengan cara itu."},
+  {"q": "Many birds migrate south ___ the winters in the north are severe.", "o": ["in spite of", "due to", "because", "because of"], "a": 2, "e": "Yang mengikuti adalah klausa lengkap, jadi dipakai 'because'."},
+  {"q": "The report was delayed, ___ the team had enough data.", "o": ["because of", "even though", "in addition", "despite"], "a": 1, "e": "Hubungan kontras dengan klausa penuh memakai 'even though'. 'Despite' memerlukan frasa nomina."},
+  {"q": "___ the final exam, the students left the hall quietly.", "o": ["To have finish", "Finishing was", "Having finished", "Finished it"], "a": 2, "e": "Participle perfect 'Having finished' menunjukkan tindakan yang selesai lebih dulu dan subjeknya sama dengan klausa utama (the students)."},
+  {"q": "___ in 1998, the museum attracts over a million visitors a year.", "o": ["Founded", "Founding", "Having founded", "It was founded"], "a": 0, "e": "Museum 'dibangun', maka participle pasif 'Founded'. 'It was founded' akan membuat dua klausa tanpa penghubung."},
+  {"q": "The woman ___ the award is a marine biologist.", "o": ["she receives", "who receiving", "received", "receiving"], "a": 3, "e": "Reduced relative clause aktif memakai V-ing: 'the woman receiving the award'. 'Received' bermakna pasif."},
+  {"q": "___ by the sudden noise, the cat jumped off the sofa.", "o": ["Startles", "Startled", "Startling", "Having startled"], "a": 1, "e": "Kucing 'dikagetkan', maka participle pasif 'Startled'."},
+  {"q": "The documents ___ at the meeting were later published.", "o": ["discussed", "discussing", "were discussed", "discuss"], "a": 0, "e": "Reduced passive clause: 'documents (that were) discussed'. 'Were discussed' akan menambah verb kedua tanpa penghubung."},
+  {"q": "While ___ for the bus, I met an old friend.", "o": ["wait", "waited", "to wait", "waiting"], "a": 3, "e": "Setelah 'while' dipakai V-ing untuk tindakan yang sedang berlangsung dengan subjek yang sama."},
+  {"q": "The bridge ___ by a team of engineers last year.", "o": ["was repairing", "repaired", "was repaired", "has repairing"], "a": 2, "e": "Jembatan 'diperbaiki' dan ada keterangan waktu lampau, maka simple past passive: was + V3."},
+  {"q": "Several new species ___ in the rainforest since 2010.", "o": ["were discovered", "discovered", "have been discovered", "have discovered"], "a": 2, "e": "'Since 2010' memerlukan present perfect, dan species 'ditemukan', jadi present perfect passive."},
+  {"q": "The report must ___ before the end of the month.", "o": ["been submitted", "submit", "be submitting", "be submitted"], "a": 3, "e": "Setelah modal 'must' pasif memakai 'be + V3'."},
+  {"q": "The manager insisted on ___ about any changes.", "o": ["being informed", "informing", "to inform", "be informed"], "a": 0, "e": "Setelah preposisi 'on' dipakai gerund. Manajer 'diberi tahu', maka gerund pasif 'being informed'."},
+  {"q": "The more you practice, ___ you become.", "o": ["more confident", "the more confident", "the most confident", "confident"], "a": 1, "e": "Pola 'the + comparative, the + comparative'."},
+  {"q": "Of the three candidates, Maria is ___.", "o": ["the most qualified", "most qualified", "more qualified", "qualified more"], "a": 0, "e": "Membandingkan tiga orang memakai superlatif dengan 'the most'."},
+  {"q": "The population of Jakarta is larger than ___ of Bandung.", "o": ["which", "that", "it", "those"], "a": 1, "e": "Perbandingan harus sejajar. 'Population' tunggal, maka diwakili 'that'."},
+  {"q": "The exam was ___ difficult than we had expected.", "o": ["much least", "the less", "far less", "less far"], "a": 2, "e": "'Far less difficult than' = jauh lebih tidak sulit dari. Modifikasi comparative memakai 'far/much'."},
+  {"q": "The doctor recommended that she ___ more rest.", "o": ["gets", "getting", "got", "get"], "a": 3, "e": "Setelah recommend/suggest/insist + that, dipakai verb bentuk dasar tanpa -s."},
+  {"q": "It is vital that the data ___ stored securely.", "o": ["being", "be", "is", "are"], "a": 1, "e": "Setelah 'It is vital that', subjunctive memakai 'be' (bentuk dasar)."},
+  {"q": "I wish I ___ more time to finish the project.", "o": ["would have", "have", "had", "has"], "a": 2, "e": "'Wish' untuk keadaan tidak nyata saat ini memakai past: 'had'."},
+  {"q": "The professor demanded that every student ___ on time.", "o": ["arriving", "arrived", "arrives", "arrive"], "a": 3, "e": "Setelah demand + that, memakai bentuk dasar verb meskipun subjek tunggal."},
+  {"q": "If the committee ___ earlier, the problem would have been avoided.", "o": ["had met", "met", "would meet", "has met"], "a": 0, "e": "Pengandaian lampau tak nyata (third conditional) memakai past perfect pada klausa if."}
+ ]
+}
