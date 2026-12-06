@@ -15,8 +15,18 @@ def kumpul(berkas, lang):
         for k in t['kata']: out[norm(lang, k[0])] = 1
         for k in t.get('kalimat', []): out[norm(lang, k[0])] = 1
     return list(out)
+def tambahan_en():
+    # teks Inggris tunggal (bukan dialog W:/M:) dari paket Listening dan latihan Speaking
+    out = []
+    for f in sorted((RAW / 'data').glob('toefl-ibt-listen-*.json')):
+        for q in json.load(open(f, encoding='utf-8'))['questions']:
+            t = q.get('say', '')
+            if t and not re.search(r'^[WM]:', t, re.M): out.append(t.strip())
+    d = json.load(open(RAW / 'data' / 'toefl-latihan.json', encoding='utf-8'))
+    out += [k for s in d['repeat'] for k in s['kalimat']] + [w['tanya'] for w in d['wawancara']]
+    return out
 if __name__ == '__main__':
-    hasil = {'ja': kumpul('kata-jepang.json', 'ja'), 'en': sorted(set(kumpul('kata-inggris.json', 'en') + kumpul('kata-toefl.json', 'en')))}
+    hasil = {'ja': kumpul('kata-jepang.json', 'ja'), 'en': sorted(set(kumpul('kata-inggris.json', 'en') + kumpul('kata-toefl.json', 'en') + tambahan_en()))}
     items, seen = [], {}
     for lang, ts in hasil.items():
         for t in ts:
