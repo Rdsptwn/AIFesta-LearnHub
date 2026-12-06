@@ -38,17 +38,17 @@ export const SUARA = {
   guru_p: { nama: 'Guru laki-laki', ket: 'Tenang dan jelas, seperti guru les', rate: 0.82, pitch: 0.82, re: PRIA },
   remaja: { nama: 'Remaja ceria', ket: 'Cepat, tinggi, penuh semangat', rate: 1.0, pitch: 1.4, re: WANITA }
 };
-// Audio rekaman (folder audio/, dibuat dengan tools/suara). Kalau berkasnya ada dipakai, kalau tidak jatuh ke suara perangkat.
+// Audio rekaman (folder suara/, dibuat dengan tools/suara). Kalau berkasnya ada dipakai, kalau tidak jatuh ke suara perangkat.
 export const kunciAudio = (lang, t) => {
   const l = lang.slice(0, 2).toLowerCase(), n = l === 'ja' ? String(t).replace(/\s+/g, '') : String(t).trim();
   let h = 0x811c9dc5; for (const b of new TextEncoder().encode(`${l}|${n}`)) h = Math.imul(h ^ b, 0x01000193) >>> 0;
   return h.toString(16).padStart(8, '0');
 };
 let adaAudio = {}, pemutar;
-fetch(new URL('../audio/index.json', import.meta.url)).then(r => r.ok ? r.json() : {}).then(j => adaAudio = j).catch(() => { });
+fetch(new URL('../suara/index.json', import.meta.url)).then(r => r.ok ? r.json() : {}).then(j => adaAudio = j).catch(() => { });
 const fileAudio = (text, lang) => {
   const l = lang.slice(0, 2).toLowerCase(), v = suaraDipilih(), k = kunciAudio(l, text);
-  return adaAudio[l]?.[v]?.includes(k) ? new URL(`../audio/${l}/${v}/${k}.mp3`, import.meta.url).href : null;
+  return adaAudio[l]?.[v]?.includes(k) ? new URL(`../suara/${l}/${v}/${k}.mp3`, import.meta.url).href : null;
 };
 export const suaraDipilih = () => { const k = store.get('ah-suara', 'guru_w'); return SUARA[k] ? k : 'guru_w'; };
 

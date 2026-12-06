@@ -8,7 +8,7 @@ Hanya memakai pustaka standar Python. Bisa dihentikan dan dilanjutkan: berkas ya
 import json, sys, time, pathlib, urllib.request, urllib.error
 AWAL = pathlib.Path(__file__).resolve().parent
 BASE = 'http://localhost:3900'
-OUT = AWAL / 'audio'
+OUT = AWAL / 'suara'
 def req(path, data=None):
     r = urllib.request.Request(BASE + path, data=json.dumps(data).encode() if data else None, headers={'Content-Type': 'application/json'})
     return urllib.request.urlopen(r, timeout=180).read()
@@ -47,4 +47,4 @@ if __name__ == '__main__':
         if i % 20 == 0: print(f'{i}/{len(items)} teks', n, flush=True)
     (OUT / 'coba.mp3').unlink(missing_ok=True)
     for p in OUT.glob('*/*/coba.mp3'): p.unlink()
-    tulis_indeks(); print('selesai', n, '-> salin folder audio/ ke repo atau kirim ke Claude')
+    tulis_indeks(); print('selesai', n, '-> salin folder suara/ ke repo atau kirim ke Claude')
