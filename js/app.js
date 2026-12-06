@@ -7,6 +7,7 @@ import { kraepelinPage } from './kraepelin.js';
 import { anakPage, gameTiles } from './anak.js';
 import { mascot } from './mascot.js';
 import { rekamPage } from './rekam.js';
+import { jalurPage } from './jalur.js';
 import { toeflPage, sayHtml, estimasiHtml } from './toefl.js';
 import { arab } from './arab.js';
 import { lembarPage, lembarTiles } from './lembar.js';
@@ -66,7 +67,7 @@ function home() {
   <section class="wrap doors" aria-label="Pilih tujuan">
     ${door('anak', '#/bermain', 'Anak TK dan SD', 'Belajar sambil bermain: hitung, huruf, hijaiyah, doa, dan lembar kerja bergambar.', [['#/bermain', 'Taman bermain'], ['#/latihan/sekolah/TK', 'Soal TK'], ['#/latihan/sekolah/SD', 'Soal SD 1–6']], mascot('hai', 'door-mascot'))}
     ${door('pelajar', '#/latihan/sekolah', 'Pelajar SMP, SMA, SMK', 'Soal per kelas dan jurusan, termasuk simulasi US dan UN per kurikulum.', [['#/latihan/sekolah/SMP', 'SMP'], ['#/latihan/sekolah/SMA', 'SMA (IPA, IPS, Bahasa)'], ['#/latihan/sekolah/SMK', 'SMK (10 bidang)'], ['#/latihan/sekolah/Kuliah', 'Kuliah']])}
-    ${door('ujian', '#/ujian', 'Ujian dan seleksi', 'Simulasi CPNS, PPPK, BUMN, UTBK SNBT, TOEFL, dan tes luar negeri.', [['#/latihan/cpns', 'CPNS'], ['#/latihan/pppk', 'PPPK'], ['#/latihan/bumn', 'BUMN'], ['#/latihan/utbk', 'UTBK SNBT'], ['#/latihan/toefl', 'TOEFL']])}
+    ${door('ujian', '#/ujian', 'Ujian dan seleksi', 'Simulasi CPNS, PPPK, BUMN, UTBK SNBT, TOEFL, dan tes luar negeri.', [['#/latihan/cpns', 'CPNS'], ['#/latihan/pppk', 'PPPK'], ['#/latihan/bumn', 'BUMN'], ['#/latihan/utbk', 'UTBK SNBT'], ['#/jalur/toefl', 'Jalur belajar TOEFL'], ['#/latihan/toefl', 'TOEFL']])}
     ${door('karier', '#/karier', 'Karier dan CV', 'Pembuat CV ATS, psikotes, simulator Kraepelin, dan tutorial wawancara.', [['#/cv', 'Buat CV ATS'], ['#/latihan/psikotes', 'Psikotes'], ['#/kraepelin', 'Kraepelin'], ['#/tutorial', 'Tutorial']])}
   </section>
   <section class="wrap hero try-row">
@@ -124,7 +125,7 @@ function catalog(cat, level, kelas, jur = '') {
     ${cat === 'sekolah' && KELAS[level] ? `<nav class="chips sub" aria-label="Kelas">${[0, ...KELAS[level]].map(k => chip(`/${level}${k || jur ? '/' + k : ''}${jur ? '/' + encodeURIComponent(jur) : ''}`, k ? `Kelas ${k}` : 'Semua kelas', k === (kelas || 0))).join('')}</nav>` : ''}
     ${cat === 'sekolah' && JUR[level] ? `<div class="jurgrid" role="group" aria-label="${level === 'SMK' ? 'Bidang keahlian' : 'Jurusan'}">${['', 'Umum', ...JUR[level]].map(j => { const n = list().filter(b => (GRUP[level] || [level]).includes(b.level) && (!kelas || b.kelas?.includes(kelas)) && (!j || (j === 'Umum' ? !b.jur?.length : b.jur?.includes(j)))).length; return `<a href="#/latihan/sekolah${`/${level}${j ? `/${kelas || 0}/${encodeURIComponent(j)}` : kelas ? '/' + kelas : ''}`}" ${j === jur ? 'aria-current="page"' : ''}><b>${j || (level === 'SMK' ? 'Semua bidang' : 'Semua jurusan')}</b><small>${n} paket</small></a>`; }).join('')}</div>` : ''}
     ${level === 'TK' || kelas === 1 ? aktivitasLink() : ''}
-    ${cat === 'toefl' ? `<div class="jurgrid" role="group" aria-label="Latihan TOEFL"><a href="#/toefl/bicara"><b>Latihan Speaking</b><small>Listen and Repeat, Interview</small></a><a href="#/toefl/menulis"><b>Latihan Writing</b><small>Email dan Academic Discussion</small></a><a href="#/toefl/skor"><b>Perkiraan skor</b><small>iBT band 1–6 dan ITP</small></a></div>` : ''}
+    ${cat === 'toefl' ? `<div class="jurgrid" role="group" aria-label="Latihan TOEFL"><a href="#/jalur/toefl"><b>Jalur belajar</b><small>Pelajaran pendek, XP, streak</small></a><a href="#/toefl/bicara"><b>Latihan Speaking</b><small>Listen and Repeat, Interview</small></a><a href="#/toefl/menulis"><b>Latihan Writing</b><small>Email dan Academic Discussion</small></a><a href="#/toefl/skor"><b>Perkiraan skor</b><small>iBT band 1–6 dan ITP</small></a></div>` : ''}
     <ul class="packs" id="packs"></ul>
   </section>`, cat ? CATS[cat] : 'Latihan');
   // paket TK yang ditandai kelas 1 ikut tampil di SD
@@ -486,14 +487,15 @@ function route() {
   if (page === 'main') return; // tautan "lewati ke isi"
   const bank = page === 'paket' ? banks.get(a) : page === 'kerjakan' ? banks.get(store.get('ah-session', null)?.id) : page === 'hasil' ? banks.get(store.get('ah-result', null)?.id) : null;
   const sekolah = page === 'latihan' ? (a === 'sekolah' || !a) : bank?.category === 'sekolah';
-  const zone = { '': '', bermain: 'anak', rekam: 'anak', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier', toefl: 'ujian' }[page] ?? (page === 'latihan' || bank
+  const zone = { '': '', bermain: 'anak', rekam: 'anak', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier', toefl: 'ujian', jalur: 'ujian' }[page] ?? (page === 'latihan' || bank
     ? (['TK', 'SD'].includes(b) || ['TK', 'SD'].includes(bank?.level) ? 'anak' : sekolah ? 'pelajar' : 'ujian') : '');
   document.body.dataset.zone = zone;
-  const navKey = { bermain: 'bermain', rekam: 'bermain', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier', toefl: 'ujian', riwayat: 'riwayat' }[page] ?? (zone === 'anak' ? 'bermain' : { pelajar: 'belajar', ujian: 'ujian' }[zone] || '');
+  const navKey = { bermain: 'bermain', rekam: 'bermain', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier', toefl: 'ujian', jalur: 'ujian', riwayat: 'riwayat' }[page] ?? (zone === 'anak' ? 'bermain' : { pelajar: 'belajar', ujian: 'ujian' }[zone] || '');
   document.querySelectorAll('[data-nav]').forEach(n => n.toggleAttribute('data-on', n.dataset.nav === navKey));
   const pages = {
     '': home, latihan: () => catalog(CATS[a] ? a : '', b, +c || 0, decodeURIComponent(d || '')), paket: () => pack(a), kerjakan: runner, hasil: resultPage,
     ujian: ujianHub, karier: karierHub, riwayat: historyPage, peringkat: () => rankPage(a), tutorial: () => tutorials(a),
+    jalur: () => { cleanup = jalurPage(main, banks, a || 'toefl', b) || cleanup; },
     toefl: () => { cleanup = toeflPage(main, a) || cleanup; },
     cv: () => { document.title = 'Pembuat CV ATS · AIFesta LearnHub'; cleanup = cvPage(main) || cleanup; },
     bermain: () => {

@@ -637,3 +637,21 @@ body[data-zone] .chips a[aria-current] { background: var(--zone); color: #fff; }
 .toefl .tabs a[aria-current]{background:var(--zone);color:#fff}
 .toefl .preset[aria-pressed=true]{background:var(--zone);color:#fff}
 .toefl .presets{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+
+/* Jalur belajar */
+.jhead{display:flex;gap:1rem;align-items:center}.jhead svg,.jhead img{width:64px;height:64px;flex:none}
+.jstat{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;list-style:none;padding:0;margin:1rem 0}.jstat b{font-size:1.25rem}
+.junit{margin-top:2rem}
+.jpath{list-style:none;padding:0;display:grid;gap:.75rem}
+.jpath li{padding-left:calc(var(--off,0)*18%)}
+.jpath a{display:grid;grid-template-columns:3rem 1fr auto;align-items:center;gap:.75rem;padding:.6rem .8rem;border:2px solid var(--line,#cfd6e6);border-radius:var(--r);text-decoration:none;color:inherit;max-width:420px;min-height:48px}
+.jpath a b{display:grid;place-items:center;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--card,#eef);font-size:1.1rem}
+.jpath a.done b{background:var(--zone);color:#fff}
+.jpath a.cur{border-color:var(--zone);box-shadow:0 0 0 3px color-mix(in srgb,var(--zone) 25%,transparent)}
+.jpath a span{color:#d99a00;letter-spacing:.1em}
+.lbar{display:flex;gap:.75rem;align-items:center;margin-bottom:1rem}.lbar .bar{flex:1}.lbar .x{font-size:1.6rem;text-decoration:none;padding:.2rem .6rem}
+.nyawa{color:#d23b4b}
+.lfoot{position:sticky;bottom:0;margin-top:1rem;padding:1rem;border-radius:var(--r);background:var(--card,#f3f5fb)}
+.lfoot.ok{background:#dff5e6;color:#14532d}.lfoot.bad{background:#fde4e4;color:#7f1d1d}
+.jend{text-align:center}.stars{font-size:2rem;color:#d99a00;margin:.25rem 0}
+@media (max-width:520px){.jpath li{padding-left:calc(var(--off,0)*8%)}}
