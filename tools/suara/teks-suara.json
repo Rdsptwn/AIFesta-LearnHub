@@ -1,0 +1,2832 @@
+[
+ {
+  "lang": "ja",
+  "id": "dca31d66",
+  "text": "あ"
+ },
+ {
+  "lang": "ja",
+  "id": "dea3208c",
+  "text": "い"
+ },
+ {
+  "lang": "ja",
+  "id": "e0a323b2",
+  "text": "う"
+ },
+ {
+  "lang": "ja",
+  "id": "e2a326d8",
+  "text": "え"
+ },
+ {
+  "lang": "ja",
+  "id": "e4a329fe",
+  "text": "お"
+ },
+ {
+  "lang": "ja",
+  "id": "e5a32b91",
+  "text": "か"
+ },
+ {
+  "lang": "ja",
+  "id": "e7a32eb7",
+  "text": "き"
+ },
+ {
+  "lang": "ja",
+  "id": "e9a331dd",
+  "text": "く"
+ },
+ {
+  "lang": "ja",
+  "id": "eba33503",
+  "text": "け"
+ },
+ {
+  "lang": "ja",
+  "id": "eda33829",
+  "text": "こ"
+ },
+ {
+  "lang": "ja",
+  "id": "efa33b4f",
+  "text": "さ"
+ },
+ {
+  "lang": "ja",
+  "id": "f1a33e75",
+  "text": "し"
+ },
+ {
+  "lang": "ja",
+  "id": "f3a3419b",
+  "text": "す"
+ },
+ {
+  "lang": "ja",
+  "id": "f5a344c1",
+  "text": "せ"
+ },
+ {
+  "lang": "ja",
+  "id": "f7a347e7",
+  "text": "そ"
+ },
+ {
+  "lang": "ja",
+  "id": "f9a34b0d",
+  "text": "た"
+ },
+ {
+  "lang": "ja",
+  "id": "fba34e33",
+  "text": "ち"
+ },
+ {
+  "lang": "ja",
+  "id": "fea352ec",
+  "text": "つ"
+ },
+ {
+  "lang": "ja",
+  "id": "00a35612",
+  "text": "て"
+ },
+ {
+  "lang": "ja",
+  "id": "02a35938",
+  "text": "と"
+ },
+ {
+  "lang": "ja",
+  "id": "04a35c5e",
+  "text": "な"
+ },
+ {
+  "lang": "ja",
+  "id": "05a35df1",
+  "text": "に"
+ },
+ {
+  "lang": "ja",
+  "id": "06a35f84",
+  "text": "ぬ"
+ },
+ {
+  "lang": "ja",
+  "id": "07a36117",
+  "text": "ね"
+ },
+ {
+  "lang": "ja",
+  "id": "08a362aa",
+  "text": "の"
+ },
+ {
+  "lang": "ja",
+  "id": "09a3643d",
+  "text": "は"
+ },
+ {
+  "lang": "ja",
+  "id": "0ca368f6",
+  "text": "ひ"
+ },
+ {
+  "lang": "ja",
+  "id": "0fa36daf",
+  "text": "ふ"
+ },
+ {
+  "lang": "ja",
+  "id": "12a37268",
+  "text": "へ"
+ },
+ {
+  "lang": "ja",
+  "id": "15a37721",
+  "text": "ほ"
+ },
+ {
+  "lang": "ja",
+  "id": "18a37bda",
+  "text": "ま"
+ },
+ {
+  "lang": "ja",
+  "id": "19a37d6d",
+  "text": "み"
+ },
+ {
+  "lang": "ja",
+  "id": "4ca8f67b",
+  "text": "む"
+ },
+ {
+  "lang": "ja",
+  "id": "4ba8f4e8",
+  "text": "め"
+ },
+ {
+  "lang": "ja",
+  "id": "4ea8f9a1",
+  "text": "も"
+ },
+ {
+  "lang": "ja",
+  "id": "50a8fcc7",
+  "text": "や"
+ },
+ {
+  "lang": "ja",
+  "id": "52a8ffed",
+  "text": "ゆ"
+ },
+ {
+  "lang": "ja",
+  "id": "44a8e9e3",
+  "text": "よ"
+ },
+ {
+  "lang": "ja",
+  "id": "43a8e850",
+  "text": "ら"
+ },
+ {
+  "lang": "ja",
+  "id": "46a8ed09",
+  "text": "り"
+ },
+ {
+  "lang": "ja",
+  "id": "45a8eb76",
+  "text": "る"
+ },
+ {
+  "lang": "ja",
+  "id": "48a8f02f",
+  "text": "れ"
+ },
+ {
+  "lang": "ja",
+  "id": "47a8ee9c",
+  "text": "ろ"
+ },
+ {
+  "lang": "ja",
+  "id": "49a8f1c2",
+  "text": "わ"
+ },
+ {
+  "lang": "ja",
+  "id": "3ea8e071",
+  "text": "を"
+ },
+ {
+  "lang": "ja",
+  "id": "3da8dede",
+  "text": "ん"
+ },
+ {
+  "lang": "ja",
+  "id": "e6a32d24",
+  "text": "が"
+ },
+ {
+  "lang": "ja",
+  "id": "e8a3304a",
+  "text": "ぎ"
+ },
+ {
+  "lang": "ja",
+  "id": "eaa33370",
+  "text": "ぐ"
+ },
+ {
+  "lang": "ja",
+  "id": "eca33696",
+  "text": "げ"
+ },
+ {
+  "lang": "ja",
+  "id": "eea339bc",
+  "text": "ご"
+ },
+ {
+  "lang": "ja",
+  "id": "f0a33ce2",
+  "text": "ざ"
+ },
+ {
+  "lang": "ja",
+  "id": "f2a34008",
+  "text": "じ"
+ },
+ {
+  "lang": "ja",
+  "id": "f4a3432e",
+  "text": "ず"
+ },
+ {
+  "lang": "ja",
+  "id": "f6a34654",
+  "text": "ぜ"
+ },
+ {
+  "lang": "ja",
+  "id": "f8a3497a",
+  "text": "ぞ"
+ },
+ {
+  "lang": "ja",
+  "id": "faa34ca0",
+  "text": "だ"
+ },
+ {
+  "lang": "ja",
+  "id": "01a357a5",
+  "text": "で"
+ },
+ {
+  "lang": "ja",
+  "id": "03a35acb",
+  "text": "ど"
+ },
+ {
+  "lang": "ja",
+  "id": "0aa365d0",
+  "text": "ば"
+ },
+ {
+  "lang": "ja",
+  "id": "0da36a89",
+  "text": "び"
+ },
+ {
+  "lang": "ja",
+  "id": "10a36f42",
+  "text": "ぶ"
+ },
+ {
+  "lang": "ja",
+  "id": "13a373fb",
+  "text": "べ"
+ },
+ {
+  "lang": "ja",
+  "id": "16a378b4",
+  "text": "ぼ"
+ },
+ {
+  "lang": "ja",
+  "id": "0ba36763",
+  "text": "ぱ"
+ },
+ {
+  "lang": "ja",
+  "id": "0ea36c1c",
+  "text": "ぴ"
+ },
+ {
+  "lang": "ja",
+  "id": "11a370d5",
+  "text": "ぷ"
+ },
+ {
+  "lang": "ja",
+  "id": "14a3758e",
+  "text": "ぺ"
+ },
+ {
+  "lang": "ja",
+  "id": "17a37a47",
+  "text": "ぽ"
+ },
+ {
+  "lang": "ja",
+  "id": "b9ee3fdb",
+  "text": "きゃ"
+ },
+ {
+  "lang": "ja",
+  "id": "bfee494d",
+  "text": "きゅ"
+ },
+ {
+  "lang": "ja",
+  "id": "bdee4627",
+  "text": "きょ"
+ },
+ {
+  "lang": "ja",
+  "id": "b691b2d9",
+  "text": "しゃ"
+ },
+ {
+  "lang": "ja",
+  "id": "b891b5ff",
+  "text": "しゅ"
+ },
+ {
+  "lang": "ja",
+  "id": "ba91b925",
+  "text": "しょ"
+ },
+ {
+  "lang": "ja",
+  "id": "e414e52f",
+  "text": "ちゃ"
+ },
+ {
+  "lang": "ja",
+  "id": "e214e209",
+  "text": "ちゅ"
+ },
+ {
+  "lang": "ja",
+  "id": "e014dee3",
+  "text": "ちょ"
+ },
+ {
+  "lang": "ja",
+  "id": "1353552d",
+  "text": "にゃ"
+ },
+ {
+  "lang": "ja",
+  "id": "c0bb9e9c",
+  "text": "ひゃ"
+ },
+ {
+  "lang": "ja",
+  "id": "3f012acd",
+  "text": "みょ"
+ },
+ {
+  "lang": "ja",
+  "id": "764d5f75",
+  "text": "りゃ"
+ },
+ {
+  "lang": "ja",
+  "id": "724d5929",
+  "text": "りょ"
+ },
+ {
+  "lang": "ja",
+  "id": "1ae2ddf8",
+  "text": "ぎゃ"
+ },
+ {
+  "lang": "ja",
+  "id": "4522e13e",
+  "text": "じゃ"
+ },
+ {
+  "lang": "ja",
+  "id": "4722e464",
+  "text": "じゅ"
+ },
+ {
+  "lang": "ja",
+  "id": "4922e78a",
+  "text": "じょ"
+ },
+ {
+  "lang": "ja",
+  "id": "bf415cf5",
+  "text": "びゃ"
+ },
+ {
+  "lang": "ja",
+  "id": "0c74301a",
+  "text": "ぴゃ"
+ },
+ {
+  "lang": "ja",
+  "id": "2ea8c741",
+  "text": "ア"
+ },
+ {
+  "lang": "ja",
+  "id": "30a8ca67",
+  "text": "イ"
+ },
+ {
+  "lang": "ja",
+  "id": "32a8cd8d",
+  "text": "ウ"
+ },
+ {
+  "lang": "ja",
+  "id": "24a8b783",
+  "text": "エ"
+ },
+ {
+  "lang": "ja",
+  "id": "26a8baa9",
+  "text": "オ"
+ },
+ {
+  "lang": "ja",
+  "id": "25a8b916",
+  "text": "カ"
+ },
+ {
+  "lang": "ja",
+  "id": "27a8bc3c",
+  "text": "キ"
+ },
+ {
+  "lang": "ja",
+  "id": "29a8bf62",
+  "text": "ク"
+ },
+ {
+  "lang": "ja",
+  "id": "1ba8a958",
+  "text": "ケ"
+ },
+ {
+  "lang": "ja",
+  "id": "1da8ac7e",
+  "text": "コ"
+ },
+ {
+  "lang": "ja",
+  "id": "1fa8afa4",
+  "text": "サ"
+ },
+ {
+  "lang": "ja",
+  "id": "21a8b2ca",
+  "text": "シ"
+ },
+ {
+  "lang": "ja",
+  "id": "13a89cc0",
+  "text": "ス"
+ },
+ {
+  "lang": "ja",
+  "id": "15a89fe6",
+  "text": "セ"
+ },
+ {
+  "lang": "ja",
+  "id": "17a8a30c",
+  "text": "ソ"
+ },
+ {
+  "lang": "ja",
+  "id": "19a8a632",
+  "text": "タ"
+ },
+ {
+  "lang": "ja",
+  "id": "27a810a5",
+  "text": "チ"
+ },
+ {
+  "lang": "ja",
+  "id": "22a808c6",
+  "text": "ツ"
+ },
+ {
+  "lang": "ja",
+  "id": "20a805a0",
+  "text": "テ"
+ },
+ {
+  "lang": "ja",
+  "id": "2ea81baa",
+  "text": "ト"
+ },
+ {
+  "lang": "ja",
+  "id": "2ca81884",
+  "text": "ナ"
+ },
+ {
+  "lang": "ja",
+  "id": "2da81a17",
+  "text": "ニ"
+ },
+ {
+  "lang": "ja",
+  "id": "2aa8155e",
+  "text": "ヌ"
+ },
+ {
+  "lang": "ja",
+  "id": "2ba816f1",
+  "text": "ネ"
+ },
+ {
+  "lang": "ja",
+  "id": "28a81238",
+  "text": "ノ"
+ },
+ {
+  "lang": "ja",
+  "id": "29a813cb",
+  "text": "ハ"
+ },
+ {
+  "lang": "ja",
+  "id": "34a8251c",
+  "text": "ヒ"
+ },
+ {
+  "lang": "ja",
+  "id": "33a82389",
+  "text": "フ"
+ },
+ {
+  "lang": "ja",
+  "id": "3ea834da",
+  "text": "ヘ"
+ },
+ {
+  "lang": "ja",
+  "id": "3da83347",
+  "text": "ホ"
+ },
+ {
+  "lang": "ja",
+  "id": "38a82b68",
+  "text": "マ"
+ },
+ {
+  "lang": "ja",
+  "id": "39a82cfb",
+  "text": "ミ"
+ },
+ {
+  "lang": "ja",
+  "id": "06a7dcb2",
+  "text": "ム"
+ },
+ {
+  "lang": "ja",
+  "id": "07a7de45",
+  "text": "メ"
+ },
+ {
+  "lang": "ja",
+  "id": "04a7d98c",
+  "text": "モ"
+ },
+ {
+  "lang": "ja",
+  "id": "02a7d666",
+  "text": "ヤ"
+ },
+ {
+  "lang": "ja",
+  "id": "00a7d340",
+  "text": "ユ"
+ },
+ {
+  "lang": "ja",
+  "id": "0ea7e94a",
+  "text": "ヨ"
+ },
+ {
+  "lang": "ja",
+  "id": "0fa7eadd",
+  "text": "ラ"
+ },
+ {
+  "lang": "ja",
+  "id": "0ca7e624",
+  "text": "リ"
+ },
+ {
+  "lang": "ja",
+  "id": "0da7e7b7",
+  "text": "ル"
+ },
+ {
+  "lang": "ja",
+  "id": "0aa7e2fe",
+  "text": "レ"
+ },
+ {
+  "lang": "ja",
+  "id": "0ba7e491",
+  "text": "ロ"
+ },
+ {
+  "lang": "ja",
+  "id": "09a7e16b",
+  "text": "ワ"
+ },
+ {
+  "lang": "ja",
+  "id": "14a7f2bc",
+  "text": "ヲ"
+ },
+ {
+  "lang": "ja",
+  "id": "15a7f44f",
+  "text": "ン"
+ },
+ {
+  "lang": "ja",
+  "id": "28a8bdcf",
+  "text": "ガ"
+ },
+ {
+  "lang": "ja",
+  "id": "2aa8c0f5",
+  "text": "ギ"
+ },
+ {
+  "lang": "ja",
+  "id": "1ca8aaeb",
+  "text": "グ"
+ },
+ {
+  "lang": "ja",
+  "id": "1ea8ae11",
+  "text": "ゲ"
+ },
+ {
+  "lang": "ja",
+  "id": "20a8b137",
+  "text": "ゴ"
+ },
+ {
+  "lang": "ja",
+  "id": "22a8b45d",
+  "text": "ザ"
+ },
+ {
+  "lang": "ja",
+  "id": "14a89e53",
+  "text": "ジ"
+ },
+ {
+  "lang": "ja",
+  "id": "16a8a179",
+  "text": "ズ"
+ },
+ {
+  "lang": "ja",
+  "id": "18a8a49f",
+  "text": "ゼ"
+ },
+ {
+  "lang": "ja",
+  "id": "1aa8a7c5",
+  "text": "ゾ"
+ },
+ {
+  "lang": "ja",
+  "id": "26a80f12",
+  "text": "ダ"
+ },
+ {
+  "lang": "ja",
+  "id": "21a80733",
+  "text": "デ"
+ },
+ {
+  "lang": "ja",
+  "id": "2fa81d3d",
+  "text": "ド"
+ },
+ {
+  "lang": "ja",
+  "id": "36a82842",
+  "text": "バ"
+ },
+ {
+  "lang": "ja",
+  "id": "35a826af",
+  "text": "ビ"
+ },
+ {
+  "lang": "ja",
+  "id": "30a81ed0",
+  "text": "ブ"
+ },
+ {
+  "lang": "ja",
+  "id": "3fa8366d",
+  "text": "ベ"
+ },
+ {
+  "lang": "ja",
+  "id": "3aa82e8e",
+  "text": "ボ"
+ },
+ {
+  "lang": "ja",
+  "id": "37a829d5",
+  "text": "パ"
+ },
+ {
+  "lang": "ja",
+  "id": "32a821f6",
+  "text": "ピ"
+ },
+ {
+  "lang": "ja",
+  "id": "31a82063",
+  "text": "プ"
+ },
+ {
+  "lang": "ja",
+  "id": "3ca831b4",
+  "text": "ペ"
+ },
+ {
+  "lang": "ja",
+  "id": "3ba83021",
+  "text": "ポ"
+ },
+ {
+  "lang": "ja",
+  "id": "1318588b",
+  "text": "キャ"
+ },
+ {
+  "lang": "ja",
+  "id": "191861fd",
+  "text": "キュ"
+ },
+ {
+  "lang": "ja",
+  "id": "17185ed7",
+  "text": "キョ"
+ },
+ {
+  "lang": "ja",
+  "id": "ff8fa6e1",
+  "text": "シャ"
+ },
+ {
+  "lang": "ja",
+  "id": "018faa07",
+  "text": "シュ"
+ },
+ {
+  "lang": "ja",
+  "id": "038fad2d",
+  "text": "ショ"
+ },
+ {
+  "lang": "ja",
+  "id": "ecbb7000",
+  "text": "チャ"
+ },
+ {
+  "lang": "ja",
+  "id": "f2bb7972",
+  "text": "チュ"
+ },
+ {
+  "lang": "ja",
+  "id": "f0bb764c",
+  "text": "チョ"
+ },
+ {
+  "lang": "ja",
+  "id": "4e9622aa",
+  "text": "ニャ"
+ },
+ {
+  "lang": "ja",
+  "id": "6b2d202b",
+  "text": "ヒャ"
+ },
+ {
+  "lang": "ja",
+  "id": "fe74f182",
+  "text": "ミョ"
+ },
+ {
+  "lang": "ja",
+  "id": "2a9672c3",
+  "text": "リャ"
+ },
+ {
+  "lang": "ja",
+  "id": "2e96790f",
+  "text": "リョ"
+ },
+ {
+  "lang": "ja",
+  "id": "9b42f8f0",
+  "text": "ギャ"
+ },
+ {
+  "lang": "ja",
+  "id": "fac0c9fe",
+  "text": "ジャ"
+ },
+ {
+  "lang": "ja",
+  "id": "fcc0cd24",
+  "text": "ジュ"
+ },
+ {
+  "lang": "ja",
+  "id": "fec0d04a",
+  "text": "ジョ"
+ },
+ {
+  "lang": "ja",
+  "id": "ed1d2fb2",
+  "text": "ビャ"
+ },
+ {
+  "lang": "ja",
+  "id": "2777c145",
+  "text": "ピャ"
+ },
+ {
+  "lang": "ja",
+  "id": "77cf96be",
+  "text": "こんにちは"
+ },
+ {
+  "lang": "ja",
+  "id": "36451694",
+  "text": "おはよう"
+ },
+ {
+  "lang": "ja",
+  "id": "79efb0d8",
+  "text": "こんばんは"
+ },
+ {
+  "lang": "ja",
+  "id": "26d196e3",
+  "text": "ありがとう"
+ },
+ {
+  "lang": "ja",
+  "id": "259eaa97",
+  "text": "すみません"
+ },
+ {
+  "lang": "ja",
+  "id": "838b47f6",
+  "text": "さようなら"
+ },
+ {
+  "lang": "ja",
+  "id": "211a45bf",
+  "text": "はい"
+ },
+ {
+  "lang": "ja",
+  "id": "f4b1f6f0",
+  "text": "いいえ"
+ },
+ {
+  "lang": "ja",
+  "id": "48a5191f",
+  "text": "おねがいします"
+ },
+ {
+  "lang": "ja",
+  "id": "6da36f70",
+  "text": "はじめまして"
+ },
+ {
+  "lang": "ja",
+  "id": "c6d601d1",
+  "text": "わたしはサリです"
+ },
+ {
+  "lang": "ja",
+  "id": "767cc640",
+  "text": "おなまえはなんですか"
+ },
+ {
+  "lang": "ja",
+  "id": "4b357acc",
+  "text": "どうぞよろしく"
+ },
+ {
+  "lang": "ja",
+  "id": "88f3074f",
+  "text": "いち"
+ },
+ {
+  "lang": "ja",
+  "id": "55dc2e73",
+  "text": "さん"
+ },
+ {
+  "lang": "ja",
+  "id": "6aa8ba6f",
+  "text": "よん"
+ },
+ {
+  "lang": "ja",
+  "id": "851bd1d1",
+  "text": "ろく"
+ },
+ {
+  "lang": "ja",
+  "id": "ec434408",
+  "text": "なな"
+ },
+ {
+  "lang": "ja",
+  "id": "fc1a0b80",
+  "text": "はち"
+ },
+ {
+  "lang": "ja",
+  "id": "d96e58d5",
+  "text": "きゅう"
+ },
+ {
+  "lang": "ja",
+  "id": "970e6ffe",
+  "text": "じゅう"
+ },
+ {
+  "lang": "ja",
+  "id": "1c172be3",
+  "text": "わたしはじゅっさいです"
+ },
+ {
+  "lang": "ja",
+  "id": "ce6954ea",
+  "text": "りんごをふたつください"
+ },
+ {
+  "lang": "ja",
+  "id": "21ac39d5",
+  "text": "いまろくじです"
+ },
+ {
+  "lang": "ja",
+  "id": "c475162e",
+  "text": "かぞく"
+ },
+ {
+  "lang": "ja",
+  "id": "77c3ef28",
+  "text": "おかあさん"
+ },
+ {
+  "lang": "ja",
+  "id": "5c61af9f",
+  "text": "おとうさん"
+ },
+ {
+  "lang": "ja",
+  "id": "b5cdcf2a",
+  "text": "おにいさん"
+ },
+ {
+  "lang": "ja",
+  "id": "43b36b98",
+  "text": "おねえさん"
+ },
+ {
+  "lang": "ja",
+  "id": "49aeb533",
+  "text": "いもうと"
+ },
+ {
+  "lang": "ja",
+  "id": "c7707234",
+  "text": "おとうと"
+ },
+ {
+  "lang": "ja",
+  "id": "ee3f44fd",
+  "text": "こども"
+ },
+ {
+  "lang": "ja",
+  "id": "cc862b0a",
+  "text": "ともだち"
+ },
+ {
+  "lang": "ja",
+  "id": "67a27d02",
+  "text": "せんせい"
+ },
+ {
+  "lang": "ja",
+  "id": "5328c11d",
+  "text": "わたしのおかあさんはせんせいです"
+ },
+ {
+  "lang": "ja",
+  "id": "9026f93f",
+  "text": "ともだちはここにいます"
+ },
+ {
+  "lang": "ja",
+  "id": "a8fd6a9b",
+  "text": "かぞくはよにんです"
+ },
+ {
+  "lang": "ja",
+  "id": "a40a1891",
+  "text": "みず"
+ },
+ {
+  "lang": "ja",
+  "id": "136c299d",
+  "text": "ごはん"
+ },
+ {
+  "lang": "ja",
+  "id": "65d46ce0",
+  "text": "パン"
+ },
+ {
+  "lang": "ja",
+  "id": "307048cf",
+  "text": "たまご"
+ },
+ {
+  "lang": "ja",
+  "id": "fe370a8a",
+  "text": "さかな"
+ },
+ {
+  "lang": "ja",
+  "id": "875c5a8e",
+  "text": "にく"
+ },
+ {
+  "lang": "ja",
+  "id": "04d6a55a",
+  "text": "やさい"
+ },
+ {
+  "lang": "ja",
+  "id": "776c745e",
+  "text": "くだもの"
+ },
+ {
+  "lang": "ja",
+  "id": "28450a75",
+  "text": "おちゃ"
+ },
+ {
+  "lang": "ja",
+  "id": "f3eb7691",
+  "text": "のむ"
+ },
+ {
+  "lang": "ja",
+  "id": "2cad9dbc",
+  "text": "みずをください"
+ },
+ {
+  "lang": "ja",
+  "id": "3c9ea886",
+  "text": "わたしはごはんをたべます"
+ },
+ {
+  "lang": "ja",
+  "id": "85156703",
+  "text": "おちゃはおいしいです"
+ },
+ {
+  "lang": "ja",
+  "id": "6f6b5ce4",
+  "text": "がっこう"
+ },
+ {
+  "lang": "ja",
+  "id": "aff344b4",
+  "text": "いえ"
+ },
+ {
+  "lang": "ja",
+  "id": "824aa357",
+  "text": "えき"
+ },
+ {
+  "lang": "ja",
+  "id": "a30a16fe",
+  "text": "みせ"
+ },
+ {
+  "lang": "ja",
+  "id": "f962bfef",
+  "text": "びょういん"
+ },
+ {
+  "lang": "ja",
+  "id": "caee44fb",
+  "text": "こうえん"
+ },
+ {
+  "lang": "ja",
+  "id": "3f24cc01",
+  "text": "ぎんこう"
+ },
+ {
+  "lang": "ja",
+  "id": "c0c968f5",
+  "text": "トイレ"
+ },
+ {
+  "lang": "ja",
+  "id": "c835feac",
+  "text": "くうこう"
+ },
+ {
+  "lang": "ja",
+  "id": "8405433d",
+  "text": "まち"
+ },
+ {
+  "lang": "ja",
+  "id": "83d358af",
+  "text": "トイレはどこですか"
+ },
+ {
+  "lang": "ja",
+  "id": "bef9c02f",
+  "text": "がっこうにいきます"
+ },
+ {
+  "lang": "ja",
+  "id": "692f1842",
+  "text": "えきはあそこです"
+ },
+ {
+  "lang": "ja",
+  "id": "aef34321",
+  "text": "いく"
+ },
+ {
+  "lang": "ja",
+  "id": "fdaecc79",
+  "text": "くる"
+ },
+ {
+  "lang": "ja",
+  "id": "330117e9",
+  "text": "みる"
+ },
+ {
+  "lang": "ja",
+  "id": "95ea3598",
+  "text": "きく"
+ },
+ {
+  "lang": "ja",
+  "id": "5ba8a2d2",
+  "text": "よむ"
+ },
+ {
+  "lang": "ja",
+  "id": "aed95dae",
+  "text": "かく"
+ },
+ {
+  "lang": "ja",
+  "id": "630da6e4",
+  "text": "はなす"
+ },
+ {
+  "lang": "ja",
+  "id": "a7d952a9",
+  "text": "かう"
+ },
+ {
+  "lang": "ja",
+  "id": "57d4a023",
+  "text": "ねる"
+ },
+ {
+  "lang": "ja",
+  "id": "85916fd6",
+  "text": "たべる"
+ },
+ {
+  "lang": "ja",
+  "id": "c9e5976b",
+  "text": "ほんをよみます"
+ },
+ {
+  "lang": "ja",
+  "id": "090706cc",
+  "text": "にほんごをはなします"
+ },
+ {
+  "lang": "ja",
+  "id": "ad48a6b3",
+  "text": "ともだちはねます"
+ },
+ {
+  "lang": "ja",
+  "id": "e8660dc9",
+  "text": "おおきい"
+ },
+ {
+  "lang": "ja",
+  "id": "f0871968",
+  "text": "ちいさい"
+ },
+ {
+  "lang": "ja",
+  "id": "78061f7a",
+  "text": "あたらしい"
+ },
+ {
+  "lang": "ja",
+  "id": "4bce355d",
+  "text": "ふるい"
+ },
+ {
+  "lang": "ja",
+  "id": "41661192",
+  "text": "たかい"
+ },
+ {
+  "lang": "ja",
+  "id": "7896604e",
+  "text": "やすい"
+ },
+ {
+  "lang": "ja",
+  "id": "c2285a45",
+  "text": "おいしい"
+ },
+ {
+  "lang": "ja",
+  "id": "ddca3966",
+  "text": "たのしい"
+ },
+ {
+  "lang": "ja",
+  "id": "4fcf4a17",
+  "text": "むずかしい"
+ },
+ {
+  "lang": "ja",
+  "id": "8fa62219",
+  "text": "やさしい"
+ },
+ {
+  "lang": "ja",
+  "id": "b19f4e93",
+  "text": "このいえはおおきいです"
+ },
+ {
+  "lang": "ja",
+  "id": "01bca184",
+  "text": "にほんごはむずかしいです"
+ },
+ {
+  "lang": "ja",
+  "id": "28378b8d",
+  "text": "このりんごはやすいです"
+ },
+ {
+  "lang": "ja",
+  "id": "eb27cd63",
+  "text": "きょう"
+ },
+ {
+  "lang": "ja",
+  "id": "cb9252a8",
+  "text": "あした"
+ },
+ {
+  "lang": "ja",
+  "id": "08951907",
+  "text": "きのう"
+ },
+ {
+  "lang": "ja",
+  "id": "7df2f5fe",
+  "text": "いま"
+ },
+ {
+  "lang": "ja",
+  "id": "bd27173d",
+  "text": "あさ"
+ },
+ {
+  "lang": "ja",
+  "id": "c8bbab34",
+  "text": "ひる"
+ },
+ {
+  "lang": "ja",
+  "id": "61b49726",
+  "text": "ばん"
+ },
+ {
+  "lang": "ja",
+  "id": "b10f5cfe",
+  "text": "まいにち"
+ },
+ {
+  "lang": "ja",
+  "id": "0889f971",
+  "text": "しゅうまつ"
+ },
+ {
+  "lang": "ja",
+  "id": "bf4d95e8",
+  "text": "ことし"
+ },
+ {
+  "lang": "ja",
+  "id": "7e61447e",
+  "text": "きょうはあついです"
+ },
+ {
+  "lang": "ja",
+  "id": "7585909f",
+  "text": "あしたがっこうにいきます"
+ },
+ {
+  "lang": "ja",
+  "id": "8fc2ebcd",
+  "text": "まいにちにほんごをべんきょうします"
+ },
+ {
+  "lang": "ja",
+  "id": "bf271a63",
+  "text": "あか"
+ },
+ {
+  "lang": "ja",
+  "id": "be2718d0",
+  "text": "あお"
+ },
+ {
+  "lang": "ja",
+  "id": "c091c297",
+  "text": "しろ"
+ },
+ {
+  "lang": "ja",
+  "id": "ffaecf9f",
+  "text": "くろ"
+ },
+ {
+  "lang": "ja",
+  "id": "80244fed",
+  "text": "ほん"
+ },
+ {
+  "lang": "ja",
+  "id": "0c1be0a3",
+  "text": "かばん"
+ },
+ {
+  "lang": "ja",
+  "id": "98b67c3f",
+  "text": "くつ"
+ },
+ {
+  "lang": "ja",
+  "id": "16e1bc39",
+  "text": "くるま"
+ },
+ {
+  "lang": "ja",
+  "id": "a8d65711",
+  "text": "でんわ"
+ },
+ {
+  "lang": "ja",
+  "id": "4a872cd5",
+  "text": "とけい"
+ },
+ {
+  "lang": "ja",
+  "id": "68c7c2de",
+  "text": "これはわたしのかばんです"
+ },
+ {
+  "lang": "ja",
+  "id": "4e91f91c",
+  "text": "あれはしろいとけいです"
+ },
+ {
+  "lang": "ja",
+  "id": "8f5dc01c",
+  "text": "わたしのくるまはあおいです"
+ },
+ {
+  "lang": "ja",
+  "id": "f95cc52b",
+  "text": "わかりません"
+ },
+ {
+  "lang": "ja",
+  "id": "1a87f05d",
+  "text": "わかります"
+ },
+ {
+  "lang": "ja",
+  "id": "132c6001",
+  "text": "もういちど"
+ },
+ {
+  "lang": "ja",
+  "id": "85fe5658",
+  "text": "ゆっくり"
+ },
+ {
+  "lang": "ja",
+  "id": "5e537a46",
+  "text": "だいじょうぶ"
+ },
+ {
+  "lang": "ja",
+  "id": "6428eaff",
+  "text": "いくら"
+ },
+ {
+  "lang": "ja",
+  "id": "ed43459b",
+  "text": "なに"
+ },
+ {
+  "lang": "ja",
+  "id": "339f3657",
+  "text": "だれ"
+ },
+ {
+  "lang": "ja",
+  "id": "8a9b5338",
+  "text": "どこ"
+ },
+ {
+  "lang": "ja",
+  "id": "83f2ff70",
+  "text": "いつ"
+ },
+ {
+  "lang": "ja",
+  "id": "ee098819",
+  "text": "これはいくらですか"
+ },
+ {
+  "lang": "ja",
+  "id": "3c36c8bf",
+  "text": "ゆっくりおねがいします"
+ },
+ {
+  "lang": "ja",
+  "id": "45b26314",
+  "text": "もういちどおねがいします"
+ },
+ {
+  "lang": "en",
+  "id": "0d3a76eb",
+  "text": "A vaccine prevents many diseases."
+ },
+ {
+  "lang": "en",
+  "id": "05a3bb8d",
+  "text": "Can you help me?"
+ },
+ {
+  "lang": "en",
+  "id": "89fff550",
+  "text": "Demand for oil increased."
+ },
+ {
+  "lang": "en",
+  "id": "f664b00e",
+  "text": "He has white shoes."
+ },
+ {
+  "lang": "en",
+  "id": "bab6c457",
+  "text": "He invented a new robot."
+ },
+ {
+  "lang": "en",
+  "id": "c4c6766d",
+  "text": "He recovered after the treatment."
+ },
+ {
+  "lang": "en",
+  "id": "421e4e4d",
+  "text": "How are you today?"
+ },
+ {
+  "lang": "en",
+  "id": "dcbc0f17",
+  "text": "However, the results were different."
+ },
+ {
+  "lang": "en",
+  "id": "78604372",
+  "text": "I agree because the evidence is strong."
+ },
+ {
+  "lang": "en",
+  "id": "4c97c543",
+  "text": "I do my homework every day."
+ },
+ {
+  "lang": "en",
+  "id": "e9d13b8d",
+  "text": "I go to the bank on Friday."
+ },
+ {
+  "lang": "en",
+  "id": "505047b6",
+  "text": "I have a meeting at nine."
+ },
+ {
+  "lang": "en",
+  "id": "6d9c0b74",
+  "text": "I have two brothers."
+ },
+ {
+  "lang": "en",
+  "id": "63232b21",
+  "text": "I like your blue shirt."
+ },
+ {
+  "lang": "en",
+  "id": "f6a64246",
+  "text": "I read a book every night."
+ },
+ {
+  "lang": "en",
+  "id": "85d84592",
+  "text": "I wake up in the morning."
+ },
+ {
+  "lang": "en",
+  "id": "d9423b7a",
+  "text": "I want a glass of water."
+ },
+ {
+  "lang": "en",
+  "id": "1573646c",
+  "text": "It is raining today."
+ },
+ {
+  "lang": "en",
+  "id": "b053a530",
+  "text": "It is ten o'clock."
+ },
+ {
+  "lang": "en",
+  "id": "c5317877",
+  "text": "My bedroom is small."
+ },
+ {
+  "lang": "en",
+  "id": "83cfa646",
+  "text": "My head hurts."
+ },
+ {
+  "lang": "en",
+  "id": "488abdda",
+  "text": "My mother is a teacher."
+ },
+ {
+  "lang": "en",
+  "id": "754f8504",
+  "text": "My name is Sari."
+ },
+ {
+  "lang": "en",
+  "id": "d83adab6",
+  "text": "Nice to meet you."
+ },
+ {
+  "lang": "en",
+  "id": "0ddace8f",
+  "text": "Please send me an email."
+ },
+ {
+  "lang": "en",
+  "id": "4a5c77ca",
+  "text": "Pollution damages the rivers."
+ },
+ {
+  "lang": "en",
+  "id": "3cfcadea",
+  "text": "Regular exercise keeps you healthy."
+ },
+ {
+  "lang": "en",
+  "id": "ee13b286",
+  "text": "Scientists observe the cells carefully."
+ },
+ {
+  "lang": "en",
+  "id": "c3fe7fa5",
+  "text": "See you tomorrow."
+ },
+ {
+  "lang": "en",
+  "id": "10c3ae0d",
+  "text": "She applied for a scholarship."
+ },
+ {
+  "lang": "en",
+  "id": "ec2597c8",
+  "text": "She eats rice and chicken."
+ },
+ {
+  "lang": "en",
+  "id": "34eaa8e8",
+  "text": "She has a job interview today."
+ },
+ {
+  "lang": "en",
+  "id": "4f651801",
+  "text": "She is at the doctor."
+ },
+ {
+  "lang": "en",
+  "id": "ae013123",
+  "text": "She wears a red dress."
+ },
+ {
+  "lang": "en",
+  "id": "fa3c7c6e",
+  "text": "Solar power is a renewable resource."
+ },
+ {
+  "lang": "en",
+  "id": "7fb9d206",
+  "text": "Take this medicine twice a day."
+ },
+ {
+  "lang": "en",
+  "id": "f8a8472e",
+  "text": "The assignment is due on Friday."
+ },
+ {
+  "lang": "en",
+  "id": "8eb5dedb",
+  "text": "The door is open."
+ },
+ {
+  "lang": "en",
+  "id": "4ce99d22",
+  "text": "The experiment gave new evidence."
+ },
+ {
+  "lang": "en",
+  "id": "2d7bc71a",
+  "text": "The festival shows our heritage."
+ },
+ {
+  "lang": "en",
+  "id": "d244cff7",
+  "text": "The government changed the policy."
+ },
+ {
+  "lang": "en",
+  "id": "7522343b",
+  "text": "The lecture starts at nine."
+ },
+ {
+  "lang": "en",
+  "id": "7f41238c",
+  "text": "The market is near the park."
+ },
+ {
+  "lang": "en",
+  "id": "6a18ae6d",
+  "text": "The mountain is cold at night."
+ },
+ {
+  "lang": "en",
+  "id": "bdca18e2",
+  "text": "The museum has ancient tools."
+ },
+ {
+  "lang": "en",
+  "id": "922dcf99",
+  "text": "The population is growing quickly."
+ },
+ {
+  "lang": "en",
+  "id": "ecdd3b08",
+  "text": "The sea is very blue."
+ },
+ {
+  "lang": "en",
+  "id": "f563d4a2",
+  "text": "The teacher is in the classroom."
+ },
+ {
+  "lang": "en",
+  "id": "25c557bf",
+  "text": "Therefore, we conclude that it works."
+ },
+ {
+  "lang": "en",
+  "id": "18b446b2",
+  "text": "They cook in the kitchen."
+ },
+ {
+  "lang": "en",
+  "id": "30db7658",
+  "text": "They walk to school."
+ },
+ {
+  "lang": "en",
+  "id": "1e2b5f59",
+  "text": "This device connects to the network."
+ },
+ {
+  "lang": "en",
+  "id": "c39f61fe",
+  "text": "This tradition is a century old."
+ },
+ {
+  "lang": "en",
+  "id": "2eb89378",
+  "text": "Water boils at a high temperature."
+ },
+ {
+  "lang": "en",
+  "id": "d7af934d",
+  "text": "We are very hungry."
+ },
+ {
+  "lang": "en",
+  "id": "2bed1909",
+  "text": "We have an exam on Monday."
+ },
+ {
+  "lang": "en",
+  "id": "cef20302",
+  "text": "We love our family."
+ },
+ {
+  "lang": "en",
+  "id": "8e52e63a",
+  "text": "We must protect the forest."
+ },
+ {
+  "lang": "en",
+  "id": "be26e52d",
+  "text": "Where is the station?"
+ },
+ {
+  "lang": "en",
+  "id": "44cea8ee",
+  "text": "You should upgrade the software."
+ },
+ {
+  "lang": "en",
+  "id": "2ffe59e6",
+  "text": "agree"
+ },
+ {
+  "lang": "en",
+  "id": "73389991",
+  "text": "airport"
+ },
+ {
+  "lang": "en",
+  "id": "c2fa8094",
+  "text": "although"
+ },
+ {
+  "lang": "en",
+  "id": "0abc4386",
+  "text": "ancient"
+ },
+ {
+  "lang": "en",
+  "id": "80d59f35",
+  "text": "artist"
+ },
+ {
+  "lang": "en",
+  "id": "bd7d1f8f",
+  "text": "assignment"
+ },
+ {
+  "lang": "en",
+  "id": "5149d69e",
+  "text": "aunt"
+ },
+ {
+  "lang": "en",
+  "id": "55668044",
+  "text": "bank"
+ },
+ {
+  "lang": "en",
+  "id": "d5b3e3c0",
+  "text": "bathroom"
+ },
+ {
+  "lang": "en",
+  "id": "c1c38286",
+  "text": "because"
+ },
+ {
+  "lang": "en",
+  "id": "369ac361",
+  "text": "bed"
+ },
+ {
+  "lang": "en",
+  "id": "5e82dd7e",
+  "text": "bedroom"
+ },
+ {
+  "lang": "en",
+  "id": "3e0b81cd",
+  "text": "black"
+ },
+ {
+  "lang": "en",
+  "id": "f77bd1d2",
+  "text": "blue"
+ },
+ {
+  "lang": "en",
+  "id": "69cfe227",
+  "text": "book"
+ },
+ {
+  "lang": "en",
+  "id": "59c6ce9b",
+  "text": "boss"
+ },
+ {
+  "lang": "en",
+  "id": "222beb94",
+  "text": "bread"
+ },
+ {
+  "lang": "en",
+  "id": "49277c93",
+  "text": "bridge"
+ },
+ {
+  "lang": "en",
+  "id": "d8671aa4",
+  "text": "brother"
+ },
+ {
+  "lang": "en",
+  "id": "21c344c2",
+  "text": "buy"
+ },
+ {
+  "lang": "en",
+  "id": "3bdb0163",
+  "text": "campus"
+ },
+ {
+  "lang": "en",
+  "id": "e5c67252",
+  "text": "cell"
+ },
+ {
+  "lang": "en",
+  "id": "455ae06a",
+  "text": "century"
+ },
+ {
+  "lang": "en",
+  "id": "3ef73adb",
+  "text": "chair"
+ },
+ {
+  "lang": "en",
+  "id": "a27b2bea",
+  "text": "chemical"
+ },
+ {
+  "lang": "en",
+  "id": "6d6c585d",
+  "text": "chicken"
+ },
+ {
+  "lang": "en",
+  "id": "b60d4b08",
+  "text": "child"
+ },
+ {
+  "lang": "en",
+  "id": "ad23bab5",
+  "text": "city"
+ },
+ {
+  "lang": "en",
+  "id": "5d2dfbc1",
+  "text": "classroom"
+ },
+ {
+  "lang": "en",
+  "id": "3173c739",
+  "text": "climate"
+ },
+ {
+  "lang": "en",
+  "id": "65f53317",
+  "text": "cloud"
+ },
+ {
+  "lang": "en",
+  "id": "53f5351e",
+  "text": "coffee"
+ },
+ {
+  "lang": "en",
+  "id": "77b914e4",
+  "text": "cold"
+ },
+ {
+  "lang": "en",
+  "id": "d2bd5cff",
+  "text": "computer"
+ },
+ {
+  "lang": "en",
+  "id": "52003797",
+  "text": "conclude"
+ },
+ {
+  "lang": "en",
+  "id": "28fc0238",
+  "text": "culture"
+ },
+ {
+  "lang": "en",
+  "id": "dd20f48f",
+  "text": "damage"
+ },
+ {
+  "lang": "en",
+  "id": "e4f92112",
+  "text": "data"
+ },
+ {
+  "lang": "en",
+  "id": "70d42612",
+  "text": "deadline"
+ },
+ {
+  "lang": "en",
+  "id": "f8e989a1",
+  "text": "demand"
+ },
+ {
+  "lang": "en",
+  "id": "7ac6200f",
+  "text": "develop"
+ },
+ {
+  "lang": "en",
+  "id": "87a72204",
+  "text": "device"
+ },
+ {
+  "lang": "en",
+  "id": "62654b28",
+  "text": "diet"
+ },
+ {
+  "lang": "en",
+  "id": "65b9e2d2",
+  "text": "digital"
+ },
+ {
+  "lang": "en",
+  "id": "0231a8b5",
+  "text": "discover"
+ },
+ {
+  "lang": "en",
+  "id": "9fecce5c",
+  "text": "disease"
+ },
+ {
+  "lang": "en",
+  "id": "07223035",
+  "text": "doctor"
+ },
+ {
+  "lang": "en",
+  "id": "3c09c77e",
+  "text": "door"
+ },
+ {
+  "lang": "en",
+  "id": "6f4b2895",
+  "text": "dress"
+ },
+ {
+  "lang": "en",
+  "id": "3ba5619c",
+  "text": "drink"
+ },
+ {
+  "lang": "en",
+  "id": "20daee9a",
+  "text": "ear"
+ },
+ {
+  "lang": "en",
+  "id": "1adae528",
+  "text": "eat"
+ },
+ {
+  "lang": "en",
+  "id": "1da3cf3e",
+  "text": "economy"
+ },
+ {
+  "lang": "en",
+  "id": "fdd63a53",
+  "text": "egg"
+ },
+ {
+  "lang": "en",
+  "id": "5c6999ce",
+  "text": "email"
+ },
+ {
+  "lang": "en",
+  "id": "06c96572",
+  "text": "empire"
+ },
+ {
+  "lang": "en",
+  "id": "15f5848a",
+  "text": "energy"
+ },
+ {
+  "lang": "en",
+  "id": "c5fd9df2",
+  "text": "enroll"
+ },
+ {
+  "lang": "en",
+  "id": "c7684283",
+  "text": "evidence"
+ },
+ {
+  "lang": "en",
+  "id": "529cea0d",
+  "text": "exam"
+ },
+ {
+  "lang": "en",
+  "id": "20659638",
+  "text": "exercise"
+ },
+ {
+  "lang": "en",
+  "id": "b3b0fca5",
+  "text": "experiment"
+ },
+ {
+  "lang": "en",
+  "id": "6cd6370d",
+  "text": "extinct"
+ },
+ {
+  "lang": "en",
+  "id": "1c1710e3",
+  "text": "eye"
+ },
+ {
+  "lang": "en",
+  "id": "0700f176",
+  "text": "family"
+ },
+ {
+  "lang": "en",
+  "id": "61c382e0",
+  "text": "father"
+ },
+ {
+  "lang": "en",
+  "id": "e9fe249e",
+  "text": "festival"
+ },
+ {
+  "lang": "en",
+  "id": "46f47804",
+  "text": "fish"
+ },
+ {
+  "lang": "en",
+  "id": "4fec376a",
+  "text": "five"
+ },
+ {
+  "lang": "en",
+  "id": "14fb2063",
+  "text": "for example"
+ },
+ {
+  "lang": "en",
+  "id": "35931fab",
+  "text": "forest"
+ },
+ {
+  "lang": "en",
+  "id": "0251f62e",
+  "text": "friend"
+ },
+ {
+  "lang": "en",
+  "id": "1b308fb8",
+  "text": "fruit"
+ },
+ {
+  "lang": "en",
+  "id": "b36b7217",
+  "text": "garden"
+ },
+ {
+  "lang": "en",
+  "id": "e2ced9a9",
+  "text": "goodbye"
+ },
+ {
+  "lang": "en",
+  "id": "14e3dd79",
+  "text": "government"
+ },
+ {
+  "lang": "en",
+  "id": "aff3ac57",
+  "text": "graduate"
+ },
+ {
+  "lang": "en",
+  "id": "2567a6ce",
+  "text": "grandfather"
+ },
+ {
+  "lang": "en",
+  "id": "272eb3e3",
+  "text": "grandmother"
+ },
+ {
+  "lang": "en",
+  "id": "217bc708",
+  "text": "gravity"
+ },
+ {
+  "lang": "en",
+  "id": "fe6fcd25",
+  "text": "green"
+ },
+ {
+  "lang": "en",
+  "id": "197247bd",
+  "text": "habitat"
+ },
+ {
+  "lang": "en",
+  "id": "691a7367",
+  "text": "hand"
+ },
+ {
+  "lang": "en",
+  "id": "656f5ddb",
+  "text": "hat"
+ },
+ {
+  "lang": "en",
+  "id": "84d2c3ac",
+  "text": "head"
+ },
+ {
+  "lang": "en",
+  "id": "6e75bfc3",
+  "text": "healthy"
+ },
+ {
+  "lang": "en",
+  "id": "e3eccc66",
+  "text": "heart"
+ },
+ {
+  "lang": "en",
+  "id": "631f9eea",
+  "text": "hello"
+ },
+ {
+  "lang": "en",
+  "id": "9ef34045",
+  "text": "help"
+ },
+ {
+  "lang": "en",
+  "id": "db45239f",
+  "text": "heritage"
+ },
+ {
+  "lang": "en",
+  "id": "0c8ff8d8",
+  "text": "homework"
+ },
+ {
+  "lang": "en",
+  "id": "56773a18",
+  "text": "hospital"
+ },
+ {
+  "lang": "en",
+  "id": "594cb8b5",
+  "text": "hot"
+ },
+ {
+  "lang": "en",
+  "id": "9e766612",
+  "text": "house"
+ },
+ {
+  "lang": "en",
+  "id": "8bc6c18c",
+  "text": "however"
+ },
+ {
+  "lang": "en",
+  "id": "82810a47",
+  "text": "hungry"
+ },
+ {
+  "lang": "en",
+  "id": "e6c7e43b",
+  "text": "in addition"
+ },
+ {
+  "lang": "en",
+  "id": "1d6fe069",
+  "text": "income"
+ },
+ {
+  "lang": "en",
+  "id": "cec8080d",
+  "text": "injury"
+ },
+ {
+  "lang": "en",
+  "id": "17605670",
+  "text": "instead"
+ },
+ {
+  "lang": "en",
+  "id": "fb903083",
+  "text": "internet"
+ },
+ {
+  "lang": "en",
+  "id": "5eaceb19",
+  "text": "interview"
+ },
+ {
+  "lang": "en",
+  "id": "e7ec9a36",
+  "text": "invent"
+ },
+ {
+  "lang": "en",
+  "id": "8fc1ed75",
+  "text": "job"
+ },
+ {
+  "lang": "en",
+  "id": "a09905aa",
+  "text": "kitchen"
+ },
+ {
+  "lang": "en",
+  "id": "f6b8e654",
+  "text": "learn"
+ },
+ {
+  "lang": "en",
+  "id": "fe475158",
+  "text": "lecture"
+ },
+ {
+  "lang": "en",
+  "id": "28395c8e",
+  "text": "leg"
+ },
+ {
+  "lang": "en",
+  "id": "c73e7376",
+  "text": "lesson"
+ },
+ {
+  "lang": "en",
+  "id": "2b2fd345",
+  "text": "library"
+ },
+ {
+  "lang": "en",
+  "id": "e688c5ca",
+  "text": "market"
+ },
+ {
+  "lang": "en",
+  "id": "f81f0b42",
+  "text": "medicine"
+ },
+ {
+  "lang": "en",
+  "id": "1acc40c7",
+  "text": "meeting"
+ },
+ {
+  "lang": "en",
+  "id": "12e94bc1",
+  "text": "milk"
+ },
+ {
+  "lang": "en",
+  "id": "b6bf1a2a",
+  "text": "morning"
+ },
+ {
+  "lang": "en",
+  "id": "76ff69fd",
+  "text": "mother"
+ },
+ {
+  "lang": "en",
+  "id": "677bb379",
+  "text": "mountain"
+ },
+ {
+  "lang": "en",
+  "id": "65adeced",
+  "text": "mouth"
+ },
+ {
+  "lang": "en",
+  "id": "4bcbaa32",
+  "text": "museum"
+ },
+ {
+  "lang": "en",
+  "id": "5e4f6b09",
+  "text": "name"
+ },
+ {
+  "lang": "en",
+  "id": "94569920",
+  "text": "network"
+ },
+ {
+  "lang": "en",
+  "id": "173da394",
+  "text": "night"
+ },
+ {
+  "lang": "en",
+  "id": "59d434b1",
+  "text": "no"
+ },
+ {
+  "lang": "en",
+  "id": "fad5c53e",
+  "text": "observe"
+ },
+ {
+  "lang": "en",
+  "id": "b74756a2",
+  "text": "office"
+ },
+ {
+  "lang": "en",
+  "id": "bde978fa",
+  "text": "one"
+ },
+ {
+  "lang": "en",
+  "id": "c1007baa",
+  "text": "open"
+ },
+ {
+  "lang": "en",
+  "id": "f8fa220e",
+  "text": "pain"
+ },
+ {
+  "lang": "en",
+  "id": "ddc61c2a",
+  "text": "park"
+ },
+ {
+  "lang": "en",
+  "id": "b5fd27c5",
+  "text": "pen"
+ },
+ {
+  "lang": "en",
+  "id": "6f8bbd34",
+  "text": "please"
+ },
+ {
+  "lang": "en",
+  "id": "fb2c8424",
+  "text": "policy"
+ },
+ {
+  "lang": "en",
+  "id": "3c0434b4",
+  "text": "pollution"
+ },
+ {
+  "lang": "en",
+  "id": "e37b626d",
+  "text": "population"
+ },
+ {
+  "lang": "en",
+  "id": "dadee71b",
+  "text": "professor"
+ },
+ {
+  "lang": "en",
+  "id": "62048461",
+  "text": "protect"
+ },
+ {
+  "lang": "en",
+  "id": "be4df270",
+  "text": "rain"
+ },
+ {
+  "lang": "en",
+  "id": "5d11d86a",
+  "text": "read"
+ },
+ {
+  "lang": "en",
+  "id": "5dd18536",
+  "text": "recover"
+ },
+ {
+  "lang": "en",
+  "id": "e6e22b91",
+  "text": "red"
+ },
+ {
+  "lang": "en",
+  "id": "37fc30db",
+  "text": "renewable"
+ },
+ {
+  "lang": "en",
+  "id": "5ece18ea",
+  "text": "resource"
+ },
+ {
+  "lang": "en",
+  "id": "0c6a7dd7",
+  "text": "rice"
+ },
+ {
+  "lang": "en",
+  "id": "8002b42c",
+  "text": "river"
+ },
+ {
+  "lang": "en",
+  "id": "ab43eba6",
+  "text": "robot"
+ },
+ {
+  "lang": "en",
+  "id": "fcb9abc3",
+  "text": "run"
+ },
+ {
+  "lang": "en",
+  "id": "d0b1027c",
+  "text": "salary"
+ },
+ {
+  "lang": "en",
+  "id": "a91eee47",
+  "text": "schedule"
+ },
+ {
+  "lang": "en",
+  "id": "bf4de25e",
+  "text": "scholarship"
+ },
+ {
+  "lang": "en",
+  "id": "797fde7e",
+  "text": "screen"
+ },
+ {
+  "lang": "en",
+  "id": "5e2557a9",
+  "text": "sea"
+ },
+ {
+  "lang": "en",
+  "id": "ae7f7d14",
+  "text": "semester"
+ },
+ {
+  "lang": "en",
+  "id": "0999efee",
+  "text": "shirt"
+ },
+ {
+  "lang": "en",
+  "id": "9a8157fa",
+  "text": "shoes"
+ },
+ {
+  "lang": "en",
+  "id": "31068b1e",
+  "text": "shop"
+ },
+ {
+  "lang": "en",
+  "id": "b121dd24",
+  "text": "sick"
+ },
+ {
+  "lang": "en",
+  "id": "464036d2",
+  "text": "sister"
+ },
+ {
+  "lang": "en",
+  "id": "5b3e79c5",
+  "text": "sleep"
+ },
+ {
+  "lang": "en",
+  "id": "c98433b4",
+  "text": "society"
+ },
+ {
+  "lang": "en",
+  "id": "cf0ca5eb",
+  "text": "software"
+ },
+ {
+  "lang": "en",
+  "id": "28f9d26b",
+  "text": "sorry"
+ },
+ {
+  "lang": "en",
+  "id": "dbf33c00",
+  "text": "species"
+ },
+ {
+  "lang": "en",
+  "id": "782c09be",
+  "text": "station"
+ },
+ {
+  "lang": "en",
+  "id": "6fd44771",
+  "text": "street"
+ },
+ {
+  "lang": "en",
+  "id": "d41d0771",
+  "text": "student"
+ },
+ {
+  "lang": "en",
+  "id": "8bdec668",
+  "text": "suggest"
+ },
+ {
+  "lang": "en",
+  "id": "474c42e4",
+  "text": "sun"
+ },
+ {
+  "lang": "en",
+  "id": "f04cb9b1",
+  "text": "symptom"
+ },
+ {
+  "lang": "en",
+  "id": "a1ce4256",
+  "text": "table"
+ },
+ {
+  "lang": "en",
+  "id": "8f019504",
+  "text": "teacher"
+ },
+ {
+  "lang": "en",
+  "id": "730626c8",
+  "text": "temperature"
+ },
+ {
+  "lang": "en",
+  "id": "6a4a6f11",
+  "text": "ten"
+ },
+ {
+  "lang": "en",
+  "id": "7ed7ef6d",
+  "text": "thank you"
+ },
+ {
+  "lang": "en",
+  "id": "a7593743",
+  "text": "theory"
+ },
+ {
+  "lang": "en",
+  "id": "0dd9641a",
+  "text": "therefore"
+ },
+ {
+  "lang": "en",
+  "id": "6bab41fa",
+  "text": "thesis"
+ },
+ {
+  "lang": "en",
+  "id": "377774a2",
+  "text": "three"
+ },
+ {
+  "lang": "en",
+  "id": "bf366f53",
+  "text": "today"
+ },
+ {
+  "lang": "en",
+  "id": "75d52a59",
+  "text": "tomorrow"
+ },
+ {
+  "lang": "en",
+  "id": "865088e0",
+  "text": "trade"
+ },
+ {
+  "lang": "en",
+  "id": "678a4956",
+  "text": "tradition"
+ },
+ {
+  "lang": "en",
+  "id": "43f6bf2a",
+  "text": "treatment"
+ },
+ {
+  "lang": "en",
+  "id": "8ea771be",
+  "text": "tree"
+ },
+ {
+  "lang": "en",
+  "id": "696cffc0",
+  "text": "two"
+ },
+ {
+  "lang": "en",
+  "id": "4605de41",
+  "text": "uncle"
+ },
+ {
+  "lang": "en",
+  "id": "6804e69a",
+  "text": "upgrade"
+ },
+ {
+  "lang": "en",
+  "id": "124cec69",
+  "text": "vaccine"
+ },
+ {
+  "lang": "en",
+  "id": "d91860fb",
+  "text": "walk"
+ },
+ {
+  "lang": "en",
+  "id": "0d797fe8",
+  "text": "war"
+ },
+ {
+  "lang": "en",
+  "id": "6e75a468",
+  "text": "waste"
+ },
+ {
+  "lang": "en",
+  "id": "86bf9f8d",
+  "text": "water"
+ },
+ {
+  "lang": "en",
+  "id": "75d27b36",
+  "text": "welcome"
+ },
+ {
+  "lang": "en",
+  "id": "e220df6f",
+  "text": "white"
+ },
+ {
+  "lang": "en",
+  "id": "69299850",
+  "text": "wind"
+ },
+ {
+  "lang": "en",
+  "id": "ac1bbeae",
+  "text": "window"
+ },
+ {
+  "lang": "en",
+  "id": "ecafe9a7",
+  "text": "work"
+ },
+ {
+  "lang": "en",
+  "id": "bb18e06d",
+  "text": "write"
+ },
+ {
+  "lang": "en",
+  "id": "c5eb08d2",
+  "text": "yellow"
+ },
+ {
+  "lang": "en",
+  "id": "a3eadbad",
+  "text": "yes"
+ },
+ {
+  "lang": "en",
+  "id": "41afd462",
+  "text": "yesterday"
+ }
+]

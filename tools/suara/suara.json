@@ -1,0 +1,12 @@
+{
+  "ja": {
+    "guru_w": {"voice": "GANTI_dengan_id_suara_perempuan_dewasa_Jepang", "speed": 0.9},
+    "guru_p": {"voice": "GANTI_dengan_id_suara_laki_laki_dewasa_Jepang", "speed": 0.9},
+    "remaja": {"voice": "GANTI_dengan_id_suara_remaja_ceria_Jepang", "speed": 1.05}
+  },
+  "en": {
+    "guru_w": {"voice": "GANTI_dengan_id_suara_perempuan_dewasa_Inggris", "speed": 0.9},
+    "guru_p": {"voice": "GANTI_dengan_id_suara_laki_laki_dewasa_Inggris", "speed": 0.9},
+    "remaja": {"voice": "GANTI_dengan_id_suara_remaja_ceria_Inggris", "speed": 1.05}
+  }
+}
