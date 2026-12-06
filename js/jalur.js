@@ -126,12 +126,12 @@ export function jalurPage(main, banks, kode, pelId) {
 }
 
 function hub(main) {
-  document.title = 'Jalur belajar · AIFesta LearnHub';
-  const p = baca();
-  main.innerHTML = `<section class="wrap narrow jalur"><h1>Jalur belajar</h1><p>Pilih bahasa. Tiap jalur berisi pelajaran pendek berurutan, dengan XP dan streak harian.</p>
+  document.title = 'Belajar bahasa · AIFesta LearnHub';
+  const p = baca(), kartu = k => `<a href="#/jalur/${k}"><b>${esc(JALUR[k].nama)}</b><small>${esc(JALUR[k].ket)}</small></a>`;
+  main.innerHTML = `<section class="wrap narrow jalur"><h1>Belajar bahasa</h1><p>Pelajaran pendek berurutan, dengan XP dan streak harian. Jalur bahasa ada di bagian Luar negeri.</p>
     <ul class="jstat"><li><b>${p.last === hari() || p.last === kemarin() ? p.streak : 0}</b> hari beruntun</li><li><b>${p.xp}</b> XP</li></ul>
-    <div class="jurgrid">${Object.entries(JALUR).map(([k, j]) => `<a href="#/jalur/${k}"><b>${esc(j.nama)}</b><small>${esc(j.ket)}</small></a>`).join('')}</div>
-    </section>`;
+    <h2>Bahasa</h2><div class="jurgrid">${kartu('inggris')}${kartu('jepang')}<a class="soon" aria-disabled="true"><b>Bahasa Korea</b><small>Menyusul</small></a></div>
+    <h2>Persiapan tes</h2><div class="jurgrid">${kartu('toefl')}</div></section>`;
 }
 
 function peta(main, kode, j, units, semua) {
