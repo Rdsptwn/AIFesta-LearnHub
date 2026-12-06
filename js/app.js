@@ -67,7 +67,7 @@ function home() {
   <section class="wrap doors" aria-label="Pilih tujuan">
     ${door('anak', '#/bermain', 'Anak TK dan SD', 'Belajar sambil bermain: hitung, huruf, hijaiyah, doa, dan lembar kerja bergambar.', [['#/bermain', 'Taman bermain'], ['#/latihan/sekolah/TK', 'Soal TK'], ['#/latihan/sekolah/SD', 'Soal SD 1–6']], mascot('hai', 'door-mascot'))}
     ${door('pelajar', '#/latihan/sekolah', 'Pelajar SMP, SMA, SMK', 'Soal per kelas dan jurusan, termasuk simulasi US dan UN per kurikulum.', [['#/latihan/sekolah/SMP', 'SMP'], ['#/latihan/sekolah/SMA', 'SMA (IPA, IPS, Bahasa)'], ['#/latihan/sekolah/SMK', 'SMK (10 bidang)'], ['#/latihan/sekolah/Kuliah', 'Kuliah']])}
-    ${door('ujian', '#/ujian', 'Ujian dan seleksi', 'Simulasi CPNS, PPPK, BUMN, UTBK SNBT, TOEFL, dan tes luar negeri.', [['#/latihan/cpns', 'CPNS'], ['#/latihan/pppk', 'PPPK'], ['#/latihan/bumn', 'BUMN'], ['#/latihan/utbk', 'UTBK SNBT'], ['#/jalur/toefl', 'Jalur belajar TOEFL'], ['#/latihan/toefl', 'TOEFL']])}
+    ${door('ujian', '#/ujian', 'Ujian dan seleksi', 'Simulasi CPNS, PPPK, BUMN, UTBK SNBT, TOEFL, dan tes luar negeri.', [['#/latihan/cpns', 'CPNS'], ['#/latihan/pppk', 'PPPK'], ['#/latihan/bumn', 'BUMN'], ['#/latihan/utbk', 'UTBK SNBT'], ['#/jalur', 'Jalur belajar'], ['#/latihan/toefl', 'TOEFL']])}
     ${door('karier', '#/karier', 'Karier dan CV', 'Pembuat CV ATS, psikotes, simulator Kraepelin, dan tutorial wawancara.', [['#/cv', 'Buat CV ATS'], ['#/latihan/psikotes', 'Psikotes'], ['#/kraepelin', 'Kraepelin'], ['#/tutorial', 'Tutorial']])}
   </section>
   <section class="wrap hero try-row">
@@ -495,7 +495,7 @@ function route() {
   const pages = {
     '': home, latihan: () => catalog(CATS[a] ? a : '', b, +c || 0, decodeURIComponent(d || '')), paket: () => pack(a), kerjakan: runner, hasil: resultPage,
     ujian: ujianHub, karier: karierHub, riwayat: historyPage, peringkat: () => rankPage(a), tutorial: () => tutorials(a),
-    jalur: () => { cleanup = jalurPage(main, banks, a || 'toefl', b) || cleanup; },
+    jalur: () => { cleanup = jalurPage(main, banks, a, b) || cleanup; },
     toefl: () => { cleanup = toeflPage(main, a) || cleanup; },
     cv: () => { document.title = 'Pembuat CV ATS · AIFesta LearnHub'; cleanup = cvPage(main) || cleanup; },
     bermain: () => {

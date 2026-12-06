@@ -6,6 +6,16 @@ import { sayHtml, stopSuara } from './toefl.js';
 import { mascot } from './mascot.js';
 
 export const JALUR = {
+  inggris: {
+    nama: 'Bahasa Inggris', ket: 'Bahasa Inggris umum, dari dasar sampai dipakai di sekolah, kerja, dan tes.',
+    unit: [
+      ['Dasar: grammar dan kosakata', ['toefl-dasar-1', 'toefl-dasar-2', 'toefl-kosakata-dasar']],
+      ['Sehari-hari: membaca dan mendengar', ['toefl-ibt-read-daily-life', 'toefl-ibt-listen-response', 'toefl-ibt-listen-conversation', 'toefl-ibt-listen-announcement']],
+      ['Bahasa Inggris SMA', ['sma-bhs-ing-10', 'sma-bhs-ing-11', 'sma-bhs-ing-12']],
+      ['Untuk kerja', ['english-interview', 'bumn-inggris']],
+      ['Membaca dan menulis lanjut', ['toefl-ibt-complete-words', 'toefl-ibt-build-sentence', 'utbk-literasi-inggris']]
+    ]
+  },
   toefl: {
     nama: 'TOEFL', ket: 'Dari dasar bahasa Inggris sampai format iBT 2026 dan ITP.',
     unit: [
@@ -45,11 +55,20 @@ export function susun(banks, kode) {
 
 export function jalurPage(main, banks, kode, pelId) {
   const j = JALUR[kode];
-  if (!j) { location.hash = '#/jalur/toefl'; return; }
+  if (!j) return hub(main);
   const units = susun(banks, kode), semua = units.flatMap(u => u.pel);
   document.title = `Jalur ${j.nama} · AIFesta LearnHub`;
   const pel = pelId && semua.find(p => p.id === decodeURIComponent(pelId));
   return pel ? pelajaran(main, banks, kode, pel, semua) : peta(main, kode, j, units, semua);
+}
+
+function hub(main) {
+  document.title = 'Jalur belajar · AIFesta LearnHub';
+  const p = baca();
+  main.innerHTML = `<section class="wrap narrow jalur"><h1>Jalur belajar</h1><p>Pilih bahasa. Tiap jalur berisi pelajaran pendek berurutan, dengan XP dan streak harian.</p>
+    <ul class="jstat"><li><b>${p.last === hari() || p.last === kemarin() ? p.streak : 0}</b> hari beruntun</li><li><b>${p.xp}</b> XP</li></ul>
+    <div class="jurgrid">${Object.entries(JALUR).map(([k, j]) => `<a href="#/jalur/${k}"><b>${esc(j.nama)}</b><small>${esc(j.ket)}</small></a>`).join('')}</div>
+    <p class="note">Bahasa Jepang menyusul.</p></section>`;
 }
 
 function peta(main, kode, j, units, semua) {
