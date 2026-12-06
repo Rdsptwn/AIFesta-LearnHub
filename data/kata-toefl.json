@@ -1,0 +1,485 @@
+{
+ "lang": "en-US",
+ "tema": [
+  {
+   "id": "kampus",
+   "judul": "Kampus dan studi",
+   "kata": [
+    [
+     "lecture",
+     "kuliah"
+    ],
+    [
+     "professor",
+     "profesor"
+    ],
+    [
+     "assignment",
+     "tugas"
+    ],
+    [
+     "deadline",
+     "tenggat"
+    ],
+    [
+     "scholarship",
+     "beasiswa"
+    ],
+    [
+     "semester",
+     "semester"
+    ],
+    [
+     "thesis",
+     "skripsi"
+    ],
+    [
+     "campus",
+     "kampus"
+    ],
+    [
+     "enroll",
+     "mendaftar"
+    ],
+    [
+     "graduate",
+     "lulus"
+    ]
+   ],
+   "kalimat": [
+    [
+     "The lecture starts at nine.",
+     "Kuliah dimulai pukul sembilan."
+    ],
+    [
+     "She applied for a scholarship.",
+     "Dia mengajukan beasiswa."
+    ],
+    [
+     "The assignment is due on Friday.",
+     "Tugas itu jatuh tempo hari Jumat."
+    ]
+   ]
+  },
+  {
+   "id": "sains",
+   "judul": "Sains",
+   "kata": [
+    [
+     "experiment",
+     "percobaan"
+    ],
+    [
+     "theory",
+     "teori"
+    ],
+    [
+     "evidence",
+     "bukti"
+    ],
+    [
+     "energy",
+     "energi"
+    ],
+    [
+     "species",
+     "spesies"
+    ],
+    [
+     "temperature",
+     "suhu"
+    ],
+    [
+     "cell",
+     "sel"
+    ],
+    [
+     "gravity",
+     "gravitasi"
+    ],
+    [
+     "chemical",
+     "bahan kimia"
+    ],
+    [
+     "observe",
+     "mengamati"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Scientists observe the cells carefully.",
+     "Para ilmuwan mengamati sel dengan saksama."
+    ],
+    [
+     "The experiment gave new evidence.",
+     "Percobaan itu memberi bukti baru."
+    ],
+    [
+     "Water boils at a high temperature.",
+     "Air mendidih pada suhu tinggi."
+    ]
+   ]
+  },
+  {
+   "id": "sosial",
+   "judul": "Ilmu sosial dan ekonomi",
+   "kata": [
+    [
+     "society",
+     "masyarakat"
+    ],
+    [
+     "economy",
+     "ekonomi"
+    ],
+    [
+     "government",
+     "pemerintah"
+    ],
+    [
+     "population",
+     "penduduk"
+    ],
+    [
+     "culture",
+     "budaya"
+    ],
+    [
+     "trade",
+     "perdagangan"
+    ],
+    [
+     "income",
+     "pendapatan"
+    ],
+    [
+     "policy",
+     "kebijakan"
+    ],
+    [
+     "demand",
+     "permintaan"
+    ],
+    [
+     "develop",
+     "mengembangkan"
+    ]
+   ],
+   "kalimat": [
+    [
+     "The government changed the policy.",
+     "Pemerintah mengubah kebijakan itu."
+    ],
+    [
+     "The population is growing quickly.",
+     "Jumlah penduduk bertambah cepat."
+    ],
+    [
+     "Demand for oil increased.",
+     "Permintaan minyak meningkat."
+    ]
+   ]
+  },
+  {
+   "id": "lingkungan",
+   "judul": "Lingkungan",
+   "kata": [
+    [
+     "climate",
+     "iklim"
+    ],
+    [
+     "pollution",
+     "polusi"
+    ],
+    [
+     "forest",
+     "hutan"
+    ],
+    [
+     "habitat",
+     "habitat"
+    ],
+    [
+     "resource",
+     "sumber daya"
+    ],
+    [
+     "waste",
+     "limbah"
+    ],
+    [
+     "protect",
+     "melindungi"
+    ],
+    [
+     "extinct",
+     "punah"
+    ],
+    [
+     "renewable",
+     "terbarukan"
+    ],
+    [
+     "damage",
+     "merusak"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Pollution damages the rivers.",
+     "Polusi merusak sungai-sungai."
+    ],
+    [
+     "We must protect the forest.",
+     "Kita harus melindungi hutan."
+    ],
+    [
+     "Solar power is a renewable resource.",
+     "Tenaga surya adalah sumber daya terbarukan."
+    ]
+   ]
+  },
+  {
+   "id": "teknologi",
+   "judul": "Teknologi",
+   "kata": [
+    [
+     "device",
+     "perangkat"
+    ],
+    [
+     "network",
+     "jaringan"
+    ],
+    [
+     "software",
+     "perangkat lunak"
+    ],
+    [
+     "data",
+     "data"
+    ],
+    [
+     "invent",
+     "menciptakan"
+    ],
+    [
+     "robot",
+     "robot"
+    ],
+    [
+     "screen",
+     "layar"
+    ],
+    [
+     "internet",
+     "internet"
+    ],
+    [
+     "digital",
+     "digital"
+    ],
+    [
+     "upgrade",
+     "meningkatkan versi"
+    ]
+   ],
+   "kalimat": [
+    [
+     "This device connects to the network.",
+     "Perangkat ini terhubung ke jaringan."
+    ],
+    [
+     "He invented a new robot.",
+     "Dia menciptakan robot baru."
+    ],
+    [
+     "You should upgrade the software.",
+     "Kamu sebaiknya memperbarui perangkat lunaknya."
+    ]
+   ]
+  },
+  {
+   "id": "kesehatan",
+   "judul": "Kesehatan",
+   "kata": [
+    [
+     "disease",
+     "penyakit"
+    ],
+    [
+     "symptom",
+     "gejala"
+    ],
+    [
+     "vaccine",
+     "vaksin"
+    ],
+    [
+     "diet",
+     "pola makan"
+    ],
+    [
+     "exercise",
+     "olahraga"
+    ],
+    [
+     "treatment",
+     "pengobatan"
+    ],
+    [
+     "healthy",
+     "sehat"
+    ],
+    [
+     "injury",
+     "cedera"
+    ],
+    [
+     "pain",
+     "rasa sakit"
+    ],
+    [
+     "recover",
+     "pulih"
+    ]
+   ],
+   "kalimat": [
+    [
+     "A vaccine prevents many diseases.",
+     "Vaksin mencegah banyak penyakit."
+    ],
+    [
+     "Regular exercise keeps you healthy.",
+     "Olahraga teratur membuatmu sehat."
+    ],
+    [
+     "He recovered after the treatment.",
+     "Dia pulih setelah pengobatan."
+    ]
+   ]
+  },
+  {
+   "id": "sejarah",
+   "judul": "Sejarah dan budaya",
+   "kata": [
+    [
+     "ancient",
+     "kuno"
+    ],
+    [
+     "empire",
+     "kekaisaran"
+    ],
+    [
+     "century",
+     "abad"
+    ],
+    [
+     "tradition",
+     "tradisi"
+    ],
+    [
+     "museum",
+     "museum"
+    ],
+    [
+     "war",
+     "perang"
+    ],
+    [
+     "discover",
+     "menemukan"
+    ],
+    [
+     "festival",
+     "festival"
+    ],
+    [
+     "artist",
+     "seniman"
+    ],
+    [
+     "heritage",
+     "warisan"
+    ]
+   ],
+   "kalimat": [
+    [
+     "The museum has ancient tools.",
+     "Museum itu punya perkakas kuno."
+    ],
+    [
+     "This tradition is a century old.",
+     "Tradisi ini berusia satu abad."
+    ],
+    [
+     "The festival shows our heritage.",
+     "Festival itu menunjukkan warisan kita."
+    ]
+   ]
+  },
+  {
+   "id": "argumen",
+   "judul": "Kata penghubung dan argumen",
+   "kata": [
+    [
+     "however",
+     "namun"
+    ],
+    [
+     "therefore",
+     "oleh karena itu"
+    ],
+    [
+     "although",
+     "meskipun"
+    ],
+    [
+     "because",
+     "karena"
+    ],
+    [
+     "for example",
+     "misalnya"
+    ],
+    [
+     "in addition",
+     "selain itu"
+    ],
+    [
+     "instead",
+     "sebagai gantinya"
+    ],
+    [
+     "suggest",
+     "menyarankan"
+    ],
+    [
+     "conclude",
+     "menyimpulkan"
+    ],
+    [
+     "agree",
+     "setuju"
+    ]
+   ],
+   "kalimat": [
+    [
+     "However, the results were different.",
+     "Namun, hasilnya berbeda."
+    ],
+    [
+     "I agree because the evidence is strong.",
+     "Saya setuju karena buktinya kuat."
+    ],
+    [
+     "Therefore, we conclude that it works.",
+     "Oleh karena itu, kita simpulkan itu berhasil."
+    ]
+   ]
+  }
+ ]
+}

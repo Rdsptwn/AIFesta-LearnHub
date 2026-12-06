@@ -20,7 +20,9 @@ export const JALUR = {
   },
   toefl: {
     nama: 'TOEFL', ket: 'Dari dasar bahasa Inggris sampai format iBT 2026 dan ITP.',
+    kata: 'data/kata-toefl.json',
     unit: [
+      ['Kosakata dan kalimat akademik (dengar, cocokkan, susun)', ['kampus', 'sains', 'sosial', 'lingkungan', 'teknologi', 'kesehatan', 'sejarah', 'argumen'].map(t => 'kosa:' + t)],
       ['Dasar bahasa Inggris', ['toefl-dasar-1', 'toefl-dasar-2', 'toefl-kosakata-dasar']],
       ['iBT 2026: Reading dan Writing', ['toefl-ibt-complete-words', 'toefl-ibt-read-daily-life', 'toefl-ibt-build-sentence']],
       ['iBT 2026: Listening', ['toefl-ibt-listen-response', 'toefl-ibt-listen-conversation', 'toefl-ibt-listen-announcement', 'toefl-ibt-listen-talk']],
