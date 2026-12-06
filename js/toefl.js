@@ -31,8 +31,8 @@ export function bisaSuara() { return !!globalThis.speechSynthesis; }
 
 // Tiga karakter suara. Suara asli bergantung pada perangkat, jadi pilihan jenis kelamin memakai nama suara
 // yang terpasang dan nada (pitch) sebagai cadangan.
-const WANITA = /(female|woman|zira|samantha|aria|jenny|susan|hazel|karen|moira|tessa|fiona|ava|allison|emma|libby|sonia|natasha|google (us|uk) english(?! male))/i;
-const PRIA = /((?<!fe)male|david|daniel|guy|mark|alex|fred|george|ryan|james|thomas|oliver|christopher|eric|brian)/i;
+const WANITA = /(kyoko|haruka|ayumi|nanami|mizuki|sayaka|hikari|female|woman|zira|samantha|aria|jenny|susan|hazel|karen|moira|tessa|fiona|ava|allison|emma|libby|sonia|natasha|google (us|uk) english(?! male))/i;
+const PRIA = /(ichiro|otoya|takumi|keita|(?<!fe)male|david|daniel|guy|mark|alex|fred|george|ryan|james|thomas|oliver|christopher|eric|brian)/i;
 export const SUARA = {
   guru_w: { nama: 'Guru perempuan', ket: 'Tenang dan jelas, seperti guru les', rate: 0.82, pitch: 1.05, re: WANITA },
   guru_p: { nama: 'Guru laki-laki', ket: 'Tenang dan jelas, seperti guru les', rate: 0.82, pitch: 0.82, re: PRIA },

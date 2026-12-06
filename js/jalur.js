@@ -18,6 +18,15 @@ export const JALUR = {
       ['Membaca dan menulis lanjut', ['toefl-ibt-complete-words', 'toefl-ibt-build-sentence', 'utbk-literasi-inggris']]
     ]
   },
+  jepang: {
+    nama: 'Bahasa Jepang', ket: 'Dari nol: hiragana, katakana, lalu kata dan kalimat dasar (JLPT N5). Ada lembar cetak untuk latihan menulis.',
+    kata: 'data/kata-jepang.json', cetak: true,
+    unit: [
+      ['Hiragana', [1, 2, 3, 4, 5, 6, 7, 8, 9].map(n => 'kosa:h' + n)],
+      ['Katakana', [1, 2, 3, 4, 5, 6, 7, 8, 9].map(n => 'kosa:k' + n)],
+      ['Kata dan kalimat dasar (N5)', ['salam', 'angka', 'keluarga', 'makanan', 'tempat', 'kerja', 'sifat', 'waktu', 'benda', 'harian'].map(t => 'kosa:' + t)]
+    ]
+  },
   toefl: {
     nama: 'TOEFL', ket: 'Dari dasar bahasa Inggris sampai format iBT 2026 dan ITP.',
     kata: 'data/kata-toefl.json',
@@ -82,21 +91,23 @@ function bunyi(ok) {
 
 // Latihan satu tema kata: cocokkan, dengar lalu pilih, terjemahkan, ketik yang didengar, dan susun kalimat.
 function latihanKosa(t, kata) {
-  const lang = kata.lang, W = acak(t.kata), pool = kata.tema.flatMap(x => x.kata);
+  const lang = kata.lang, W = t.kana ? [...t.kata] : acak(t.kata), pool = kata.tema.filter(x => !t.kana || (x.kana && x.id[0] === t.id[0])).flatMap(x => x.kata), g = i => W[i % W.length];
   const opsi = (benar, i) => { // pilihan jawaban: kata benar + 3 pengecoh (dari tema sama dulu)
-    const lain = acak([...t.kata, ...pool].filter(x => x[i] !== benar[i]).filter((x, n, a) => a.findIndex(y => y[i] === x[i]) === n)).slice(0, 3).map(x => x[i]);
+    const lain = acak([...t.kata, ...pool].filter(x => x[i] !== benar[i] && x[1] !== benar[1]).filter((x, n, a) => a.findIndex(y => y[i] === x[i]) === n)).slice(0, 3).map(x => x[i]);
     const o = acak([benar[i], ...lain]); return { o, a: o.indexOf(benar[i]) };
   };
-  const dengar = w => ({ k: 'mcq', ucap: w[0], lang, auto: true, q: { q: 'Apa arti kata yang kamu dengar?', ...opsi(w, 1), e: `${w[0]}${w[2] ? ` (${w[2]})` : ''} = ${w[1]}` } });
-  const terjemah = w => ({ k: 'mcq', lang, q: { q: `Pilih kata untuk "${w[1]}"`, ...opsi(w, 0), e: `${w[1]} = ${w[0]}` }, ucapJawab: true });
-  const ketik = w => ({ k: bisaSuara() ? 'ketik' : 'ketik', ucap: w[0], lang, auto: true, q: { q: bisaSuara() ? 'Ketik kata yang kamu dengar' : `Ketik dalam bahasa asing: "${w[1]}"`, a: w[0], e: `${w[0]} = ${w[1]}` } });
+  const ket = (w, i) => `${w[0]}${w[2] ? ` (${w[2]})` : ''} = ${w[1]}`;
+  const dengar = w => ({ k: 'mcq', ucap: w[0], lang, auto: true, q: { q: t.kana ? 'Huruf apa yang kamu dengar? Pilih bunyinya' : 'Apa arti kata yang kamu dengar?', ...opsi(w, 1), e: ket(w) } });
+  const terjemah = w => ({ k: 'mcq', lang, q: { q: t.kana ? `Pilih huruf untuk bunyi "${w[1]}"` : `Pilih kata untuk "${w[1]}"`, ...opsi(w, 0), e: ket(w) }, ucapJawab: true });
+  const jwbKetik = w => t.kana ? w[1] : (w[2] || w[0]);
+  const ketik = w => ({ k: 'ketik', ucap: w[0], lang, auto: true, q: { q: lang.startsWith('en') ? (bisaSuara() ? 'Ketik kata yang kamu dengar' : `Ketik dalam bahasa asing: "${w[1]}"`) : (bisaSuara() ? 'Ketik yang kamu dengar dengan huruf latin' : `Ketik dengan huruf latin: ${w[0]}`), a: jwbKetik(w), e: ket(w) } });
   const cocok = ws => ({ k: 'match', lang, ws, m: { sel: null, done: [], bad: null, salah: false }, kanan: acak(ws.map((_, i) => i)) });
   const susunK = (k, i) => {
     const en = k[0].replace(/[.?!]$/, ''), kata = en.split(' '), ekstra = acak(t.kalimat.filter((_, n) => n !== i).flatMap(x => x[0].replace(/[.?!]$/, '').split(' ')).filter(x => !kata.includes(x))).slice(0, 2);
     return { k: 'susun', lang, ucap: k[0], target: en, chips: acak([...kata, ...ekstra]), pilih: [], id: k[1] };
   };
-  return [cocok(W.slice(0, 5)), dengar(W[0]), terjemah(W[1]), dengar(W[2]), ketik(W[3]), terjemah(W[4]),
-    cocok(W.slice(5)), dengar(W[5]), ketik(W[6]), terjemah(W[7]), dengar(W[8]), terjemah(W[9]),
+  return [cocok(W.slice(0, 5)), dengar(g(0)), terjemah(g(1)), dengar(g(2)), ketik(g(3)), terjemah(g(4)),
+    cocok(W.slice(5)), dengar(g(5)), ketik(g(6)), terjemah(g(7)), dengar(g(8)), terjemah(g(9)),
     ...t.kalimat.map(susunK)];
 }
 
@@ -120,7 +131,7 @@ function hub(main) {
   main.innerHTML = `<section class="wrap narrow jalur"><h1>Jalur belajar</h1><p>Pilih bahasa. Tiap jalur berisi pelajaran pendek berurutan, dengan XP dan streak harian.</p>
     <ul class="jstat"><li><b>${p.last === hari() || p.last === kemarin() ? p.streak : 0}</b> hari beruntun</li><li><b>${p.xp}</b> XP</li></ul>
     <div class="jurgrid">${Object.entries(JALUR).map(([k, j]) => `<a href="#/jalur/${k}"><b>${esc(j.nama)}</b><small>${esc(j.ket)}</small></a>`).join('')}</div>
-    <p class="note">Bahasa Jepang menyusul.</p></section>`;
+    </section>`;
 }
 
 function peta(main, kode, j, units, semua) {
@@ -131,6 +142,7 @@ function peta(main, kode, j, units, semua) {
     <ul class="jstat"><li><b>${aktif}</b> hari beruntun</li><li><b>${p.xp}</b> XP</li><li><b>${p.xpHari[hari()] || 0}</b> XP hari ini</li><li><b>${sudah}/${semua.length}</b> pelajaran</li></ul>
     <div class="bar"><span style="width:${sudah / semua.length * 100}%"></span></div>
     ${pilihSuaraHtml()}
+    ${j.cetak ? '<p class="cetakbar"><a class="btn" href="#/cetak">Lembar cetak: bagan, lembar tulis, tes</a> <small>Untuk latihan dengan pensil atau pulpen.</small></p>' : ''}
     ${lanjut ? `<p><a class="btn primary" href="#/jalur/${kode}/${encodeURIComponent(lanjut.id)}">${sudah ? 'Lanjut' : 'Mulai'}: ${esc(lanjut.judul)}</a></p>` : '<p class="note">Semua pelajaran sudah selesai. Ulangi kapan saja untuk menjaga streak.</p>'}
     ${units.map((u, ui) => `<h2 class="junit">Unit ${ui + 1}: ${esc(u.judul)}</h2><ol class="jpath">${u.pel.map((x, i) => {
       const s = p.selesai[x.id], cur = x === lanjut;
@@ -159,7 +171,7 @@ function pelajaran(main, banks, kode, pel, semua, kata) {
     let isi = '', kontrol = '<small>Pilih satu jawaban.</small>';
     if (e.k === 'match') {
       const m = e.m, kls = (side, i) => `${m.done.includes(i) ? 'ok' : ''} ${m.sel && m.sel[0] === side && m.sel[1] === i ? 'sel' : ''} ${m.bad && m.bad.some(([sd, ii]) => sd === side && ii === i) ? 'bad' : ''}`;
-      isi = `<p class="qtext">Cocokkan pasangan yang artinya sama</p><div class="match"><div>${e.ws.map((w, i) => `<button type="button" class="opt ${kls('l', i)}" data-side="l" data-i="${i}" ${m.done.includes(i) ? 'disabled' : ''}><span>${esc(w[0])}</span></button>`).join('')}</div><div>${e.kanan.map(i => `<button type="button" class="opt ${kls('r', i)}" data-side="r" data-i="${i}" ${m.done.includes(i) ? 'disabled' : ''}><span>${esc(e.ws[i][1])}</span></button>`).join('')}</div></div>`;
+      isi = `<p class="qtext">Cocokkan pasangan yang artinya sama</p><div class="match"><div>${e.ws.map((w, i) => `<button type="button" class="opt ${kls('l', i)}" data-side="l" data-i="${i}" ${m.done.includes(i) ? 'disabled' : ''}><span>${esc(w[0])}${w[2] ? `<small class="rom">${esc(w[2])}</small>` : ''}</span></button>`).join('')}</div><div>${e.kanan.map(i => `<button type="button" class="opt ${kls('r', i)}" data-side="r" data-i="${i}" ${m.done.includes(i) ? 'disabled' : ''}><span>${esc(e.ws[i][1])}</span></button>`).join('')}</div></div>`;
       kontrol = '<small>Ketuk satu kata, lalu pasangannya.</small>';
     } else if (e.k === 'susun') {
       isi = `<p class="qtext">Susun kalimat ini dalam bahasa Inggris</p><p class="prompt">${esc(e.id)}</p>${tombolSuara(e)}

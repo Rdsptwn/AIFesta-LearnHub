@@ -672,3 +672,27 @@ body[data-zone] .chips a[aria-current] { background: var(--zone); color: #fff; }
 .suara legend{font-weight:700;padding:0 .4rem}
 .suara label{display:grid;grid-template-columns:auto 1fr;column-gap:.6rem;padding:.5rem .6rem;border-radius:.6rem;cursor:pointer;min-height:44px;align-items:center}
 .suara label small{grid-column:2;color:var(--muted,#667)}.suara label.on{background:color-mix(in srgb,var(--zone) 14%,transparent)}
+.match .opt .rom{display:block;font-size:.75rem;opacity:.7}
+
+/* Lembar cetak */
+.kontrol{display:grid;gap:.75rem;max-width:640px;margin-bottom:1.5rem}.kontrol label{display:grid;gap:.25rem;font-weight:600}.kontrol select{font-size:1rem;padding:.5rem}
+.kertas{overflow-x:auto}
+.kertas .halaman{background:#fff;color:#000;width:190mm;min-height:270mm;padding:10mm;margin:0 auto 1rem;border:1px solid #bbb;box-sizing:border-box;break-after:page;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',Meiryo,system-ui,sans-serif}
+.kop{display:flex;justify-content:space-between;gap:1rem;border-bottom:2px solid #000;padding-bottom:2mm;margin-bottom:4mm;font-size:11pt}.kop span{font-size:9pt}
+.pet{font-size:9.5pt;margin:0 0 3mm}
+.kotak{display:inline-block;width:14mm;height:14mm;border:1px solid #333;box-sizing:border-box;position:relative;font-style:normal;font-size:10.5mm;line-height:13mm;text-align:center;color:#000;background:linear-gradient(#0000 49.5%,#bbb 49.5% 50.5%,#0000 50.5%),linear-gradient(90deg,#0000 49.5%,#bbb 49.5% 50.5%,#0000 50.5%);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.kotak.pandu{color:#bdbdbd}.kotak.besar{width:20mm;height:20mm;font-size:15mm}
+.baris{display:flex;align-items:center;margin:2.4mm 0}.baris .rom,.tes .rom{width:14mm;font-weight:700;font-size:12pt}
+.bagan{display:grid;grid-template-columns:repeat(5,1fr);gap:2mm}.sel{border:1px solid #333;text-align:center;padding:2mm}.sel b{display:block;font-size:22pt;font-weight:500}.sel small{font-size:10pt}
+.tes{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm 6mm}.tes .no{display:flex;align-items:center;gap:2mm;min-height:20mm}.tes .no small{width:6mm;font-size:8pt}.tes .no b{font-size:22pt;font-weight:500;width:15mm}.tes .no u{flex:1;border-bottom:1px solid #000;height:8mm;text-decoration:none}
+.kunci{columns:4;font-size:11pt}.kunci li{break-inside:avoid;margin-bottom:1.5mm}
+table.kosa{width:100%;border-collapse:collapse;font-size:11pt}table.kosa th,table.kosa td{border:1px solid #333;padding:2.5mm;text-align:left}table.kosa td:first-child{font-size:15pt}table.kosa td:last-child{width:34%}
+@media print{
+  @page{size:A4;margin:8mm}
+  .noprint,.top,.foot,.skip{display:none!important}
+  .cetak{max-width:none;padding:0;margin:0}
+  .kertas{overflow:visible}
+  .kertas .halaman{border:0;margin:0;padding:2mm;width:auto;min-height:0}
+  body{background:#fff}
+}
+.kotak{flex:none}.tes .no b{white-space:nowrap;width:auto;min-width:15mm}

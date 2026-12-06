@@ -1,0 +1,1739 @@
+{
+ "lang": "ja-JP",
+ "tema": [
+  {
+   "id": "h1",
+   "judul": "Hiragana: Baris A dan KA",
+   "kana": true,
+   "kata": [
+    [
+     "あ",
+     "a",
+     ""
+    ],
+    [
+     "い",
+     "i",
+     ""
+    ],
+    [
+     "う",
+     "u",
+     ""
+    ],
+    [
+     "え",
+     "e",
+     ""
+    ],
+    [
+     "お",
+     "o",
+     ""
+    ],
+    [
+     "か",
+     "ka",
+     ""
+    ],
+    [
+     "き",
+     "ki",
+     ""
+    ],
+    [
+     "く",
+     "ku",
+     ""
+    ],
+    [
+     "け",
+     "ke",
+     ""
+    ],
+    [
+     "こ",
+     "ko",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "h2",
+   "judul": "Hiragana: Baris SA dan TA",
+   "kana": true,
+   "kata": [
+    [
+     "さ",
+     "sa",
+     ""
+    ],
+    [
+     "し",
+     "shi",
+     ""
+    ],
+    [
+     "す",
+     "su",
+     ""
+    ],
+    [
+     "せ",
+     "se",
+     ""
+    ],
+    [
+     "そ",
+     "so",
+     ""
+    ],
+    [
+     "た",
+     "ta",
+     ""
+    ],
+    [
+     "ち",
+     "chi",
+     ""
+    ],
+    [
+     "つ",
+     "tsu",
+     ""
+    ],
+    [
+     "て",
+     "te",
+     ""
+    ],
+    [
+     "と",
+     "to",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "h3",
+   "judul": "Hiragana: Baris NA dan HA",
+   "kana": true,
+   "kata": [
+    [
+     "な",
+     "na",
+     ""
+    ],
+    [
+     "に",
+     "ni",
+     ""
+    ],
+    [
+     "ぬ",
+     "nu",
+     ""
+    ],
+    [
+     "ね",
+     "ne",
+     ""
+    ],
+    [
+     "の",
+     "no",
+     ""
+    ],
+    [
+     "は",
+     "ha",
+     ""
+    ],
+    [
+     "ひ",
+     "hi",
+     ""
+    ],
+    [
+     "ふ",
+     "fu",
+     ""
+    ],
+    [
+     "へ",
+     "he",
+     ""
+    ],
+    [
+     "ほ",
+     "ho",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "h4",
+   "judul": "Hiragana: Baris MA, YA, RA",
+   "kana": true,
+   "kata": [
+    [
+     "ま",
+     "ma",
+     ""
+    ],
+    [
+     "み",
+     "mi",
+     ""
+    ],
+    [
+     "む",
+     "mu",
+     ""
+    ],
+    [
+     "め",
+     "me",
+     ""
+    ],
+    [
+     "も",
+     "mo",
+     ""
+    ],
+    [
+     "や",
+     "ya",
+     ""
+    ],
+    [
+     "ゆ",
+     "yu",
+     ""
+    ],
+    [
+     "よ",
+     "yo",
+     ""
+    ],
+    [
+     "ら",
+     "ra",
+     ""
+    ],
+    [
+     "り",
+     "ri",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "h5",
+   "judul": "Hiragana: RU, RE, RO, WA, N, GA",
+   "kana": true,
+   "kata": [
+    [
+     "る",
+     "ru",
+     ""
+    ],
+    [
+     "れ",
+     "re",
+     ""
+    ],
+    [
+     "ろ",
+     "ro",
+     ""
+    ],
+    [
+     "わ",
+     "wa",
+     ""
+    ],
+    [
+     "を",
+     "wo",
+     ""
+    ],
+    [
+     "ん",
+     "n",
+     ""
+    ],
+    [
+     "が",
+     "ga",
+     ""
+    ],
+    [
+     "ぎ",
+     "gi",
+     ""
+    ],
+    [
+     "ぐ",
+     "gu",
+     ""
+    ],
+    [
+     "げ",
+     "ge",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "h6",
+   "judul": "Hiragana: GO, ZA, DA, BA",
+   "kana": true,
+   "kata": [
+    [
+     "ご",
+     "go",
+     ""
+    ],
+    [
+     "ざ",
+     "za",
+     ""
+    ],
+    [
+     "じ",
+     "ji",
+     ""
+    ],
+    [
+     "ず",
+     "zu",
+     ""
+    ],
+    [
+     "ぜ",
+     "ze",
+     ""
+    ],
+    [
+     "ぞ",
+     "zo",
+     ""
+    ],
+    [
+     "だ",
+     "da",
+     ""
+    ],
+    [
+     "で",
+     "de",
+     ""
+    ],
+    [
+     "ど",
+     "do",
+     ""
+    ],
+    [
+     "ば",
+     "ba",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "h7",
+   "judul": "Hiragana: BI, BU, BE, BO, PA",
+   "kana": true,
+   "kata": [
+    [
+     "び",
+     "bi",
+     ""
+    ],
+    [
+     "ぶ",
+     "bu",
+     ""
+    ],
+    [
+     "べ",
+     "be",
+     ""
+    ],
+    [
+     "ぼ",
+     "bo",
+     ""
+    ],
+    [
+     "ぱ",
+     "pa",
+     ""
+    ],
+    [
+     "ぴ",
+     "pi",
+     ""
+    ],
+    [
+     "ぷ",
+     "pu",
+     ""
+    ],
+    [
+     "ぺ",
+     "pe",
+     ""
+    ],
+    [
+     "ぽ",
+     "po",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "h8",
+   "judul": "Hiragana: Gabungan kecil 1 (kya, sha, cha)",
+   "kana": true,
+   "kata": [
+    [
+     "きゃ",
+     "kya",
+     ""
+    ],
+    [
+     "きゅ",
+     "kyu",
+     ""
+    ],
+    [
+     "きょ",
+     "kyo",
+     ""
+    ],
+    [
+     "しゃ",
+     "sha",
+     ""
+    ],
+    [
+     "しゅ",
+     "shu",
+     ""
+    ],
+    [
+     "しょ",
+     "sho",
+     ""
+    ],
+    [
+     "ちゃ",
+     "cha",
+     ""
+    ],
+    [
+     "ちゅ",
+     "chu",
+     ""
+    ],
+    [
+     "ちょ",
+     "cho",
+     ""
+    ],
+    [
+     "にゃ",
+     "nya",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "h9",
+   "judul": "Hiragana: Gabungan kecil 2 (hya, rya, ja)",
+   "kana": true,
+   "kata": [
+    [
+     "ひゃ",
+     "hya",
+     ""
+    ],
+    [
+     "みょ",
+     "myo",
+     ""
+    ],
+    [
+     "りゃ",
+     "rya",
+     ""
+    ],
+    [
+     "りょ",
+     "ryo",
+     ""
+    ],
+    [
+     "ぎゃ",
+     "gya",
+     ""
+    ],
+    [
+     "じゃ",
+     "ja",
+     ""
+    ],
+    [
+     "じゅ",
+     "ju",
+     ""
+    ],
+    [
+     "じょ",
+     "jo",
+     ""
+    ],
+    [
+     "びゃ",
+     "bya",
+     ""
+    ],
+    [
+     "ぴゃ",
+     "pya",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "k1",
+   "judul": "Katakana: Baris A dan KA",
+   "kana": true,
+   "kata": [
+    [
+     "ア",
+     "a",
+     ""
+    ],
+    [
+     "イ",
+     "i",
+     ""
+    ],
+    [
+     "ウ",
+     "u",
+     ""
+    ],
+    [
+     "エ",
+     "e",
+     ""
+    ],
+    [
+     "オ",
+     "o",
+     ""
+    ],
+    [
+     "カ",
+     "ka",
+     ""
+    ],
+    [
+     "キ",
+     "ki",
+     ""
+    ],
+    [
+     "ク",
+     "ku",
+     ""
+    ],
+    [
+     "ケ",
+     "ke",
+     ""
+    ],
+    [
+     "コ",
+     "ko",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "k2",
+   "judul": "Katakana: Baris SA dan TA",
+   "kana": true,
+   "kata": [
+    [
+     "サ",
+     "sa",
+     ""
+    ],
+    [
+     "シ",
+     "shi",
+     ""
+    ],
+    [
+     "ス",
+     "su",
+     ""
+    ],
+    [
+     "セ",
+     "se",
+     ""
+    ],
+    [
+     "ソ",
+     "so",
+     ""
+    ],
+    [
+     "タ",
+     "ta",
+     ""
+    ],
+    [
+     "チ",
+     "chi",
+     ""
+    ],
+    [
+     "ツ",
+     "tsu",
+     ""
+    ],
+    [
+     "テ",
+     "te",
+     ""
+    ],
+    [
+     "ト",
+     "to",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "k3",
+   "judul": "Katakana: Baris NA dan HA",
+   "kana": true,
+   "kata": [
+    [
+     "ナ",
+     "na",
+     ""
+    ],
+    [
+     "ニ",
+     "ni",
+     ""
+    ],
+    [
+     "ヌ",
+     "nu",
+     ""
+    ],
+    [
+     "ネ",
+     "ne",
+     ""
+    ],
+    [
+     "ノ",
+     "no",
+     ""
+    ],
+    [
+     "ハ",
+     "ha",
+     ""
+    ],
+    [
+     "ヒ",
+     "hi",
+     ""
+    ],
+    [
+     "フ",
+     "fu",
+     ""
+    ],
+    [
+     "ヘ",
+     "he",
+     ""
+    ],
+    [
+     "ホ",
+     "ho",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "k4",
+   "judul": "Katakana: Baris MA, YA, RA",
+   "kana": true,
+   "kata": [
+    [
+     "マ",
+     "ma",
+     ""
+    ],
+    [
+     "ミ",
+     "mi",
+     ""
+    ],
+    [
+     "ム",
+     "mu",
+     ""
+    ],
+    [
+     "メ",
+     "me",
+     ""
+    ],
+    [
+     "モ",
+     "mo",
+     ""
+    ],
+    [
+     "ヤ",
+     "ya",
+     ""
+    ],
+    [
+     "ユ",
+     "yu",
+     ""
+    ],
+    [
+     "ヨ",
+     "yo",
+     ""
+    ],
+    [
+     "ラ",
+     "ra",
+     ""
+    ],
+    [
+     "リ",
+     "ri",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "k5",
+   "judul": "Katakana: RU, RE, RO, WA, N, GA",
+   "kana": true,
+   "kata": [
+    [
+     "ル",
+     "ru",
+     ""
+    ],
+    [
+     "レ",
+     "re",
+     ""
+    ],
+    [
+     "ロ",
+     "ro",
+     ""
+    ],
+    [
+     "ワ",
+     "wa",
+     ""
+    ],
+    [
+     "ヲ",
+     "wo",
+     ""
+    ],
+    [
+     "ン",
+     "n",
+     ""
+    ],
+    [
+     "ガ",
+     "ga",
+     ""
+    ],
+    [
+     "ギ",
+     "gi",
+     ""
+    ],
+    [
+     "グ",
+     "gu",
+     ""
+    ],
+    [
+     "ゲ",
+     "ge",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "k6",
+   "judul": "Katakana: GO, ZA, DA, BA",
+   "kana": true,
+   "kata": [
+    [
+     "ゴ",
+     "go",
+     ""
+    ],
+    [
+     "ザ",
+     "za",
+     ""
+    ],
+    [
+     "ジ",
+     "ji",
+     ""
+    ],
+    [
+     "ズ",
+     "zu",
+     ""
+    ],
+    [
+     "ゼ",
+     "ze",
+     ""
+    ],
+    [
+     "ゾ",
+     "zo",
+     ""
+    ],
+    [
+     "ダ",
+     "da",
+     ""
+    ],
+    [
+     "デ",
+     "de",
+     ""
+    ],
+    [
+     "ド",
+     "do",
+     ""
+    ],
+    [
+     "バ",
+     "ba",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "k7",
+   "judul": "Katakana: BI, BU, BE, BO, PA",
+   "kana": true,
+   "kata": [
+    [
+     "ビ",
+     "bi",
+     ""
+    ],
+    [
+     "ブ",
+     "bu",
+     ""
+    ],
+    [
+     "ベ",
+     "be",
+     ""
+    ],
+    [
+     "ボ",
+     "bo",
+     ""
+    ],
+    [
+     "パ",
+     "pa",
+     ""
+    ],
+    [
+     "ピ",
+     "pi",
+     ""
+    ],
+    [
+     "プ",
+     "pu",
+     ""
+    ],
+    [
+     "ペ",
+     "pe",
+     ""
+    ],
+    [
+     "ポ",
+     "po",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "k8",
+   "judul": "Katakana: Gabungan kecil 1 (kya, sha, cha)",
+   "kana": true,
+   "kata": [
+    [
+     "キャ",
+     "kya",
+     ""
+    ],
+    [
+     "キュ",
+     "kyu",
+     ""
+    ],
+    [
+     "キョ",
+     "kyo",
+     ""
+    ],
+    [
+     "シャ",
+     "sha",
+     ""
+    ],
+    [
+     "シュ",
+     "shu",
+     ""
+    ],
+    [
+     "ショ",
+     "sho",
+     ""
+    ],
+    [
+     "チャ",
+     "cha",
+     ""
+    ],
+    [
+     "チュ",
+     "chu",
+     ""
+    ],
+    [
+     "チョ",
+     "cho",
+     ""
+    ],
+    [
+     "ニャ",
+     "nya",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "k9",
+   "judul": "Katakana: Gabungan kecil 2 (hya, rya, ja)",
+   "kana": true,
+   "kata": [
+    [
+     "ヒャ",
+     "hya",
+     ""
+    ],
+    [
+     "ミョ",
+     "myo",
+     ""
+    ],
+    [
+     "リャ",
+     "rya",
+     ""
+    ],
+    [
+     "リョ",
+     "ryo",
+     ""
+    ],
+    [
+     "ギャ",
+     "gya",
+     ""
+    ],
+    [
+     "ジャ",
+     "ja",
+     ""
+    ],
+    [
+     "ジュ",
+     "ju",
+     ""
+    ],
+    [
+     "ジョ",
+     "jo",
+     ""
+    ],
+    [
+     "ビャ",
+     "bya",
+     ""
+    ],
+    [
+     "ピャ",
+     "pya",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "salam",
+   "judul": "Salam dan perkenalan",
+   "kata": [
+    [
+     "こんにちは",
+     "selamat siang",
+     "konnichiwa"
+    ],
+    [
+     "おはよう",
+     "selamat pagi",
+     "ohayou"
+    ],
+    [
+     "こんばんは",
+     "selamat malam",
+     "konbanwa"
+    ],
+    [
+     "ありがとう",
+     "terima kasih",
+     "arigatou"
+    ],
+    [
+     "すみません",
+     "permisi, maaf",
+     "sumimasen"
+    ],
+    [
+     "さようなら",
+     "selamat tinggal",
+     "sayounara"
+    ],
+    [
+     "はい",
+     "ya",
+     "hai"
+    ],
+    [
+     "いいえ",
+     "tidak",
+     "iie"
+    ],
+    [
+     "おねがいします",
+     "tolong",
+     "onegaishimasu"
+    ],
+    [
+     "はじめまして",
+     "senang bertemu",
+     "hajimemashite"
+    ]
+   ],
+   "kalimat": [
+    [
+     "わたし は サリ です",
+     "Saya Sari."
+    ],
+    [
+     "おなまえ は なん です か",
+     "Siapa namamu?"
+    ],
+    [
+     "どうぞ よろしく",
+     "Senang berkenalan, mohon bantuannya."
+    ]
+   ]
+  },
+  {
+   "id": "angka",
+   "judul": "Angka 1 sampai 10",
+   "kata": [
+    [
+     "いち",
+     "satu",
+     "ichi"
+    ],
+    [
+     "に",
+     "dua",
+     "ni"
+    ],
+    [
+     "さん",
+     "tiga",
+     "san"
+    ],
+    [
+     "よん",
+     "empat",
+     "yon"
+    ],
+    [
+     "ご",
+     "lima",
+     "go"
+    ],
+    [
+     "ろく",
+     "enam",
+     "roku"
+    ],
+    [
+     "なな",
+     "tujuh",
+     "nana"
+    ],
+    [
+     "はち",
+     "delapan",
+     "hachi"
+    ],
+    [
+     "きゅう",
+     "sembilan",
+     "kyuu"
+    ],
+    [
+     "じゅう",
+     "sepuluh",
+     "juu"
+    ]
+   ],
+   "kalimat": [
+    [
+     "わたし は じゅっさい です",
+     "Saya berumur sepuluh tahun."
+    ],
+    [
+     "りんご を ふたつ ください",
+     "Tolong dua apel."
+    ],
+    [
+     "いま ろくじ です",
+     "Sekarang pukul enam."
+    ]
+   ]
+  },
+  {
+   "id": "keluarga",
+   "judul": "Keluarga",
+   "kata": [
+    [
+     "かぞく",
+     "keluarga",
+     "kazoku"
+    ],
+    [
+     "おかあさん",
+     "ibu",
+     "okaasan"
+    ],
+    [
+     "おとうさん",
+     "ayah",
+     "otousan"
+    ],
+    [
+     "おにいさん",
+     "kakak laki-laki",
+     "oniisan"
+    ],
+    [
+     "おねえさん",
+     "kakak perempuan",
+     "oneesan"
+    ],
+    [
+     "いもうと",
+     "adik perempuan",
+     "imouto"
+    ],
+    [
+     "おとうと",
+     "adik laki-laki",
+     "otouto"
+    ],
+    [
+     "こども",
+     "anak",
+     "kodomo"
+    ],
+    [
+     "ともだち",
+     "teman",
+     "tomodachi"
+    ],
+    [
+     "せんせい",
+     "guru",
+     "sensei"
+    ]
+   ],
+   "kalimat": [
+    [
+     "わたし の おかあさん は せんせい です",
+     "Ibu saya seorang guru."
+    ],
+    [
+     "ともだち は ここ に います",
+     "Temanku ada di sini."
+    ],
+    [
+     "かぞく は よにん です",
+     "Keluarga saya empat orang."
+    ]
+   ]
+  },
+  {
+   "id": "makanan",
+   "judul": "Makanan dan minuman",
+   "kata": [
+    [
+     "みず",
+     "air",
+     "mizu"
+    ],
+    [
+     "ごはん",
+     "nasi",
+     "gohan"
+    ],
+    [
+     "パン",
+     "roti",
+     "pan"
+    ],
+    [
+     "たまご",
+     "telur",
+     "tamago"
+    ],
+    [
+     "さかな",
+     "ikan",
+     "sakana"
+    ],
+    [
+     "にく",
+     "daging",
+     "niku"
+    ],
+    [
+     "やさい",
+     "sayur",
+     "yasai"
+    ],
+    [
+     "くだもの",
+     "buah",
+     "kudamono"
+    ],
+    [
+     "おちゃ",
+     "teh",
+     "ocha"
+    ],
+    [
+     "のむ",
+     "minum",
+     "nomu"
+    ]
+   ],
+   "kalimat": [
+    [
+     "みず を ください",
+     "Tolong air."
+    ],
+    [
+     "わたし は ごはん を たべます",
+     "Saya makan nasi."
+    ],
+    [
+     "おちゃ は おいしい です",
+     "Tehnya enak."
+    ]
+   ]
+  },
+  {
+   "id": "tempat",
+   "judul": "Tempat",
+   "kata": [
+    [
+     "がっこう",
+     "sekolah",
+     "gakkou"
+    ],
+    [
+     "いえ",
+     "rumah",
+     "ie"
+    ],
+    [
+     "えき",
+     "stasiun",
+     "eki"
+    ],
+    [
+     "みせ",
+     "toko",
+     "mise"
+    ],
+    [
+     "びょういん",
+     "rumah sakit",
+     "byouin"
+    ],
+    [
+     "こうえん",
+     "taman",
+     "kouen"
+    ],
+    [
+     "ぎんこう",
+     "bank",
+     "ginkou"
+    ],
+    [
+     "トイレ",
+     "toilet",
+     "toire"
+    ],
+    [
+     "くうこう",
+     "bandara",
+     "kuukou"
+    ],
+    [
+     "まち",
+     "kota",
+     "machi"
+    ]
+   ],
+   "kalimat": [
+    [
+     "トイレ は どこ です か",
+     "Di mana toiletnya?"
+    ],
+    [
+     "がっこう に いきます",
+     "Saya pergi ke sekolah."
+    ],
+    [
+     "えき は あそこ です",
+     "Stasiunnya di sana."
+    ]
+   ]
+  },
+  {
+   "id": "kerja",
+   "judul": "Kata kerja",
+   "kata": [
+    [
+     "いく",
+     "pergi",
+     "iku"
+    ],
+    [
+     "くる",
+     "datang",
+     "kuru"
+    ],
+    [
+     "みる",
+     "melihat",
+     "miru"
+    ],
+    [
+     "きく",
+     "mendengar",
+     "kiku"
+    ],
+    [
+     "よむ",
+     "membaca",
+     "yomu"
+    ],
+    [
+     "かく",
+     "menulis",
+     "kaku"
+    ],
+    [
+     "はなす",
+     "berbicara",
+     "hanasu"
+    ],
+    [
+     "かう",
+     "membeli",
+     "kau"
+    ],
+    [
+     "ねる",
+     "tidur",
+     "neru"
+    ],
+    [
+     "たべる",
+     "makan",
+     "taberu"
+    ]
+   ],
+   "kalimat": [
+    [
+     "ほん を よみます",
+     "Saya membaca buku."
+    ],
+    [
+     "にほんご を はなします",
+     "Saya berbicara bahasa Jepang."
+    ],
+    [
+     "ともだち は ねます",
+     "Temanku tidur."
+    ]
+   ]
+  },
+  {
+   "id": "sifat",
+   "judul": "Kata sifat",
+   "kata": [
+    [
+     "おおきい",
+     "besar",
+     "ookii"
+    ],
+    [
+     "ちいさい",
+     "kecil",
+     "chiisai"
+    ],
+    [
+     "あたらしい",
+     "baru",
+     "atarashii"
+    ],
+    [
+     "ふるい",
+     "lama",
+     "furui"
+    ],
+    [
+     "たかい",
+     "tinggi, mahal",
+     "takai"
+    ],
+    [
+     "やすい",
+     "murah",
+     "yasui"
+    ],
+    [
+     "おいしい",
+     "enak",
+     "oishii"
+    ],
+    [
+     "たのしい",
+     "menyenangkan",
+     "tanoshii"
+    ],
+    [
+     "むずかしい",
+     "sulit",
+     "muzukashii"
+    ],
+    [
+     "やさしい",
+     "mudah, baik",
+     "yasashii"
+    ]
+   ],
+   "kalimat": [
+    [
+     "この いえ は おおきい です",
+     "Rumah ini besar."
+    ],
+    [
+     "にほんご は むずかしい です",
+     "Bahasa Jepang itu sulit."
+    ],
+    [
+     "この りんご は やすい です",
+     "Apel ini murah."
+    ]
+   ]
+  },
+  {
+   "id": "waktu",
+   "judul": "Waktu dan hari",
+   "kata": [
+    [
+     "きょう",
+     "hari ini",
+     "kyou"
+    ],
+    [
+     "あした",
+     "besok",
+     "ashita"
+    ],
+    [
+     "きのう",
+     "kemarin",
+     "kinou"
+    ],
+    [
+     "いま",
+     "sekarang",
+     "ima"
+    ],
+    [
+     "あさ",
+     "pagi",
+     "asa"
+    ],
+    [
+     "ひる",
+     "siang",
+     "hiru"
+    ],
+    [
+     "ばん",
+     "malam",
+     "ban"
+    ],
+    [
+     "まいにち",
+     "setiap hari",
+     "mainichi"
+    ],
+    [
+     "しゅうまつ",
+     "akhir pekan",
+     "shuumatsu"
+    ],
+    [
+     "ことし",
+     "tahun ini",
+     "kotoshi"
+    ]
+   ],
+   "kalimat": [
+    [
+     "きょう は あつい です",
+     "Hari ini panas."
+    ],
+    [
+     "あした がっこう に いきます",
+     "Besok saya pergi ke sekolah."
+    ],
+    [
+     "まいにち にほんご を べんきょう します",
+     "Setiap hari saya belajar bahasa Jepang."
+    ]
+   ]
+  },
+  {
+   "id": "benda",
+   "judul": "Warna dan benda",
+   "kata": [
+    [
+     "あか",
+     "merah",
+     "aka"
+    ],
+    [
+     "あお",
+     "biru",
+     "ao"
+    ],
+    [
+     "しろ",
+     "putih",
+     "shiro"
+    ],
+    [
+     "くろ",
+     "hitam",
+     "kuro"
+    ],
+    [
+     "ほん",
+     "buku",
+     "hon"
+    ],
+    [
+     "かばん",
+     "tas",
+     "kaban"
+    ],
+    [
+     "くつ",
+     "sepatu",
+     "kutsu"
+    ],
+    [
+     "くるま",
+     "mobil",
+     "kuruma"
+    ],
+    [
+     "でんわ",
+     "telepon",
+     "denwa"
+    ],
+    [
+     "とけい",
+     "jam",
+     "tokei"
+    ]
+   ],
+   "kalimat": [
+    [
+     "これ は わたし の かばん です",
+     "Ini tas saya."
+    ],
+    [
+     "あれ は しろい とけい です",
+     "Itu jam putih."
+    ],
+    [
+     "わたし の くるま は あおい です",
+     "Mobil saya biru."
+    ]
+   ]
+  },
+  {
+   "id": "harian",
+   "judul": "Percakapan sehari-hari",
+   "kata": [
+    [
+     "わかりません",
+     "saya tidak mengerti",
+     "wakarimasen"
+    ],
+    [
+     "わかります",
+     "saya mengerti",
+     "wakarimasu"
+    ],
+    [
+     "もういちど",
+     "sekali lagi",
+     "mou ichido"
+    ],
+    [
+     "ゆっくり",
+     "pelan-pelan",
+     "yukkuri"
+    ],
+    [
+     "だいじょうぶ",
+     "tidak apa-apa",
+     "daijoubu"
+    ],
+    [
+     "いくら",
+     "berapa harga",
+     "ikura"
+    ],
+    [
+     "なに",
+     "apa",
+     "nani"
+    ],
+    [
+     "だれ",
+     "siapa",
+     "dare"
+    ],
+    [
+     "どこ",
+     "di mana",
+     "doko"
+    ],
+    [
+     "いつ",
+     "kapan",
+     "itsu"
+    ]
+   ],
+   "kalimat": [
+    [
+     "これ は いくら です か",
+     "Berapa harga ini?"
+    ],
+    [
+     "ゆっくり おねがいします",
+     "Tolong pelan-pelan."
+    ],
+    [
+     "もういちど おねがいします",
+     "Tolong sekali lagi."
+    ]
+   ]
+  }
+ ]
+}
