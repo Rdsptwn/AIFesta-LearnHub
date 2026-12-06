@@ -106,6 +106,35 @@ export function sayHtml(q, reveal) {
     ${reveal || !ada ? `<details class="passage" ${ada ? '' : 'open'}><summary>Transkrip</summary><p>${esc(q.say)}</p></details>` : '<small>Transkrip muncul setelah kamu menjawab.</small>'}</div>`;
 }
 
+// ---------- penilaian ucapan (pengenalan suara bawaan browser) ----------
+// Browser mengubah ucapan jadi teks, lalu teks itu dibandingkan dengan kalimat target. Ini menilai ketepatan kata,
+// bukan intonasi. Butuh izin mikrofon dan internet, dan tidak ada di semua browser.
+const SR = () => globalThis.SpeechRecognition || globalThis.webkitSpeechRecognition;
+export const bisaKenali = () => !!SR();
+const lev = (a, b) => { const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]); for (let j = 1; j <= b.length; j++) d[0][j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; };
+export function skorUcapan(target, dengar, lang) {
+  const ja = lang.toLowerCase().startsWith('ja'), bersih = t => ja ? t.replace(/[\s、。！？!?,.]/g, '') : t.toLowerCase().replace(/[^\p{L}\p{N} ]/gu, '').replace(/\s+/g, ' ').trim();
+  const A = bersih(target), B = bersih(dengar), kata = !ja && A.includes(' ');
+  const x = kata ? A.split(' ') : [...A], y = kata ? B.split(' ') : [...B];
+  return x.length ? Math.max(0, 1 - lev(x, y) / Math.max(x.length, y.length)) : 0;
+}
+export const LULUS = lang => lang.toLowerCase().startsWith('ja') ? 0.6 : 0.75;
+let pengenal;
+export function kenali(lang, target) {
+  return new Promise(res => {
+    let selesai = false; const fin = v => { if (!selesai) { selesai = true; res(v); } };
+    try {
+      stopSuara(); pengenal?.abort?.();
+      const r = pengenal = new (SR())(); r.lang = lang; r.maxAlternatives = 3; r.interimResults = false; r.continuous = false;
+      r.onresult = e => { let best = { teks: '', skor: -1 }; for (const a of e.results[0]) { const sk = skorUcapan(target, a.transcript, lang); if (sk > best.skor) best = { teks: a.transcript, skor: sk }; } fin(best); };
+      r.onerror = e => fin({ galat: e.error });
+      r.onend = () => fin({ galat: 'no-speech' });
+      r.start();
+    } catch { fin({ galat: 'tidak-didukung' }); }
+  });
+}
+export const pesanGalat = g => ({ 'not-allowed': 'Izin mikrofon ditolak. Izinkan mikrofon di pengaturan browser, lalu coba lagi.', 'service-not-allowed': 'Izin mikrofon ditolak. Izinkan mikrofon di pengaturan browser, lalu coba lagi.', 'no-speech': 'Suaramu tidak terdengar. Dekatkan mikrofon dan coba lagi.', network: 'Pengenalan suara butuh internet.', 'language-not-supported': 'Browser ini belum mendukung pengenalan suara untuk bahasa ini.' })[g] || 'Pengenalan suara tidak bisa dipakai di browser ini.';
+
 // ---------- rekam suara ----------
 function perekam(box) {
   const rec = box.querySelector('[data-rec]'), audio = box.querySelector('audio'), info = box.querySelector('.recinfo');
@@ -150,7 +179,7 @@ async function bicara(main) {
       const s = d.repeat[set];
       body = `<p>Dengarkan satu kalimat, lalu ulangi persis sama. Di tes asli kalimat hanya diputar sekali dan makin panjang. Di sini boleh diulang.</p>
         <label>Set <select id="set">${d.repeat.map((x, i) => `<option value="${i}" ${i === set ? 'selected' : ''}>${esc(x.judul)}</option>`).join('')}</select></label>
-        <ol class="lines">${s.kalimat.map((k, i) => `<li data-i="${i}"><button type="button" class="btn" data-ucap="${esc(k)}">Dengar</button>${recHtml}<details><summary>Lihat teks</summary><p>${esc(k)}</p></details></li>`).join('')}</ol>
+        <ol class="lines">${s.kalimat.map((k, i) => `<li data-i="${i}"><button type="button" class="btn" data-ucap="${esc(k)}">Dengar</button>${bisaKenali() ? `<button type="button" class="btn" data-nilai="${esc(k)}">Ucapkan dan nilai</button><output class="hasilnilai" aria-live="polite"></output>` : ''}${recHtml}<details><summary>Lihat teks</summary><p>${esc(k)}</p></details></li>`).join('')}</ol>
         <p class="note">Nilai dirimu: apakah semua kata terulang, urutannya sama, dan pengucapannya jelas? Kalau ada kata yang terlewat, dengarkan lagi dan ulangi dari awal.</p>`;
     } else {
       const q = d.wawancara[wi < 0 ? (wi = Math.floor(Math.random() * d.wawancara.length)) : wi];
@@ -168,6 +197,11 @@ async function bicara(main) {
     sec.querySelector('#tm')?.addEventListener('click', e => {
       let n = 45; const v = sec.querySelector('#tmv'); v.textContent = n + ' dtk'; e.target.disabled = true;
       timer = setInterval(() => { v.textContent = --n > 0 ? n + ' dtk' : 'Waktu habis'; if (n <= 0) { clearInterval(timer); e.target.disabled = false; } }, 1000);
+    });
+    sec.querySelectorAll('[data-nilai]').forEach(b => b.onclick = async () => {
+      const o = b.nextElementSibling; o.textContent = 'Mendengarkan... ucapkan kalimatnya.';
+      const h = await kenali('en-US', b.dataset.nilai);
+      o.textContent = h.galat ? pesanGalat(h.galat) : `Terdengar: "${h.teks}" (${Math.round(h.skor * 100)}% cocok). ${h.skor >= LULUS('en') ? 'Bagus.' : 'Coba lagi, ucapkan semua kata.'}`;
     });
     sec.querySelectorAll('[data-ucap]').forEach(b => b.onclick = () => ucapEn(b.dataset.ucap) || alert('Perangkat ini tidak punya suara bahasa Inggris.'));
   };
