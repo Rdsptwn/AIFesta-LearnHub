@@ -1,5 +1,5 @@
 // TOEFL iBT 2026: suara (TTS), latihan Speaking, latihan Writing, dan perkiraan skor.
-import { esc } from './app.js';
+import { esc, store } from './app.js';
 
 // Tabel konversi resmi ETS (skala lama 0-30 per bagian ke band 1-6), batas bawah tiap band dari band 6 ke 1.
 const BAND = [6, 5.5, 5, 4.5, 4, 3.5, 3, 2.5, 2, 1.5, 1];
@@ -29,24 +29,49 @@ addEventListener('hashchange', stopSuara);
 
 export function bisaSuara() { return !!globalThis.speechSynthesis; }
 
+// Tiga karakter suara. Suara asli bergantung pada perangkat, jadi pilihan jenis kelamin memakai nama suara
+// yang terpasang dan nada (pitch) sebagai cadangan.
+const WANITA = /(female|woman|zira|samantha|aria|jenny|susan|hazel|karen|moira|tessa|fiona|ava|allison|emma|libby|sonia|natasha|google (us|uk) english(?! male))/i;
+const PRIA = /((?<!fe)male|david|daniel|guy|mark|alex|fred|george|ryan|james|thomas|oliver|christopher|eric|brian)/i;
+export const SUARA = {
+  guru_w: { nama: 'Guru perempuan', ket: 'Tenang dan jelas, seperti guru les', rate: 0.82, pitch: 1.05, re: WANITA },
+  guru_p: { nama: 'Guru laki-laki', ket: 'Tenang dan jelas, seperti guru les', rate: 0.82, pitch: 0.82, re: PRIA },
+  remaja: { nama: 'Remaja ceria', ket: 'Cepat, tinggi, penuh semangat', rate: 1.0, pitch: 1.4, re: WANITA }
+};
+export const suaraDipilih = () => { const k = store.get('ah-suara', 'guru_w'); return SUARA[k] ? k : 'guru_w'; };
+
 export function ucapEn(text, selesai, lang = 'en-US') {
   if (!bisaSuara()) return false;
   stopSuara();
-  const id = batal;
+  const id = batal, sv = SUARA[suaraDipilih()];
   const en = speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().replace('_', '-').startsWith(lang.slice(0, 2).toLowerCase()));
   const pilih = re => en.find(v => re.test(v.name)) || en[0];
   const baris = String(text).split('\n').map(l => l.trim()).filter(Boolean);
   baris.forEach((l, i) => {
     const m = /^([WM]):\s*/.exec(l);
     const u = new SpeechSynthesisUtterance(l.replace(/^[WM]:\s*/, ''));
-    u.lang = lang; u.rate = 0.92;
-    const v = m ? pilih(m[1] === 'W' ? /female|zira|samantha|aria|jenny/i : /male|david|daniel|guy|mark/i) : pilih(/natural|online|google/i);
-    if (v) u.voice = v;
-    if (m) u.pitch = m[1] === 'W' ? 1.15 : 0.85;
+    u.lang = lang;
+    if (m) { u.rate = 0.92; u.pitch = m[1] === 'W' ? 1.15 : 0.85; const v = pilih(m[1] === 'W' ? WANITA : PRIA); if (v) u.voice = v; }
+    else { u.rate = sv.rate; u.pitch = sv.pitch; const v = pilih(sv.re); if (v) u.voice = v; }
     if (i === baris.length - 1 && selesai) u.onend = () => id === batal && selesai();
     speechSynthesis.speak(u);
   });
   return true;
+}
+
+// pemilih suara; dipasang di halaman jalur
+export function pilihSuaraHtml() {
+  if (!bisaSuara()) return '';
+  const cur = suaraDipilih();
+  return `<fieldset class="suara"><legend>Suara belajar</legend>${Object.entries(SUARA).map(([k, v]) => `<label class="${k === cur ? 'on' : ''}"><input type="radio" name="suara" value="${k}" ${k === cur ? 'checked' : ''}><b>${v.nama}</b><small>${v.ket}</small></label>`).join('')}<button type="button" class="btn" data-coba>Coba dengar</button></fieldset>`;
+}
+export function pasangSuara(root) {
+  root.querySelectorAll('input[name=suara]').forEach(r => r.onchange = () => {
+    store.set('ah-suara', r.value);
+    root.querySelectorAll('.suara label').forEach(l => l.classList.toggle('on', l.contains(r) && r.checked));
+    ucapEn('Hello! Let us learn English together.');
+  });
+  root.querySelector('[data-coba]')?.addEventListener('click', () => ucapEn('Hello! Let us learn English together.'));
 }
 
 // tombol putar pada soal Listening (delegasi klik, dipasang sekali)

@@ -668,3 +668,7 @@ body[data-zone] .chips a[aria-current] { background: var(--zone); color: #fff; }
 @media (prefers-reduced-motion:reduce){.opt.bad{animation:none}}
 .jbanner{display:grid;gap:.2rem;margin-top:1rem;padding:1rem 1.25rem;border-radius:var(--r);background:var(--zone,#2f55d4);color:#fff;text-decoration:none}
 .jbanner b{font-size:1.15rem}
+.suara{border:1px solid var(--line,#cfd6e6);border-radius:var(--r);padding:.75rem 1rem;margin:1rem 0;display:grid;gap:.5rem}
+.suara legend{font-weight:700;padding:0 .4rem}
+.suara label{display:grid;grid-template-columns:auto 1fr;column-gap:.6rem;padding:.5rem .6rem;border-radius:.6rem;cursor:pointer;min-height:44px;align-items:center}
+.suara label small{grid-column:2;color:var(--muted,#667)}.suara label.on{background:color-mix(in srgb,var(--zone) 14%,transparent)}

@@ -2,7 +2,7 @@
 // Soalnya diambil dari bank yang sudah ada, jadi jalur bahasa lain tinggal menambah daftar di JALUR.
 import { esc, teks, store } from './app.js';
 import { isCorrect } from './score.js';
-import { sayHtml, stopSuara, ucapEn, bisaSuara } from './toefl.js';
+import { sayHtml, stopSuara, ucapEn, bisaSuara, pilihSuaraHtml, pasangSuara } from './toefl.js';
 import { mascot } from './mascot.js';
 
 export const JALUR = {
@@ -130,6 +130,7 @@ function peta(main, kode, j, units, semua) {
     <div class="jhead">${mascot('hai', 'mini')}<div><h1>Jalur ${esc(j.nama)}</h1><p>${esc(j.ket)}</p></div></div>
     <ul class="jstat"><li><b>${aktif}</b> hari beruntun</li><li><b>${p.xp}</b> XP</li><li><b>${p.xpHari[hari()] || 0}</b> XP hari ini</li><li><b>${sudah}/${semua.length}</b> pelajaran</li></ul>
     <div class="bar"><span style="width:${sudah / semua.length * 100}%"></span></div>
+    ${pilihSuaraHtml()}
     ${lanjut ? `<p><a class="btn primary" href="#/jalur/${kode}/${encodeURIComponent(lanjut.id)}">${sudah ? 'Lanjut' : 'Mulai'}: ${esc(lanjut.judul)}</a></p>` : '<p class="note">Semua pelajaran sudah selesai. Ulangi kapan saja untuk menjaga streak.</p>'}
     ${units.map((u, ui) => `<h2 class="junit">Unit ${ui + 1}: ${esc(u.judul)}</h2><ol class="jpath">${u.pel.map((x, i) => {
       const s = p.selesai[x.id], cur = x === lanjut;
@@ -137,6 +138,7 @@ function peta(main, kode, j, units, semua) {
     }).join('')}</ol>`).join('')}
     <p class="note">Progres dan streak tersimpan di browser ini saja. Streak naik tiap hari kamu menyelesaikan minimal satu pelajaran. Nyawa ${NYAWA} per pelajaran, dan soal yang salah diulang di akhir.</p>
   </section>`;
+  pasangSuara(main);
 }
 
 function pelajaran(main, banks, kode, pel, semua, kata) {
