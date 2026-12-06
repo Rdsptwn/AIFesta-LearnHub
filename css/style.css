@@ -655,3 +655,14 @@ body[data-zone] .chips a[aria-current] { background: var(--zone); color: #fff; }
 .lfoot.ok{background:#dff5e6;color:#14532d}.lfoot.bad{background:#fde4e4;color:#7f1d1d}
 .jend{text-align:center}.stars{font-size:2rem;color:#d99a00;margin:.25rem 0}
 @media (max-width:520px){.jpath li{padding-left:calc(var(--off,0)*8%)}}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}.match>div{display:grid;gap:.5rem;align-content:start}
+.opt.sel{outline:3px solid var(--zone)}.opt.bad{animation:geleng .3s}
+@keyframes geleng{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.prompt{font-size:1.2rem;font-weight:700;margin:.25rem 0 .5rem}
+.speak{margin:.25rem 0 .75rem}
+.susun{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
+.susun.jawab{min-height:3.2rem;padding:.5rem;border-bottom:2px solid var(--line,#cfd6e6)}
+.chip{padding:.5rem .8rem;border:2px solid var(--line,#cfd6e6);border-radius:.8rem;background:var(--card,#fff);font:inherit;min-height:44px;cursor:pointer}
+.chip:disabled{opacity:.35}.susun.jawab .chip:disabled{opacity:1}
+.fb{display:flex;gap:.75rem;align-items:center}.fb svg,.fb img{width:44px;height:44px;flex:none}
+@media (prefers-reduced-motion:reduce){.opt.bad{animation:none}}

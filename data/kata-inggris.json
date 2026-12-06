@@ -1,0 +1,725 @@
+{
+ "lang": "en-US",
+ "tema": [
+  {
+   "id": "salam",
+   "judul": "Salam dan perkenalan",
+   "kata": [
+    [
+     "hello",
+     "halo"
+    ],
+    [
+     "goodbye",
+     "selamat tinggal"
+    ],
+    [
+     "please",
+     "tolong, silakan"
+    ],
+    [
+     "thank you",
+     "terima kasih"
+    ],
+    [
+     "sorry",
+     "maaf"
+    ],
+    [
+     "yes",
+     "ya"
+    ],
+    [
+     "no",
+     "tidak"
+    ],
+    [
+     "name",
+     "nama"
+    ],
+    [
+     "friend",
+     "teman"
+    ],
+    [
+     "welcome",
+     "selamat datang"
+    ]
+   ],
+   "kalimat": [
+    [
+     "My name is Sari.",
+     "Nama saya Sari."
+    ],
+    [
+     "Nice to meet you.",
+     "Senang bertemu denganmu."
+    ],
+    [
+     "How are you today?",
+     "Apa kabar hari ini?"
+    ]
+   ]
+  },
+  {
+   "id": "angka",
+   "judul": "Angka dan waktu",
+   "kata": [
+    [
+     "one",
+     "satu"
+    ],
+    [
+     "two",
+     "dua"
+    ],
+    [
+     "three",
+     "tiga"
+    ],
+    [
+     "five",
+     "lima"
+    ],
+    [
+     "ten",
+     "sepuluh"
+    ],
+    [
+     "today",
+     "hari ini"
+    ],
+    [
+     "tomorrow",
+     "besok"
+    ],
+    [
+     "yesterday",
+     "kemarin"
+    ],
+    [
+     "morning",
+     "pagi"
+    ],
+    [
+     "night",
+     "malam"
+    ]
+   ],
+   "kalimat": [
+    [
+     "I wake up in the morning.",
+     "Saya bangun di pagi hari."
+    ],
+    [
+     "See you tomorrow.",
+     "Sampai jumpa besok."
+    ],
+    [
+     "It is ten o'clock.",
+     "Sekarang pukul sepuluh."
+    ]
+   ]
+  },
+  {
+   "id": "keluarga",
+   "judul": "Keluarga",
+   "kata": [
+    [
+     "mother",
+     "ibu"
+    ],
+    [
+     "father",
+     "ayah"
+    ],
+    [
+     "sister",
+     "saudara perempuan"
+    ],
+    [
+     "brother",
+     "saudara laki-laki"
+    ],
+    [
+     "grandmother",
+     "nenek"
+    ],
+    [
+     "grandfather",
+     "kakek"
+    ],
+    [
+     "child",
+     "anak"
+    ],
+    [
+     "uncle",
+     "paman"
+    ],
+    [
+     "aunt",
+     "bibi"
+    ],
+    [
+     "family",
+     "keluarga"
+    ]
+   ],
+   "kalimat": [
+    [
+     "I have two brothers.",
+     "Saya punya dua saudara laki-laki."
+    ],
+    [
+     "My mother is a teacher.",
+     "Ibu saya seorang guru."
+    ],
+    [
+     "We love our family.",
+     "Kami menyayangi keluarga kami."
+    ]
+   ]
+  },
+  {
+   "id": "makanan",
+   "judul": "Makanan dan minuman",
+   "kata": [
+    [
+     "water",
+     "air"
+    ],
+    [
+     "rice",
+     "nasi"
+    ],
+    [
+     "bread",
+     "roti"
+    ],
+    [
+     "egg",
+     "telur"
+    ],
+    [
+     "chicken",
+     "ayam"
+    ],
+    [
+     "fish",
+     "ikan"
+    ],
+    [
+     "milk",
+     "susu"
+    ],
+    [
+     "coffee",
+     "kopi"
+    ],
+    [
+     "fruit",
+     "buah"
+    ],
+    [
+     "hungry",
+     "lapar"
+    ]
+   ],
+   "kalimat": [
+    [
+     "I want a glass of water.",
+     "Saya mau segelas air."
+    ],
+    [
+     "She eats rice and chicken.",
+     "Dia makan nasi dan ayam."
+    ],
+    [
+     "We are very hungry.",
+     "Kami sangat lapar."
+    ]
+   ]
+  },
+  {
+   "id": "rumah",
+   "judul": "Rumah",
+   "kata": [
+    [
+     "house",
+     "rumah"
+    ],
+    [
+     "door",
+     "pintu"
+    ],
+    [
+     "window",
+     "jendela"
+    ],
+    [
+     "kitchen",
+     "dapur"
+    ],
+    [
+     "bedroom",
+     "kamar tidur"
+    ],
+    [
+     "bathroom",
+     "kamar mandi"
+    ],
+    [
+     "table",
+     "meja"
+    ],
+    [
+     "chair",
+     "kursi"
+    ],
+    [
+     "bed",
+     "tempat tidur"
+    ],
+    [
+     "garden",
+     "kebun"
+    ]
+   ],
+   "kalimat": [
+    [
+     "The door is open.",
+     "Pintunya terbuka."
+    ],
+    [
+     "My bedroom is small.",
+     "Kamar tidur saya kecil."
+    ],
+    [
+     "They cook in the kitchen.",
+     "Mereka memasak di dapur."
+    ]
+   ]
+  },
+  {
+   "id": "sekolah",
+   "judul": "Sekolah",
+   "kata": [
+    [
+     "book",
+     "buku"
+    ],
+    [
+     "pen",
+     "pulpen"
+    ],
+    [
+     "teacher",
+     "guru"
+    ],
+    [
+     "student",
+     "siswa"
+    ],
+    [
+     "classroom",
+     "ruang kelas"
+    ],
+    [
+     "homework",
+     "pekerjaan rumah"
+    ],
+    [
+     "exam",
+     "ujian"
+    ],
+    [
+     "lesson",
+     "pelajaran"
+    ],
+    [
+     "library",
+     "perpustakaan"
+    ],
+    [
+     "learn",
+     "belajar"
+    ]
+   ],
+   "kalimat": [
+    [
+     "The teacher is in the classroom.",
+     "Guru ada di ruang kelas."
+    ],
+    [
+     "I do my homework every day.",
+     "Saya mengerjakan PR setiap hari."
+    ],
+    [
+     "We have an exam on Monday.",
+     "Kami ujian hari Senin."
+    ]
+   ]
+  },
+  {
+   "id": "tubuh",
+   "judul": "Tubuh dan kesehatan",
+   "kata": [
+    [
+     "head",
+     "kepala"
+    ],
+    [
+     "hand",
+     "tangan"
+    ],
+    [
+     "eye",
+     "mata"
+    ],
+    [
+     "ear",
+     "telinga"
+    ],
+    [
+     "mouth",
+     "mulut"
+    ],
+    [
+     "leg",
+     "kaki"
+    ],
+    [
+     "heart",
+     "jantung"
+    ],
+    [
+     "sick",
+     "sakit"
+    ],
+    [
+     "doctor",
+     "dokter"
+    ],
+    [
+     "medicine",
+     "obat"
+    ]
+   ],
+   "kalimat": [
+    [
+     "My head hurts.",
+     "Kepala saya sakit."
+    ],
+    [
+     "She is at the doctor.",
+     "Dia sedang di dokter."
+    ],
+    [
+     "Take this medicine twice a day.",
+     "Minum obat ini dua kali sehari."
+    ]
+   ]
+  },
+  {
+   "id": "kota",
+   "judul": "Tempat di kota",
+   "kata": [
+    [
+     "street",
+     "jalan"
+    ],
+    [
+     "market",
+     "pasar"
+    ],
+    [
+     "bank",
+     "bank"
+    ],
+    [
+     "hospital",
+     "rumah sakit"
+    ],
+    [
+     "station",
+     "stasiun"
+    ],
+    [
+     "airport",
+     "bandara"
+    ],
+    [
+     "park",
+     "taman"
+    ],
+    [
+     "shop",
+     "toko"
+    ],
+    [
+     "bridge",
+     "jembatan"
+    ],
+    [
+     "city",
+     "kota"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Where is the station?",
+     "Di mana stasiunnya?"
+    ],
+    [
+     "The market is near the park.",
+     "Pasar dekat dengan taman."
+    ],
+    [
+     "I go to the bank on Friday.",
+     "Saya pergi ke bank hari Jumat."
+    ]
+   ]
+  },
+  {
+   "id": "pakaian",
+   "judul": "Pakaian dan warna",
+   "kata": [
+    [
+     "shirt",
+     "kemeja"
+    ],
+    [
+     "shoes",
+     "sepatu"
+    ],
+    [
+     "hat",
+     "topi"
+    ],
+    [
+     "dress",
+     "gaun"
+    ],
+    [
+     "red",
+     "merah"
+    ],
+    [
+     "blue",
+     "biru"
+    ],
+    [
+     "green",
+     "hijau"
+    ],
+    [
+     "black",
+     "hitam"
+    ],
+    [
+     "white",
+     "putih"
+    ],
+    [
+     "yellow",
+     "kuning"
+    ]
+   ],
+   "kalimat": [
+    [
+     "I like your blue shirt.",
+     "Saya suka kemeja birumu."
+    ],
+    [
+     "She wears a red dress.",
+     "Dia memakai gaun merah."
+    ],
+    [
+     "He has white shoes.",
+     "Dia punya sepatu putih."
+    ]
+   ]
+  },
+  {
+   "id": "kerja",
+   "judul": "Kata kerja harian",
+   "kata": [
+    [
+     "eat",
+     "makan"
+    ],
+    [
+     "drink",
+     "minum"
+    ],
+    [
+     "sleep",
+     "tidur"
+    ],
+    [
+     "walk",
+     "berjalan"
+    ],
+    [
+     "run",
+     "berlari"
+    ],
+    [
+     "read",
+     "membaca"
+    ],
+    [
+     "write",
+     "menulis"
+    ],
+    [
+     "open",
+     "membuka"
+    ],
+    [
+     "buy",
+     "membeli"
+    ],
+    [
+     "help",
+     "membantu"
+    ]
+   ],
+   "kalimat": [
+    [
+     "I read a book every night.",
+     "Saya membaca buku setiap malam."
+    ],
+    [
+     "They walk to school.",
+     "Mereka berjalan ke sekolah."
+    ],
+    [
+     "Can you help me?",
+     "Bisakah kamu membantu saya?"
+    ]
+   ]
+  },
+  {
+   "id": "alam",
+   "judul": "Cuaca dan alam",
+   "kata": [
+    [
+     "sun",
+     "matahari"
+    ],
+    [
+     "rain",
+     "hujan"
+    ],
+    [
+     "wind",
+     "angin"
+    ],
+    [
+     "cloud",
+     "awan"
+    ],
+    [
+     "river",
+     "sungai"
+    ],
+    [
+     "mountain",
+     "gunung"
+    ],
+    [
+     "sea",
+     "laut"
+    ],
+    [
+     "tree",
+     "pohon"
+    ],
+    [
+     "hot",
+     "panas"
+    ],
+    [
+     "cold",
+     "dingin"
+    ]
+   ],
+   "kalimat": [
+    [
+     "It is raining today.",
+     "Hari ini hujan."
+    ],
+    [
+     "The sea is very blue.",
+     "Lautnya sangat biru."
+    ],
+    [
+     "The mountain is cold at night.",
+     "Gunung itu dingin di malam hari."
+    ]
+   ]
+  },
+  {
+   "id": "kantor",
+   "judul": "Kantor dan pekerjaan",
+   "kata": [
+    [
+     "office",
+     "kantor"
+    ],
+    [
+     "work",
+     "bekerja"
+    ],
+    [
+     "boss",
+     "atasan"
+    ],
+    [
+     "meeting",
+     "rapat"
+    ],
+    [
+     "email",
+     "surel"
+    ],
+    [
+     "computer",
+     "komputer"
+    ],
+    [
+     "salary",
+     "gaji"
+    ],
+    [
+     "job",
+     "pekerjaan"
+    ],
+    [
+     "schedule",
+     "jadwal"
+    ],
+    [
+     "interview",
+     "wawancara"
+    ]
+   ],
+   "kalimat": [
+    [
+     "I have a meeting at nine.",
+     "Saya ada rapat jam sembilan."
+    ],
+    [
+     "Please send me an email.",
+     "Tolong kirim saya surel."
+    ],
+    [
+     "She has a job interview today.",
+     "Dia ada wawancara kerja hari ini."
+    ]
+   ]
+  }
+ ]
+}

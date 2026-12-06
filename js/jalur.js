@@ -2,13 +2,15 @@
 // Soalnya diambil dari bank yang sudah ada, jadi jalur bahasa lain tinggal menambah daftar di JALUR.
 import { esc, teks, store } from './app.js';
 import { isCorrect } from './score.js';
-import { sayHtml, stopSuara } from './toefl.js';
+import { sayHtml, stopSuara, ucapEn, bisaSuara } from './toefl.js';
 import { mascot } from './mascot.js';
 
 export const JALUR = {
   inggris: {
     nama: 'Bahasa Inggris', ket: 'Bahasa Inggris umum, dari dasar sampai dipakai di sekolah, kerja, dan tes.',
+    kata: 'data/kata-inggris.json',
     unit: [
+      ['Kata dan kalimat pertama (dengar, cocokkan, susun)', ['salam', 'angka', 'keluarga', 'makanan', 'rumah', 'sekolah', 'tubuh', 'kota', 'pakaian', 'kerja', 'alam', 'kantor'].map(t => 'kosa:' + t)],
       ['Dasar: grammar dan kosakata', ['toefl-dasar-1', 'toefl-dasar-2', 'toefl-kosakata-dasar']],
       ['Sehari-hari: membaca dan mendengar', ['toefl-ibt-read-daily-life', 'toefl-ibt-listen-response', 'toefl-ibt-listen-conversation', 'toefl-ibt-listen-announcement']],
       ['Bahasa Inggris SMA', ['sma-bhs-ing-10', 'sma-bhs-ing-11', 'sma-bhs-ing-12']],
@@ -36,10 +38,15 @@ const baca = () => ({ ...awal(), ...store.get(KEY, {}) });
 const nama = t => t.replace(/^TOEFL (iBT 2026|ITP): /, '').replace(/^TOEFL /, '');
 
 // Pecah tiap bank jadi pelajaran ±8 soal. Soal satu bacaan atau satu transkrip tidak dipisah.
-export function susun(banks, kode) {
+// Id berawalan "kosa:" adalah tema kosakata (data kata) yang dimainkan sebagai latihan dengar, cocokkan, dan susun.
+export function susun(banks, kode, kata) {
   const j = JALUR[kode];
   return j && j.unit.map(([judul, ids]) => ({
     judul, pel: ids.flatMap(id => {
+      if (id.startsWith('kosa:')) {
+        const t = kata?.tema.find(x => x.id === id.slice(5));
+        return t ? [{ id: `${kode}-${id}`, kosa: t, judul: t.judul }] : [];
+      }
       const b = banks.get(id); if (!b) return [];
       const idx = b.questions.map((q, i) => [q, i]).filter(([q]) => !Array.isArray(q.a) && !q.s);
       const grup = [];
@@ -53,13 +60,56 @@ export function susun(banks, kode) {
   }));
 }
 
+const acak = a => { a = [...a]; for (let i = a.length; i > 1; i--) { const j = Math.floor(Math.random() * i); [a[i - 1], a[j]] = [a[j], a[i - 1]]; } return a; };
+const norm = t => String(t).toLowerCase().replace(/[^\p{L}\p{N} ]/gu, '').replace(/\s+/g, ' ').trim();
+let kataCache = {};
+const muatKata = f => kataCache[f] ||= fetch(new URL('../' + f, import.meta.url)).then(r => r.json());
+
+// bunyi singkat benar/salah, hanya setelah pengguna menyentuh layar
+let ctx;
+function bunyi(ok) {
+  try {
+    ctx ||= new (globalThis.AudioContext || globalThis.webkitAudioContext)();
+    [ok ? [660, 880] : [220, 160]].flat().forEach((f, i) => {
+      const o = ctx.createOscillator(), g = ctx.createGain(); o.frequency.value = f; o.type = ok ? 'sine' : 'triangle';
+      g.gain.setValueAtTime(.12, ctx.currentTime + i * .12); g.gain.exponentialRampToValueAtTime(.001, ctx.currentTime + i * .12 + .15);
+      o.connect(g).connect(ctx.destination); o.start(ctx.currentTime + i * .12); o.stop(ctx.currentTime + i * .12 + .16);
+    });
+  } catch { /* tanpa suara */ }
+}
+
+// Latihan satu tema kata: cocokkan, dengar lalu pilih, terjemahkan, ketik yang didengar, dan susun kalimat.
+function latihanKosa(t, kata) {
+  const lang = kata.lang, W = acak(t.kata), pool = kata.tema.flatMap(x => x.kata);
+  const opsi = (benar, i) => { // pilihan jawaban: kata benar + 3 pengecoh (dari tema sama dulu)
+    const lain = acak([...t.kata, ...pool].filter(x => x[i] !== benar[i]).filter((x, n, a) => a.findIndex(y => y[i] === x[i]) === n)).slice(0, 3).map(x => x[i]);
+    const o = acak([benar[i], ...lain]); return { o, a: o.indexOf(benar[i]) };
+  };
+  const dengar = w => ({ k: 'mcq', ucap: w[0], lang, auto: true, q: { q: 'Apa arti kata yang kamu dengar?', ...opsi(w, 1), e: `${w[0]}${w[2] ? ` (${w[2]})` : ''} = ${w[1]}` } });
+  const terjemah = w => ({ k: 'mcq', lang, q: { q: `Pilih kata untuk "${w[1]}"`, ...opsi(w, 0), e: `${w[1]} = ${w[0]}` }, ucapJawab: true });
+  const ketik = w => ({ k: bisaSuara() ? 'ketik' : 'ketik', ucap: w[0], lang, auto: true, q: { q: bisaSuara() ? 'Ketik kata yang kamu dengar' : `Ketik dalam bahasa asing: "${w[1]}"`, a: w[0], e: `${w[0]} = ${w[1]}` } });
+  const cocok = ws => ({ k: 'match', lang, ws, m: { sel: null, done: [], bad: null, salah: false }, kanan: acak(ws.map((_, i) => i)) });
+  const susunK = (k, i) => {
+    const en = k[0].replace(/[.?!]$/, ''), kata = en.split(' '), ekstra = acak(t.kalimat.filter((_, n) => n !== i).flatMap(x => x[0].replace(/[.?!]$/, '').split(' ')).filter(x => !kata.includes(x))).slice(0, 2);
+    return { k: 'susun', lang, ucap: k[0], target: en, chips: acak([...kata, ...ekstra]), pilih: [], id: k[1] };
+  };
+  return [cocok(W.slice(0, 5)), dengar(W[0]), terjemah(W[1]), dengar(W[2]), ketik(W[3]), terjemah(W[4]),
+    cocok(W.slice(5)), dengar(W[5]), ketik(W[6]), terjemah(W[7]), dengar(W[8]), terjemah(W[9]),
+    ...t.kalimat.map(susunK)];
+}
+
 export function jalurPage(main, banks, kode, pelId) {
   const j = JALUR[kode];
   if (!j) return hub(main);
-  const units = susun(banks, kode), semua = units.flatMap(u => u.pel);
   document.title = `Jalur ${j.nama} · AIFesta LearnHub`;
-  const pel = pelId && semua.find(p => p.id === decodeURIComponent(pelId));
-  return pel ? pelajaran(main, banks, kode, pel, semua) : peta(main, kode, j, units, semua);
+  let hidup = true;
+  (j.kata ? muatKata(j.kata) : Promise.resolve(null)).then(kata => {
+    if (!hidup) return;
+    const units = susun(banks, kode, kata), semua = units.flatMap(u => u.pel);
+    const pel = pelId && semua.find(p => p.id === decodeURIComponent(pelId));
+    pel ? pelajaran(main, banks, kode, pel, semua, kata) : peta(main, kode, j, units, semua);
+  });
+  return () => { hidup = false; stopSuara(); };
 }
 
 function hub(main) {
@@ -87,44 +137,84 @@ function peta(main, kode, j, units, semua) {
   </section>`;
 }
 
-function pelajaran(main, banks, kode, pel, semua) {
-  const bank = banks.get(pel.bank), qs = pel.idx.map(i => bank.questions[i]);
-  let antre = qs.map((_, i) => i), nyawa = NYAWA, awalBenar = 0, salah = new Set(), tertutup = false, pilih = null;
+function pelajaran(main, banks, kode, pel, semua, kata) {
+  const ex = pel.kosa ? latihanKosa(pel.kosa, kata)
+    : pel.idx.map(i => banks.get(pel.bank).questions[i]).map(q => ({ k: typeof q.a === 'string' ? 'ketik' : 'mcq', q }));
+  let antre, nyawa, awalBenar, salah, tertutup, pilih, ok, combo;
+  const mulai = () => { antre = ex.map((_, i) => i); nyawa = NYAWA; awalBenar = 0; salah = new Set(); tertutup = false; pilih = null; ok = null; combo = 0; ex.forEach(e => { if (e.m) Object.assign(e.m, { sel: null, done: [], bad: null, salah: false }); if (e.pilih) e.pilih = []; }); };
+  mulai();
   const sec = document.createElement('section');
   sec.className = 'wrap narrow jalur lesson'; main.replaceChildren(sec);
+  const ucap = (t, lang, fn) => { if (!ucapEn(t, fn, lang)) { /* tanpa suara */ } };
+  const tombolSuara = (e) => bisaSuara() && e.ucap ? `<button type="button" class="btn speak" data-ucap="${esc(e.ucap)}" data-lang="${e.lang || 'en-US'}" aria-label="Dengar">Dengar</button>` : '';
 
   const gambar = () => {
     if (!antre.length) return selesai();
     if (nyawa <= 0) return habis();
-    const q = qs[antre[0]], total = qs.length, maju = total - new Set(antre).size;
-    const typed = typeof q.a === 'string';
+    const e = ex[antre[0]], total = ex.length, maju = total - new Set(antre).size, q = e.q;
+    let isi = '', kontrol = '<small>Pilih satu jawaban.</small>';
+    if (e.k === 'match') {
+      const m = e.m, kls = (side, i) => `${m.done.includes(i) ? 'ok' : ''} ${m.sel && m.sel[0] === side && m.sel[1] === i ? 'sel' : ''} ${m.bad && m.bad.some(([sd, ii]) => sd === side && ii === i) ? 'bad' : ''}`;
+      isi = `<p class="qtext">Cocokkan pasangan yang artinya sama</p><div class="match"><div>${e.ws.map((w, i) => `<button type="button" class="opt ${kls('l', i)}" data-side="l" data-i="${i}" ${m.done.includes(i) ? 'disabled' : ''}><span>${esc(w[0])}</span></button>`).join('')}</div><div>${e.kanan.map(i => `<button type="button" class="opt ${kls('r', i)}" data-side="r" data-i="${i}" ${m.done.includes(i) ? 'disabled' : ''}><span>${esc(e.ws[i][1])}</span></button>`).join('')}</div></div>`;
+      kontrol = '<small>Ketuk satu kata, lalu pasangannya.</small>';
+    } else if (e.k === 'susun') {
+      isi = `<p class="qtext">Susun kalimat ini dalam bahasa Inggris</p><p class="prompt">${esc(e.id)}</p>${tombolSuara(e)}
+        <div class="susun jawab" aria-label="Jawabanmu">${e.pilih.map(i => `<button type="button" class="chip" data-un="${i}" ${tertutup ? 'disabled' : ''}>${esc(e.chips[i])}</button>`).join('')}</div>
+        <div class="susun bank">${e.chips.map((c, i) => `<button type="button" class="chip" data-add="${i}" ${e.pilih.includes(i) || tertutup ? 'disabled' : ''}>${esc(c)}</button>`).join('')}</div>`;
+      kontrol = tertutup ? '' : `<button type="button" class="btn primary" id="cekS" ${e.pilih.length ? '' : 'disabled'}>Cek</button>`;
+    } else {
+      const typed = e.k === 'ketik';
+      isi = `${sayHtml(q, tertutup)}${q.p ? `<details class="passage" open><summary>Bacaan</summary><p>${esc(q.p)}</p></details>` : ''}<p class="qtext">${teks(q.q)}</p>${tombolSuara(e)}
+        ${typed ? `<form class="typed"><input name="v" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ketik jawaban" ${tertutup ? `value="${esc(pilih)}" readonly` : ''}></form>`
+          : `<div class="opts">${q.o.map((o, i) => `<button type="button" class="opt ${tertutup && i === q.a ? 'ok' : ''} ${tertutup && i === pilih && i !== q.a ? 'bad' : ''}" data-i="${i}" ${tertutup ? 'disabled' : ''}><b>${'ABCDEFGH'[i]}</b><span>${teks(o)}</span></button>`).join('')}</div>`}`;
+      if (typed) kontrol = '<button type="button" class="btn primary" id="cek">Cek</button>';
+    }
+    const jwb = e.k === 'susun' ? e.target + '.' : typeof q?.a === 'string' ? q.a : '';
     sec.innerHTML = `<div class="lbar"><a href="#/jalur/${kode}" aria-label="Keluar" class="x">×</a><div class="bar"><span style="width:${maju / total * 100}%"></span></div><b class="nyawa" aria-label="${nyawa} nyawa">♥ ${nyawa}</b></div>
-      <div class="card">${sayHtml(q, tertutup)}${q.p ? `<details class="passage" open><summary>Bacaan</summary><p>${esc(q.p)}</p></details>` : ''}<p class="qtext">${teks(q.q)}</p>
-      ${typed ? `<form class="typed"><input name="v" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ketik jawaban" ${tertutup ? `value="${esc(pilih)}" readonly` : 'autofocus'}></form>`
-        : `<div class="opts">${q.o.map((o, i) => `<button type="button" class="opt ${tertutup && i === q.a ? 'ok' : ''} ${tertutup && i === pilih && i !== q.a ? 'bad' : ''}" data-i="${i}" ${tertutup ? 'disabled' : ''}><b>${'ABCDEFGH'[i]}</b><span>${teks(o)}</span></button>`).join('')}</div>`}
-      </div>
-      <div class="lfoot ${tertutup ? (cocok(q) ? 'ok' : 'bad') : ''}">${tertutup ? `<p><b>${cocok(q) ? 'Benar.' : `Belum tepat${typed ? `, kuncinya ${esc(q.a)}` : ''}.`}</b> ${teks(q.e || '')}</p><button type="button" class="btn primary" id="lanjut">Lanjut</button>` : typed ? '<button type="button" class="btn primary" id="cek">Cek</button>' : '<small>Pilih satu jawaban.</small>'}</div>`;
+      <div class="card">${isi}</div>
+      <div class="lfoot ${tertutup ? (ok ? 'ok' : 'bad') : ''}">${tertutup ? `<div class="fb">${mascot(ok ? 'senang' : 'coba', 'mini')}<p><b>${ok ? (combo >= 3 ? `Benar! ${combo} beruntun` : 'Benar.') : `Belum tepat${jwb ? `, jawabannya: ${esc(jwb)}` : ''}.`}</b> ${e.k === 'match' ? '' : teks(q?.e || (e.k === 'susun' ? e.target + ' = ' + e.id : ''))}</p></div><button type="button" class="btn primary" id="lanjut">Lanjut</button>` : kontrol}</div>`;
     sec.querySelector('input')?.focus();
+    if (e.auto && !tertutup && !e.diputar) { e.diputar = 1; ucap(e.ucap, e.lang); }
   };
-  const cocok = q => typeof q.a === 'string' ? isCorrect(q, pilih) : pilih === q.a;
-  const jawab = v => {
-    const q = qs[antre[0]]; pilih = v;
-    if (typeof q.a === 'string' && !String(v).trim()) return;
-    tertutup = true;
-    if (!cocok(q)) { nyawa--; salah.add(antre[0]); antre.push(antre[0]); } else if (!salah.has(antre[0])) awalBenar++;
+  const akhiri = (okk, { ulang = true, bayar = true } = {}) => {
+    const e = ex[antre[0]], key = antre[0];
+    ok = okk; tertutup = true; combo = okk ? combo + 1 : 0; bunyi(okk);
+    if (!okk) { if (bayar) nyawa--; salah.add(key); if (ulang) e.diputar = 0; } else if (!salah.has(key)) awalBenar++;
     gambar();
   };
+  const lanjut = () => { const k = antre.shift(); if (!ok && ex[k].k !== 'match') antre.push(k); if (ex[k].pilih && !ok) ex[k].pilih = []; stopSuara(); tertutup = false; pilih = null; ok = null; gambar(); };
+  const cocok = (e, v) => e.k === 'ketik' ? isCorrect(e.q, v) : v === e.q.a;
+
   sec.onclick = e => {
-    const o = e.target.closest('.opt'), t = e.target;
-    if (o && !tertutup) jawab(+o.dataset.i);
-    else if (t.id === 'cek' && !tertutup) jawab(sec.querySelector('input').value);
-    else if (t.id === 'lanjut') { stopSuara(); antre.shift(); tertutup = false; pilih = null; gambar(); }
+    const x = ex[antre[0]], t = e.target;
+    const sp = t.closest('[data-ucap]'); if (sp) return ucap(sp.dataset.ucap, sp.dataset.lang);
+    if (t.id === 'lanjut') return lanjut();
+    if (tertutup) return;
+    const o = t.closest('.opt');
+    if (x.k === 'match' && o) {
+      const m = x.m, side = o.dataset.side, i = +o.dataset.i;
+      if (side === 'l') ucap(x.ws[i][0], x.lang);
+      if (!m.sel || m.sel[0] === side) { m.sel = [side, i]; return gambar(); }
+      const [l, r] = side === 'l' ? [i, m.sel[1]] : [m.sel[1], i];
+      if (l === r) { m.done.push(l); m.sel = null; bunyi(true); if (m.done.length === x.ws.length) return akhiri(!m.salah, { ulang: false, bayar: false }); return gambar(); }
+      m.bad = [[side, i], m.sel]; m.sel = null; m.salah = true; nyawa--; bunyi(false); combo = 0; gambar();
+      setTimeout(() => { m.bad = null; if (nyawa > 0 && ex[antre[0]] === x && !tertutup) gambar(); }, 500);
+      return;
+    }
+    if (x.k === 'susun') {
+      if (t.dataset.add !== undefined) { x.pilih.push(+t.dataset.add); return gambar(); }
+      if (t.dataset.un !== undefined) { x.pilih = x.pilih.filter(i => i !== +t.dataset.un); return gambar(); }
+      if (t.id === 'cekS') return akhiri(norm(x.pilih.map(i => x.chips[i]).join(' ')) === norm(x.target));
+      return;
+    }
+    if (x.k === 'ketik') { if (t.id === 'cek') { const v = sec.querySelector('input').value; if (v.trim()) { pilih = v; akhiri(cocok(x, v)); } } return; }
+    if (o) { pilih = +o.dataset.i; if (x.ucapJawab) ucap(x.q.o[pilih], x.lang); akhiri(cocok(x, pilih)); }
   };
-  sec.onsubmit = e => { e.preventDefault(); if (!tertutup) jawab(sec.querySelector('input').value); else sec.querySelector('#lanjut')?.click(); };
+  sec.onsubmit = e => { e.preventDefault(); if (!tertutup) sec.querySelector('#cek')?.click(); else sec.querySelector('#lanjut')?.click(); };
 
   const habis = () => {
     sec.innerHTML = `<div class="card jend">${mascot('coba', 'hero-mascot')}<h1>Nyawa habis</h1><p>Tenang, ini latihan. Baca lagi pembahasannya, lalu coba ulang pelajaran ini.</p><p><button type="button" class="btn primary" id="ulang">Coba lagi</button> <a class="btn" href="#/jalur/${kode}">Kembali ke peta</a></p></div>`;
-    sec.querySelector('#ulang').onclick = () => { antre = qs.map((_, i) => i); nyawa = NYAWA; awalBenar = 0; salah = new Set(); tertutup = false; pilih = null; gambar(); };
+    sec.querySelector('#ulang').onclick = () => { mulai(); gambar(); };
   };
   const selesai = () => {
     const p = baca(), tgl = hari(), bintang = salah.size === 0 ? 3 : salah.size <= 2 ? 2 : 1;
@@ -135,10 +225,10 @@ function pelajaran(main, banks, kode, pel, semua) {
     p.selesai[pel.id] = Math.max(p.selesai[pel.id] || 0, bintang);
     store.set(KEY, p);
     const i = semua.indexOf(pel), nx = semua[i + 1];
+    bunyi(true);
     sec.innerHTML = `<div class="card jend">${mascot('senang', 'hero-mascot bob')}<h1>Pelajaran selesai</h1><p class="stars" aria-label="${bintang} bintang">${'★'.repeat(bintang)}${'☆'.repeat(3 - bintang)}</p>
-      <ul class="jstat"><li><b>+${xp}</b> XP</li><li><b>${p.streak}</b> hari beruntun</li><li><b>${qs.length - salah.size}/${qs.length}</b> benar di percobaan pertama</li></ul>
+      <ul class="jstat"><li><b>+${xp}</b> XP</li><li><b>${p.streak}</b> hari beruntun</li><li><b>${ex.length - salah.size}/${ex.length}</b> benar di percobaan pertama</li></ul>
       <p>${nx ? `<a class="btn primary" href="#/jalur/${kode}/${encodeURIComponent(nx.id)}">Pelajaran berikutnya</a> ` : ''}<a class="btn" href="#/jalur/${kode}">Peta jalur</a></p></div>`;
   };
   gambar();
-  return stopSuara;
 }

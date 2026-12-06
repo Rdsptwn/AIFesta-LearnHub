@@ -29,17 +29,17 @@ addEventListener('hashchange', stopSuara);
 
 export function bisaSuara() { return !!globalThis.speechSynthesis; }
 
-export function ucapEn(text, selesai) {
+export function ucapEn(text, selesai, lang = 'en-US') {
   if (!bisaSuara()) return false;
   stopSuara();
   const id = batal;
-  const en = speechSynthesis.getVoices().filter(v => /^en[-_]/i.test(v.lang));
+  const en = speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().replace('_', '-').startsWith(lang.slice(0, 2).toLowerCase()));
   const pilih = re => en.find(v => re.test(v.name)) || en[0];
   const baris = String(text).split('\n').map(l => l.trim()).filter(Boolean);
   baris.forEach((l, i) => {
     const m = /^([WM]):\s*/.exec(l);
     const u = new SpeechSynthesisUtterance(l.replace(/^[WM]:\s*/, ''));
-    u.lang = 'en-US'; u.rate = 0.92;
+    u.lang = lang; u.rate = 0.92;
     const v = m ? pilih(m[1] === 'W' ? /female|zira|samantha|aria|jenny/i : /male|david|daniel|guy|mark/i) : pilih(/natural|online|google/i);
     if (v) u.voice = v;
     if (m) u.pitch = m[1] === 'W' ? 1.15 : 0.85;
