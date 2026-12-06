@@ -666,3 +666,5 @@ body[data-zone] .chips a[aria-current] { background: var(--zone); color: #fff; }
 .chip:disabled{opacity:.35}.susun.jawab .chip:disabled{opacity:1}
 .fb{display:flex;gap:.75rem;align-items:center}.fb svg,.fb img{width:44px;height:44px;flex:none}
 @media (prefers-reduced-motion:reduce){.opt.bad{animation:none}}
+.jbanner{display:grid;gap:.2rem;margin-top:1rem;padding:1rem 1.25rem;border-radius:var(--r);background:var(--zone,#2f55d4);color:#fff;text-decoration:none}
+.jbanner b{font-size:1.15rem}
