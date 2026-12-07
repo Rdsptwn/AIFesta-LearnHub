@@ -35,7 +35,7 @@ def buat(lang, suara, cfg, teks, idk):
     c = cfg[lang][suara]; err = None
     for n in range(3):
         try:
-            b = req('/v1/audio/speech', {'model': 'tts-1', 'voice': c['voice'], 'input': teks, 'response_format': 'mp3', 'speed': c.get('speed', 1.0)})
+            b = req('/v1/audio/speech', {'model': 'tts-1', 'voice': c['voice'], 'input': teks, 'response_format': 'mp3', 'speed': c.get('speed', 1.0), 'language': c.get('language', lang)})
             f.parent.mkdir(parents=True, exist_ok=True); ke_mp3(b, f)
             if f.stat().st_size < 500: raise ValueError('hasil terlalu kecil')
             return 'ok'
