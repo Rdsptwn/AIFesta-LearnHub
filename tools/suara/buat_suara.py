@@ -18,7 +18,7 @@ def req(path, data=None, batas=300):
     return urllib.request.urlopen(r, timeout=batas).read()
 def daftar():
     v = json.loads(req('/v1/audio/voices'))
-    v = v.get('data', v) if isinstance(v, dict) else v
+    v = (v.get('voices') or v.get('data') or []) if isinstance(v, dict) else v
     (AWAL / 'daftar-suara.json').write_text(json.dumps(v, ensure_ascii=False, indent=1), encoding='utf-8')
     for x in v: print(json.dumps(x, ensure_ascii=False)[:200])
     print(f'\n{len(v)} suara. Daftar lengkap tersimpan di daftar-suara.json (kirim berkas itu kalau perlu bantuan memilih).')
