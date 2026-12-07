@@ -147,7 +147,7 @@ function peta(main, kode, j, units, semua) {
     <div class="jhead">${mascot('hai', 'mini')}<div><h1>Jalur ${esc(j.nama)}</h1><p>${esc(j.ket)}</p></div></div>
     <ul class="jstat"><li><b>${aktif}</b> hari beruntun</li><li><b>${p.xp}</b> XP</li><li><b>${p.xpHari[hari()] || 0}</b> XP hari ini</li><li><b>${sudah}/${semua.length}</b> pelajaran</li></ul>
     <div class="bar"><span style="width:${sudah / semua.length * 100}%"></span></div>
-    ${pilihSuaraHtml()}
+    ${pilihSuaraHtml(kode === 'jepang' ? 'ja-JP' : 'en-US')}
     ${j.cetak ? '<p class="cetakbar"><a class="btn" href="#/cetak">Lembar cetak: bagan, lembar tulis, tes</a> <small>Untuk latihan dengan pensil atau pulpen.</small></p>' : ''}
     ${lanjut ? `<p><a class="btn primary" href="#/jalur/${kode}/${encodeURIComponent(lanjut.id)}">${sudah ? 'Lanjut' : 'Mulai'}: ${esc(lanjut.judul)}</a></p>` : '<p class="note">Semua pelajaran sudah selesai. Ulangi kapan saja untuk menjaga streak.</p>'}
     ${units.map((u, ui) => `<h2 class="junit">Unit ${ui + 1}: ${esc(u.judul)}</h2><ol class="jpath">${u.pel.map((x, i) => {

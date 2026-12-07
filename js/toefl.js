@@ -74,18 +74,20 @@ export function ucapEn(text, selesai, lang = 'en-US') {
 }
 
 // pemilih suara; dipasang di halaman jalur
-export function pilihSuaraHtml() {
+const CONTOH = { 'ja-JP': 'こんにちは', 'en-US': 'How are you today?' };
+export function pilihSuaraHtml(lang = 'en-US') {
   if (!bisaSuara()) return '';
   const cur = suaraDipilih();
-  return `<fieldset class="suara"><legend>Suara belajar</legend>${Object.entries(SUARA).map(([k, v]) => `<label class="${k === cur ? 'on' : ''}"><input type="radio" name="suara" value="${k}" ${k === cur ? 'checked' : ''}><b>${v.nama}</b><small>${v.ket}</small></label>`).join('')}<button type="button" class="btn" data-coba>Coba dengar</button></fieldset>`;
+  return `<fieldset class="suara" data-lang="${lang}"><legend>Suara belajar</legend>${Object.entries(SUARA).map(([k, v]) => `<label class="${k === cur ? 'on' : ''}"><input type="radio" name="suara" value="${k}" ${k === cur ? 'checked' : ''}><b>${v.nama}</b><small>${v.ket}</small></label>`).join('')}<button type="button" class="btn" data-coba>Coba dengar</button></fieldset>`;
 }
 export function pasangSuara(root) {
+  const coba = () => { const l = root.querySelector('.suara')?.dataset.lang || 'en-US'; ucapEn(CONTOH[l], undefined, l); };
   root.querySelectorAll('input[name=suara]').forEach(r => r.onchange = () => {
     store.set('ah-suara', r.value);
     root.querySelectorAll('.suara label').forEach(l => l.classList.toggle('on', l.contains(r) && r.checked));
-    ucapEn('Hello! Let us learn English together.');
+    coba();
   });
-  root.querySelector('[data-coba]')?.addEventListener('click', () => ucapEn('Hello! Let us learn English together.'));
+  root.querySelector('[data-coba]')?.addEventListener('click', coba);
 }
 
 // tombol putar pada soal Listening (delegasi klik, dipasang sekali)
