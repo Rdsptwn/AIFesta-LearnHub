@@ -1,0 +1,93 @@
+{
+ "id": "smk-asisten-keperawatan",
+ "title": "SMK Asisten Keperawatan dan Caregiver (44 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Kesehatan dan Pekerjaan Sosial"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Asisten Keperawatan dan Caregiver: anatomi fisiologi dasar, kebutuhan dasar manusia, tanda vital, mobilisasi dan personal hygiene, pencegahan infeksi, gizi, perawatan lansia, komunikasi terapeutik, K3, dan etika. Soal latihan orisinal: Anatomi dan fisiologi dasar, Kebutuhan dasar manusia dan tanda vital, Mobilisasi dan personal hygiene, Pencegahan infeksi, Gizi, Perawatan lansia dan caregiver, Komunikasi terapeutik, K3, dan etika.",
+ "minutes": 57,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Anatomi dan fisiologi dasar",
+   0
+  ],
+  [
+   "Kebutuhan dasar manusia dan tanda vital",
+   6
+  ],
+  [
+   "Mobilisasi dan personal hygiene",
+   13
+  ],
+  [
+   "Pencegahan infeksi",
+   20
+  ],
+  [
+   "Gizi",
+   26
+  ],
+  [
+   "Perawatan lansia dan caregiver",
+   32
+  ],
+  [
+   "Komunikasi terapeutik, K3, dan etika",
+   38
+  ]
+ ],
+ "questions": [
+  {"q": "Organ yang berfungsi memompa darah ke seluruh tubuh adalah...", "o": ["hati", "paru-paru", "jantung", "ginjal"], "a": 2, "e": "Jantung adalah organ otot yang memompa darah melalui pembuluh darah."},
+  {"q": "Pertukaran oksigen dan karbon dioksida di paru-paru terjadi pada...", "o": ["bronkus utama di pangkal paru", "laring, kotak suara tempat pita suara berada di leher", "trakea, saluran napas di leher", "alveolus, kantong udara kecil di ujung saluran napas"], "a": 3, "e": "Dinding alveolus sangat tipis dan dikelilingi kapiler sehingga gas mudah berpindah."},
+  {"q": "Sebagian besar penyerapan zat gizi dari makanan terjadi di...", "o": ["usus halus", "lambung", "usus besar", "kerongkongan"], "a": 0, "e": "Usus halus memiliki vili yang memperluas permukaan penyerapan zat gizi."},
+  {"q": "Sel darah yang bertugas mengangkut oksigen karena mengandung hemoglobin adalah...", "o": ["trombosit atau keping darah", "eritrosit atau sel darah merah", "plasma darah yang berair", "leukosit atau sel darah putih"], "a": 1, "e": "Hemoglobin dalam eritrosit mengikat oksigen dari paru-paru ke jaringan."},
+  {"q": "Fungsi utama ginjal dalam tubuh adalah...", "o": ["membuat empedu untuk mencerna lemak", "memompa darah menuju paru-paru", "menyimpan cadangan glikogen tubuh", "menyaring darah dan membentuk urin"], "a": 3, "e": "Ginjal menyaring sisa metabolisme dari darah menjadi urin."},
+  {"q": "Bagian jantung yang memompa darah kaya oksigen ke seluruh tubuh adalah...", "o": ["bilik kanan", "bilik kiri", "serambi kanan", "serambi kiri"], "a": 1, "e": "Bilik kiri berdinding paling tebal dan mengalirkan darah ke aorta."},
+  {"q": "Menurut teori hierarki kebutuhan Maslow, kebutuhan yang paling mendasar adalah...", "o": ["kebutuhan fisiologis seperti makan dan bernapas", "kebutuhan aktualisasi diri", "kebutuhan akan penghargaan dari orang lain dan lingkungan", "kebutuhan rasa memiliki dan dicintai"], "a": 0, "e": "Kebutuhan fisiologis menjadi dasar yang harus dipenuhi lebih dahulu."},
+  {"q": "Frekuensi nadi normal orang dewasa saat istirahat adalah...", "o": ["30 sampai 50 kali per menit", "140 sampai 160 kali per menit", "60 sampai 100 kali per menit", "110 sampai 130 kali per menit"], "a": 2, "e": "Rentang nadi istirahat dewasa yang lazim adalah 60 sampai 100 kali per menit."},
+  {"q": "Frekuensi pernapasan normal orang dewasa saat istirahat adalah...", "o": ["5 sampai 8 kali per menit", "12 sampai 20 kali per menit", "40 sampai 50 kali per menit", "25 sampai 35 kali per menit"], "a": 1, "e": "Pernapasan dewasa normal berkisar 12 sampai 20 kali per menit."},
+  {"q": "Suhu tubuh normal orang dewasa yang diukur di ketiak berkisar...", "o": ["34,0 sampai 35,0 °C", "40,0 sampai 41,0 °C", "36,5 sampai 37,5 °C", "38,5 sampai 39,5 °C"], "a": 2, "e": "Suhu tubuh normal dewasa berada di sekitar 36,5 sampai 37,5 °C."},
+  {"q": "Nadi dihitung selama 30 detik dan hasilnya 38 kali. Frekuensi nadi per menit adalah...", "o": ["76 kali per menit", "19 kali per menit", "114 kali per menit", "38 kali per menit"], "a": 0, "e": "38 x 2 = 76 kali per menit."},
+  {"q": "Seorang lansia diukur nadinya 48 kali per menit saat istirahat. Kondisi ini disebut...", "o": ["apnea", "hipertermia", "takikardia", "bradikardia"], "a": 3, "e": "Nadi di bawah 60 kali per menit disebut bradikardia."},
+  {"q": "Tekanan darah seorang dewasa terukur 150/95 mmHg pada dua kali pengukuran. Sikap yang tepat adalah...", "o": ["menganggapnya normal sehingga tidak perlu dicatat", "menyuruh pasien menambah garam makanannya", "melaporkannya kepada perawat karena di atas normal", "menghentikan pengukuran dan tidak mengulang"], "a": 2, "e": "Nilai tersebut di atas normal sehingga perlu dicatat dan dilaporkan kepada perawat."},
+  {"q": "Pasien stroke lemah sisi kanan tubuhnya. Saat memakaikan baju, lengan yang dimasukkan lebih dahulu adalah...", "o": ["lengan sisi sehat, yaitu kiri", "kedua lengan sekaligus", "lengan mana saja tanpa urutan", "lengan sisi lemah, yaitu kanan"], "a": 3, "e": "Berpakaian dimulai dari sisi yang lemah agar tidak tertarik, melepas dimulai dari sisi sehat."},
+  {"q": "Posisi yang membantu pasien sesak napas bernapas lebih lega adalah...", "o": ["semi-Fowler, setengah duduk", "Trendelenburg, kepala lebih rendah", "telungkup dengan kepala menunduk", "telentang datar tanpa bantal"], "a": 0, "e": "Posisi setengah duduk memberi ruang pengembangan paru lebih baik."},
+  {"q": "Alih baring pasien tirah baring total umumnya dilakukan setiap...", "o": ["30 menit", "2 jam", "12 jam", "6 jam"], "a": 1, "e": "Perubahan posisi tiap 2 jam mengurangi tekanan lama pada kulit."},
+  {"q": "Saat memandikan pasien di tempat tidur, bagian yang dibersihkan paling akhir adalah...", "o": ["wajah dan leher", "kedua lengan hingga ujung jari tangan", "daerah genital dan sekitarnya", "punggung dan pinggang"], "a": 2, "e": "Daerah genital dibersihkan terakhir agar tidak memindahkan kuman ke bagian lain."},
+  {"q": "Perawatan mulut pasien tidak sadar dilakukan dengan kepala dimiringkan agar...", "o": ["cairan tidak masuk ke saluran napas", "gigi cepat kering", "pasien mudah terbangun", "mulut pasien terbuka sangat lebar sepanjang tindakan"], "a": 0, "e": "Kepala miring mencegah aspirasi cairan ke paru-paru."},
+  {"q": "Luka tekan (dekubitus) paling sering muncul pada bagian tubuh yang...", "o": ["banyak bergerak, seperti telapak tangan", "menonjol tulang, seperti tulang ekor dan tumit", "berlemak tebal, seperti perut bagian depan", "berambut lebat, seperti kepala bagian atas"], "a": 1, "e": "Tekanan lama pada tonjolan tulang mengganggu aliran darah ke kulit."},
+  {"q": "Sebelum memindahkan pasien dari tempat tidur ke kursi roda, hal yang harus dilakukan adalah...", "o": ["menjauhkan kursi roda dari tempat tidur", "membiarkan rem terbuka agar kursi mudah bergeser", "meminta pasien berdiri tanpa bantuan", "mengunci rem kursi roda dan tempat tidur"], "a": 3, "e": "Rem terkunci mencegah kursi roda atau tempat tidur bergeser dan pasien jatuh."},
+  {"q": "Contoh momen kebersihan tangan menurut WHO adalah...", "o": ["saat menerima panggilan telepon", "sebelum menyentuh pasien", "sesudah makan siang bersama rekan", "ketika berganti pakaian pribadi"], "a": 1, "e": "Mencuci tangan sebelum kontak dengan pasien termasuk lima momen WHO."},
+  {"q": "Cuci tangan dengan sabun dan air mengalir menurut anjuran WHO berlangsung sekitar...", "o": ["5 sampai 10 detik", "3 sampai 5 menit", "40 sampai 60 detik", "1 sampai 2 detik"], "a": 2, "e": "Durasi cuci tangan sabun yang dianjurkan adalah 40 sampai 60 detik."},
+  {"q": "Jarum suntik bekas pakai harus dibuang ke...", "o": ["wadah tahan tusuk atau safety box", "kantong plastik biasa di sudut ruangan", "tempat sampah dapur", "bak cuci tangan"], "a": 0, "e": "Benda tajam dibuang ke wadah tahan tusuk untuk mencegah luka tusuk."},
+  {"q": "Tempat kuman hidup dan berkembang biak, misalnya alat atau tubuh pasien, dalam rantai infeksi disebut...", "o": ["cara penularan", "agen infeksi", "portal keluar", "reservoir"], "a": 3, "e": "Reservoir adalah tempat patogen hidup dan berkembang biak."},
+  {"q": "Untuk mencegah penularan TB paru melalui udara, petugas sebaiknya memakai...", "o": ["sarung tangan dua lapis tanpa memakai masker apa pun", "masker respirator N95 di ruang berventilasi baik", "pelindung wajah tanpa masker", "penutup sepatu dan topi saja"], "a": 1, "e": "TB menular lewat percikan halus di udara sehingga diperlukan respirator."},
+  {"q": "Proses yang membunuh semua mikroorganisme termasuk spora, misalnya dengan autoklaf, disebut...", "o": ["antisepsis kulit", "sanitasi", "sterilisasi", "desinfeksi tingkat rendah"], "a": 2, "e": "Sterilisasi menghancurkan seluruh bentuk kehidupan mikroba termasuk spora."},
+  {"q": "Satu gram lemak menghasilkan energi sekitar...", "o": ["12 kkal", "4 kkal", "2 kkal", "9 kkal"], "a": 3, "e": "Lemak menghasilkan 9 kkal per gram, sedangkan karbohidrat dan protein 4 kkal."},
+  {"q": "Kekurangan vitamin C dalam waktu lama dapat menyebabkan...", "o": ["skorbut dengan gusi mudah berdarah", "beri-beri pada saraf tepi", "rabun senja yang terjadi pada malam hari", "rakitis pada tulang anak"], "a": 0, "e": "Vitamin C diperlukan untuk pembentukan kolagen, kekurangannya menyebabkan skorbut."},
+  {"q": "Seseorang berat 50 kg dan tinggi 160 cm. Indeks massa tubuhnya dan kategorinya adalah...", "o": ["19,5 yang termasuk normal", "31,3 yang termasuk obesitas", "80,0 yang termasuk obesitas", "0,3 yang termasuk kurus"], "a": 0, "e": "IMT = 50 : (1,6 x 1,6) = 50 : 2,56 = 19,5, kategori normal."},
+  {"q": "Kekurangan zat besi paling berkaitan dengan penyakit...", "o": ["gondok", "anemia", "osteoporosis", "rabun senja"], "a": 1, "e": "Zat besi dibutuhkan membentuk hemoglobin sehingga kekurangannya menimbulkan anemia."},
+  {"q": "Lansia yang sulit mengunyah dan menelan sebaiknya diberi makanan...", "o": ["bertekstur keras agar otot rahang terlatih", "berupa camilan kering sambil berbaring", "bertekstur lunak dan diberikan sambil duduk tegak", "berupa cairan yang diminum dengan cepat sambil berbaring"], "a": 2, "e": "Tekstur lunak dan posisi tegak mengurangi risiko tersedak."},
+  {"q": "Pedoman Isi Piringku menganjurkan separuh piring makan diisi...", "o": ["nasi atau makanan pokok", "gorengan dan makanan manis", "lauk pauk hewani", "sayur dan buah"], "a": 3, "e": "Separuh piring sebaiknya berupa sayur dan buah, sisanya makanan pokok dan lauk pauk."},
+  {"q": "Menurut peraturan di Indonesia, seseorang disebut lanjut usia bila berusia...", "o": ["60 tahun ke atas", "45 tahun ke atas", "75 tahun ke atas", "50 tahun ke atas"], "a": 0, "e": "Undang-undang kesejahteraan lanjut usia menetapkan batas 60 tahun."},
+  {"q": "Cara mencegah lansia terjatuh di rumah adalah...", "o": ["mengepel lantai hingga basah setiap saat", "mematikan lampu agar lansia istirahat", "menjaga lantai kering dan pencahayaan cukup", "memindahkan pegangan dari kamar mandi"], "a": 2, "e": "Lantai kering, cahaya cukup, dan pegangan mengurangi risiko jatuh."},
+  {"q": "Perubahan yang lazim terjadi akibat penuaan adalah...", "o": ["bertambahnya kepadatan tulang", "penurunan massa dan kekuatan otot", "bertambah tajamnya pendengaran", "peningkatan elastisitas kulit"], "a": 1, "e": "Massa otot dan kepadatan tulang menurun seiring bertambahnya usia."},
+  {"q": "Untuk mencegah kekakuan sendi pada lansia yang lama berbaring, caregiver membantu...", "o": ["meluruskan semua sendi tanpa pernah digerakkan", "menyangga sendi dengan bantal keras", "menekuk sendi terus-menerus tanpa diluruskan", "latihan rentang gerak sendi secara teratur"], "a": 3, "e": "Latihan rentang gerak menjaga kelenturan sendi dan kekuatan otot."},
+  {"q": "Caregiver mendapati lansia tiba-tiba wajahnya mencong, lengan lemah, dan bicara pelo. Tindakan yang tepat adalah...", "o": ["segera menghubungi layanan darurat dan mencatat waktu gejala mulai", "memberi minum banyak lalu menunggu apakah gejalanya hilang sampai besok pagi", "membiarkan tidur dahulu sampai membaik", "memijat lengan agar kembali kuat"], "a": 0, "e": "Gejala tersebut menyerupai stroke sehingga perlu pertolongan medis segera."},
+  {"q": "Cara berkomunikasi yang tepat dengan lansia penderita demensia adalah...", "o": ["tidak berbicara agar tidak bingung", "mengoreksi keras setiap kesalahannya", "memberi banyak pilihan yang rumit sekaligus dalam satu waktu", "memakai kalimat pendek dan jelas dengan nada tenang"], "a": 3, "e": "Kalimat sederhana dan nada tenang membantu pemahaman dan mengurangi cemas."},
+  {"q": "Fase komunikasi terapeutik yang berisi perkenalan, validasi keadaan, dan kontrak waktu adalah...", "o": ["fase kerja", "fase pra-interaksi", "fase orientasi", "fase terminasi"], "a": 2, "e": "Perkenalan dan kontrak waktu dilakukan pada fase orientasi."},
+  {"q": "Contoh mendengarkan aktif saat pasien bercerita adalah...", "o": ["menjawab sambil memeriksa ponsel", "mengulang inti ucapan pasien untuk memastikan pemahaman", "memotong cerita pasien untuk segera memberi nasihat yang panjang", "mengalihkan pembicaraan ke cerita pribadi"], "a": 1, "e": "Memparafrase menunjukkan perhatian dan memastikan pesan diterima benar."},
+  {"q": "Sikap empati terhadap pasien yang ketakutan sebelum tindakan adalah...", "o": ["menertawakan kekhawatirannya agar suasana menjadi lebih santai dan akrab", "mengakui perasaannya dan menjelaskan tindakan dengan tenang", "menceritakan masalah pribadi petugas", "menyuruhnya berhenti merasa takut"], "a": 1, "e": "Empati berarti memahami perasaan pasien dan menanggapinya dengan tenang."},
+  {"q": "Cara mengangkat beban atau memindahkan pasien yang aman bagi punggung petugas adalah...", "o": ["menekuk lutut, punggung tegak, beban dekat tubuh", "mengangkat dengan lengan terentang jauh dari badan", "membungkuk dengan lutut lurus dan punggung melengkung", "memutar pinggang sambil mengangkat"], "a": 0, "e": "Mekanika tubuh yang benar memakai otot kaki dan menjaga beban dekat tubuh."},
+  {"q": "Informasi tentang kondisi kesehatan pasien hanya boleh dibagikan kepada...", "o": ["tetangga yang menanyakan kabarnya", "teman petugas sebagai bahan cerita", "pengikut media sosial tanpa menyebut nama", "pihak berwenang yang terlibat dalam perawatannya"], "a": 3, "e": "Kerahasiaan pasien dijaga dan hanya dibuka bagi yang berkepentingan merawat."},
+  {"q": "Seorang pasien meminta caregiver memberinya obat keras milik orang lain. Sikap yang tepat adalah...", "o": ["meminta pasien memilih sendiri obatnya", "memberikan separuh bagian agar lebih aman", "menolak dan menyarankan berkonsultasi dengan tenaga kesehatan", "memberikannya karena pasien sendiri yang memintanya dengan memaksa"], "a": 2, "e": "Caregiver tidak berwenang memberikan obat keras tanpa instruksi tenaga kesehatan."}
+ ]
+}

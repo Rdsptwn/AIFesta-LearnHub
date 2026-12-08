@@ -1,0 +1,93 @@
+{
+ "id": "smk-agribisnis-ternak",
+ "title": "SMK Agribisnis Ternak (44 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Agribisnis dan Agriteknologi"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Agribisnis Ternak: jenis ternak, pakan dan nutrisi, perkandangan, kesehatan hewan dan biosekuriti, reproduksi dan pembibitan, produksi dan pascapanen, serta analisis usaha dasar. Soal latihan orisinal: Jenis ternak, Pakan dan nutrisi, Perkandangan, Kesehatan hewan dan biosekuriti, Reproduksi dan pembibitan, Produksi dan pascapanen, Analisis usaha dasar.",
+ "minutes": 57,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Jenis ternak",
+   0
+  ],
+  [
+   "Pakan dan nutrisi",
+   5
+  ],
+  [
+   "Perkandangan",
+   12
+  ],
+  [
+   "Kesehatan hewan dan biosekuriti",
+   17
+  ],
+  [
+   "Reproduksi dan pembibitan",
+   24
+  ],
+  [
+   "Produksi dan pascapanen",
+   31
+  ],
+  [
+   "Analisis usaha dasar",
+   38
+  ]
+ ],
+ "questions": [
+  {"q": "Contoh ternak ruminansia adalah...", "o": ["angsa, merpati, dan kalkun", "babi, kuda, dan kelinci", "ayam, itik, dan puyuh", "sapi, kambing, dan domba"], "a": 3, "e": "Ruminansia memiliki lambung majemuk dan memamah biak, seperti sapi, kambing, dan domba."},
+  {"q": "Ayam ras yang dipelihara khusus untuk menghasilkan daging dalam waktu singkat disebut...", "o": ["layer", "ayam aduan", "broiler", "ayam buras"], "a": 2, "e": "Broiler adalah ayam pedaging yang tumbuh cepat."},
+  {"q": "Sapi perah berwarna hitam putih yang banyak dipelihara di Indonesia adalah...", "o": ["Friesian Holstein", "Sapi Bali dari Pulau Bali", "Ongole keturunan India", "Brahman keturunan India"], "a": 0, "e": "Friesian Holstein dikenal sebagai sapi perah berproduksi susu tinggi."},
+  {"q": "Kambing Peranakan Etawa (PE) dikenal sebagai kambing...", "o": ["penghasil wol berkualitas", "dwiguna, penghasil susu dan daging", "penghasil telur untuk konsumsi", "penarik pedati untuk angkutan"], "a": 1, "e": "Kambing PE dimanfaatkan sebagai penghasil susu sekaligus daging."},
+  {"q": "Ternak monogastrik, yaitu berlambung tunggal, di antaranya adalah...", "o": ["rusa dan jerapah", "ayam dan babi", "kambing dan domba", "sapi dan kerbau"], "a": 1, "e": "Ayam dan babi tidak memiliki lambung majemuk seperti ruminansia."},
+  {"q": "Rumput gajah dan rumput raja termasuk jenis pakan...", "o": ["hijauan", "konsentrat", "suplemen vitamin", "aditif kimia"], "a": 0, "e": "Rumput termasuk hijauan sumber serat bagi ruminansia."},
+  {"q": "Bungkil kedelai dalam ransum ternak terutama berperan sebagai sumber...", "o": ["energi utama", "serat kasar", "protein", "kalsium"], "a": 2, "e": "Bungkil kedelai berkadar protein tinggi."},
+  {"q": "Jagung giling pada ransum unggas terutama menyumbang...", "o": ["protein hewani", "vitamin B12", "kalsium", "energi"], "a": 3, "e": "Jagung kaya karbohidrat sehingga menjadi sumber energi."},
+  {"q": "Silase adalah...", "o": ["hijauan yang diawetkan lewat fermentasi tanpa udara", "hijauan yang dikeringkan matahari sampai rapuh", "tepung ikan yang dicampur dedak", "campuran konsentrat dan air yang dipanaskan"], "a": 0, "e": "Silase dibuat dengan fermentasi anaerob, sedangkan hijauan kering disebut hay."},
+  {"q": "Sapi 300 kg memerlukan bahan kering 3% dari bobot badannya per hari. Kebutuhan bahan keringnya adalah...", "o": ["3 kg", "90 kg", "0,9 kg", "9 kg"], "a": 3, "e": "300 kg x 3% = 9 kg."},
+  {"q": "Ayam mengonsumsi 3,6 kg pakan dan bobotnya naik 2 kg. Nilai konversi pakan (FCR) adalah...", "o": ["7,2", "1,8", "0,56", "5,6"], "a": 1, "e": "FCR = pakan yang dimakan : pertambahan bobot = 3,6 : 2 = 1,8."},
+  {"q": "Amoniasi jerami padi dengan urea bertujuan meningkatkan...", "o": ["ukuran serat agar lebih panjang", "kadar air jerami supaya cepat membusuk di tempat penyimpanan", "kadar protein kasar dan daya cerna jerami", "kadar vitamin D dan lemak jerami"], "a": 2, "e": "Amoniasi menambah nitrogen dan melonggarkan ikatan serat sehingga lebih mudah dicerna."},
+  {"q": "Kandang dibuat memanjang arah timur-barat terutama agar...", "o": ["sinar matahari siang tidak menyinari seluruh isi kandang sepanjang hari", "ternak dapat berjemur terus menerus di dalam kandang sepanjang hari tanpa naungan", "ternak mudah dipanggil pada pagi hari", "kandang tidak memerlukan atap pelindung"], "a": 0, "e": "Arah timur-barat mengurangi paparan matahari langsung yang panas pada ternak."},
+  {"q": "Ventilasi kandang berfungsi untuk...", "o": ["menambah kelembapan agar litter basah", "menutup seluruh aliran angin", "menaikkan suhu kandang agar hangat pada siang hari yang terik", "menukar udara dan mengurangi amonia serta panas"], "a": 3, "e": "Pertukaran udara membuang gas amonia, panas, dan uap air."},
+  {"q": "Kepadatan ayam broiler yang terlalu tinggi dalam kandang berdampak...", "o": ["membaiknya sirkulasi udara serta turunnya suhu di dalam kandang secara otomatis", "turunnya angka kematian secara otomatis", "meningkatnya stres dan penyakit serta menurunnya pertumbuhan", "lantai kandang tetap kering sepanjang waktu"], "a": 2, "e": "Kepadatan berlebih menimbulkan stres, penularan penyakit, dan persaingan pakan."},
+  {"q": "Alas lantai kandang ayam dari sekam atau serutan kayu (litter) berfungsi...", "o": ["menghalangi ayam bergerak bebas", "menyerap air dan kotoran serta menjaga kehangatan", "menaikkan kadar amonia agar ayam tumbuh lebih cepat dan sehat", "menggantikan pakan harian"], "a": 1, "e": "Litter menyerap kelembapan dan kotoran sehingga kandang lebih kering dan hangat."},
+  {"q": "Kandang kambing sistem panggung berlantai bilah berceruk tujuannya agar...", "o": ["pakan jatuh ke tanah supaya dimakan lagi oleh ternak setiap hari", "kotoran dan urin jatuh sehingga lantai tetap kering", "ternak mudah keluar dari kandang", "ternak dapat memanjat ke atap"], "a": 1, "e": "Lantai berbilah menjaga kandang bersih dan kering sehingga penyakit berkurang."},
+  {"q": "Contoh penerapan biosekuriti di peternakan adalah...", "o": ["memakai satu sepatu untuk semua kandang", "membiarkan tamu masuk kandang dengan bebas", "mengkarantina ternak baru sebelum digabung", "menggabung ternak sakit dengan yang sehat"], "a": 2, "e": "Karantina mencegah masuknya penyakit dari ternak baru."},
+  {"q": "Sistem all in all out pada budidaya ayam berarti...", "o": ["semua ayam masuk dan keluar bersamaan lalu kandang dikosongkan dan disanitasi", "kandang tidak pernah dikosongkan sepanjang tahun", "ayam tua dan muda dicampur dalam satu kandang", "ayam baru dimasukkan setiap minggu ke kandang yang sama tanpa pernah dikosongkan lebih dulu"], "a": 0, "e": "Pengosongan dan sanitasi di antara periode memutus siklus penyakit."},
+  {"q": "Penyakit tetelo (Newcastle Disease) pada ayam disebabkan oleh virus. Pencegahan utamanya adalah...", "o": ["pemberian obat cacing", "pemberian vitamin saja", "antibiotik dosis tinggi", "vaksinasi dan biosekuriti"], "a": 3, "e": "Penyakit akibat virus dicegah dengan vaksin, antibiotik tidak membunuh virus."},
+  {"q": "Penyakit mulut dan kuku (PMK) menyerang hewan...", "o": ["berkuku belah seperti sapi, kambing, dan babi", "hanya kuda dan keledai", "unggas seperti ayam, itik, dan burung puyuh saja", "hanya kelinci dan marmut"], "a": 0, "e": "PMK menyerang hewan berkuku belah."},
+  {"q": "Sapi mati mendadak dengan darah keluar dari lubang tubuhnya. Tindakan yang benar adalah...", "o": ["menjual dagingnya secepat mungkin", "tidak membedah bangkai dan melapor ke petugas kesehatan hewan", "membedah bangkai di halaman agar penyebab kematiannya segera diketahui", "membuang bangkai ke sungai"], "a": 1, "e": "Gejala tersebut mengarah ke antraks, yang menular ke manusia dan tidak boleh dibedah."},
+  {"q": "Peradangan ambing pada sapi perah disebut...", "o": ["brucellosis", "bloat", "scabies", "mastitis"], "a": 3, "e": "Mastitis adalah radang kelenjar ambing."},
+  {"q": "Masa henti obat (withdrawal time) perlu dipatuhi sebelum ternak dipotong atau susunya dikonsumsi agar...", "o": ["obat bekerja lebih kuat", "harga ternak menjadi naik", "residu obat dalam daging atau susu sudah hilang", "ternak kembali bertelur lebih awal"], "a": 2, "e": "Masa henti memberi waktu agar sisa obat keluar dari tubuh ternak."},
+  {"q": "Rata-rata siklus birahi sapi betina adalah sekitar...", "o": ["45 hari", "60 hari", "21 hari", "7 hari"], "a": 2, "e": "Siklus birahi sapi berlangsung kurang lebih 21 hari."},
+  {"q": "Tanda sapi betina sedang birahi, antara lain...", "o": ["vulva memerah, bengkak, berlendir, dan mau dinaiki sapi lain", "bulu rontok dan tubuh terasa dingin", "ambing mengerut, membengkak, dan susu berhenti keluar sama sekali", "nafsu makan hilang total dan lesu"], "a": 0, "e": "Perubahan vulva, lendir, dan mau dinaiki adalah tanda birahi."},
+  {"q": "Inseminasi buatan (IB) adalah...", "o": ["mengawinkan ternak di padang penggembalaan", "menyuntikkan vitamin untuk merangsang birahi", "memindahkan sel telur ke betina lain tanpa melibatkan pejantan sama sekali", "memasukkan semen pejantan ke saluran kelamin betina memakai alat"], "a": 3, "e": "IB memanfaatkan semen unggul yang dimasukkan dengan alat inseminasi."},
+  {"q": "Semen beku untuk IB disimpan dalam nitrogen cair pada suhu sekitar...", "o": ["0 °C", "-196 °C", "4 °C", "-20 °C"], "a": 1, "e": "Nitrogen cair bersuhu sekitar -196 °C menjaga semen tetap awet."},
+  {"q": "Lama kebuntingan sapi rata-rata sekitar...", "o": ["5 bulan", "3 bulan", "9 bulan", "12 bulan"], "a": 2, "e": "Sapi bunting kurang lebih 283 hari atau sekitar 9 bulan."},
+  {"q": "Telur ayam dalam mesin tetas menetas setelah sekitar...", "o": ["21 hari", "35 hari", "14 hari", "28 hari"], "a": 0, "e": "Masa penetasan telur ayam kira-kira 21 hari."},
+  {"q": "Pejantan calon bibit sebaiknya dipilih berdasarkan...", "o": ["sifat paling jinak saja", "catatan produksi, silsilah, kesehatan, dan kondisi fisik", "harga paling murah saja", "warna bulu atau kulit yang tampak menarik bagi pembeli saja"], "a": 1, "e": "Seleksi bibit memakai data produksi, keturunan, dan kondisi tubuh."},
+  {"q": "Ayam pedaging modern umumnya dipanen pada umur sekitar...", "o": ["10 sampai 14 hari", "90 sampai 100 hari", "8 sampai 9 bulan", "30 sampai 35 hari"], "a": 3, "e": "Broiler mencapai bobot panen dalam waktu sekitar lima minggu."},
+  {"q": "Ayam ras petelur mulai bertelur pada umur sekitar...", "o": ["6 sampai 8 minggu", "50 sampai 60 minggu", "18 sampai 20 minggu", "30 sampai 35 minggu"], "a": 2, "e": "Layer mencapai dewasa kelamin dan mulai bertelur pada 18 sampai 20 minggu."},
+  {"q": "Ayam hidup 2 kg menghasilkan karkas 1,4 kg. Persentase karkasnya adalah...", "o": ["143%", "70%", "30%", "56%"], "a": 1, "e": "1,4 : 2 x 100% = 70%."},
+  {"q": "Dari 500 ayam produktif, hari ini terkumpul 400 butir telur. Produksi harian (hen day) adalah...", "o": ["125%", "20%", "40%", "80%"], "a": 3, "e": "400 : 500 x 100% = 80%."},
+  {"q": "Pasteurisasi susu cara HTST dilakukan pada suhu sekitar...", "o": ["72 °C selama 15 detik", "40 °C selama 30 menit", "100 °C selama 1 jam", "121 °C selama 15 menit"], "a": 0, "e": "Pemanasan 72 °C selama 15 detik membunuh bakteri patogen tanpa merusak banyak gizi."},
+  {"q": "Penyembelihan hewan secara sah dilakukan dengan memutus...", "o": ["saluran napas, saluran makan, dan pembuluh darah leher", "hanya kulit dan daging pada bagian leher hewan hingga terpisah", "hanya pembuluh darah di bagian kaki", "hanya tulang belakang bagian leher"], "a": 0, "e": "Penyembelihan memutus tiga saluran di leher agar darah keluar tuntas."},
+  {"q": "Setelah panen, telur konsumsi sebaiknya disimpan...", "o": ["di ruang lembap dan hangat", "dalam air agar tetap segar", "di bawah terik matahari langsung sepanjang hari di halaman", "di tempat sejuk dengan ujung tumpul di atas"], "a": 3, "e": "Tempat sejuk memperlambat penurunan mutu telur."},
+  {"q": "Yang termasuk biaya tetap pada usaha ternak adalah...", "o": ["pembelian pakan setiap periode pemeliharaan", "penyusutan kandang dan peralatan", "pembelian bibit atau DOC", "pembelian vaksin"], "a": 1, "e": "Biaya tetap tidak berubah menurut jumlah produksi, misalnya penyusutan."},
+  {"q": "Penerimaan Rp30.000.000 dengan total biaya Rp24.000.000. Nilai R/C ratio dan kesimpulannya adalah...", "o": ["0,80 sehingga usaha tidak layak", "6,00 sehingga usaha rugi", "1,25 sehingga usaha layak", "1,00 sehingga usaha impas"], "a": 2, "e": "R/C = 30.000.000 : 24.000.000 = 1,25; nilai di atas 1 berarti layak."},
+  {"q": "Penerimaan Rp45.000.000 dan total biaya Rp38.000.000. Keuntungannya adalah...", "o": ["Rp83.000.000", "Rp38.000.000", "Rp7.000.000", "Rp45.000.000"], "a": 2, "e": "Keuntungan = penerimaan - total biaya = 45.000.000 - 38.000.000 = 7.000.000."},
+  {"q": "Kandang bernilai Rp12.000.000 berumur ekonomis 10 tahun tanpa nilai sisa. Penyusutan garis lurus per tahun adalah...", "o": ["Rp1.200.000", "Rp120.000", "Rp2.000.000", "Rp10.000.000"], "a": 0, "e": "12.000.000 : 10 = 1.200.000 per tahun."},
+  {"q": "Biaya tetap Rp3.000.000, harga jual Rp20.000 per kg, dan biaya variabel Rp14.000 per kg. Titik impas (BEP) dalam kg adalah...", "o": ["1.500 kg", "500 kg", "150 kg", "214 kg"], "a": 1, "e": "BEP = 3.000.000 : (20.000 - 14.000) = 500 kg."},
+  {"q": "Sebanyak 2.000 DOC dimasukkan dan 50 ekor mati. Tingkat kematian (mortalitas) adalah...", "o": ["5%", "25%", "97,5%", "2,5%"], "a": 3, "e": "50 : 2.000 x 100% = 2,5%."}
+ ]
+}

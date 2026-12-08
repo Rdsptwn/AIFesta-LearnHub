@@ -1,0 +1,92 @@
+{
+ "id": "smk-teknika-kapal",
+ "title": "SMK Teknika Kapal Niaga (43 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Kemaritiman"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Teknika Kapal Niaga: mesin induk dan bantu, sistem bahan bakar dan pelumasan, pendingin, ketel uap, listrik kapal, perawatan, serta K3 dan keselamatan di kapal. Soal latihan orisinal: Mesin induk dan mesin bantu, Sistem bahan bakar dan pelumasan, Sistem pendingin, Ketel uap dan pesawat bantu, Listrik kapal, Perawatan dan K3 di kapal, Peraturan dan keselamatan pelayaran.",
+ "minutes": 56,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Mesin induk dan mesin bantu",
+   0
+  ],
+  [
+   "Sistem bahan bakar dan pelumasan",
+   6
+  ],
+  [
+   "Sistem pendingin",
+   13
+  ],
+  [
+   "Ketel uap dan pesawat bantu",
+   20
+  ],
+  [
+   "Listrik kapal",
+   26
+  ],
+  [
+   "Perawatan dan K3 di kapal",
+   32
+  ],
+  [
+   "Peraturan dan keselamatan pelayaran",
+   39
+  ]
+ ],
+ "questions": [
+  {"q": "Satu siklus kerja motor diesel empat langkah (isap, kompresi, usaha, buang) diselesaikan dalam berapa putaran poros engkol?", "o": ["empat putaran", "tiga putaran", "satu putaran", "dua putaran"], "a": 3, "e": "Empat langkah piston membutuhkan dua putaran poros engkol."},
+  {"q": "Pada motor diesel, bahan bakar yang dikabutkan terbakar karena...", "o": ["percikan api dari busi di kepala silinder mesin", "udara di ruang bakar sangat panas akibat kompresi", "gesekan cincin piston dengan dinding silinder", "elemen pemanas listrik di dinding silinder"], "a": 1, "e": "Diesel tidak memakai busi; panas kompresi udara menyulut bahan bakar."},
+  {"q": "Volume silinder total 1100 cm³ saat piston di titik mati bawah dan volume ruang bakar 100 cm³. Perbandingan kompresinya adalah...", "o": ["11 : 1", "1100 : 1", "12 : 1", "10 : 1"], "a": 0, "e": "Perbandingan kompresi = 1100 / 100 = 11, jadi 11 : 1."},
+  {"q": "Alat pada mesin yang menjaga putaran tetap stabil ketika beban berubah disebut...", "o": ["pompa bilas", "katup pengaman", "governor", "turbocharger"], "a": 2, "e": "Governor mengatur suplai bahan bakar agar putaran konstan."},
+  {"q": "Turbocharger pada mesin diesel kapal berfungsi untuk...", "o": ["menambah jumlah udara masuk dengan memanfaatkan energi gas buang", "mendinginkan air tawar jaket silinder dengan air laut dingin", "menyaring kotoran dari minyak pelumas yang bersirkulasi", "menaikkan tegangan listrik yang keluar dari generator kapal"], "a": 0, "e": "Turbin gas buang memutar kompresor yang menekan udara ke silinder."},
+  {"q": "Mesin bantu kapal yang paling umum dipakai untuk menggerakkan generator listrik adalah...", "o": ["turbin angin berukuran besar di geladak", "motor diesel generator set", "motor tempel kecil di buritan", "mesin uap torak model lama"], "a": 1, "e": "Diesel generator set menyuplai listrik kebutuhan kapal."},
+  {"q": "Pompa injeksi bahan bakar pada mesin diesel berfungsi untuk...", "o": ["mendinginkan piston dan dinding silinder dengan air laut", "menyaring air dan lumpur dari minyak pelumas bekas mesin", "menekan bahan bakar bertekanan tinggi dalam jumlah sesuai beban", "mengisap udara bersih dari luar kamar mesin ke dalam silinder"], "a": 2, "e": "Pompa injeksi menaikkan tekanan dan mengatur takaran bahan bakar ke injektor."},
+  {"q": "Injektor (nozzle) bertugas...", "o": ["membuka katup buang tepat pada waktunya", "memutar poros baling-baling lewat roda gigi", "menyalurkan minyak pelumas ke bantalan utama", "mengabutkan bahan bakar ke dalam ruang bakar"], "a": 3, "e": "Injektor menyemprotkan bahan bakar menjadi kabut halus."},
+  {"q": "Angka setana (cetane number) bahan bakar diesel menunjukkan...", "o": ["kemudahan bahan bakar menyala sendiri saat dikompresi", "banyaknya kandungan air yang tercampur dalam bahan bakar", "tingkat kekentalan bahan bakar pada suhu ruangan biasa", "kadar abu dan endapan setelah bahan bakar terbakar habis"], "a": 0, "e": "Makin tinggi angka setana, makin mudah dan cepat menyala sendiri."},
+  {"q": "Purifier pada kapal digunakan untuk memisahkan air dan kotoran dari bahan bakar atau minyak pelumas dengan prinsip...", "o": ["gaya magnet", "penguapan dalam ruang vakum", "gaya sentrifugal", "penyaringan kain tipis"], "a": 2, "e": "Purifier bekerja dengan gaya sentrifugal berdasarkan perbedaan massa jenis."},
+  {"q": "Bahan bakar berat (HFO) dipanaskan sebelum diinjeksikan agar...", "o": ["kadar belerangnya hilang seluruhnya selama dipanaskan", "kekentalannya turun sehingga dapat dikabutkan dengan baik", "angka setananya naik drastis sehingga mesin lebih bertenaga", "warnanya menjadi jernih sehingga lebih mudah disaring"], "a": 1, "e": "Pemanasan menurunkan viskositas supaya atomisasi di injektor baik."},
+  {"q": "Selain mengurangi gesekan, minyak pelumas pada mesin juga berfungsi untuk...", "o": ["mengurangi jumlah putaran poros engkol pada beban penuh", "menambah massa jenis udara bilas yang masuk ke silinder", "menaikkan suhu ruang bakar agar bahan bakar cepat terbakar", "membantu pendinginan, membersihkan, dan menyekat celah"], "a": 3, "e": "Minyak pelumas membawa panas, membawa kotoran, dan membantu perapat cincin piston."},
+  {"q": "Saat jaga, tekanan minyak pelumas mesin induk turun mendadak jauh di bawah normal dan alarm berbunyi. Tindakan yang paling tepat adalah...", "o": ["mematikan alarm lalu mencatat saja di buku harian tanpa memeriksa penyebabnya", "melapor ke KKM dan menurunkan atau menghentikan mesin sesuai prosedur lalu mencari penyebabnya", "menambah beban mesin secara bertahap supaya tekanan minyak naik lagi dengan sendirinya", "membiarkan mesin tetap berputar normal sampai jam jaga berakhir lalu baru melapor"], "a": 1, "e": "Pelumasan yang hilang merusak bantalan dengan cepat sehingga mesin harus diamankan dahulu."},
+  {"q": "Tujuan utama sistem pendingin mesin kapal adalah...", "o": ["menjaga suhu kerja mesin agar tetap dalam batas aman", "mengurangi jumlah udara bilas yang masuk silinder", "menaikkan suhu gas buang setinggi mungkin setiap saat", "menambah kekentalan bahan bakar sebelum diinjeksikan"], "a": 0, "e": "Tanpa pendingin, komponen mesin dapat memuai berlebih dan macet."},
+  {"q": "Kotak di lambung kapal tempat air laut masuk ke sistem pendingin dinamakan...", "o": ["bilge well", "settling tank", "sea chest", "cofferdam"], "a": 2, "e": "Sea chest adalah kotak pengambilan air laut di bawah garis air."},
+  {"q": "Pada sistem pendingin tertutup, air tawar jaket silinder didinginkan oleh air laut melalui...", "o": ["governor penjaga putaran mesin", "separator minyak dan air", "purifier berputar cepat", "cooler (penukar panas)"], "a": 3, "e": "Panas dipindahkan lewat dinding pipa cooler tanpa mencampur kedua fluida."},
+  {"q": "Alasan air tawar dipakai langsung untuk mendinginkan jaket silinder, bukan air laut, adalah...", "o": ["air laut tidak dapat dialirkan melalui pipa pendingin mesin", "air laut terlalu dingin sehingga dapat membekukan blok mesin", "air tawar jauh lebih murah daripada air laut di pelabuhan", "air laut menyebabkan korosi dan kerak pada saluran pendingin"], "a": 3, "e": "Garam dalam air laut memicu korosi dan endapan kerak."},
+  {"q": "Thermostat dalam sistem pendingin berfungsi untuk...", "o": ["menyaring lumpur dari air tawar yang bersirkulasi", "mengatur aliran air pendingin agar suhu mesin stabil", "mengukur tekanan uap yang dihasilkan oleh ketel", "memompa air laut masuk ke dalam sea chest di lambung"], "a": 1, "e": "Thermostat membuka atau menutup jalur air sesuai suhu."},
+  {"q": "Suhu air pendingin keluar mesin naik terus padahal beban tidak berubah. Penyebab yang paling mungkin adalah...", "o": ["strainer air laut tersumbat sampah sehingga aliran berkurang", "bahan bakar yang terlalu encer saat masuk injektor", "tekanan minyak pelumas yang terlalu tinggi di bantalan", "baterai starter yang tegangannya mulai melemah"], "a": 0, "e": "Aliran air laut yang berkurang menurunkan kemampuan cooler membuang panas."},
+  {"q": "Perpindahan panas dari fluida panas ke fluida dingin melalui dinding pipa pada cooler terjadi terutama secara...", "o": ["difusi gas lewat dinding", "induksi magnetik pada pipa", "konduksi lalu konveksi", "radiasi sepenuhnya tanpa media"], "a": 2, "e": "Panas merambat lewat dinding logam (konduksi) dan dibawa fluida (konveksi)."},
+  {"q": "Pada ketel pipa api (fire tube), yang mengalir di dalam pipa adalah...", "o": ["uap jenuh bertekanan tinggi", "air umpan dingin dari tangki", "gas panas hasil pembakaran", "minyak pelumas yang panas"], "a": 2, "e": "Gas pembakaran mengalir di dalam pipa, air berada di sekeliling pipa."},
+  {"q": "Gelas duga (gauge glass) pada ketel digunakan untuk...", "o": ["mengukur kadar garam air laut yang masuk", "mengukur suhu gas buang di cerobong ketel", "menghitung putaran pompa air umpan ketel", "melihat tinggi permukaan air dalam ketel"], "a": 3, "e": "Gelas duga menunjukkan level air di dalam ketel."},
+  {"q": "Katup pengaman (safety valve) ketel akan...", "o": ["mematikan lampu indikator pada panel pembakaran ketel", "terbuka otomatis saat tekanan melampaui batas yang ditetapkan", "menutup otomatis saat tekanan uap menjadi terlalu rendah", "mengalirkan air umpan ke dalam ketel saat diperlukan"], "a": 1, "e": "Katup pengaman membuang uap berlebih agar ketel tidak meledak."},
+  {"q": "Air umpan ketel diolah terlebih dahulu terutama untuk...", "o": ["mencegah kerak dan korosi pada pipa dan dinding ketel", "menambah kekentalan air agar uap lebih berat", "memberi warna pada uap supaya mudah dikenali", "menurunkan tekanan uap yang dihasilkan ketel"], "a": 0, "e": "Kerak dan korosi mengurangi perpindahan panas dan merusak ketel."},
+  {"q": "Permukaan air dalam ketel menurun sangat rendah di bawah batas aman. Tindakan pertama yang benar adalah...", "o": ["mematikan pembakaran lalu menunggu ketel dingin sebelum menambah air", "menambah air dingin sebanyak mungkin seketika ke ketel panas", "menaikkan tekanan uap agar air terdorong masuk ke ketel", "membuka semua katup uap sekaligus sampai tekanan habis"], "a": 0, "e": "Pelat panas yang kering akan retak bila tiba-tiba terkena air dingin, jadi api dipadamkan dahulu."},
+  {"q": "Alat yang memisahkan minyak dari air got (bilge) sebelum air dibuang ke laut disebut...", "o": ["governor pengatur putaran mesin", "oily water separator", "purifier air umpan ketel", "cooler udara bilas turbo"], "a": 1, "e": "Separator memisahkan minyak sehingga air buangan memenuhi batas MARPOL (15 ppm)."},
+  {"q": "Listrik di kapal dibangkitkan oleh generator yang umumnya digerakkan oleh...", "o": ["jangkar", "kemudi", "baling-baling kapal secara langsung", "mesin bantu (diesel)"], "a": 3, "e": "Diesel generator memutar rotor generator menghasilkan listrik."},
+  {"q": "Sebuah beban berhambatan 44 ohm dipasang pada tegangan 220 V. Arus yang mengalir adalah...", "o": ["2 A", "44 A", "5 A", "10 A"], "a": 2, "e": "I = V / R = 220 / 44 = 5 A."},
+  {"q": "Beban yang bekerja pada 220 V dan menarik arus 10 A memiliki daya sebesar...", "o": ["2200 W", "230 W", "210 W", "22 W"], "a": 0, "e": "P = V x I = 220 x 10 = 2200 W."},
+  {"q": "Panel utama (main switchboard) kapal berfungsi untuk...", "o": ["mengatur arah kemudi dan sudut daun kemudi kapal", "menyimpan bahan bakar harian untuk mesin bantu kapal", "membagi dan mengendalikan listrik dari generator ke beban", "mengolah air got sebelum dibuang keluar lambung kapal"], "a": 2, "e": "Main switchboard mengatur distribusi dan proteksi listrik kapal."},
+  {"q": "Saat seluruh listrik utama padam (blackout), sumber daya darurat yang bekerja adalah...", "o": ["lampu senter para penumpang", "tenaga angin pada layar", "generator cadangan di darat", "emergency generator dan baterai darurat"], "a": 3, "e": "Generator darurat dan baterai menyuplai peralatan keselamatan penting."},
+  {"q": "Syarat paralel dua generator arus bolak-balik adalah tegangan, frekuensi, dan ... yang sama.", "o": ["merek mesin", "urutan fasa", "panjang poros", "warna kabel"], "a": 1, "e": "Generator hanya boleh diparalel bila tegangan, frekuensi, dan urutan fasanya sesuai."},
+  {"q": "Perawatan yang dijadwalkan berdasarkan jam kerja atau kalender sebelum terjadi kerusakan disebut perawatan...", "o": ["korektif setelah rusak", "acak", "darurat saja", "terencana (preventif)"], "a": 3, "e": "Perawatan preventif mencegah kerusakan dengan penggantian atau pemeriksaan berkala."},
+  {"q": "Perawatan yang baru dilakukan setelah komponen mengalami kerusakan disebut perawatan...", "o": ["korektif", "terjadwal", "preventif", "prediktif"], "a": 0, "e": "Perawatan korektif memperbaiki setelah kerusakan terjadi."},
+  {"q": "Sebelum perawatan mesin yang dapat berputar tiba-tiba, mesin harus diamankan dengan prosedur...", "o": ["mencatat suhu ruangan", "membersihkan lantai", "lock out dan tag out", "menyalakan lampu kerja"], "a": 2, "e": "Lock out dan tag out mencegah mesin hidup saat ada orang bekerja."},
+  {"q": "Kebakaran akibat minyak bahan bakar di kamar mesin (kelas B) paling tepat dipadamkan dengan...", "o": ["pasir basah berlumpur", "busa, serbuk kimia kering, atau CO₂", "semburan air langsung", "kain basah saja"], "a": 1, "e": "Air langsung justru menyebarkan minyak yang terbakar."},
+  {"q": "Alat pelindung diri yang tepat untuk telinga saat bekerja di kamar mesin yang bising adalah...", "o": ["topi lapangan", "ear muff atau ear plug", "masker kain biasa", "kacamata hitam"], "a": 1, "e": "Kebisingan mesin merusak pendengaran sehingga perlu pelindung telinga."},
+  {"q": "Sinyal umum alarm darurat di kapal berupa...", "o": ["tiga tiup panjang", "dua tiup pendek", "tujuh tiup pendek disusul satu tiup panjang", "satu tiup panjang saja"], "a": 2, "e": "Sinyal darurat umum ialah tujuh atau lebih tiup pendek diikuti satu tiup panjang."},
+  {"q": "Sebelum masuk ruang tertutup seperti tangki, hal yang wajib dilakukan adalah...", "o": ["menguji kadar oksigen dan gas berbahaya serta mengurus izin masuk", "masuk sendirian tanpa pengawas supaya tidak mengganggu orang lain", "langsung masuk dengan cepat agar pekerjaan segera selesai", "menyalakan korek api untuk memeriksa ada tidaknya gas"], "a": 0, "e": "Ruang tertutup dapat kekurangan oksigen atau berisi gas beracun sehingga harus diuji dan diawasi."},
+  {"q": "Konvensi internasional yang mengatur keselamatan jiwa di laut adalah...", "o": ["STCW", "MARPOL", "COLREG", "SOLAS"], "a": 3, "e": "SOLAS adalah Safety of Life at Sea."},
+  {"q": "Konvensi yang menetapkan standar pelatihan, sertifikasi, dan dinas jaga pelaut adalah...", "o": ["MARPOL", "STCW", "ILO", "SOLAS"], "a": 1, "e": "STCW mengatur standar pelatihan, sertifikasi, dan dinas jaga pelaut."},
+  {"q": "Dalam dinas jaga mesin, masinis jaga wajib melaporkan keadaan abnormal kepada...", "o": ["agen pelabuhan saja", "petugas dapur", "penumpang", "Kepala Kamar Mesin (KKM)"], "a": 3, "e": "Keadaan abnormal harus segera dilaporkan kepada KKM sebagai penanggung jawab mesin."},
+  {"q": "Alat yang dipakai untuk mengukur tahanan isolasi kabel dan motor listrik adalah...", "o": ["termometer", "manometer", "megger", "tachometer"], "a": 2, "e": "Megger mengukur tahanan isolasi dengan tegangan uji tinggi."}
+ ]
+}

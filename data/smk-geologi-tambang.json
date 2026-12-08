@@ -1,0 +1,92 @@
+{
+ "id": "smk-geologi-tambang",
+ "title": "SMK Geologi Pertambangan (43 soal)",
+ "category": "sekolah",
+ "level": "SMK",
+ "jur": [
+  "Energi dan Pertambangan"
+ ],
+ "kelas": [
+  10,
+  11,
+  12
+ ],
+ "desc": "Geologi Pertambangan: mineralogi, petrologi, struktur geologi, pemetaan dan eksplorasi, survei dan pengeboran, penambangan terbuka dan bawah tanah dasar, K3 tambang, serta reklamasi. Soal latihan orisinal: Mineralogi, Petrologi, Struktur geologi, Pemetaan dan eksplorasi, Survei dan pengeboran, Penambangan terbuka dan bawah tanah, K3 tambang dan reklamasi.",
+ "minutes": 56,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Mineralogi",
+   0
+  ],
+  [
+   "Petrologi",
+   6
+  ],
+  [
+   "Struktur geologi",
+   12
+  ],
+  [
+   "Pemetaan dan eksplorasi",
+   18
+  ],
+  [
+   "Survei dan pengeboran",
+   24
+  ],
+  [
+   "Penambangan terbuka dan bawah tanah",
+   30
+  ],
+  [
+   "K3 tambang dan reklamasi",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Mineral adalah zat padat yang terbentuk secara alami dan memiliki...", "o": ["komposisi kimia tertentu dan susunan atom teratur", "asal dari sisa makhluk hidup saja", "bentuk selalu bulat dan berwarna cerah", "kandungan air lebih dari separuh massanya"], "a": 0, "e": "Mineral bersifat anorganik, alami, dan berstruktur kristal."},
+  {"q": "Dalam skala kekerasan Mohs, mineral yang paling lunak adalah...", "o": ["kuarsa", "gipsum", "kalsit", "talk"], "a": 3, "e": "Talk memiliki kekerasan 1, yang terendah pada skala Mohs."},
+  {"q": "Mineral yang dapat menggores kaca dan berkekerasan 7 pada skala Mohs adalah...", "o": ["kalsit", "kuarsa", "gipsum", "fluorit"], "a": 1, "e": "Kuarsa berkekerasan 7 sehingga mampu menggores kaca."},
+  {"q": "Warna serbuk mineral yang digoreskan pada porselen tak berglasir disebut...", "o": ["pecahan", "kilap", "gores (streak)", "belahan"], "a": 2, "e": "Streak adalah warna serbuk mineral dan lebih tetap daripada warna bongkahnya."},
+  {"q": "Bidang rata yang terbentuk ketika mineral pecah mengikuti arah lemah struktur kristalnya disebut...", "o": ["berat jenis", "kilap (luster)", "belahan (cleavage)", "goresan (streak)"], "a": 2, "e": "Belahan mengikuti bidang lemah ikatan atom dalam kristal."},
+  {"q": "Pirit berkilap logam dan berwarna kuning keemasan sehingga sering disangka sebagai emas. Cara membedakan yang tepat adalah memeriksa...", "o": ["kemampuannya mengapung di dalam air", "goresnya yang hitam kehijauan dan kekerasannya lebih tinggi", "ukuran butirnya yang selalu lebih besar", "baunya saat terkena sinar matahari"], "a": 1, "e": "Emas bergores kuning dan lunak, sedangkan pirit bergores hitam kehijauan dan lebih keras."},
+  {"q": "Batuan yang terbentuk dari pembekuan magma disebut batuan...", "o": ["metamorf", "klastik lepas", "sedimen", "beku"], "a": 3, "e": "Batuan beku berasal dari pendinginan dan pembekuan magma atau lava."},
+  {"q": "Granit yang membeku lambat di dalam kerak bumi dan berbutir kasar tergolong batuan...", "o": ["beku intrusif", "sedimen kimia", "metamorf kontak", "beku ekstrusif"], "a": 0, "e": "Pendinginan lambat di bawah permukaan menghasilkan kristal besar."},
+  {"q": "Batupasir terbentuk dari endapan butir hasil pelapukan yang mengalami pemadatan dan semen. Batuan ini tergolong...", "o": ["metamorf foliasi", "sedimen klastik", "sedimen organik", "beku dalam"], "a": 1, "e": "Butiran pecahan batuan yang tersemen membentuk batuan sedimen klastik."},
+  {"q": "Marmer terbentuk akibat perubahan batugamping oleh panas dan tekanan. Marmer adalah batuan...", "o": ["beku luar", "piroklastik", "sedimen klastik", "metamorf"], "a": 3, "e": "Batugamping yang mengalami metamorfosa menjadi marmer."},
+  {"q": "Batugamping tersusun terutama oleh mineral...", "o": ["kalsit (CaCO₃)", "pirit (FeS₂)", "hematit (Fe₂O₃)", "kuarsa (SiO₂)"], "a": 0, "e": "Batugamping utamanya kalsium karbonat."},
+  {"q": "Rangkaian perubahan batuan beku, sedimen, dan metamorf yang berlangsung terus-menerus disebut...", "o": ["siklus karbon", "siklus air", "siklus batuan", "siklus tektonik"], "a": 2, "e": "Siklus batuan menjelaskan perubahan antar jenis batuan lewat pelapukan, pemadatan, peleburan, dan metamorfosa."},
+  {"q": "Lapisan batuan yang melengkung ke atas dengan lapisan tertua di bagian inti disebut...", "o": ["monoklin", "sinklin", "homoklin", "antiklin"], "a": 3, "e": "Antiklin berbentuk punggung dengan inti berisi batuan tertua."},
+  {"q": "Lapisan batuan yang melengkung ke bawah membentuk cekungan disebut...", "o": ["sinklin", "antiklin", "diaklas", "kekar"], "a": 0, "e": "Sinklin berbentuk lembah dengan inti berisi batuan termuda."},
+  {"q": "Retakan pada batuan disertai pergeseran blok di kedua sisinya disebut...", "o": ["perlapisan", "kekar", "sesar (patahan)", "lipatan"], "a": 2, "e": "Sesar adalah bidang rekahan yang menyebabkan blok bergeser."},
+  {"q": "Pada sesar normal, blok yang berada di atas bidang sesar bergerak...", "o": ["bergeser lurus ke samping", "turun relatif terhadap blok bawahnya", "naik relatif terhadap blok bawahnya", "berputar mengelilingi poros"], "a": 1, "e": "Sesar normal terjadi karena regangan sehingga hanging wall turun."},
+  {"q": "Arah garis perpotongan bidang lapisan batuan dengan bidang horizontal dinamakan...", "o": ["trend", "kemiringan (dip)", "jurus (strike)", "plunge"], "a": 2, "e": "Jurus adalah arah garis horizontal pada bidang lapisan."},
+  {"q": "Menurut hukum superposisi, pada urutan lapisan sedimen yang belum terganggu, lapisan paling bawah adalah yang...", "o": ["paling tua", "paling keras", "paling tebal", "paling muda"], "a": 0, "e": "Lapisan diendapkan berurutan sehingga yang bawah terbentuk lebih dulu."},
+  {"q": "Alat utama ahli geologi untuk mengukur jurus dan kemiringan lapisan batuan adalah...", "o": ["teodolit tunggal", "barometer", "altimeter saja", "kompas geologi"], "a": 3, "e": "Kompas geologi (clinometer) mengukur strike dan dip."},
+  {"q": "Pada peta berskala 1 : 25.000, jarak 4 cm di peta setara dengan jarak sebenarnya...", "o": ["10.000 m", "1000 m", "100 m", "400 m"], "a": 1, "e": "4 cm x 25.000 = 100.000 cm = 1000 m."},
+  {"q": "Pada peta berskala 1 : 50.000, jarak 3 cm di peta setara dengan jarak sebenarnya...", "o": ["1500 m", "150 m", "3000 m", "600 m"], "a": 0, "e": "3 cm x 50.000 = 150.000 cm = 1500 m."},
+  {"q": "Garis-garis kontur yang sangat rapat pada peta topografi menunjukkan lereng yang...", "o": ["landai", "curam", "datar", "berair"], "a": 1, "e": "Selisih tinggi yang besar dalam jarak pendek berarti lereng curam."},
+  {"q": "Bagian batuan yang tersingkap di permukaan dan dapat diamati langsung disebut...", "o": ["tutupan tanah", "lapisan penutup", "singkapan (outcrop)", "endapan banjir"], "a": 2, "e": "Singkapan memungkinkan pengamatan batuan tanpa pengeboran."},
+  {"q": "Urutan tahap eksplorasi dari yang paling awal hingga paling rinci yang benar adalah...", "o": ["prospeksi, eksplorasi rinci, survei tinjau, eksplorasi umum", "eksplorasi rinci, prospeksi, survei tinjau, eksplorasi umum", "eksplorasi umum, survei tinjau, eksplorasi rinci, prospeksi", "survei tinjau, prospeksi, eksplorasi umum, eksplorasi rinci"], "a": 3, "e": "Eksplorasi bergerak dari wilayah luas dan murah menuju lokasi sempit dan rinci."},
+  {"q": "Pengeboran yang menghasilkan sampel batuan berbentuk silinder utuh disebut pengeboran...", "o": ["inti (core drilling)", "sumur gali", "tumbuk (percussion)", "hembus udara"], "a": 0, "e": "Core drilling mengambil batang inti batuan untuk dipelajari."},
+  {"q": "Pengeboran 3,0 m menghasilkan inti batuan sepanjang 2,7 m. Perolehan inti (core recovery) adalah...", "o": ["27%", "90%", "110%", "81%"], "a": 1, "e": "Core recovery = 2,7 / 3,0 x 100% = 90%."},
+  {"q": "Pencatatan rinci jenis batuan, struktur, dan alterasi pada inti bor disebut...", "o": ["penimbangan inti", "pelapukan inti", "pelelehan inti", "logging inti"], "a": 3, "e": "Logging adalah deskripsi sistematis inti bor."},
+  {"q": "Metode geofisika yang mengukur kemampuan batuan menghantarkan arus listrik adalah...", "o": ["magnetik", "gravimetri", "geolistrik (tahanan jenis)", "seismik refraksi"], "a": 2, "e": "Geolistrik mengukur resistivitas batuan di bawah permukaan."},
+  {"q": "Analisis kimia contoh batuan di laboratorium untuk mengetahui kadar unsur berharga disebut...", "o": ["logging", "stripping", "assay", "surveying"], "a": 2, "e": "Assay menentukan kadar unsur atau mineral dalam contoh."},
+  {"q": "Fungsi utama lumpur bor selama pengeboran adalah...", "o": ["menaikkan kecepatan putar mesin bor", "mengukur kekerasan batuan di dasar lubang", "menambah panjang rangkaian pipa bor", "mengangkat serpihan batuan dan mendinginkan mata bor"], "a": 3, "e": "Sirkulasi lumpur membawa serbuk bor ke permukaan dan menurunkan panas mata bor."},
+  {"q": "Metode penambangan yang dikerjakan langsung di permukaan bumi disebut tambang...", "o": ["terbuka", "lepas pantai saja", "sumur dalam", "bawah tanah"], "a": 0, "e": "Tambang terbuka mengupas lapisan penutup lalu menggali bahan galian."},
+  {"q": "Tanah dan batuan penutup yang harus dikupas sebelum mencapai lapisan bijih disebut...", "o": ["batuan dasar", "lapisan penutup (overburden)", "tubuh bijih", "lumpur bor"], "a": 1, "e": "Overburden berada di atas lapisan bahan galian."},
+  {"q": "Pada tambang terbuka, bentuk undakan atau jenjang pada dinding tambang disebut...", "o": ["shaft", "adit", "portal", "bench"], "a": 3, "e": "Bench adalah jenjang yang dibuat demi kestabilan lereng dan jalur kerja alat."},
+  {"q": "Terowongan mendatar atau agak miring yang dibuat dari permukaan ke tambang bawah tanah disebut...", "o": ["pit", "stockpile", "adit", "bench"], "a": 2, "e": "Adit adalah lubang bukaan mendatar dari permukaan."},
+  {"q": "Pertambangan memindahkan 800.000 BCM overburden untuk memperoleh 400.000 ton batubara. Nisbah kupas (stripping ratio) adalah...", "o": ["2 BCM per ton", "200 BCM per ton", "0,5 BCM per ton", "4 BCM per ton"], "a": 0, "e": "800.000 / 400.000 = 2 BCM per ton."},
+  {"q": "Tambang bawah tanah dipilih ketimbang tambang terbuka terutama bila...", "o": ["jumlah alat berat sangat terbatas", "bahan galian berada sangat dalam dan lapisan penutupnya tebal", "areal tambang berada di lahan yang datar", "bahan galian terletak tepat di permukaan"], "a": 1, "e": "Pengupasan tebal tidak ekonomis sehingga ditambang lewat bukaan bawah tanah."},
+  {"q": "Alat pelindung diri minimal bagi pekerja di area tambang antara lain...", "o": ["jas hujan, payung, dan kacamata renang", "helm, sepatu keselamatan, dan rompi reflektif", "sarung tangan karet saja", "sandal jepit, topi kain, dan kaos"], "a": 1, "e": "Helm, sepatu, dan rompi melindungi dari benda jatuh, cedera kaki, dan tabrakan."},
+  {"q": "Tambang bawah tanah memerlukan ventilasi terutama untuk...", "o": ["menaikkan tekanan batuan atap", "menurunkan kekerasan batuan", "menyediakan udara bersih dan mengurangi gas berbahaya", "mempercepat pelapukan dinding"], "a": 2, "e": "Ventilasi menyuplai oksigen dan membuang gas, debu, dan panas."},
+  {"q": "Lereng tambang terbuka yang terlalu curam berisiko...", "o": ["bertambahnya produksi tanpa risiko", "menurunnya biaya tanpa dampak", "berkurangnya jumlah debu", "longsor yang membahayakan pekerja dan alat"], "a": 3, "e": "Kestabilan lereng harus dijaga agar tidak longsor."},
+  {"q": "Pekerja menemukan retakan baru di dinding tambang disertai jatuhnya batu kecil. Tindakan yang paling tepat adalah...", "o": ["menghentikan pekerjaan di area itu dan melapor ke pengawas", "terus bekerja sambil mengawasi retakan sendiri", "memanjat dinding untuk memeriksa lebih dekat", "menutup retakan dengan tanah lalu pergi"], "a": 0, "e": "Tanda ketidakstabilan lereng harus dilaporkan dan area dikosongkan lebih dulu."},
+  {"q": "Kegiatan menata kembali lahan bekas tambang agar dapat berfungsi lagi disebut...", "o": ["stripping", "blasting", "reklamasi", "eksplorasi"], "a": 2, "e": "Reklamasi memulihkan lahan bekas tambang agar berfungsi kembali."},
+  {"q": "Tahap reklamasi yang menanam kembali tumbuhan di lahan bekas tambang disebut...", "o": ["erosi", "revegetasi", "pengupasan", "pemboran"], "a": 1, "e": "Revegetasi menutup lahan dengan tanaman untuk memulihkan tanah."},
+  {"q": "Air asam tambang terbentuk ketika mineral sulfida seperti pirit...", "o": ["teroksidasi oleh udara dan air", "dilarutkan dalam minyak pelumas", "dipanaskan di tungku peleburan", "ditumbuk menjadi serbuk emas"], "a": 0, "e": "Oksidasi sulfida menghasilkan asam sulfat yang melarutkan logam."}
+ ]
+}
