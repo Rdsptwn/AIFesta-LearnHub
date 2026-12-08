@@ -1,0 +1,52 @@
+{
+ "id": "utbk-penalaran-matematika-2",
+ "title": "UTBK SNBT Set 2: Penalaran Matematika",
+ "category": "utbk",
+ "desc": "Soal cerita kontekstual tentang fungsi, statistika, peluang, barisan, geometri, eksponen, program linear, dan laju perubahan.",
+ "minutes": 30,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Fungsi dan laju perubahan",
+   0
+  ],
+  [
+   "Statistika dan peluang",
+   4
+  ],
+  [
+   "Barisan dan deret",
+   10
+  ],
+  [
+   "Eksponen dan logaritma",
+   12
+  ],
+  [
+   "Geometri dan optimasi",
+   16
+  ]
+ ],
+ "questions": [
+  {"q": "Tarif sebuah taksi daring adalah Rp5.000 untuk pembukaan ditambah Rp3.000 per kilometer. Jika Dina menempuh 14 km, tarif yang harus dibayar adalah ....", "o": ["Rp50.000", "Rp59.000", "Rp47.000", "Rp44.000", "Rp42.000"], "a": 2, "e": "f(14) = 5.000 + 3.000 x 14 = 47.000."},
+  {"q": "Tinggi sebuah bola yang dilempar ke atas dinyatakan h(t) = 20t - 5t^2 (h dalam meter, t dalam detik). Tinggi maksimum bola adalah ....", "o": ["40 m", "25 m", "10 m", "20 m", "15 m"], "a": 3, "e": "Maksimum saat t = 20/(2 x 5) = 2 detik, sehingga h = 40 - 20 = 20 m."},
+  {"q": "Posisi sebuah partikel dinyatakan s(t) = t^3 - 6t^2 + 20t (s dalam meter, t dalam detik). Kecepatan sesaat partikel pada t = 3 detik adalah ....", "o": ["27 m/s", "20 m/s", "13 m/s", "9 m/s", "11 m/s"], "a": 4, "e": "v(t) = s'(t) = 3t^2 - 12t + 20, sehingga v(3) = 27 - 36 + 20 = 11 m/s."},
+  {"q": "Seorang petani memiliki pagar sepanjang 60 m untuk mengelilingi kebun berbentuk persegi panjang pada tiga sisi, sedangkan sisi keempat berupa tembok. Luas maksimum kebun yang dapat dibuat adalah ....", "o": ["900 m persegi", "450 m persegi", "400 m persegi", "225 m persegi", "500 m persegi"], "a": 1, "e": "Jika lebar x, panjang 60 - 2x, luas = x(60 - 2x) maksimum saat x = 15, yaitu 15 x 30 = 450 m persegi."},
+  {"q": "Nilai rata-rata ujian 8 siswa adalah 75. Setelah dua siswa susulan dengan nilai 90 dan 80 bergabung, rata-rata nilai kesepuluh siswa menjadi ....", "o": ["77", "76", "79", "78", "80"], "a": 0, "e": "Jumlah awal 600, ditambah 170 = 770, dibagi 10 = 77."},
+  {"q": "Delapan lompatan seorang atlet (dalam satuan meter) tercatat 2, 4, 4, 4, 5, 5, 7, 9. Simpangan baku data tersebut adalah ....", "o": ["1,5", "3", "2,5", "4", "2"], "a": 4, "e": "Rata-rata = 40/8 = 5; ragam = (9+1+1+1+0+0+4+16)/8 = 4; simpangan baku = 2."},
+  {"q": "Dalam kantong terdapat 5 bola merah, 3 bola biru, dan 2 bola hijau. Dua bola diambil sekaligus secara acak. Peluang keduanya berwarna merah adalah ....", "o": ["1/4", "5/18", "1/2", "2/9", "4/9"], "a": 3, "e": "C(5,2)/C(10,2) = 10/45 = 2/9."},
+  {"q": "Sebuah koin seimbang dilempar tiga kali. Peluang muncul tepat dua kali sisi gambar adalah ....", "o": ["1/2", "5/8", "3/8", "1/4", "1/8"], "a": 2, "e": "Banyak cara = C(3,2) = 3 dari 8 hasil, sehingga peluangnya 3/8."},
+  {"q": "Dari 6 anggota OSIS akan dipilih tiga orang untuk menjabat ketua, sekretaris, dan bendahara. Banyak susunan pengurus yang mungkin adalah ....", "o": ["216", "120", "20", "720", "60"], "a": 1, "e": "Urutan penting, jadi permutasi: 6 x 5 x 4 = 120."},
+  {"q": "Sebuah proyek jalan dikerjakan 12 pekerja selama 15 hari. Jika proyek yang sama dikerjakan 9 pekerja dengan kemampuan yang sama, waktu yang diperlukan adalah ....", "o": ["20 hari", "24 hari", "11,25 hari", "16 hari", "18 hari"], "a": 0, "e": "Berbalik nilai: 12 x 15 = 9 x t sehingga t = 180/9 = 20 hari."},
+  {"q": "Dina menabung Rp100.000 pada bulan pertama dan menaikkan setoran Rp25.000 setiap bulan berikutnya. Total tabungan Dina selama 12 bulan adalah ....", "o": ["Rp3.000.000", "Rp2.400.000", "Rp2.700.000", "Rp3.300.000", "Rp2.850.000"], "a": 4, "e": "Deret aritmetika: S12 = 12/2 x (2 x 100.000 + 11 x 25.000) = 6 x 475.000 = 2.850.000."},
+  {"q": "Sebuah gedung pertunjukan memiliki 20 kursi pada baris pertama dan setiap baris berikutnya bertambah 2 kursi. Jika terdapat 15 baris, banyak kursi seluruhnya adalah ....", "o": ["510", "540", "600", "450", "480"], "a": 0, "e": "S15 = 15/2 x (2 x 20 + 14 x 2) = 7,5 x 68 = 510."},
+  {"q": "Jumlah bakteri dalam suatu biakan mula-mula 500 dan menjadi dua kali lipat setiap 3 jam. Jumlah bakteri setelah 12 jam adalah ....", "o": ["16.000", "6.000", "8.000", "12.000", "4.000"], "a": 2, "e": "Dalam 12 jam terjadi 4 kali penggandaan: 500 x 2^4 = 8.000."},
+  {"q": "Larutan memiliki konsentrasi ion H+ sebesar 2 x 10^-4 M. Jika log 2 = 0,30 dan pH = -log[H+], nilai pH larutan tersebut adalah ....", "o": ["2,7", "3,7", "4,3", "4,0", "3,3"], "a": 1, "e": "pH = -(log 2 + log 10^-4) = -(0,30 - 4) = 3,7."},
+  {"q": "Uang Rp10.000.000 diinvestasikan dengan bunga majemuk 10% per tahun. Nilai investasi setelah 2 tahun adalah ....", "o": ["Rp12.200.000", "Rp11.500.000", "Rp12.000.000", "Rp12.100.000", "Rp11.000.000"], "a": 3, "e": "10.000.000 x (1,1)^2 = 12.100.000."},
+  {"q": "Massa suatu zat radioaktif mula-mula 80 gram dengan waktu paruh 5 hari. Massa zat yang tersisa setelah 20 hari adalah ....", "o": ["20 gram", "16 gram", "5 gram", "10 gram", "2,5 gram"], "a": 2, "e": "20 hari = 4 waktu paruh, sehingga massa = 80 / 2^4 = 5 gram."},
+  {"q": "Sebuah tangga sepanjang 5 m bersandar pada dinding. Jika kaki tangga berjarak 3 m dari dinding, tinggi ujung tangga dari lantai adalah ....", "o": ["4,5 m", "5,5 m", "3 m", "3,5 m", "4 m"], "a": 4, "e": "Tinggi = akar(25 - 9) = 4 m."},
+  {"q": "Sebuah kolam berukuran 8 m x 5 m x 1,5 m akan diisi penuh air dengan debit 200 liter per menit. Waktu yang diperlukan adalah ....", "o": ["6 jam", "3 jam", "8 jam", "5 jam", "4 jam"], "a": 3, "e": "Volume = 60 m kubik = 60.000 liter; waktu = 60.000/200 = 300 menit = 5 jam."},
+  {"q": "Dari jarak 30 akar 3 m dari kaki sebuah menara, seorang pengamat setinggi 1,5 m melihat puncak menara dengan sudut elevasi 30 derajat. Tinggi menara adalah ....", "o": ["60 m", "31,5 m", "45 m", "30 akar 3 m", "30 m"], "a": 1, "e": "Tinggi di atas mata = 30 akar 3 x tan 30 derajat = 30 m, ditambah 1,5 m tinggi pengamat = 31,5 m."},
+  {"q": "Sebuah toko roti membuat roti A dan roti B. Total roti paling banyak 30 buah dan kebutuhan tepung 2 ons untuk A serta 1 ons untuk B dengan tepung tersedia 40 ons. Laba roti A Rp4.000 dan roti B Rp3.000 per buah. Laba maksimum adalah ....", "o": ["Rp100.000", "Rp80.000", "Rp120.000", "Rp90.000", "Rp110.000"], "a": 0, "e": "Titik sudut: (0,30) laba 90.000; (20,0) laba 80.000; (10,20) laba 100.000. Maksimum Rp100.000."}
+ ]
+}

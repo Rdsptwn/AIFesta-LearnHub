@@ -1,0 +1,47 @@
+{
+ "id": "utbk-pk-2",
+ "title": "UTBK SNBT Set 2: Pengetahuan Kuantitatif",
+ "category": "utbk",
+ "desc": "Latihan aritmetika, aljabar, perbandingan, barisan, geometri, peluang, dan kecukupan data gaya SNBT.",
+ "minutes": 20,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Aritmetika dan persen",
+   0
+  ],
+  [
+   "Aljabar dan perbandingan",
+   4
+  ],
+  [
+   "Barisan dan geometri",
+   7
+  ],
+  [
+   "Peluang",
+   11
+  ],
+  [
+   "Kecukupan data",
+   12
+  ]
+ ],
+ "questions": [
+  {"q": "Hasil dari 25% dari 480 ditambah 15% dari 200 adalah ....", "o": ["170", "150", "160", "140", "130"], "a": 1, "e": "25% x 480 = 120 dan 15% x 200 = 30, jadi jumlahnya 150."},
+  {"q": "Harga sebuah tas Rp240.000 mendapat diskon 20%, kemudian diskon tambahan 10% dari harga setelah diskon pertama. Harga akhir tas adalah ....", "o": ["Rp180.000", "Rp168.000", "Rp177.600", "Rp192.000", "Rp172.800"], "a": 4, "e": "Harga akhir = 240.000 x 0,8 x 0,9 = Rp172.800 (bukan diskon 30% langsung yang menghasilkan Rp168.000)."},
+  {"q": "Rata-rata lima bilangan adalah 12. Jika satu bilangan baru ditambahkan sehingga rata-ratanya menjadi 14, bilangan baru tersebut adalah ....", "o": ["24", "20", "14", "30", "26"], "a": 0, "e": "Jumlah awal = 60, jumlah baru = 14 x 6 = 84, sehingga bilangan baru = 84 - 60 = 24."},
+  {"q": "Sebuah mobil menempuh perjalanan pergi dengan kecepatan rata-rata 60 km/jam dan pulang lewat jalur yang sama dengan kecepatan rata-rata 40 km/jam. Kecepatan rata-rata untuk seluruh perjalanan adalah ....", "o": ["52 km/jam", "50 km/jam", "48 km/jam", "45 km/jam", "55 km/jam"], "a": 2, "e": "Misalkan jarak sekali jalan d: total jarak 2d, total waktu d/60 + d/40 = d/24, jadi kecepatan rata-rata = 2d : d/24 = 48 km/jam."},
+  {"q": "Jika 3x - 7 = 2x + 5, maka nilai 2x - 5 adalah ....", "o": ["7", "17", "12", "19", "24"], "a": 3, "e": "3x - 7 = 2x + 5 memberi x = 12, sehingga 2x - 5 = 24 - 5 = 19."},
+  {"q": "Uang Rina dan Sita berbanding 3 : 5. Jika jumlah uang keduanya Rp96.000, uang Rina adalah ....", "o": ["Rp40.000", "Rp60.000", "Rp32.000", "Rp36.000", "Rp48.000"], "a": 3, "e": "Bagian Rina = 3/8 x 96.000 = Rp36.000."},
+  {"q": "Dari 40 siswa, 25 siswa menyukai matematika, 20 siswa menyukai fisika, dan 5 siswa tidak menyukai keduanya. Banyak siswa yang menyukai kedua mata pelajaran tersebut adalah ....", "o": ["20", "15", "5", "25", "10"], "a": 4, "e": "Yang menyukai paling sedikit satu pelajaran = 40 - 5 = 35. Irisan = 25 + 20 - 35 = 10."},
+  {"q": "Pada barisan aritmetika, suku ke-5 adalah 17 dan suku ke-9 adalah 33. Suku ke-20 barisan tersebut adalah ....", "o": ["73", "77", "69", "85", "81"], "a": 1, "e": "Beda = (33 - 17)/4 = 4, suku pertama = 17 - 16 = 1, sehingga U20 = 1 + 19 x 4 = 77."},
+  {"q": "Keliling sebuah persegi panjang adalah 36 cm dan panjangnya dua kali lebarnya. Luas persegi panjang tersebut adalah ....", "o": ["96 cm persegi", "81 cm persegi", "72 cm persegi", "54 cm persegi", "64 cm persegi"], "a": 2, "e": "2(2l + l) = 36 memberi l = 6 dan p = 12, sehingga luas = 12 x 6 = 72 cm persegi."},
+  {"q": "Sebuah segitiga siku-siku memiliki sisi siku-siku 9 cm dan 12 cm. Keliling segitiga tersebut adalah ....", "o": ["36 cm", "42 cm", "39 cm", "35 cm", "33 cm"], "a": 0, "e": "Sisi miring = akar(81 + 144) = 15 cm, sehingga keliling = 9 + 12 + 15 = 36 cm."},
+  {"q": "Sebuah lingkaran berjari-jari 7 cm. Luas juring dengan sudut pusat 90 derajat adalah .... (gunakan pi = 22/7)", "o": ["44 cm persegi", "77 cm persegi", "38,5 cm persegi", "154 cm persegi", "19,25 cm persegi"], "a": 2, "e": "Luas juring = 90/360 x (22/7) x 49 = 1/4 x 154 = 38,5 cm persegi."},
+  {"q": "Dua dadu bersisi enam dilempar bersamaan. Peluang munculnya jumlah mata dadu 8 adalah ....", "o": ["1/4", "5/36", "1/6", "1/9", "7/36"], "a": 1, "e": "Pasangan berjumlah 8: (2,6), (3,5), (4,4), (5,3), (6,2) = 5 dari 36 kemungkinan."},
+  {"q": "Berapakah umur Ani sekarang?\n(1) Umur Ani 4 tahun lebih tua daripada umur Budi.\n(2) Jumlah umur Ani dan Budi adalah 30 tahun.", "o": ["DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup", "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup", "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup untuk menjawab pertanyaan", "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup", "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan"], "a": 0, "e": "Masing-masing pernyataan saja belum cukup. Bersama-sama: a = b + 4 dan a + b = 30 memberi b = 13 dan a = 17, sehingga cukup."},
+  {"q": "Apakah bilangan bulat x genap?\n(1) x kuadrat adalah bilangan genap.\n(2) x + 3 adalah bilangan ganjil.", "o": ["Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup", "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup", "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup", "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan", "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup untuk menjawab pertanyaan"], "a": 4, "e": "(1) Kuadrat genap hanya terjadi jika x genap, cukup. (2) x + 3 ganjil berarti x genap, cukup. Jadi masing-masing cukup."},
+  {"q": "Apakah bilangan y lebih besar dari 5?\n(1) y lebih besar dari 3.\n(2) y lebih kecil dari 10.", "o": ["Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup", "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup", "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup untuk menjawab pertanyaan", "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan", "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup"], "a": 3, "e": "Bersama-sama hanya memberi 3 < y < 10; y bisa 4 (tidak lebih dari 5) atau 8 (lebih dari 5), sehingga tidak cukup."}
+ ]
+}

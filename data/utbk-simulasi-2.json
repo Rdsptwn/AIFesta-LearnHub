@@ -1,0 +1,39 @@
+{
+ "id": "utbk-simulasi-2",
+ "title": "UTBK SNBT Set 2: simulasi lengkap 7 subtes (155 soal)",
+ "category": "utbk",
+ "desc": "Simulasi penuh Set 2 dengan jumlah soal dan urutan subtes seperti SNBT: Penalaran Umum 30, PPU 20, PBM 20, PK 15, Literasi Indonesia 30, Literasi Inggris 20, Penalaran Matematika 20. Soalnya tetap dan berurutan.",
+ "minutes": 195,
+ "source": "AIFesta LearnHub",
+ "combine": [
+  {
+   "bank": "utbk-penalaran-umum-2",
+   "sec": "Penalaran Umum"
+  },
+  {
+   "bank": "utbk-ppu-2",
+   "sec": "Pengetahuan dan Pemahaman Umum"
+  },
+  {
+   "bank": "utbk-pbm-2",
+   "sec": "Pemahaman Bacaan dan Menulis"
+  },
+  {
+   "bank": "utbk-pk-2",
+   "sec": "Pengetahuan Kuantitatif"
+  },
+  {
+   "bank": "utbk-literasi-indonesia-2",
+   "sec": "Literasi Bahasa Indonesia"
+  },
+  {
+   "bank": "utbk-literasi-inggris-2",
+   "sec": "Literasi Bahasa Inggris"
+  },
+  {
+   "bank": "utbk-penalaran-matematika-2",
+   "sec": "Penalaran Matematika"
+  }
+ ],
+ "questions": []
+}

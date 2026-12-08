@@ -1,0 +1,48 @@
+{
+ "id": "utbk-pbm-2",
+ "title": "UTBK SNBT Set 2: Pemahaman dan Penulisan (PBM)",
+ "category": "utbk",
+ "desc": "Ejaan PUEBI, kata baku, kalimat efektif, penyuntingan paragraf, kohesi, dan tanda baca.",
+ "minutes": 25,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Ejaan dan tanda baca",
+   0
+  ],
+  [
+   "Pilihan kata baku",
+   6
+  ],
+  [
+   "Kalimat efektif",
+   10
+  ],
+  [
+   "Penyuntingan paragraf dan kohesi",
+   15
+  ]
+ ],
+ "questions": [
+  {"q": "Penulisan kata yang benar terdapat pada kalimat ....", "o": ["Ia membeli sepatu ditoko itu, lalu pergi ke pasar.", "Ia membeli sepatu di toko itu; lalu, pergi ke pasar.", "Ia membeli sepatu di toko itu lalu pergi ke-pasar.", "Ia membeli sepatu di toko itu, lalu pergi ke pasar.", "Ia di beli sepatu di toko itu, lalu pergi kepasar."], "a": 3, "e": "Di- sebagai kata depan ditulis terpisah dari kata tempat, dan kata depan ke juga ditulis terpisah."},
+  {"q": "Kalimat yang menggunakan huruf kapital dengan tepat adalah ....", "o": ["Kami berlibur ke Bali pada bulan Agustus.", "Kami berlibur ke bali pada bulan agustus.", "Kami Berlibur ke Bali pada Bulan Agustus.", "kami berlibur ke Bali pada bulan Agustus.", "Kami berlibur ke Bali Pada bulan agustus."], "a": 0, "e": "Nama geografi dan nama bulan diawali huruf kapital, sedangkan kata bulan tidak."},
+  {"q": "Tanda baca yang tepat untuk melengkapi kalimat 'Ibu membeli sayur___ buah___ dan ikan di pasar.' adalah ....", "o": ["tanpa tanda baca", "koma pada kedua tempat", "titik dua pada kedua tempat", "tanda hubung pada kedua tempat", "titik koma pada kedua tempat"], "a": 1, "e": "Dalam perincian tiga unsur atau lebih, unsur dipisahkan dengan koma sebelum kata 'dan'."},
+  {"q": "Kalimat yang penulisan angkanya sesuai kaidah adalah ....", "o": ["Siswa dua puluh mengikuti lomba itu.", "20 siswa mengikuti lomba itu.", "Dua puluh siswa mengikuti lomba itu.", "20 (dua puluh) siswa mengikuti lomba itu.", "Dua puluh orang siswa-siswa mengikuti lomba itu."], "a": 2, "e": "Angka di awal kalimat ditulis dengan huruf, bukan dengan lambang bilangan."},
+  {"q": "Penulisan gabungan kata yang benar terdapat pada kalimat ....", "o": ["Penelitian itu dilakukan secara berkesinambungan dan tidak bertanggungjawab.", "Penelitian itu dilakukan secara berkesinambungan, tapi tidak tuntas.", "Penelitian itu dilakukan secara beberapa-kali.", "Penelitian itu dilakukan secara ber kesinambungan.", "Penelitian itu dilakukan secara berkesinambungan."], "a": 4, "e": "Kata berkesinambungan ditulis serangkai karena berimbuhan ber-kan-an pada kata dasar sinambung."},
+  {"q": "Penggunaan tanda petik dan titik yang tepat terdapat pada kalimat ....", "o": ["Ayah berkata, \"Pulanglah sebelum malam.\"", "Ayah berkata, 'Pulanglah sebelum malam'.", "Ayah berkata \"pulanglah sebelum malam\".", "Ayah berkata, \"Pulanglah sebelum malam\".", "Ayah berkata: \"pulanglah sebelum malam\""], "a": 0, "e": "Petikan langsung diawali huruf kapital dan tanda titik diletakkan sebelum tanda petik penutup."},
+  {"q": "Pasangan kata baku yang tepat adalah ....", "o": ["analisa, apotek", "analisa, apotik", "analisis, apotik", "analises, apotek", "analisis, apotek"], "a": 4, "e": "Bentuk baku KBBI adalah analisis dan apotek."},
+  {"q": "Kalimat dengan kata baku yang tepat adalah ....", "o": ["Ia merobah jadwal kegiatan itu karena cuaca buruk.", "Ia mengobah jadwal kegiatan itu karena cuaca buruk.", "Ia meng-ubah jadwal kegiatan itu karena cuaca buruk.", "Ia mengubah jadwal kegiatan itu karena cuaca buruk.", "Ia merubah jadwal kegiatan itu karena cuaca buruk."], "a": 3, "e": "Kata dasar ubah menjadi mengubah; bentuk merubah tidak baku."},
+  {"q": "Kata yang penulisannya baku terdapat pada deretan ....", "o": ["kualitas, resiko, sistim", "kualitas, risiko, sistem", "kwalitas, resiko, sistem", "kualitas, risiko, sistim", "kwalitas, risiko, sistem"], "a": 1, "e": "Bentuk baku: kualitas, risiko, dan sistem."},
+  {"q": "Kalimat yang menggunakan kata baku semua adalah ....", "o": ["Dokter mengecek pasien dengan teliti, nggak asal.", "Dokter periksa pasien dengan teliti sekali.", "Dokter memeriksa pasien dengan teliti.", "Dokter memeriksakan pasien dengan teliti.", "Dokter memeriksa pasien dengan tehliti."], "a": 2, "e": "Kalimat harus memakai awalan baku dan tanpa kata percakapan seperti 'nggak'."},
+  {"q": "Kalimat yang efektif adalah ....", "o": ["Panitia menetapkan jadwal-jadwal ujian pada awal-awal bulan depan.", "Panitia telah menetapkan akan jadwal ujian pada awal bulan depan.", "Panitia menetapkan jadwal ujian pada awal bulan depan.", "Panitia menetapkan jadwal ujian adalah pada awal bulan depan.", "Jadwal ujian menetapkan panitia pada awal bulan depan."], "a": 2, "e": "Kalimat efektif tidak berbelit dan tidak memakai kata yang berlebihan atau struktur yang rancu."},
+  {"q": "Perbaikan yang tepat untuk kalimat 'Para siswa-siswa sedang belajar di kelas' adalah ....", "o": ["Para siswa sedang belajar di kelas.", "Para siswa-siswa belajar sedang di kelas.", "Siswa para sedang belajar di kelas.", "Para siswa-siswa sedang belajar kelas.", "Para siswa itu-itu sedang belajar di kelas."], "a": 0, "e": "Kata 'para' sudah menyatakan jamak sehingga pengulangan 'siswa-siswa' merupakan pleonasme."},
+  {"q": "Kalimat yang tidak efektif karena pemborosan kata adalah ....", "o": ["Ia menerima piala dari ketua panitia.", "Ia naik ke atas panggung untuk menerima piala.", "Ia naik panggung untuk menerima piala.", "Ia naik ke panggung untuk menerima piala.", "Ia menerima piala di panggung."], "a": 1, "e": "'Naik ke atas' berlebihan karena naik sudah bermakna menuju tempat yang lebih tinggi."},
+  {"q": "Kalimat yang menggunakan kata depan dan imbuhan secara tepat adalah ....", "o": ["Rapat di pimpin ketua dan dihadiri seluruh anggota.", "Rapat dipimpin ketua dan dihadiri oleh seluruh anggota-anggota.", "Rapat dipimpin oleh ketua dan dihadiri kepada seluruh anggota.", "Rapat dipimpin oleh ketua dan dihadiri seluruh anggota.", "Rapat di pimpin oleh ketua dan di hadiri seluruh anggota."], "a": 3, "e": "Imbuhan di- ditulis serangkai dengan kata kerja, dan kata 'kepada' tidak dipakai setelah dihadiri."},
+  {"q": "Kalimat yang subjeknya jelas adalah ....", "o": ["Meresmikan jembatan baru itu oleh wali kota kemarin.", "Di jembatan baru itu meresmikan wali kota kemarin.", "Bagi wali kota meresmikan jembatan baru itu kemarin.", "Kepada wali kota meresmikan jembatan baru itu kemarin.", "Wali kota meresmikan jembatan baru itu kemarin."], "a": 4, "e": "Kalimat harus memiliki subjek tanpa didahului kata depan; 'wali kota' menjadi subjek."},
+  {"q": "Kalimat yang sebaiknya dihapus agar paragraf di atas padu adalah kalimat ....", "o": ["(3)", "(4)", "(1)", "(2)", "(5)"], "a": 0, "e": "Kalimat (3) membahas harga tiket pesawat sehingga menyimpang dari topik manfaat membaca; kalimat lain mendukung gagasan utama.", "p": "(1) Membaca secara rutin bermanfaat bagi perkembangan otak. (2) Aktivitas ini melatih daya ingat dan konsentrasi. (3) Harga tiket pesawat meningkat menjelang libur panjang. (4) Pembaca juga memperoleh kosakata baru yang memperkaya cara berpikir. (5) Karena itu, kebiasaan membaca layak ditanamkan sejak dini."},
+  {"q": "Kata penghubung 'Oleh karena itu' pada kalimat (5) di paragraf perpustakaan menyatakan hubungan ....", "o": ["syarat", "tujuan", "perbandingan", "akibat", "pertentangan"], "a": 3, "e": "Kalimat (5) adalah akibat dari adanya denda keterlambatan pada kalimat (4).", "p": "(1) Perpustakaan sekolah kami menyediakan ribuan buku. (2) Buku-buku itu dikelompokkan berdasarkan bidang ilmu. (3) Siswa dapat meminjam tiga buku selama dua minggu. (4) Keterlambatan pengembalian dikenakan denda. (5) Oleh karena itu, siswa diharapkan mengembalikan buku tepat waktu."},
+  {"q": "Kalimat (3) pada paragraf sampah plastik paling tepat diperbaiki menjadi ....", "o": ["Sehingga banyak warga membuang sampah ke sungai.", "Banyak warga, membuang sampah ke sungai.", "Namun, banyak warga masih membuang sampah ke sungai.", "Karena banyak warga membuang sampah ke sungai.", "Banyak warga yang membuang sampah ke sungai."], "a": 2, "e": "Kalimat harus lengkap dengan subjek dan predikat; konjungsi 'namun' membuat hubungan antarkalimat jelas.", "p": "(1) Sampah plastik menjadi masalah besar di kota-kota pesisir. (2) Plastik membutuhkan ratusan tahun untuk terurai. (3) Banyak warga membuang sampah ke sungai. (4) Sampah itu akhirnya terbawa arus ke laut. (5) Biota laut yang menelan plastik dapat mati."},
+  {"q": "Kalimat yang paling tepat melanjutkan paragraf sampah plastik sebagai penutup adalah ....", "o": ["Sampah plastik sebaiknya dibakar.", "Padahal sungai memiliki banyak ikan.", "Di sisi lain, laut sangat luas.", "Biota laut hidup di air.", "Oleh karena itu, kebiasaan membuang sampah sembarangan perlu dihentikan."], "a": 4, "e": "Penutup harus menyimpulkan masalah pada paragraf dengan saran yang berkaitan, yaitu menghentikan kebiasaan membuang sampah.", "p": "(1) Sampah plastik menjadi masalah besar di kota-kota pesisir. (2) Plastik membutuhkan ratusan tahun untuk terurai. (3) Banyak warga membuang sampah ke sungai. (4) Sampah itu akhirnya terbawa arus ke laut. (5) Biota laut yang menelan plastik dapat mati."},
+  {"q": "Urutan kalimat yang logis dari kalimat acak: (1) Setelah itu, adonan didiamkan satu jam. (2) Pertama, campurkan tepung, ragi, dan air. (3) Terakhir, panggang adonan hingga matang. (4) Kemudian, adonan diuleni sampai kalis. adalah ....", "o": ["(1)-(2)-(4)-(3)", "(2)-(4)-(1)-(3)", "(4)-(2)-(1)-(3)", "(2)-(1)-(4)-(3)", "(3)-(2)-(4)-(1)"], "a": 1, "e": "Urutan proses: mencampur, menguleni, mendiamkan, lalu memanggang."}
+ ]
+}
