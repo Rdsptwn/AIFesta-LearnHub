@@ -1,0 +1,80 @@
+{
+ "id": "bumn-tkb-keuangan",
+ "title": "BUMN TKB: Keuangan dan Akuntansi (40 soal)",
+ "category": "bumn",
+ "desc": "Akuntansi dasar, jurnal, laporan keuangan, kas dan bank, penyusutan, persediaan, rasio, pajak konsep, dan manajemen keuangan dasar.",
+ "minutes": 40,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Persamaan akuntansi dan jurnal",
+   0
+  ],
+  [
+   "Buku besar dan laporan keuangan",
+   10
+  ],
+  [
+   "Kas dan bank",
+   18
+  ],
+  [
+   "Penyusutan",
+   22
+  ],
+  [
+   "Persediaan",
+   26
+  ],
+  [
+   "Rasio keuangan",
+   30
+  ],
+  [
+   "Pajak dan manajemen keuangan",
+   34
+  ]
+ ],
+ "questions": [
+  {"q": "Sebuah perusahaan memiliki aset sebesar Rp500 juta dan liabilitas sebesar Rp180 juta. Besarnya ekuitas perusahaan adalah ...", "o": ["Rp680 juta", "Rp500 juta", "Rp160 juta", "Rp320 juta", "Rp1.180 juta"], "a": 3, "e": "Persamaan akuntansi: Aset = Liabilitas + Ekuitas, sehingga Ekuitas = 500 - 180 = 320 juta."},
+  {"q": "Ekuitas awal tahun Rp40 juta. Selama tahun berjalan terdapat laba bersih Rp50 juta dan prive pemilik Rp20 juta. Ekuitas akhir tahun adalah ...", "o": ["Rp10 juta", "Rp90 juta", "Rp30 juta", "Rp110 juta", "Rp70 juta"], "a": 4, "e": "Ekuitas akhir = ekuitas awal + laba - prive = 40 + 50 - 20 = 70 juta."},
+  {"q": "Perusahaan membeli perlengkapan kantor secara tunai. Pengaruh transaksi ini terhadap persamaan akuntansi adalah ...", "o": ["aset bertambah dan liabilitas bertambah sama besar", "liabilitas berkurang dan ekuitas bertambah sama besar", "satu aset naik dan aset lain turun sama besar", "aset bertambah dan ekuitas bertambah dengan jumlah sama", "aset berkurang dan ekuitas berkurang sama besar"], "a": 2, "e": "Perlengkapan (aset) bertambah, kas (aset) berkurang dengan jumlah yang sama, sehingga total aset tidak berubah."},
+  {"q": "Perusahaan membeli peralatan secara kredit dari pemasok. Jurnal yang tepat adalah ...", "o": ["Debit Peralatan, Kredit Utang Usaha", "Debit Utang Usaha, Kredit Peralatan", "Debit Kas, Kredit Utang Usaha", "Debit Beban Peralatan, Kredit Utang Usaha", "Debit Peralatan, Kredit Kas"], "a": 0, "e": "Peralatan (aset) bertambah sehingga didebit, dan kewajiban kepada pemasok (utang usaha) bertambah sehingga dikredit."},
+  {"q": "Perusahaan jasa menerima pembayaran tunai atas jasa yang telah diselesaikan. Jurnal yang tepat adalah ...", "o": ["Debit Kas, Kredit Pendapatan Diterima di Muka", "Debit Kas, Kredit Pendapatan Jasa", "Debit Pendapatan Jasa, Kredit Kas", "Debit Kas, Kredit Piutang Usaha", "Debit Piutang Usaha, Kredit Pendapatan Jasa"], "a": 1, "e": "Kas bertambah (debit) dan pendapatan bertambah (kredit) karena jasa sudah diselesaikan."},
+  {"q": "Akun yang memiliki saldo normal di sisi debit adalah ...", "o": ["beban gaji", "utang usaha", "pendapatan jasa", "akumulasi penyusutan", "modal pemilik"], "a": 0, "e": "Aset dan beban bersaldo normal debit; liabilitas, ekuitas, pendapatan, dan akumulasi penyusutan bersaldo normal kredit."},
+  {"q": "Perusahaan melunasi sebagian utang usaha secara tunai. Dampak transaksi tersebut adalah ...", "o": ["aset bertambah dan liabilitas berkurang", "aset berkurang dan ekuitas berkurang", "aset dan liabilitas tidak berubah", "liabilitas berkurang dan ekuitas bertambah", "aset berkurang dan liabilitas berkurang"], "a": 4, "e": "Kas (aset) keluar dan utang usaha (liabilitas) turun dengan jumlah yang sama."},
+  {"q": "Berikut yang BUKAN merupakan transaksi yang dicatat dalam jurnal adalah ...", "o": ["pembelian barang secara kredit", "pembayaran gaji karyawan", "pengambilan kas oleh pemilik untuk keperluan pribadi", "pemesanan barang yang belum diterima", "penerimaan pelunasan piutang"], "a": 3, "e": "Pemesanan saja belum menimbulkan perubahan aset, liabilitas, atau ekuitas sehingga belum dicatat."},
+  {"q": "Perusahaan menerima pelunasan piutang dari pelanggan. Jurnal yang tepat adalah ...", "o": ["Debit Piutang Usaha, Kredit Pendapatan", "Debit Piutang Usaha, Kredit Kas", "Debit Kas, Kredit Piutang Usaha", "Debit Kas, Kredit Pendapatan", "Debit Utang Usaha, Kredit Kas"], "a": 2, "e": "Pendapatan sudah dicatat saat piutang timbul; pelunasan hanya menukar piutang menjadi kas."},
+  {"q": "Pendapatan diterima di muka, misalnya uang sewa yang sudah dibayar penyewa untuk periode berikutnya, digolongkan sebagai ...", "o": ["aset lancar", "liabilitas", "beban dibayar di muka", "ekuitas pemilik", "pendapatan periode berjalan"], "a": 1, "e": "Perusahaan masih wajib menyediakan jasa atau barang di masa depan, sehingga dicatat sebagai liabilitas."},
+  {"q": "Tujuan utama penyusunan neraca saldo adalah ...", "o": ["menunjukkan posisi keuangan kepada pihak luar", "mencatat transaksi yang terjadi setiap hari", "menentukan besarnya laba bersih periode berjalan", "menggantikan fungsi jurnal penyesuaian", "menguji keseimbangan total saldo debit dan kredit"], "a": 4, "e": "Neraca saldo memeriksa apakah total saldo debit sama dengan total saldo kredit sebelum laporan disusun."},
+  {"q": "Akun Kas pada awal bulan bersaldo Rp95 juta. Selama bulan itu terdapat penerimaan Rp8 juta dan Rp4 juta serta pengeluaran Rp6 juta dan Rp3 juta. Saldo akhir akun Kas adalah ...", "o": ["Rp107 juta", "Rp98 juta", "Rp92 juta", "Rp116 juta", "Rp104 juta"], "a": 1, "e": "Saldo akhir = 95 + (8 + 4) - (6 + 3) = 98 juta."},
+  {"q": "Kesalahan berikut yang TIDAK terdeteksi oleh neraca saldo adalah ...", "o": ["transaksi dicatat di akun yang salah dengan jumlah sama", "salah menjumlahkan saldo satu akun buku besar", "hanya satu sisi jurnal yang diposting ke buku besar", "jumlah debit dicatat lebih besar daripada jumlah kredit", "saldo akun dipindahkan ke neraca saldo di sisi yang salah"], "a": 0, "e": "Selama debit dan kredit tetap sama besar, kesalahan memilih akun tidak membuat neraca saldo tidak seimbang."},
+  {"q": "Pendapatan jasa Rp90 juta, beban gaji Rp35 juta, beban sewa Rp12 juta, dan beban listrik Rp8 juta. Laba bersih periode tersebut adalah ...", "o": ["Rp55 juta", "Rp70 juta", "Rp145 juta", "Rp35 juta", "Rp47 juta"], "a": 3, "e": "Laba bersih = 90 - (35 + 12 + 8) = 35 juta."},
+  {"q": "Urutan yang benar dalam siklus akuntansi adalah ...", "o": ["bukti transaksi, buku besar, jurnal, laporan keuangan, neraca saldo", "jurnal, bukti transaksi, neraca saldo, buku besar, laporan keuangan", "bukti transaksi, jurnal, buku besar, neraca saldo, laporan", "buku besar, jurnal, bukti transaksi, laporan keuangan, neraca saldo", "neraca saldo, jurnal, buku besar, bukti transaksi, laporan keuangan"], "a": 2, "e": "Transaksi dianalisis dari bukti, dijurnal, diposting ke buku besar, dibuatkan neraca saldo, lalu disusun laporannya."},
+  {"q": "Akun yang disajikan dalam laporan laba rugi adalah ...", "o": ["kas", "modal pemilik", "peralatan", "beban sewa", "utang usaha"], "a": 3, "e": "Laporan laba rugi memuat pendapatan dan beban; kas, utang, peralatan, dan modal ada di laporan posisi keuangan."},
+  {"q": "Dalam jurnal penutup, akun yang ditutup ke ikhtisar laba rugi adalah ...", "o": ["peralatan dan akumulasi penyusutan", "pendapatan dan beban", "utang usaha dan utang bank", "kas dan piutang usaha", "modal pemilik dan prive"], "a": 1, "e": "Akun nominal (pendapatan dan beban) ditutup agar saldo periode berikutnya mulai dari nol; akun riil tidak ditutup."},
+  {"q": "Pada akhir periode, gaji karyawan yang sudah menjadi beban tetapi belum dibayar dicatat dengan jurnal penyesuaian ...", "o": ["Debit Utang Gaji, Kredit Beban Gaji", "Debit Gaji Dibayar di Muka, Kredit Kas", "Debit Beban Gaji, Kredit Utang Gaji", "Debit Utang Gaji, Kredit Kas", "Debit Beban Gaji, Kredit Kas"], "a": 2, "e": "Beban diakui pada periode terjadinya (debit) dan kewajiban yang belum dibayar dicatat sebagai utang gaji (kredit)."},
+  {"q": "Saldo kas menurut buku perusahaan Rp99,5 juta. Pada rekening koran terdapat bunga Rp0,4 juta dan biaya administrasi Rp0,15 juta yang belum dicatat perusahaan. Saldo kas yang benar setelah rekonsiliasi adalah ...", "o": ["Rp99,75 juta", "Rp100,05 juta", "Rp98,95 juta", "Rp99,9 juta", "Rp99,25 juta"], "a": 0, "e": "Saldo buku disesuaikan: 99,5 + 0,4 - 0,15 = 99,75 juta."},
+  {"q": "Dalam rekonsiliasi bank, cek yang sudah diterbitkan perusahaan tetapi belum dicairkan oleh penerimanya disebut ...", "o": ["kredit memo bank", "debit memo bank", "setoran dalam perjalanan", "cek kosong", "cek beredar"], "a": 4, "e": "Cek beredar (outstanding check) sudah mengurangi saldo buku tetapi belum mengurangi saldo bank."},
+  {"q": "Dana kas kecil sistem tetap (imprest) sebesar Rp10 juta. Pada akhir bulan terdapat bukti pengeluaran Rp7,5 juta dan sisa uang tunai Rp2,5 juta. Jumlah pengisian kembali dana adalah ...", "o": ["Rp7,5 juta", "Rp2,5 juta", "Rp12,5 juta", "Rp10 juta", "Rp17,5 juta"], "a": 0, "e": "Pengisian kembali sama dengan total pengeluaran yang dibuktikan, yaitu 7,5 juta, sehingga dana kembali 10 juta."},
+  {"q": "Berikut yang dapat digolongkan sebagai setara kas adalah ...", "o": ["piutang usaha yang jatuh tempo dalam dua bulan", "persediaan barang dagangan yang mudah dijual", "investasi saham untuk dimiliki jangka panjang", "deposito berjangka tiga bulan atau kurang", "uang muka pembelian peralatan kepada pemasok"], "a": 3, "e": "Setara kas adalah investasi jangka sangat pendek yang mudah dicairkan dan risiko perubahan nilainya kecil."},
+  {"q": "Aset dibeli seharga Rp90 juta dengan nilai residu Rp10 juta dan umur manfaat 8 tahun. Beban penyusutan per tahun dengan metode garis lurus adalah ...", "o": ["Rp80 juta", "Rp8 juta", "Rp10 juta", "Rp25 juta", "Rp11,25 juta"], "a": 2, "e": "(90 - 10) / 8 = 10 juta per tahun."},
+  {"q": "Mesin seharga Rp200 juta berumur manfaat 5 tahun disusutkan dengan metode saldo menurun ganda tanpa memperhitungkan residu. Beban penyusutan tahun kedua adalah ...", "o": ["Rp32 juta", "Rp120 juta", "Rp40 juta", "Rp80 juta", "Rp48 juta"], "a": 4, "e": "Tarif = 2 x (1/5) = 40%. Tahun 1: 80 juta; nilai buku 120 juta; tahun 2: 40% x 120 = 48 juta."},
+  {"q": "Kendaraan seharga Rp120 juta, nilai residu Rp12 juta, umur manfaat 6 tahun, garis lurus. Nilai buku setelah tiga tahun adalah ...", "o": ["Rp102 juta", "Rp66 juta", "Rp60 juta", "Rp78 juta", "Rp54 juta"], "a": 1, "e": "Penyusutan per tahun = (120 - 12)/6 = 18 juta; akumulasi 3 tahun = 54 juta; nilai buku = 120 - 54 = 66 juta."},
+  {"q": "Jurnal untuk mencatat beban penyusutan peralatan pada akhir periode adalah ...", "o": ["Debit Peralatan, Kredit Akumulasi Penyusutan Peralatan", "Debit Beban Penyusutan, Kredit Akumulasi Penyusutan", "Debit Beban Penyusutan Peralatan, Kredit Peralatan Kantor", "Debit Akumulasi Penyusutan, Kredit Beban Penyusutan Peralatan", "Debit Beban Penyusutan Peralatan, Kredit Kas dan Bank"], "a": 1, "e": "Beban dicatat di debit; akumulasi penyusutan (akun kontra aset) bertambah di kredit tanpa menyentuh kas."},
+  {"q": "Pembelian pertama 40 unit @ Rp10 dan pembelian kedua 60 unit @ Rp12 (dalam ribuan). Terjual 50 unit. Harga pokok penjualan dengan metode FIFO adalah ...", "o": ["Rp600 ribu", "Rp560 ribu", "Rp1.120 ribu", "Rp500 ribu", "Rp520 ribu"], "a": 4, "e": "FIFO: 40 x 10 + 10 x 12 = 400 + 120 = 520 (ribu)."},
+  {"q": "Pembelian 40 unit @ Rp10 dan 60 unit @ Rp12 (dalam ribuan). Terjual 50 unit. Harga pokok penjualan dengan metode rata-rata tertimbang adalah ...", "o": ["Rp500 ribu", "Rp520 ribu", "Rp1.120 ribu", "Rp560 ribu", "Rp600 ribu"], "a": 3, "e": "Rata-rata = (400 + 720)/100 = 11,2 per unit; HPP = 50 x 11,2 = 560 (ribu)."},
+  {"q": "Pada kondisi harga beli cenderung naik, metode persediaan yang menghasilkan laba bersih paling tinggi adalah ...", "o": ["LIFO", "semuanya sama", "FIFO", "rata-rata tertimbang", "identifikasi khusus"], "a": 2, "e": "Dengan FIFO, harga lama yang lebih murah masuk HPP sehingga HPP lebih rendah dan laba lebih tinggi."},
+  {"q": "Persediaan pada laporan posisi keuangan dinilai berdasarkan ...", "o": ["nilai terendah antara biaya perolehan dan nilai realisasi neto", "harga pasar terbaru untuk semua jenis barang dagangan", "harga jual yang diharapkan pada periode berikutnya nanti", "nilai tertinggi antara biaya perolehan dan harga jual kembali", "biaya perolehan tanpa memperhatikan kondisi fisik barang"], "a": 0, "e": "Persediaan tidak boleh dicatat melebihi jumlah yang diharapkan dapat diperoleh dari penjualan (nilai realisasi neto)."},
+  {"q": "Aset lancar Rp270 juta dan liabilitas jangka pendek Rp180 juta. Rasio lancar perusahaan adalah ...", "o": ["90 kali", "1,5 kali", "0,67 kali", "0,5 kali", "2,5 kali"], "a": 1, "e": "Rasio lancar = 270 / 180 = 1,5 kali."},
+  {"q": "Laba bersih Rp45 juta dari penjualan Rp600 juta. Margin laba bersih adalah ...", "o": ["75%", "15%", "7,5%", "0,75%", "13,3%"], "a": 2, "e": "45 / 600 x 100% = 7,5%."},
+  {"q": "Total liabilitas Rp210 juta dan total ekuitas Rp350 juta. Rasio utang terhadap ekuitas (debt to equity ratio) adalah ...", "o": ["0,6", "0,4", "0,375", "1,67", "1,6"], "a": 0, "e": "DER = 210 / 350 = 0,6."},
+  {"q": "Laba bersih Rp36 juta dan ekuitas Rp240 juta. Imbal hasil ekuitas (ROE) adalah ...", "o": ["12%", "6,7%", "1,5%", "150%", "15%"], "a": 4, "e": "ROE = 36 / 240 x 100% = 15%."},
+  {"q": "Pajak Pertambahan Nilai (PPN) secara konsep merupakan pajak atas ...", "o": ["kekayaan bersih perusahaan yang dilaporkan akhir tahun", "kegiatan ekspor barang dari dalam negeri ke luar negeri", "penghasilan yang diterima orang pribadi maupun badan usaha", "konsumsi barang dan jasa yang ditanggung konsumen akhir", "kepemilikan tanah dan bangunan oleh wajib pajak"], "a": 3, "e": "PPN dikenakan pada setiap tahap penyerahan barang atau jasa tetapi akhirnya dibebankan pada konsumen akhir."},
+  {"q": "Koreksi fiskal positif pada laporan laba rugi menyebabkan ...", "o": ["penghasilan kena pajak lebih kecil dari laba akuntansi", "seluruh beban perusahaan dapat dikurangkan dari laba", "kewajiban pajak perusahaan menjadi nol rupiah", "penghasilan kena pajak melebihi laba akuntansi", "laba akuntansi perusahaan ikut berubah pada laporan"], "a": 3, "e": "Koreksi positif menambah penghasilan neto fiskal karena sebagian beban tidak boleh dikurangkan menurut aturan pajak."},
+  {"q": "Investasi awal Rp100 juta menghasilkan arus kas Rp60 juta pada akhir tahun pertama dan Rp60 juta pada akhir tahun kedua, dengan tingkat diskonto 10%. Nilai sekarang bersih (NPV) proyek adalah sekitar ...", "o": ["Rp4,13 juta", "Rp9,09 juta", "Rp-4,13 juta", "Rp20 juta", "Rp95,87 juta"], "a": 0, "e": "NPV = 60/1,1 + 60/1,21 - 100 = 54,55 + 49,59 - 100 = sekitar 4,13 juta; positif sehingga layak."},
+  {"q": "Investasi Rp120 juta menghasilkan arus kas bersih Rp40 juta per tahun secara merata. Periode pengembalian (payback period) adalah ...", "o": ["2 tahun", "5 tahun", "4 tahun", "3,5 tahun", "3 tahun"], "a": 4, "e": "120 / 40 = 3 tahun."},
+  {"q": "Uang Rp80 juta diinvestasikan dengan bunga majemuk 10% per tahun. Nilainya setelah dua tahun adalah ...", "o": ["Rp105,6 juta", "Rp96 juta", "Rp96,8 juta", "Rp88 juta", "Rp176 juta"], "a": 2, "e": "80 x 1,1 x 1,1 = 96,8 juta; bunga tahun kedua dihitung dari pokok ditambah bunga tahun pertama."},
+  {"q": "Biaya tetap Rp60.000.000, harga jual Rp50.000 per unit, dan biaya variabel Rp30.000 per unit. Titik impas dalam unit adalah ...", "o": ["2.000 unit", "3.000 unit", "1.200 unit", "12.000 unit", "750 unit"], "a": 1, "e": "BEP = 60.000.000 / (50.000 - 30.000) = 3.000 unit."}
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "bumn-tkd-numerik",
+ "title": "BUMN TKD: Numerik (40 soal)",
+ "category": "bumn",
+ "desc": "Hitungan dasar, persen, perbandingan, soal cerita, deret angka dan huruf, serta interpretasi data tertulis untuk latihan TKD BUMN.",
+ "minutes": 40,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Hitungan dasar",
+   0
+  ],
+  [
+   "Persen",
+   6
+  ],
+  [
+   "Perbandingan",
+   12
+  ],
+  [
+   "Soal cerita",
+   16
+  ],
+  [
+   "Deret angka dan huruf",
+   24
+  ],
+  [
+   "Tabel dan interpretasi data",
+   30
+  ]
+ ],
+ "questions": [
+  {"q": "Hasil dari 3/4 + 5/6 adalah ...", "o": ["1 5/12", "1 7/12", "8/10", "1 1/12", "2 1/12"], "a": 1, "e": "KPK 12: 9/12 + 10/12 = 19/12 = 1 7/12."},
+  {"q": "Hasil dari 0,35 x 480 adalah ...", "o": ["186", "1.680", "168", "148", "16,8"], "a": 2, "e": "0,35 x 480 = 35 x 4,8 = 168."},
+  {"q": "Hasil dari 2,5 x 1,6 + 7,2 : 0,9 adalah ...", "o": ["13,6", "9", "20", "12", "4,8"], "a": 3, "e": "2,5 x 1,6 = 4 dan 7,2 : 0,9 = 8, sehingga 4 + 8 = 12."},
+  {"q": "KPK dari 12, 18, dan 30 adalah ...", "o": ["360", "90", "1.080", "60", "180"], "a": 4, "e": "12 = 2^2 x 3, 18 = 2 x 3^2, 30 = 2 x 3 x 5. KPK = 2^2 x 3^2 x 5 = 180."},
+  {"q": "Akar kuadrat dari 1.764 adalah ...", "o": ["42", "38", "421", "44", "46"], "a": 0, "e": "42 x 42 = 1.764."},
+  {"q": "Hasil dari 45 - 3 x (8 + 2) : 5 adalah ...", "o": ["-21", "3", "39", "60", "51"], "a": 2, "e": "Kurung dulu: 8 + 2 = 10; 3 x 10 : 5 = 6; 45 - 6 = 39."},
+  {"q": "Harga barang Rp80.000 didiskon 25%, lalu mendapat diskon tambahan 10% dari harga setelah diskon pertama. Harga akhirnya adalah ...", "o": ["Rp60.000", "Rp52.500", "Rp52.000", "Rp54.000", "Rp56.000"], "a": 3, "e": "80.000 x 0,75 = 60.000; 60.000 x 0,9 = 54.000."},
+  {"q": "Setelah naik 12%, gaji seorang pegawai menjadi Rp3.360.000. Gaji sebelum naik adalah ...", "o": ["Rp2.956.800", "Rp3.040.000", "Rp3.200.000", "Rp2.900.000", "Rp3.000.000"], "a": 4, "e": "3.360.000 : 1,12 = 3.000.000."},
+  {"q": "Sebuah kantor memiliki 250 pegawai, 40% di antaranya perempuan. Jika 30% pegawai perempuan bergelar sarjana, jumlah pegawai perempuan bergelar sarjana adalah ...", "o": ["30 orang", "75 orang", "60 orang", "45 orang", "100 orang"], "a": 0, "e": "Perempuan = 0,4 x 250 = 100; sarjana = 0,3 x 100 = 30."},
+  {"q": "Nilai ujian seorang peserta turun dari 80 menjadi 68. Persentase penurunannya adalah ...", "o": ["12%", "15%", "17,6%", "20%", "10%"], "a": 1, "e": "Penurunan 12 dari 80 = 12/80 = 15%."},
+  {"q": "Modal Rp5.000.000 dibungakan dengan bunga tunggal 8% per tahun. Bunga setelah 9 bulan adalah ...", "o": ["Rp3.600.000", "Rp400.000", "Rp450.000", "Rp360.000", "Rp300.000"], "a": 4, "e": "Bunga = 5.000.000 x 8% x 9/12 = 300.000."},
+  {"q": "Jumlah penduduk suatu desa naik 10% pada tahun pertama, lalu turun 10% pada tahun kedua. Dibanding awal, jumlah penduduk pada akhir tahun kedua ...", "o": ["turun 1%", "naik 10%", "naik 1%", "turun 10%", "tetap sama"], "a": 0, "e": "1,1 x 0,9 = 0,99, jadi 99% dari jumlah awal atau turun 1%."},
+  {"q": "Laba Rp7.500.000 dibagi kepada tiga orang dengan perbandingan 3 : 5 : 7. Bagian terbesar adalah ...", "o": ["Rp2.500.000", "Rp1.500.000", "Rp4.200.000", "Rp3.500.000", "Rp3.250.000"], "a": 3, "e": "Total bagian 15; satu bagian = 500.000; bagian terbesar 7 x 500.000 = 3.500.000."},
+  {"q": "Pada peta berskala 1 : 250.000, jarak dua kota adalah 6 cm. Jarak sebenarnya adalah ...", "o": ["60 km", "15 km", "150 km", "25 km", "1,5 km"], "a": 1, "e": "6 x 250.000 = 1.500.000 cm = 15 km."},
+  {"q": "Perbandingan kelereng A : B = 3 : 4 dan B : C = 2 : 5. Jika A memiliki 12 kelereng, jumlah kelereng ketiganya adalah ...", "o": ["60", "56", "68", "72", "104"], "a": 2, "e": "B = 16; B : C = 2 : 5 sehingga C = 40. Jumlah = 12 + 16 + 40 = 68."},
+  {"q": "Sebanyak 20 liter larutan berkadar 30% ditambah 10 liter air. Kadar larutan sekarang adalah ...", "o": ["22,5%", "25%", "10%", "20%", "15%"], "a": 3, "e": "Zat terlarut 6 liter; volume baru 30 liter; kadar = 6/30 = 20%."},
+  {"q": "Sebuah mobil melaju 60 km/jam selama 2 jam, lalu 80 km/jam selama 3 jam. Kecepatan rata-rata seluruh perjalanan adalah ...", "o": ["68 km/jam", "70 km/jam", "65,5 km/jam", "75 km/jam", "72 km/jam"], "a": 4, "e": "Jarak = 120 + 240 = 360 km; waktu 5 jam; rata-rata 72 km/jam."},
+  {"q": "Dua kendaraan berangkat bersamaan dari dua kota berjarak 360 km dan saling mendekat, masing-masing berkecepatan 50 km/jam dan 70 km/jam. Mereka berpapasan setelah ...", "o": ["7 jam", "2 jam 30 menit", "3 jam", "6 jam", "4 jam 30 menit"], "a": 2, "e": "Kecepatan gabungan 120 km/jam; waktu = 360 : 120 = 3 jam."},
+  {"q": "Andi dapat menyelesaikan suatu pekerjaan dalam 10 hari dan Budi dalam 15 hari. Jika bekerja bersama, pekerjaan selesai dalam ...", "o": ["12,5 hari", "6 hari", "7 hari", "5 hari", "25 hari"], "a": 1, "e": "1/10 + 1/15 = 1/6 pekerjaan per hari, sehingga selesai dalam 6 hari."},
+  {"q": "Sari menyelesaikan pekerjaan dalam 12 hari. Bersama Tono, pekerjaan itu selesai dalam 8 hari. Jika Tono bekerja sendiri, pekerjaan selesai dalam ...", "o": ["24 hari", "20 hari", "16,5 hari", "10 hari", "4 hari"], "a": 0, "e": "Laju Tono = 1/8 - 1/12 = 1/24, jadi 24 hari."},
+  {"q": "Pedagang membeli 40 unit barang seharga Rp25.000 per unit. Lima unit rusak dan dibuang, sisanya dijual Rp35.000 per unit. Keuntungan pedagang adalah ...", "o": ["Rp400.000", "Rp225.000", "Rp175.000", "Rp350.000", "Rp1.225.000"], "a": 1, "e": "Pendapatan 35 x 35.000 = 1.225.000; modal 1.000.000; untung 225.000."},
+  {"q": "Sebuah barang dijual rugi 20% dengan harga jual Rp640.000. Harga belinya adalah ...", "o": ["Rp800.000", "Rp832.000", "Rp768.000", "Rp720.000", "Rp512.000"], "a": 0, "e": "Harga jual = 80% harga beli, maka harga beli = 640.000 : 0,8 = 800.000."},
+  {"q": "Barang dijual Rp1.125.000 dengan untung 25% dari harga beli. Harga beli barang tersebut adalah ...", "o": ["Rp1.406.250", "Rp1.000.000", "Rp875.000", "Rp843.750", "Rp900.000"], "a": 4, "e": "Harga jual = 125% harga beli, maka harga beli = 1.125.000 : 1,25 = 900.000."},
+  {"q": "Lima tahun lalu usia ayah empat kali usia anaknya. Sekarang jumlah usia keduanya 55 tahun. Usia anak sekarang adalah ...", "o": ["15 tahun", "12 tahun", "14 tahun", "10,5 tahun", "11 tahun"], "a": 2, "e": "Misal anak x, ayah 55 - x. 50 - x = 4(x - 5), 70 = 5x, x = 14. Ayah 41; lima tahun lalu 36 = 4 x 9."},
+  {"q": "Lanjutkan deret: 3, 7, 15, 31, 63, ...", "o": ["95", "130,5", "126", "127", "125"], "a": 3, "e": "Tiap suku = 2 x suku sebelumnya + 1, sehingga 2 x 63 + 1 = 127."},
+  {"q": "Lanjutkan deret: 2, 3, 5, 8, 12, 17, ...", "o": ["22", "23", "24", "25", "21,5"], "a": 1, "e": "Selisihnya 1, 2, 3, 4, 5, lalu 6, jadi 17 + 6 = 23."},
+  {"q": "Lanjutkan deret: 4, 9, 19, 39, ...", "o": ["78", "59", "79", "80,5", "77"], "a": 2, "e": "Tiap suku = 2 x suku sebelumnya + 1, sehingga 2 x 39 + 1 = 79."},
+  {"q": "Lanjutkan deret huruf: B, D, G, K, P, ...", "o": ["T", "S", "W", "U", "V"], "a": 4, "e": "Loncatan 2, 3, 4, 5, lalu 6. P (urutan ke-16) + 6 = V (urutan ke-22)."},
+  {"q": "Lanjutkan deret: 5, 10, 8, 16, 14, 28, ...", "o": ["26", "56", "24,5", "30", "42"], "a": 0, "e": "Pola bergantian: dikali 2 lalu dikurangi 2. Setelah 28 dikurangi 2 menjadi 26."},
+  {"q": "Lanjutkan deret huruf: A, Z, C, X, E, V, ...", "o": ["F", "W", "T", "G", "H"], "a": 3, "e": "Huruf posisi ganjil maju dua (A, C, E, G), huruf posisi genap mundur dua (Z, X, V, T). Berikutnya G."},
+  {"q": "Penjualan perusahaan pada kuartal 1 sampai 4 berturut-turut Rp120 juta, Rp150 juta, Rp90 juta, dan Rp180 juta. Rata-rata penjualan per kuartal adalah ...", "o": ["Rp540 juta", "Rp140 juta", "Rp135 juta", "Rp150,5 juta", "Rp130 juta"], "a": 2, "e": "Total 540 juta dibagi 4 kuartal = 135 juta."},
+  {"q": "Penjualan kuartal 3 sebesar Rp90 juta dan kuartal 4 sebesar Rp180 juta. Persentase kenaikan dari kuartal 3 ke kuartal 4 adalah ...", "o": ["180,5%", "100%", "50%", "90%", "200%"], "a": 1, "e": "Kenaikan 90 juta dari dasar 90 juta = 100%."},
+  {"q": "Penjualan keempat kuartal berturut-turut Rp120 juta, Rp150 juta, Rp90 juta, dan Rp180 juta. Kontribusi kuartal 2 terhadap total setahun adalah sekitar ...", "o": ["25%", "30%", "20,83%", "27,8%", "33,3%"], "a": 3, "e": "150 : 540 = 0,2778 atau sekitar 27,8%."},
+  {"q": "Divisi Keuangan memiliki 45 pegawai, Divisi SDM 30 pegawai, dan Divisi Operasi 75 pegawai. Persentase pegawai Divisi Operasi terhadap seluruh pegawai adalah ...", "o": ["50%", "40%", "60%", "37,5%", "45%"], "a": 0, "e": "Total 150; 75 : 150 = 50%."},
+  {"q": "Anggaran Rp800 juta dialokasikan: gaji 40%, sewa 25%, bahan baku 20%, lainnya 15%. Selisih dana gaji dan bahan baku adalah ...", "o": ["Rp120 juta", "Rp200,5 juta", "Rp80 juta", "Rp320 juta", "Rp160 juta"], "a": 4, "e": "Selisih persentase 40% - 20% = 20%; 20% x 800 juta = 160 juta."},
+  {"q": "Produksi sebuah pabrik Senin sampai Jumat berturut-turut 80, 95, 100, 85, dan 90 unit. Banyak hari dengan produksi di atas rata-rata adalah ...", "o": ["1 hari", "3 hari", "2 hari", "4 hari", "5 hari"], "a": 2, "e": "Rata-rata = 450 : 5 = 90. Hari di atas 90 hanya Selasa (95) dan Rabu (100), yaitu 2 hari."},
+  {"q": "Pendapatan perusahaan tahun 2022, 2023, dan 2024 berturut-turut Rp8 miliar, Rp10 miliar, dan Rp12 miliar. Pernyataan yang benar adalah ...", "o": ["pertumbuhan 2024 lebih kecil daripada pertumbuhan 2023", "pertumbuhan 2024 sama dengan pertumbuhan 2023", "pertumbuhan 2023 sebesar 20%", "pertumbuhan 2024 lebih besar daripada pertumbuhan 2023", "pendapatan 2024 dua kali pendapatan 2022"], "a": 0, "e": "Kenaikan nominal sama 2 miliar, tetapi 2023 tumbuh 2/8 = 25% dan 2024 tumbuh 2/10 = 20%."},
+  {"q": "Lima peserta tes mendapat nilai 70, 85, 90, 75, dan 80. Peserta lulus jika nilainya minimal sama dengan rata-rata. Banyak peserta yang lulus adalah ...", "o": ["5 orang", "3 orang", "2 orang", "1 orang", "4 orang"], "a": 1, "e": "Rata-rata = 400 : 5 = 80. Yang bernilai minimal 80 adalah 85, 90, dan 80, yaitu 3 orang."},
+  {"q": "Ongkos kirim: kilogram pertama Rp12.000, setiap kilogram berikutnya Rp5.000, dan berat pecahan dibulatkan ke atas. Ongkos kirim paket 7,5 kg adalah ...", "o": ["Rp49.500", "Rp52.000", "Rp42.000", "Rp47.000", "Rp37.500"], "a": 3, "e": "Dibulatkan 8 kg: 12.000 + 7 x 5.000 = 47.000."},
+  {"q": "Pangsa pasar produk X naik dari 18% menjadi 21%. Kenaikan relatif terhadap pangsa semula adalah sekitar ...", "o": ["14,3%", "18%", "3%", "21%", "16,7%"], "a": 4, "e": "Kenaikan 3 poin dari dasar 18: 3/18 = 16,7%."}
+ ]
+}

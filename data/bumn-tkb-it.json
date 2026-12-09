@@ -1,0 +1,80 @@
+{
+ "id": "bumn-tkb-it",
+ "title": "BUMN TKB: Teknologi Informasi (40 soal)",
+ "category": "bumn",
+ "desc": "Jaringan dasar, basis data dan SQL, keamanan informasi, algoritma dan logika, sistem operasi, rekayasa perangkat lunak, serta cloud dan transformasi digital.",
+ "minutes": 40,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Jaringan komputer",
+   0
+  ],
+  [
+   "Basis data dan SQL",
+   7
+  ],
+  [
+   "Keamanan informasi",
+   15
+  ],
+  [
+   "Algoritma dan logika",
+   21
+  ],
+  [
+   "Sistem operasi",
+   28
+  ],
+  [
+   "Rekayasa perangkat lunak",
+   32
+  ],
+  [
+   "Cloud dan transformasi digital",
+   36
+  ]
+ ],
+ "questions": [
+  {"q": "Dalam model OSI, lapisan yang bertanggung jawab atas pengiriman data antarproses menggunakan protokol seperti TCP dan UDP adalah lapisan ...", "o": ["jaringan", "tautan data", "sesi", "aplikasi", "transport"], "a": 4, "e": "TCP dan UDP merupakan protokol lapisan transport (lapisan 4)."},
+  {"q": "Fungsi utama DNS (Domain Name System) adalah ...", "o": ["menyaring paket berbahaya pada jaringan", "membagi bandwidth secara adil ke seluruh pengguna", "menerjemahkan nama domain menjadi alamat IP", "memberikan alamat IP otomatis kepada perangkat", "mengenkripsi lalu lintas data antarsitus web"], "a": 2, "e": "DNS memetakan nama yang mudah diingat, seperti nama situs, ke alamat IP yang dipakai komputer."},
+  {"q": "Sebuah jaringan memakai alamat 192.168.1.0/24. Jumlah alamat host yang dapat dipakai perangkat adalah ...", "o": ["254", "253", "65.534", "256", "255"], "a": 0, "e": "Prefiks /24 menyisakan 8 bit host: 2^8 = 256 alamat, dikurangi alamat jaringan dan broadcast = 254."},
+  {"q": "Protokol yang membagikan alamat IP kepada perangkat secara otomatis adalah ...", "o": ["ARP (address resolution)", "SMTP", "ICMP (ping)", "DHCP", "FTP"], "a": 3, "e": "DHCP (Dynamic Host Configuration Protocol) memberi alamat IP, gateway, dan DNS secara otomatis."},
+  {"q": "Perbedaan utama TCP dan UDP adalah ...", "o": ["TCP hanya untuk jaringan lokal, UDP hanya untuk internet", "TCP andal berorientasi koneksi, UDP tanpa koneksi", "TCP mengenkripsi data, UDP tidak mengirim data", "TCP bekerja di lapisan fisik, UDP di lapisan aplikasi", "TCP tanpa koneksi dan ringan, UDP berorientasi koneksi dan andal"], "a": 1, "e": "TCP menjamin urutan dan keandalan lewat koneksi; UDP mengirim tanpa jaminan sehingga lebih cepat dan ringan."},
+  {"q": "Perangkat yang bertugas menghubungkan dua jaringan berbeda dan meneruskan paket berdasarkan alamat IP adalah ...", "o": ["router", "modem kabel", "kartu jaringan", "repeater", "hub"], "a": 0, "e": "Router bekerja di lapisan jaringan untuk meneruskan paket antarjaringan."},
+  {"q": "Nomor port bawaan untuk lalu lintas HTTPS adalah ...", "o": ["25", "80", "443", "21", "3306"], "a": 2, "e": "HTTPS memakai port 443, HTTP port 80, FTP port 21, SMTP port 25."},
+  {"q": "Tabel pegawai berisi kolom id, nama, dan gaji. Perintah yang benar untuk menampilkan nama pegawai bergaji lebih dari 5.000.000 adalah ...", "o": ["SELECT gaji FROM pegawai WHERE nama > 5000000 ORDER BY id;", "GET nama OF pegawai WHERE gaji > 5000000 SORT id;", "SHOW nama FROM pegawai IF gaji > 5000000 LIMIT 1;", "SELECT * FROM nama WHERE gaji > 5000000 AND pegawai;", "SELECT nama FROM pegawai WHERE gaji > 5000000;"], "a": 4, "e": "Sintaks dasar: SELECT kolom FROM tabel WHERE kondisi."},
+  {"q": "Kolom yang nilainya unik dan tidak boleh kosong untuk mengidentifikasi setiap baris tabel disebut ...", "o": ["view", "composite index", "foreign key", "primary key", "trigger"], "a": 3, "e": "Primary key memastikan setiap baris dapat dibedakan secara unik."},
+  {"q": "Foreign key pada sebuah tabel berfungsi untuk ...", "o": ["mempercepat penghapusan seluruh isi tabel", "merujuk ke primary key tabel lain", "menggantikan primary key pada tabel yang sama", "mengenkripsi kolom yang berisi data pribadi", "menyimpan salinan cadangan tabel itu sendiri"], "a": 1, "e": "Foreign key membangun relasi dan menjaga integritas referensial antartabel."},
+  {"q": "Tabel penjualan berisi (Bandung, 60), (Bandung, 70), (Medan, 90), (Medan, 10), dan (Solo, 150). Perintah SELECT kota FROM penjualan GROUP BY kota HAVING SUM(jumlah) > 100 menampilkan ...", "o": ["Bandung dan Solo", "Bandung dan Medan", "Medan dan Solo", "Bandung, Medan, dan Solo", "Solo saja"], "a": 0, "e": "Total per kota: Bandung 130, Medan 100, Solo 150. Hanya yang lebih dari 100 ditampilkan, yaitu Bandung dan Solo."},
+  {"q": "Tabel staf berisi 4 baris, tiga di antaranya memiliki id_divisi yang cocok dengan tabel divisi dan satu tidak cocok. Berapa baris hasil staf INNER JOIN divisi pada id_divisi = id?", "o": ["12", "4", "7", "1", "3"], "a": 4, "e": "INNER JOIN hanya menampilkan baris yang memiliki pasangan di kedua tabel, yaitu 3 baris."},
+  {"q": "Bentuk normal pertama (1NF) mensyaratkan bahwa ...", "o": ["setiap tabel hanya memiliki dua kolom", "kolom hanya berisi nilai atomik tanpa kelompok berulang", "setiap tabel memiliki minimal satu foreign key", "setiap kolom non-kunci bergantung penuh pada seluruh primary key", "tidak ada kolom non-kunci yang bergantung pada kolom non-kunci lain"], "a": 1, "e": "1NF menuntut nilai yang tidak dapat dibagi lagi (atomik) pada setiap sel."},
+  {"q": "Properti ACID 'atomicity' pada transaksi basis data berarti ...", "o": ["transaksi selalu selesai dalam waktu satu detik", "data selalu tersimpan di satu server utama saja", "transaksi tidak terlihat oleh transaksi lain sebelum selesai", "transaksi berhasil seluruhnya atau batal seluruhnya", "data yang sudah disimpan tidak boleh dihapus lagi"], "a": 3, "e": "Atomicity menjamin tidak ada transaksi yang tersisa setengah jalan."},
+  {"q": "Perintah SQL yang menghapus sebuah tabel beserta strukturnya dari basis data adalah ...", "o": ["DELETE FROM", "REMOVE ROWS", "DROP TABLE", "CLEAR TABLE", "TRUNCATE ROW"], "a": 2, "e": "DROP TABLE menghapus tabel secara total; DELETE hanya menghapus baris tertentu."},
+  {"q": "Dalam segitiga CIA, upaya enkripsi data untuk mencegah dibaca pihak yang tidak berhak terutama melindungi aspek ...", "o": ["ketersediaan (availability)", "keaslian (authenticity)", "integritas (integrity)", "kerahasiaan (confidentiality)", "anti-penyangkalan (non-repudiation)"], "a": 3, "e": "Enkripsi menjaga agar informasi hanya dapat dibaca oleh pihak yang berwenang."},
+  {"q": "Pegawai menerima surel yang mengaku dari bagian TI dan meminta kata sandi melalui tautan. Serangan ini disebut ...", "o": ["phishing", "buffer overflow", "denial of service", "spoofing port", "brute force"], "a": 0, "e": "Phishing menipu korban agar menyerahkan data sensitif melalui pesan yang tampak sah."},
+  {"q": "Cara yang tepat menyimpan kata sandi pengguna di basis data adalah ...", "o": ["menyimpan dalam bentuk enkripsi dengan satu kunci umum", "menyimpan di cookie peramban pengguna", "menyimpan teks asli agar mudah dipulihkan", "menyimpan di berkas teks pada server web", "menyimpan hasil hash dengan salt"], "a": 4, "e": "Hash satu arah dengan salt mempersulit pemulihan kata sandi bila basis data bocor."},
+  {"q": "Autentikasi multifaktor yang benar-benar memperkuat keamanan memakai ...", "o": ["kata sandi yang diganti setiap hari", "dua pertanyaan keamanan yang dijawab sekaligus", "kombinasi faktor berbeda jenis, misalnya sandi dan OTP", "satu kata sandi yang sangat panjang", "dua kata sandi yang berbeda dari akun yang sama"], "a": 2, "e": "Faktor berbeda jenis (yang diketahui, dimiliki, atau melekat) menyulitkan penyerang yang hanya memperoleh satu faktor."},
+  {"q": "Pencegahan paling efektif terhadap serangan SQL injection pada aplikasi web adalah ...", "o": ["memakai warna berbeda pada formulir login situs", "memakai kueri berparameter dan validasi masukan", "menyembunyikan nama tabel pada setiap pesan galat", "membatasi panjang kata sandi setiap pengguna", "mematikan seluruh fitur pencarian pada situs"], "a": 1, "e": "Kueri berparameter memisahkan data dari perintah SQL sehingga masukan tidak dieksekusi sebagai kode."},
+  {"q": "Prinsip least privilege berarti ...", "o": ["semua pengguna diberi hak akses administrator", "hak akses dicabut setiap akhir pekan", "pengguna hanya diberi akses minimum untuk tugasnya", "hak akses diberikan berdasarkan lamanya bekerja", "pengguna memilih sendiri hak akses yang diinginkan"], "a": 2, "e": "Membatasi hak akses mengurangi dampak kesalahan atau akun yang diretas."},
+  {"q": "Bilangan biner 101101 bila diubah ke bilangan desimal bernilai ...", "o": ["180", "45", "47", "43", "41"], "a": 1, "e": "32 + 0 + 8 + 4 + 0 + 1 = 45."},
+  {"q": "Perhatikan algoritma: s = 0; untuk i dari 1 sampai 5, jika i ganjil maka s = s + i. Nilai s di akhir adalah ...", "o": ["9", "6", "15", "3", "5"], "a": 0, "e": "Bilangan ganjil dari 1 sampai 5 adalah 1, 3, 5 dan jumlahnya 9."},
+  {"q": "Pencarian biner (binary search) pada larik terurut berisi n elemen memiliki kompleksitas waktu ...", "o": ["O(1)", "O(n log n)", "O(n)", "O(log n)", "O(n kuadrat)"], "a": 3, "e": "Setiap langkah membuang separuh data sehingga langkahnya sebanding dengan log n."},
+  {"q": "Jika A bernilai benar dan B bernilai salah, hasil ekspresi (A AND NOT B) OR B adalah ...", "o": ["selalu berulang", "tidak terdefinisi", "bergantung nilai C", "salah", "benar"], "a": 4, "e": "NOT B = benar; A AND benar = benar; benar OR B = benar."},
+  {"q": "Fungsi rekursif f(n) = n + f(n - 1) dengan f(0) = 0. Nilai f(4) adalah ...", "o": ["100", "24", "10", "4", "9"], "a": 2, "e": "f(4) = 4 + 3 + 2 + 1 + 0 = 10."},
+  {"q": "Struktur data yang elemen terakhir masuknya menjadi elemen pertama keluar (LIFO), misalnya untuk fitur undo, adalah ...", "o": ["queue", "array terurut", "tabel hash", "stack", "pohon biner"], "a": 3, "e": "Stack bekerja dengan prinsip last in first out."},
+  {"q": "Larik [5, 1, 4, 2] diurutkan naik dengan bubble sort. Isi larik setelah satu putaran penuh adalah ...", "o": ["[2, 1, 4, 5] karena dua pasang tertukar", "[1, 4, 2, 5]", "[5, 1, 4, 2] karena belum ada yang tertukar", "[1, 5, 4, 2] karena hanya sepasang yang tertukar", "[1, 2, 4, 5] karena sudah terurut penuh"], "a": 1, "e": "Satu putaran membandingkan pasangan bersebelahan: 5 dan 1 tukar, 5 dan 4 tukar, 5 dan 2 tukar, hasilnya [1, 4, 2, 5]."},
+  {"q": "Tugas utama kernel pada sistem operasi adalah ...", "o": ["mengelola proses, memori, dan perangkat", "merancang tampilan antarmuka aplikasi", "memeriksa ejaan pada dokumen teks", "menyimpan seluruh berkas pengguna di awan", "menyediakan layanan surel bagi pengguna"], "a": 0, "e": "Kernel adalah inti sistem operasi yang mengatur sumber daya perangkat keras bagi proses."},
+  {"q": "Kondisi ketika dua proses saling menunggu sumber daya yang dipegang proses lain sehingga tidak ada yang berjalan disebut ...", "o": ["starvation", "thrashing", "spooling", "multitasking", "deadlock"], "a": 4, "e": "Deadlock terjadi karena menunggu melingkar sehingga tidak ada proses yang dapat maju."},
+  {"q": "Memori virtual memungkinkan sistem operasi ...", "o": ["menambah kapasitas RAM secara fisik", "mempercepat prosesor dengan mengubah frekuensi", "menyimpan data tanpa memerlukan disk", "memakai ruang disk sebagai perluasan RAM", "mengenkripsi seluruh isi memori"], "a": 3, "e": "Memori virtual memindahkan sebagian data antara RAM dan disk sehingga program dapat memakai ruang lebih besar."},
+  {"q": "Pada penjadwalan Round Robin, setiap proses ...", "o": ["mendapat jatah waktu tetap bergiliran", "dijalankan menurut prioritas tertinggi saja", "dijalankan menurut waktu eksekusi terpendek", "dijalankan sampai selesai sebelum proses lain", "dijalankan secara acak tanpa batas waktu"], "a": 0, "e": "Round Robin membagi waktu prosesor secara adil lewat time quantum yang sama."},
+  {"q": "Dibandingkan model waterfall, metode agile lebih menekankan ...", "o": ["perubahan kebutuhan yang dilarang selama proyek", "pengujian hanya di akhir proyek", "pengembangan iteratif dengan umpan balik rutin", "tahapan berurutan tanpa kembali ke tahap sebelumnya", "penyelesaian seluruh dokumentasi sebelum pemrograman"], "a": 2, "e": "Agile mengirimkan hasil kecil secara berkala dan menyesuaikan dengan masukan pengguna."},
+  {"q": "Pengujian black-box dilakukan dengan cara ...", "o": ["menguji hanya tampilan warna antarmuka", "menguji masukan dan keluaran tanpa melihat kode", "menunggu pengguna melaporkan kesalahan", "menelusuri setiap baris kode sumber program", "menguji perangkat keras tempat program berjalan"], "a": 1, "e": "Black-box fokus pada perilaku yang terlihat dari luar, bukan struktur internal kode."},
+  {"q": "Manfaat utama sistem kontrol versi seperti Git bagi tim pengembang adalah ...", "o": ["mengubah bahasa pemrograman proyek", "membuat program berjalan lebih cepat", "menggantikan kebutuhan pengujian program", "menghapus kesalahan kode secara otomatis", "menyimpan riwayat perubahan dan memudahkan kolaborasi"], "a": 4, "e": "Kontrol versi mencatat setiap perubahan, memungkinkan kembali ke versi lama, dan menggabungkan kerja banyak orang."},
+  {"q": "Pernyataan 'halaman utama aplikasi harus tampil kurang dari dua detik' termasuk kebutuhan ...", "o": ["pengguna akhir saja", "non-fungsional", "pemasok eksternal", "fungsional murni", "domain bisnis tertentu"], "a": 1, "e": "Kebutuhan non-fungsional menyatakan mutu seperti kinerja, keamanan, dan ketersediaan."},
+  {"q": "Model layanan cloud yang menyediakan server virtual, penyimpanan, dan jaringan untuk dikelola sendiri oleh pelanggan adalah ...", "o": ["PaaS", "DaaS", "SaaS", "IaaS", "BPaaS"], "a": 3, "e": "Infrastructure as a Service menyediakan infrastruktur dasar; SaaS menyediakan aplikasi jadi."},
+  {"q": "Elastisitas pada komputasi awan berarti ...", "o": ["biaya layanan tidak pernah berubah", "data otomatis tersalin ke semua negara", "sumber daya naik-turun sesuai kebutuhan", "kapasitas server selalu tetap sepanjang tahun", "pengguna harus membeli perangkat keras sendiri"], "a": 2, "e": "Sumber daya cloud menyesuaikan beban kerja, naik saat ramai dan turun saat sepi."},
+  {"q": "Transformasi digital yang berhasil umumnya tidak hanya soal membeli teknologi, tetapi juga ...", "o": ["mengubah proses, budaya, dan keterampilan pegawai", "menghentikan seluruh layanan nonaplikasi", "memindahkan kantor ke gedung yang lebih baru", "mengganti seluruh pegawai dengan perangkat lunak", "menambah jumlah laporan manual"], "a": 0, "e": "Teknologi baru baru memberi nilai jika disertai perubahan proses, budaya, dan kompetensi."},
+  {"q": "API (Application Programming Interface) berfungsi untuk ...", "o": ["mengubah kode sumber menjadi program yang dapat dijalankan", "menggambar antarmuka aplikasi bagi pengguna akhir", "mengamankan jaringan dari serangan luar", "menyimpan data aplikasi secara permanen di disk", "memungkinkan aplikasi meminta data dari aplikasi lain"], "a": 4, "e": "API mendefinisikan cara aplikasi berkomunikasi dan bertukar data secara terstruktur."}
+ ]
+}

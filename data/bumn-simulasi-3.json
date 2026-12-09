@@ -1,0 +1,31 @@
+{
+ "id": "bumn-simulasi-3",
+ "title": "Simulasi BUMN paket 3: TKD lengkap (195 soal)",
+ "category": "bumn",
+ "desc": "Verbal 40, numerik 40, wawasan kebangsaan 35, AKHLAK studi kasus 40, dan Bahasa Inggris 40 dalam satu paket berurutan.",
+ "minutes": 175,
+ "source": "AIFesta LearnHub",
+ "combine": [
+  {
+   "bank": "bumn-tkd-verbal",
+   "sec": "TKD Verbal"
+  },
+  {
+   "bank": "bumn-tkd-numerik",
+   "sec": "TKD Numerik"
+  },
+  {
+   "bank": "bumn-wawasan-kebangsaan",
+   "sec": "Wawasan Kebangsaan"
+  },
+  {
+   "bank": "bumn-akhlak-situasi",
+   "sec": "AKHLAK"
+  },
+  {
+   "bank": "bumn-inggris-2",
+   "sec": "Bahasa Inggris"
+  }
+ ],
+ "questions": []
+}
