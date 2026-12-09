@@ -396,7 +396,7 @@
    "hati": [
     "Lowongan di portal pemerintah pun tidak memungut biaya; laporkan bila diminta uang",
     "Ragu soal sebuah lowongan? Tanya lewat kontak resmi Kemnaker di bagian bawah situs",
-    "Situs ini tidak menyediakan API publik, jadi lowongannya hanya bisa dibuka lewat situsnya (bukan ditarik otomatis ke LearnHub)"
+    "Situs ini tidak menyediakan API publik; halaman Lowongan terbaru di LearnHub hanya menampilkan judul dan tautan, detail dan lamaran tetap di Karirhub"
    ],
    "diperiksa": "2026-12"
   },
