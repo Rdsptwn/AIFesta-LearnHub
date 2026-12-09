@@ -874,6 +874,39 @@
    "hati": [
     "Telkom tidak memungut biaya rekrutmen; abaikan yang meminta transfer"
    ]
+  },
+  {
+   "id": "dealls",
+   "nama": "Dealls",
+   "wilayah": "Dalam negeri",
+   "jenis": "Portal pihak ketiga",
+   "oleh": "Dealls",
+   "ringkas": "Portal lowongan Indonesia dengan filter level, tipe kerja, lokasi, gaji, dan kategori; ada aplikasi Android dan iOS, mentoring gratis, dan pengecek CV.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://www.dealls.com"
+    }
+   ],
+   "syarat": [
+    "Akun pencari kerja",
+    "CV atau profil yang terisi"
+   ],
+   "langkah": [
+    "Buka dealls.com atau aplikasinya dan buat akun",
+    "Lengkapi profil dan unggah CV",
+    "Cari lowongan lewat filter level, tipe kerja, lokasi, gaji, atau kategori",
+    "Buka detail lowongan lalu ikuti tombol lamar",
+    "Pantau status di menu Tersimpan dan Terdaftar"
+   ],
+   "tips": [
+    "Pakai fitur pengecek CV sebelum melamar",
+    "Simpan lowongan yang menarik di Tersimpan lalu lamar setelah profil siap"
+   ],
+   "hati": [
+    "Lowongan resmi tidak memungut biaya; jangan transfer uang ke perekrut manapun"
+   ],
+   "diperiksa": "2026-12"
   }
  ]
 }
