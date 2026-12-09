@@ -365,11 +365,15 @@
    "wilayah": "Dalam negeri",
    "jenis": "Pemerintah",
    "oleh": "Kementerian Ketenagakerjaan",
-   "ringkas": "Portal lowongan resmi pemerintah dengan akun pencari kerja dan aplikasi SIAPkerja.",
+   "ringkas": "Portal lowongan resmi pemerintah: daftar lowongan terbuka dilihat tanpa login, ada filter JKP, plus link lowongan luar negeri terverifikasi.",
    "web": [
     {
      "label": "Situs resmi",
      "url": "https://karirhub.kemnaker.go.id"
+    },
+    {
+     "label": "Daftar lowongan dalam negeri",
+     "url": "https://karirhub.kemnaker.go.id/lowongan-dalam-negeri/lowongan"
     }
    ],
    "syarat": [
@@ -384,12 +388,15 @@
     "Pantau tanggapan; tahap seleksi tiap perusahaan berbeda, bisa psikotes, wawancara, dan asesmen"
    ],
    "tips": [
+    "Pakai filter Bidang Pekerjaan, Pendidikan, dan lokasi untuk menyempit",
+    "Ada filter Lowongan Kerja JKP buat yang kena PHK",
     "Gunakan data sesuai KTP agar verifikasi lancar",
-    "Pasang aplikasi SIAPkerja bila ingin notifikasi di ponsel",
-    "Lengkapi profil agar cocok dengan rekomendasi lowongan"
+    "Pasang aplikasi SIAPkerja bila ingin notifikasi di ponsel"
    ],
    "hati": [
-    "Lowongan di portal pemerintah pun tetap tidak memungut biaya; laporkan bila diminta uang"
+    "Lowongan di portal pemerintah pun tidak memungut biaya; laporkan bila diminta uang",
+    "Ragu soal sebuah lowongan? Tanya lewat kontak resmi Kemnaker di bagian bawah situs",
+    "Situs ini tidak menyediakan API publik, jadi lowongannya hanya bisa dibuka lewat situsnya (bukan ditarik otomatis ke LearnHub)"
    ],
    "diperiksa": "2026-12"
   },
@@ -466,14 +473,10 @@
    "wilayah": "Dalam negeri",
    "jenis": "Situs karir perusahaan",
    "oleh": "Bank Negara Indonesia",
-   "ringkas": "Situs rekrutmen resmi BNI dengan akun pelamar dan lowongan fresh graduate dan profesional.",
+   "ringkas": "Rekrutmen BNI dibuka lewat portal recruitment.bni.co.id; halaman utama bni.co.id punya tautan Berkarier di BNI.",
    "web": [
     {
-     "label": "Halaman karir",
-     "url": "https://www.bni.co.id/id-id/perusahaan/karir"
-    },
-    {
-     "label": "Portal rekrutmen",
+     "label": "Berkarier di BNI (portal rekrutmen)",
      "url": "https://recruitment.bni.co.id/"
     }
    ],
@@ -482,18 +485,19 @@
     "Dokumen identitas dan akademik"
    ],
    "langkah": [
-    "Buka halaman karir BNI dan pilih menu Berkarier di BNI",
-    "Masuk ke portal rekrutmen BNI dan buat akun pelamar",
-    "Isi data diri dan unggah dokumen",
-    "Lamar posisi yang sesuai dan pantau status",
-    "Ikuti seleksi yang diumumkan, biasanya tes online dan wawancara"
+    "Buka bni.co.id dan klik Berkarier di BNI, atau langsung ke recruitment.bni.co.id",
+    "Pilih program atau posisi yang sedang dibuka",
+    "Ikuti petunjuk lamaran di halaman lowongan; portal bisa memakai akun pihak ketiga",
+    "Siapkan CV dan dokumen",
+    "Ikuti seleksi yang diumumkan"
    ],
    "tips": [
     "Cek kecocokan jurusan dan IPK sebelum melamar",
     "Siapkan CV satu halaman"
    ],
    "hati": [
-    "Informasi resmi hanya lewat situs dan kontak BNI; kontak resmi di situs: BNI Call 1500046"
+    "Hanya percaya pengumuman di situs resmi BNI; BNI tidak memungut biaya rekrutmen",
+    "Alamat portal pernah berubah-ubah; selalu masuk lewat tautan di bni.co.id"
    ],
    "diperiksa": "2026-12"
   },
@@ -506,7 +510,11 @@
    "ringkas": "Situs karir kelompok usaha pangan dengan banyak posisi pabrik, penjualan, dan kantor pusat.",
    "web": [
     {
-     "label": "Situs perusahaan",
+     "label": "Situs karir",
+     "url": "https://career.indofood.com"
+    },
+    {
+     "label": "Profil di situs perusahaan",
      "url": "https://www.indofood.com/career"
     }
    ],
@@ -515,18 +523,20 @@
     "Dokumen identitas dan ijazah"
    ],
    "langkah": [
-    "Buka halaman perusahaan di situs resmi lalu ikuti tautan Career With Us",
-    "Pilih lowongan dan baca syarat",
-    "Buat akun atau isi formulir lamaran di portal karir",
-    "Unggah CV dan dokumen",
-    "Ikuti seleksi yang diumumkan: biasanya tes tertulis, wawancara, dan tes kesehatan; pabrik sering menambah tes praktik"
+    "Buka career.indofood.com lalu pilih Browse All Jobs",
+    "Pilih lowongan dan baca syaratnya",
+    "Masuk lewat Login (buat akun dulu kalau belum punya) lalu klik Apply Now",
+    "Unggah CV dan dokumen sesuai petunjuk",
+    "Ikuti seleksi yang diumumkan; tahapan tiap posisi berbeda"
    ],
    "tips": [
     "Cek lokasi penempatan pada lowongan",
-    "Siapkan jawaban tentang kesediaan penempatan dan shift"
+    "Siapkan jawaban tentang kesediaan penempatan dan shift",
+    "Situs punya halaman FAQ dan info job fair, baca sebelum melamar"
    ],
    "hati": [
-    "Indofood tidak memungut biaya; hindari lowongan yang meminta transfer"
+    "Indofood tidak memungut biaya; hindari lowongan yang meminta transfer",
+    "Ada formulir lapor penipuan rekrutmen di situs karirnya; pakai kalau menemukan yang mencurigakan"
    ],
    "diperiksa": "2026-12"
   },
@@ -793,6 +803,77 @@
     "Microsoft tidak memungut biaya apa pun"
    ],
    "diperiksa": "2026-12"
+  },
+  {
+   "wilayah": "Dalam negeri",
+   "jenis": "Situs karir perusahaan",
+   "diperiksa": "2026-12",
+   "id": "pertamina-karir",
+   "nama": "Pertamina Recruitment",
+   "oleh": "PT Pertamina (Persero)",
+   "ringkas": "Portal rekrutmen resmi Pertamina dengan akun pelamar (Daftar dan Masuk).",
+   "web": [
+    {
+     "label": "Portal rekrutmen",
+     "url": "https://recruitment.pertamina.com"
+    },
+    {
+     "label": "Halaman karir perusahaan",
+     "url": "https://www.pertamina.com/id/karir"
+    }
+   ],
+   "syarat": [
+    "Syarat tiap posisi tertera di lowongan",
+    "Dokumen identitas dan ijazah"
+   ],
+   "langkah": [
+    "Buka recruitment.pertamina.com",
+    "Klik Daftar dan buat akun pelamar, atau Masuk bila sudah punya",
+    "Lengkapi profil dan pilih lowongan yang sesuai",
+    "Ikuti seleksi yang diumumkan; BUMN umumnya memakai tes online, wawancara, dan tes kesehatan"
+   ],
+   "tips": [
+    "Latih soal tes BUMN (verbal, numerik, logika) di LearnHub",
+    "Pantau lowongan di portal resminya saja"
+   ],
+   "hati": [
+    "Pertamina tidak memungut biaya rekrutmen; waspadai akun palsu yang menjanjikan lolos"
+   ]
+  },
+  {
+   "wilayah": "Dalam negeri",
+   "jenis": "Situs karir perusahaan",
+   "diperiksa": "2026-12",
+   "id": "telkom-karir",
+   "nama": "Telkom Indonesia Career",
+   "oleh": "PT Telkom Indonesia (Persero) Tbk",
+   "ringkas": "Halaman karir Telkom yang mengarah ke careers.telkom.co.id untuk mencari lowongan.",
+   "web": [
+    {
+     "label": "Halaman karir",
+     "url": "https://www.telkom.co.id/sites/karir/id_ID"
+    },
+    {
+     "label": "Cari lowongan",
+     "url": "https://careers.telkom.co.id"
+    }
+   ],
+   "syarat": [
+    "Syarat tiap posisi tertera di lowongan",
+    "Dokumen identitas dan ijazah"
+   ],
+   "langkah": [
+    "Buka halaman karir Telkom lalu klik Cari Kesempatan Berkarir",
+    "Di careers.telkom.co.id pilih lowongan dan baca syaratnya",
+    "Ikuti petunjuk lamaran di portal",
+    "Ikuti seleksi yang diumumkan; BUMN umumnya memakai tes online, wawancara, dan tes kesehatan"
+   ],
+   "tips": [
+    "Nilai AKHLAK ditonjolkan di halaman karirnya; pelajari lewat soal AKHLAK di LearnHub"
+   ],
+   "hati": [
+    "Telkom tidak memungut biaya rekrutmen; abaikan yang meminta transfer"
+   ]
   }
  ]
 }
