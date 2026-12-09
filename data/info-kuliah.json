@@ -1,0 +1,571 @@
+{
+ "judul": "Kuliah di dalam dan luar negeri: jalur masuk dan beasiswa",
+ "intro": "Rangkuman jalur masuk kuliah di Indonesia, beasiswa pemerintah dan lembaga resmi, serta jalur kuliah ke luar negeri. Semua tautan mengarah ke situs penyelenggara. Jadwal, kuota, dan besaran bantuan sering berubah, jadi selalu cek halaman resminya sebelum mendaftar.",
+ "umum": {
+  "tips": [
+   "Esai motivasi: jawab tiga hal secara konkret, yaitu apa yang pernah kamu kerjakan, mengapa prodi dan kampus itu cocok, dan apa rencanamu setelah lulus. Pakai contoh kejadian nyata (proyek, organisasi, pekerjaan), bukan kalimat umum seperti ingin membanggakan bangsa. Patuhi batas kata dan minta dua orang membaca sebelum diunggah.",
+   "Surat rekomendasi: minta kepada orang yang mengenal kerjamu secara langsung (guru, dosen, atasan), bukan yang jabatannya paling tinggi. Beri mereka CV, draf esai, dan daftar pencapaian yang ingin disorot, minimal 4 sampai 6 minggu sebelum tenggat.",
+   "Jadwal 12 bulan: bulan 1-2 pilih negara, jalur, dan 3 sampai 5 program sasaran, lalu catat syarat tiap program. Bulan 3-5 ikut tes bahasa (target skor di atas batas minimum) dan urus legalisasi ijazah dan transkrip. Bulan 6-8 tulis esai, minta rekomendasi, dan hubungi calon pembimbing bila diminta. Bulan 9-10 kirim aplikasi dan siapkan wawancara. Bulan 11-12 urus visa, dana, dan tempat tinggal.",
+   "Menghitung biaya hidup: ambil angka dari situs kampus atau situs imigrasi negara tujuan (banyak kampus memuat perkiraan biaya bulanan), jumlahkan sewa, makan, transport, asuransi kesehatan, dan buku. Tambahkan biaya awal sekali bayar (visa, tiket, deposit sewa) dan cadangan sekitar 10 sampai 15 persen. Bandingkan dengan besaran beasiswa di situs resmi, bukan dengan angka dari cerita orang.",
+   "Satu dokumen, satu folder: simpan pindaian paspor, ijazah, transkrip, sertifikat tes, dan surat rekomendasi dalam satu folder daring dengan nama berkas yang rapi. Banyak pendaftaran gagal karena berkas terlambat atau salah ukuran, bukan karena kualitas pelamar."
+  ],
+  "hati": [
+   "Tidak ada agen yang bisa menjamin beasiswa. Seleksi beasiswa pemerintah dilakukan penyelenggaranya langsung dan pendaftarannya gratis. Siapa pun yang meminta uang untuk memastikan lolos adalah penipu.",
+   "Waspadai biaya tidak resmi: bayar hanya lewat kanal pembayaran yang tertulis di situs resmi kampus atau penyelenggara, atas nama lembaga, bukan rekening pribadi.",
+   "Periksa kampus sebelum daftar atau membayar. Di Indonesia cek status akreditasi di situs BAN-PT dan terdaftar di PDDikti. Di luar negeri cek apakah kampus diakui otoritas pendidikan negara itu. Kampus tanpa akreditasi bisa membuat ijazah tidak diakui.",
+   "Hati-hati situs tiruan dan tautan dari media sosial atau pesan pribadi. Ketik alamat situs resmi sendiri dan cek bahwa domainnya milik pemerintah, universitas, atau lembaga penyelenggara.",
+   "Jangan membagikan kata sandi akun pendaftaran atau kode OTP kepada siapa pun, termasuk orang yang mengaku membantu mengisi formulir."
+  ]
+ },
+ "item": [
+  {
+   "id": "snpmb-snbp",
+   "nama": "SNBP (Seleksi Nasional Berdasarkan Prestasi)",
+   "wilayah": "Dalam negeri",
+   "jenis": "Jalur pemerintah",
+   "oleh": "Panitia SNPMB (Kemdiktisaintek)",
+   "ringkas": "Jalur masuk PTN tanpa tes, dinilai dari prestasi akademik di sekolah, yang pendaftarannya lewat sekolah dan portal SNPMB.",
+   "web": [
+    {"label": "Situs resmi SNPMB", "url": "https://snpmb.id"}
+   ],
+   "syarat": [
+    "Siswa kelas akhir dari sekolah yang terdaftar sebagai peserta SNBP dan memenuhi kriteria sekolah serta peserta yang ditetapkan panitia tiap tahun.",
+    "Data siswa di sistem sekolah (NISN, nilai rapor) sudah diisi dan diverifikasi sekolah."
+   ],
+   "langkah": [
+    "Baca informasi umum SNBP di snpmb.id dan catat jadwal tahun berjalan.",
+    "Pastikan sekolah sudah mengisi dan memverifikasi data rapor lewat sistem yang dipakai panitia (PDSS atau yang menggantikannya).",
+    "Cek status kelayakan siswa melalui akun yang dikelola sekolah atau portal peserta.",
+    "Buat akun peserta di portal SNPMB, lalu pilih program studi dan PTN sesuai aturan jumlah pilihan tahun itu.",
+    "Kirim pilihan sebelum tenggat, cetak bukti pendaftaran, lalu pantau pengumuman di portal.",
+    "Jika lolos, lakukan registrasi ulang di PTN sesuai jadwal dan petunjuknya."
+   ],
+   "tips": [
+    "Pilih prodi dengan membandingkan nilai rapor mata pelajaran yang relevan dengan prodi itu; banyak prodi menilai mapel tertentu.",
+    "Pilihan tidak bisa diubah setelah dikunci, jadi cek daya tampung dan keketatan tahun sebelumnya di situs PTN tujuan.",
+    "Jika membutuhkan KIP Kuliah, daftar akun KIP Kuliah lebih dulu dan samakan NISN dengan yang dipakai di SNPMB."
+   ],
+   "hati": [
+    "Tidak ada calo yang bisa mengubah hasil SNBP. Tawaran lolos dengan bayaran adalah penipuan.",
+    "Pendaftaran SNBP tidak dipungut biaya lewat pihak ketiga; abaikan permintaan transfer dari orang yang mengaku panitia."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "snpmb-snbt-utbk",
+   "nama": "SNBT dan UTBK (Seleksi Nasional Berdasarkan Tes)",
+   "wilayah": "Dalam negeri",
+   "jenis": "Jalur pemerintah",
+   "oleh": "Panitia SNPMB (Kemdiktisaintek)",
+   "ringkas": "Jalur masuk PTN berdasarkan hasil UTBK, terbuka untuk lulusan SMA/sederajat, dengan pendaftaran dan pemilihan lokasi tes lewat portal SNPMB.",
+   "web": [
+    {"label": "Situs resmi SNPMB", "url": "https://snpmb.id"}
+   ],
+   "syarat": [
+    "Lulusan SMA/SMK/MA atau sederajat (termasuk lulusan tahun-tahun sebelumnya, sesuai aturan tahun berjalan).",
+    "Memiliki NISN dan data kependudukan yang valid."
+   ],
+   "langkah": [
+    "Baca informasi umum UTBK SNBT dan kerangka acuan UTBK di snpmb.id.",
+    "Buat akun peserta di portal SNPMB dan lengkapi data diri sesuai dokumen.",
+    "Pilih pusat UTBK atau kota tes sesuai opsi yang tersedia, lalu bayar jika ada biaya yang tercantum di situs resmi.",
+    "Pilih program studi dan PTN setelah mengetahui hasil tes, sesuai jadwal yang diumumkan panitia.",
+    "Ikuti UTBK di jadwal dan lokasi yang tertera di kartu peserta, dengan identitas asli.",
+    "Pantau pengumuman hasil seleksi di portal dan lakukan registrasi ulang jika diterima."
+   ],
+   "tips": [
+    "Latihan dengan kerangka acuan resmi UTBK supaya tahu bentuk soal dan materi yang diujikan, bukan hanya mengandalkan buku kumpulan soal.",
+    "Pilih prodi dengan strategi: satu pilihan ambisius, satu realistis, satu aman, berdasarkan skor dan keketatan tahun sebelumnya di situs PTN.",
+    "Siapkan perangkat tes dan datang lebih awal ke lokasi; tata tertib bawaan barang di UTBK ketat."
+   ],
+   "hati": [
+    "Joki UTBK dan jasa jawaban bocoran adalah kecurangan yang berujung pembatalan kelulusan dan penipuan uang.",
+    "Pendaftaran hanya lewat portal resmi SNPMB; jangan memakai situs yang meminta biaya tambahan dengan janji lolos."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "sscasn-sekolah-kedinasan",
+   "nama": "Sekolah kedinasan lewat SSCASN",
+   "wilayah": "Dalam negeri",
+   "jenis": "Jalur pemerintah",
+   "oleh": "Badan Kepegawaian Negara (BKN)",
+   "ringkas": "Portal resmi seleksi CASN, dipakai juga untuk pendaftaran sebagian sekolah kedinasan. Formasi dan jadwal berbeda tiap tahun.",
+   "web": [
+    {"label": "Portal SSCASN", "url": "https://sscasn.bkn.go.id"}
+   ],
+   "syarat": [
+    "Warga negara Indonesia yang memenuhi persyaratan umum dan khusus sekolah kedinasan yang dituju, sebagaimana tertulis di pengumuman resmi tahun itu.",
+    "Dokumen identitas dan ijazah atau surat keterangan lulus yang sesuai."
+   ],
+   "langkah": [
+    "Baca pengumuman formasi dan buku petunjuk di portal SSCASN serta situs kementerian atau lembaga yang menaungi sekolah kedinasan itu.",
+    "Buat akun di SSCASN lewat menu Buat Akun dan lengkapi data diri.",
+    "Pilih instansi dan formasi yang sesuai, unggah dokumen yang diminta, lalu kirim lamaran sebelum penutupan.",
+    "Cek status administrasi, lalu ikuti tes sesuai jadwal dari instansi (umumnya tes kompetensi dasar dan tahapan lain yang ditetapkan).",
+    "Pantau pengumuman hasil di portal dan situs instansi."
+   ],
+   "tips": [
+    "Cek apakah sekolah kedinasan incaranmu memakai portal sendiri atau SSCASN pada tahun itu; ini tertulis di pengumuman instansi.",
+    "Siapkan berkas pindaian dengan nama berkas rapi sebelum portal dibuka karena unggahan sering ramai di hari terakhir.",
+    "Pelajari aturan ikatan dinas dan penempatan sebelum mendaftar, karena lulusan biasanya terikat kewajiban bekerja."
+   ],
+   "hati": [
+    "Seleksi CASN dan sekolah kedinasan tidak dipungut biaya oleh calo. Janji lolos dengan uang adalah penipuan.",
+    "Abaikan situs atau grup yang meminta login akun SSCASN-mu."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "kip-kuliah",
+   "nama": "KIP Kuliah",
+   "wilayah": "Dalam negeri",
+   "jenis": "Bantuan biaya kuliah",
+   "oleh": "Kemdiktisaintek",
+   "ringkas": "Bantuan biaya pendidikan pemerintah untuk lulusan SMA/sederajat berprestasi dengan keterbatasan ekonomi. Dibuka lewat akun di portal KIP Kuliah.",
+   "web": [
+    {"label": "Portal KIP Kuliah", "url": "https://kip-kuliah.kemdiktisaintek.go.id"}
+   ],
+   "syarat": [
+    "Lulusan SMA/sederajat berpotensi akademik baik dengan keterbatasan ekonomi; kelayakan merujuk ke data kesejahteraan nasional (DTSEN).",
+    "Data NISN, NPSN, dan NIK valid dan sesuai Dapodik, serta memiliki email aktif."
+   ],
+   "langkah": [
+    "Buat akun siswa di portal KIP Kuliah memakai NISN, NPSN, dan NIK.",
+    "Jika data tidak terbaca, minta operator Dapodik atau EMIS sekolah memperbaikinya lewat sistem verval resmi, lalu coba lagi.",
+    "Lengkapi berkas yang diminta di akun.",
+    "Pilih jalur seleksi yang kamu ikuti (SNBP, UTBK-SNBT, mandiri PTN, atau mandiri PTS) di menu Seleksi.",
+    "Untuk SNBP, pastikan NISN sama dengan yang dipakai di SNPMB dan jangan membatalkan sinkronisasi yang sudah berhasil.",
+    "Pantau status dan ikuti petunjuk verifikasi dari perguruan tinggi tujuan jika diterima."
+   ],
+   "tips": [
+    "Urus perbaikan data di sekolah jauh sebelum pendaftaran; data NISN/NIK yang tidak cocok adalah penyebab terbanyak gagal masuk sistem.",
+    "Cek jadwal terbaru di portal; periode pendaftaran akun biasanya lebih panjang dari periode seleksi masuk kampus.",
+    "Simpan dokumen pendukung kondisi ekonomi (misalnya kartu bantuan sosial bila ada) untuk verifikasi kampus."
+   ],
+   "hati": [
+    "KIP Kuliah tidak dipungut biaya. Tidak ada oknum yang bisa memastikan lolos dengan bayaran.",
+    "Jangan membagikan akun dan kata sandi portal kepada pihak lain."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "lpdp",
+   "nama": "Beasiswa LPDP (dalam dan luar negeri)",
+   "wilayah": "Dalam negeri / Global",
+   "jenis": "Beasiswa penuh",
+   "oleh": "Lembaga Pengelola Dana Pendidikan (Kemenkeu)",
+   "ringkas": "Beasiswa pemerintah untuk magister dan doktoral di dalam atau luar negeri, termasuk skema afirmasi dan targeted. Syarat dan tahap ada di portal LPDP.",
+   "web": [
+    {"label": "Situs resmi LPDP", "url": "https://lpdp.kemenkeu.go.id"}
+   ],
+   "syarat": [
+    "Lulusan S1 (untuk S2) atau S2 (untuk S3) dengan persyaratan kewarganegaraan, akademik, dan bahasa sesuai panduan tahun berjalan.",
+    "Memenuhi ketentuan skema yang dipilih (reguler, afirmasi, atau targeted) sebagaimana tertulis di situs resmi."
+   ],
+   "langkah": [
+    "Baca halaman prasyarat dan kebijakan beasiswa di situs LPDP untuk skema yang kamu pilih.",
+    "Siapkan dokumen utama: identitas, ijazah dan transkrip, sertifikat bahasa, esai, dan surat rekomendasi.",
+    "Buat akun dan isi pendaftaran di portal beasiswa LPDP pada periode pendaftaran.",
+    "Ikuti seleksi administrasi dan tahap berikutnya sesuai pengumuman (misalnya tes dan wawancara).",
+    "Jika lolos, ikuti proses persiapan keberangkatan atau pembekalan dan urus penerimaan di kampus tujuan sesuai ketentuan."
+   ],
+   "tips": [
+    "Rencanakan kontribusi setelah lulus secara spesifik (bidang, institusi, masalah yang mau dipecahkan); esai kontribusi biasanya jadi pembeda.",
+    "Cek apakah kampus dan prodi tujuan termasuk yang diterima skema LPDP sebelum menyusun esai.",
+    "Gunakan FAQ dan pusat bantuan resmi LPDP untuk pertanyaan teknis, bukan grup tidak resmi."
+   ],
+   "hati": [
+    "LPDP menyatakan seluruh layanannya gratis. Biaya apa pun yang diminta atas nama LPDP adalah penipuan.",
+    "Waspadai akun media sosial dan situs yang meniru LPDP; rujuk hanya ke domain lpdp.kemenkeu.go.id."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "ban-pt-akreditasi",
+   "nama": "Cek akreditasi kampus dan prodi (BAN-PT dan PDDikti)",
+   "wilayah": "Dalam negeri",
+   "jenis": "Panduan memilih kampus",
+   "oleh": "BAN-PT",
+   "ringkas": "Cara memastikan perguruan tinggi dan program studi terakreditasi sebelum mendaftar, lewat data akreditasi BAN-PT dan basis data PDDikti.",
+   "web": [
+    {"label": "Situs resmi BAN-PT", "url": "https://www.banpt.or.id"}
+   ],
+   "syarat": [
+    "Tidak ada syarat khusus; siapkan nama perguruan tinggi dan program studi yang ingin dicek."
+   ],
+   "langkah": [
+    "Buka situs BAN-PT dan masuk ke menu Data Akreditasi.",
+    "Pilih pencarian Institusi (terkini) untuk perguruan tinggi, atau Program Studi (terkini) untuk prodi, lalu cari berdasarkan nama.",
+    "Catat peringkat dan masa berlaku akreditasi, dan perhatikan prodi yang sudah masuk cakupan Lembaga Akreditasi Mandiri (LAM) karena datanya bisa ada di LAM terkait.",
+    "Cocokkan juga status kampus dan prodi di PDDikti (pddikti.kemdiktisaintek.go.id), yang memuat data resmi perguruan tinggi, prodi, dan dosen.",
+    "Bandingkan kampus yang lolos cek dengan biaya, lokasi, dan kurikulum sebelum memutuskan."
+   ],
+   "tips": [
+    "Cek akreditasi prodi, bukan hanya kampus; prodi bisa berbeda peringkatnya.",
+    "Perhatikan masa berlaku akreditasi dan hindari prodi yang statusnya tidak jelas atau sudah kedaluwarsa.",
+    "Cocokkan nama dan jenjang prodi persis seperti di brosur kampus, karena nama mirip bisa menipu."
+   ],
+   "hati": [
+    "Kampus yang tidak muncul di data resmi atau prodinya belum terakreditasi berisiko membuat ijazah bermasalah untuk melamar kerja, CPNS, atau studi lanjut.",
+    "Jangan percaya label akreditasi dari brosur saja; cek langsung di situs resmi."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "gks-korea",
+   "nama": "Global Korea Scholarship (GKS)",
+   "wilayah": "Korea Selatan",
+   "jenis": "Beasiswa penuh",
+   "oleh": "Pemerintah Korea Selatan (NIIED) melalui Study in Korea",
+   "ringkas": "Beasiswa pemerintah Korea Selatan untuk jenjang sarjana dan pascasarjana. Informasi resmi dimuat di portal Study in Korea.",
+   "web": [
+    {"label": "Study in Korea (situs resmi)", "url": "https://www.studyinkorea.go.kr/en/main.do"}
+   ],
+   "syarat": [
+    "Warga negara non-Korea yang memenuhi syarat kewarganegaraan, akademik, dan kesehatan yang tertulis di panduan GKS tahun berjalan."
+   ],
+   "langkah": [
+    "Buka halaman GKS di menu Plan your studies > Scholarships di portal Study in Korea dan unduh panduan pendaftaran tahun berjalan.",
+    "Tentukan jalur yang dipakai (melalui kedutaan Korea atau melalui universitas yang ditunjuk) dan catat jadwalnya.",
+    "Siapkan dokumen: formulir, ijazah, transkrip, rencana studi, surat rekomendasi, dan bukti bahasa bila diminta.",
+    "Kirim berkas ke kanal yang tertulis di panduan sebelum tenggat.",
+    "Ikuti seleksi tahap berikutnya sesuai pengumuman dan pantau hasilnya di situs resmi."
+   ],
+   "tips": [
+    "Baca panduan resmi tahun berjalan sampai habis; syarat dokumen dan batas usia bisa berubah tiap tahun.",
+    "Pilih pilihan universitas dan jurusan secara realistis dan sesuaikan dengan rencana studi di esai."
+   ],
+   "hati": [
+    "GKS tidak memungut biaya pendaftaran. Abaikan pihak yang menjual kursi atau jaminan lolos.",
+    "Pakai hanya domain go.kr resmi dan situs kedutaan untuk informasi GKS."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "mext-jepang",
+   "nama": "Beasiswa MEXT (Pemerintah Jepang)",
+   "wilayah": "Jepang",
+   "jenis": "Beasiswa penuh",
+   "oleh": "Kementerian Pendidikan Jepang (MEXT) melalui Study in Japan",
+   "ringkas": "Beasiswa pemerintah Jepang dengan beberapa kategori, di antaranya sarjana, peneliti, dan college of technology. Dikelola lewat kedutaan atau universitas.",
+   "web": [
+    {"label": "Study in Japan: beasiswa", "url": "https://www.studyinjapan.go.jp/en/planning/about-scholarship/"}
+   ],
+   "syarat": [
+    "Syarat tiap kategori (usia, pendidikan, nilai, bahasa) ada di panduan aplikasi kategori itu; baca panduan tahun berjalan."
+   ],
+   "langkah": [
+    "Baca halaman beasiswa di Study in Japan dan pilih kategori yang sesuai.",
+    "Hubungi Kedutaan Besar Jepang di Jakarta atau cek situs kedutaan untuk panduan dan jadwal jalur rekomendasi kedutaan.",
+    "Siapkan formulir, ijazah, transkrip, rencana studi atau riset, dan dokumen lain sesuai panduan.",
+    "Kirim berkas pada periode yang ditentukan, lalu ikuti seleksi tahap berikutnya (tes tertulis atau wawancara bila ada).",
+    "Alternatif: lamar lewat jalur rekomendasi universitas Jepang bila universitas tujuan membukanya."
+   ],
+   "tips": [
+    "Hubungi calon profesor lebih awal untuk kategori riset karena penerimaan dari profesor sering membantu.",
+    "Tulis rencana studi yang spesifik dan konsisten dengan latar akademikmu.",
+    "Cek persyaratan bahasa Jepang atau Inggris untuk kategori yang kamu pilih."
+   ],
+   "hati": [
+    "MEXT tidak dijual lewat agen. Informasi hanya sah dari kedutaan, universitas, dan Study in Japan.",
+    "Waspadai situs yang menawarkan beasiswa Jepang dengan biaya pendaftaran."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "chevening-inggris",
+   "nama": "Chevening",
+   "wilayah": "Inggris",
+   "jenis": "Beasiswa penuh",
+   "oleh": "Pemerintah Inggris (FCDO)",
+   "ringkas": "Beasiswa pemerintah Inggris untuk program magister satu tahun bagi calon pemimpin muda, dengan jalur dan negara peserta yang berbeda-beda.",
+   "web": [
+    {"label": "Situs resmi Chevening", "url": "https://www.chevening.org/scholarships/"}
+   ],
+   "syarat": [
+    "Warga negara dari negara yang berhak, dan kelayakan lain tertulis di halaman Who can apply."
+   ],
+   "langkah": [
+    "Buka situs Chevening, pilih negara asal, dan baca halaman Who can apply untuk syarat kelayakan.",
+    "Cek halaman Application timeline untuk jadwal tahun berjalan.",
+    "Baca Guidance for your application, lalu siapkan esai dan dokumen.",
+    "Pilih program magister di kampus Inggris sesuai ketentuan aplikasi.",
+    "Kirim aplikasi daring sebelum tenggat dan ikuti tahap wawancara bila diundang."
+   ],
+   "tips": [
+    "Esai kepemimpinan dan jejaring butuh contoh konkret dan hasil terukur dari pengalamanmu.",
+    "Pilih program kampus yang sesuai dengan tujuan karirmu dan jelaskan alasannya."
+   ],
+   "hati": [
+    "Chevening tidak memungut biaya pendaftaran; abaikan permintaan transfer.",
+    "Gunakan hanya domain chevening.org untuk informasi dan pendaftaran."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "australia-awards-indonesia",
+   "nama": "Australia Awards Indonesia",
+   "wilayah": "Australia",
+   "jenis": "Beasiswa penuh",
+   "oleh": "Pemerintah Australia",
+   "ringkas": "Beasiswa pemerintah Australia untuk S2 dan S3, juga skema split-site, kursus singkat, serta beasiswa bersama seperti LPDP-Australia Awards.",
+   "web": [
+    {"label": "Australia Awards Indonesia", "url": "https://www.australiaawardsindonesia.org"}
+   ],
+   "syarat": [
+    "Persyaratan tiap skema ada di halaman General Requirements masing-masing program; baca skema yang kamu tuju."
+   ],
+   "langkah": [
+    "Buka situs Australia Awards Indonesia dan pilih skema (S2/S3, split-site, atau program lain).",
+    "Baca halaman General Requirements, Important Dates, Supporting Documents, dan Selection Process untuk skema itu.",
+    "Siapkan dokumen dan bukti bahasa sesuai persyaratan.",
+    "Kirim aplikasi melalui kanal resmi sebelum penutupan.",
+    "Ikuti tahap seleksi lanjutan sesuai pengumuman."
+   ],
+   "tips": [
+    "Pelajari daftar bidang prioritas pada panduan sebelum memilih topik studi.",
+    "Persiapkan sertifikat bahasa lebih awal agar skor siap saat pendaftaran dibuka."
+   ],
+   "hati": [
+    "Tidak ada biaya pendaftaran; waspadai pihak yang meminta bayaran atas nama Australia Awards."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "fulbright-aminef",
+   "nama": "Fulbright (AMINEF)",
+   "wilayah": "Amerika Serikat",
+   "jenis": "Beasiswa penuh",
+   "oleh": "AMINEF",
+   "ringkas": "Program Fulbright untuk warga Indonesia di AS, termasuk beasiswa Master dan Doktoral, Global UGRAD, FLTA, dan program lain, dikelola AMINEF.",
+   "web": [
+    {"label": "AMINEF", "url": "https://www.aminef.or.id"}
+   ],
+   "syarat": [
+    "Syarat tiap program ada di halaman masing-masing program dan halaman Deadlines, Tests, dan FAQ."
+   ],
+   "langkah": [
+    "Buka situs AMINEF dan pilih program di menu Grants for Indonesians.",
+    "Baca syarat, jadwal, dan tes yang dibutuhkan di halaman Deadlines dan Tests.",
+    "Siapkan dokumen dan esai sesuai panduan program.",
+    "Kirim aplikasi daring sebelum tenggat.",
+    "Ikuti seleksi tahap berikutnya sesuai pengumuman."
+   ],
+   "tips": [
+    "Baca FAQ lengkap sebelum bertanya ke panitia.",
+    "Mulai pendaftaran tes yang dibutuhkan jauh hari karena kursi tes bisa penuh."
+   ],
+   "hati": [
+    "Fulbright tidak menjual jalur lolos; abaikan penawaran agen.",
+    "Pakai hanya domain aminef.or.id untuk informasi dan pendaftaran."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "daad-jerman",
+   "nama": "DAAD (Jerman)",
+   "wilayah": "Jerman",
+   "jenis": "Beasiswa penuh",
+   "oleh": "Layanan Pertukaran Akademik Jerman (DAAD)",
+   "ringkas": "Basis data beasiswa DAAD untuk mahasiswa dan peneliti internasional; saring sesuai jenjang, bidang, dan negara asal lalu buka halaman tiap beasiswa.",
+   "web": [
+    {"label": "Basis data beasiswa DAAD", "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database"}
+   ],
+   "syarat": [
+    "Syarat berbeda tiap beasiswa; cek detail pada halaman tiap beasiswa di basis data."
+   ],
+   "langkah": [
+    "Buka basis data beasiswa DAAD dan isi filter sesuai statusmu (jenjang, bidang, negara asal).",
+    "Baca detail tiap beasiswa yang cocok, termasuk syarat dan tenggat.",
+    "Siapkan dokumen dan sertifikat bahasa (Jerman atau Inggris sesuai program).",
+    "Daftar lewat kanal yang tertulis di halaman beasiswa itu.",
+    "Ikuti proses seleksi lanjutan sesuai pengumuman."
+   ],
+   "tips": [
+    "Gunakan filter basis data untuk mempersempit, lalu buat daftar tenggat di kalender.",
+    "Baca FAQ di basis data sebelum menghubungi DAAD."
+   ],
+   "hati": [
+    "Beasiswa DAAD tidak dipungut biaya; waspadai penawaran dengan bayaran atas nama DAAD."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "erasmus-mundus",
+   "nama": "Erasmus Mundus Joint Masters",
+   "wilayah": "Eropa",
+   "jenis": "Beasiswa penuh",
+   "oleh": "Komisi Eropa (Erasmus+)",
+   "ringkas": "Program magister gabungan oleh minimal tiga kampus di tiga negara. Sebagian menawarkan beasiswa penuh; pendaftaran langsung ke tiap program.",
+   "web": [
+    {"label": "Erasmus Mundus Joint Masters", "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters"}
+   ],
+   "syarat": [
+    "Memiliki gelar sarjana atau sedang di tahun terakhir S1 dan lulus sebelum program dimulai.",
+    "Syarat tambahan per program (bahasa, nilai) ada di situs masing-masing program."
+   ],
+   "langkah": [
+    "Cari program di katalog resmi Erasmus Mundus.",
+    "Baca situs tiap program untuk syarat, universitas peserta, dan cara mendaftar, baik dengan maupun tanpa beasiswa.",
+    "Siapkan dokumen dan esai sesuai program.",
+    "Daftar langsung ke penyelenggara program; pendaftaran biasanya dibuka antara Oktober dan Januari."
+   ],
+   "tips": [
+    "Daftar ke beberapa program sekaligus, karena persaingan beasiswa ketat.",
+    "Perhatikan perbedaan antara jalur beasiswa dan jalur tanpa beasiswa pada tiap program."
+   ],
+   "hati": [
+    "Pendaftaran dilakukan ke program, bukan lewat agen; waspadai biaya atas nama proses beasiswa."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "stipendium-hungaricum",
+   "nama": "Stipendium Hungaricum (Hungaria)",
+   "wilayah": "Hungaria",
+   "jenis": "Beasiswa penuh",
+   "oleh": "Pemerintah Hungaria",
+   "ringkas": "Beasiswa pemerintah Hungaria yang menanggung biaya kuliah dan sebagian akomodasi. Program berbahasa Inggris bisa dicari lewat Study Finder.",
+   "web": [
+    {"label": "Situs resmi Stipendium Hungaricum", "url": "https://stipendiumhungaricum.hu"}
+   ],
+   "syarat": [
+    "Persyaratan dan prosedur ada di halaman Apply di situs resmi."
+   ],
+   "langkah": [
+    "Buka situs resmi dan baca halaman Apply untuk persyaratan dan prosedur.",
+    "Cari program berbahasa Inggris lewat Study Finder.",
+    "Siapkan dokumen dan sertifikat bahasa sesuai panduan.",
+    "Daftar lewat kanal resmi saat pendaftaran dibuka.",
+    "Pantau bagian News untuk jadwal dan pengumuman terbaru."
+   ],
+   "tips": [
+    "Pantau halaman News karena jadwal tahun akademik berikutnya diumumkan di sana.",
+    "Siapkan dokumen lebih awal agar tidak kejar tenggat saat pendaftaran dibuka."
+   ],
+   "hati": [
+    "Daftar hanya lewat situs resmi; abaikan agen yang menjual jaminan lolos."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "turkiye-burslari",
+   "nama": "Türkiye Bursları",
+   "wilayah": "Turki",
+   "jenis": "Beasiswa penuh",
+   "oleh": "Pemerintah Turki",
+   "ringkas": "Beasiswa pemerintah Turki untuk jenjang associate, sarjana, magister, doktoral, dan riset, mencakup kuliah, uang saku, akomodasi, dan kursus bahasa Turki.",
+   "web": [
+    {"label": "Situs resmi Türkiye Bursları", "url": "https://turkiyeburslari.gov.tr"}
+   ],
+   "syarat": [
+    "Kriteria kelayakan dan kalender ada di situs resmi; periksa untuk jenjang yang kamu tuju."
+   ],
+   "langkah": [
+    "Buka situs resmi dan baca panduan pendaftaran (Application in 5 Steps).",
+    "Cek kalender dan kriteria untuk jenjangmu.",
+    "Buat akun di sistem aplikasi daring dan isi formulir.",
+    "Unggah dokumen yang diminta dan kirim sebelum tenggat.",
+    "Pantau tahap seleksi lanjutan di akunmu."
+   ],
+   "tips": [
+    "Gunakan pilihan program secara strategis; baca daftar universitas dan bidang sebelum memilih.",
+    "Siapkan dokumen terjemahan atau legalisasi lebih awal."
+   ],
+   "hati": [
+    "Pendaftaran gratis. Abaikan permintaan pembayaran dari pihak yang mengaku mewakili beasiswa ini."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "tes-ielts",
+   "nama": "IELTS",
+   "wilayah": "Global",
+   "jenis": "Tes bahasa Inggris",
+   "oleh": "IELTS (British Council, IDP, Cambridge)",
+   "ringkas": "Tes bahasa Inggris yang banyak diminta kampus dan beasiswa. Tersedia IELTS Academic, General Training, dan IELTS for UKVI.",
+   "web": [
+    {"label": "Situs resmi IELTS", "url": "https://www.ielts.org"}
+   ],
+   "syarat": [
+    "Tidak ada syarat usia atau pendidikan khusus; bawa identitas resmi yang sama dengan saat mendaftar."
+   ],
+   "langkah": [
+    "Tentukan jenis IELTS yang diminta kampus atau beasiswa (Academic, General, atau UKVI).",
+    "Buka menu Book a test dan pilih pusat tes serta tanggal.",
+    "Daftar dan bayar sesuai petunjuk pusat tes.",
+    "Ikuti tes dengan identitas asli sesuai ketentuan.",
+    "Kirim hasil ke institusi tujuan lewat prosedur yang berlaku."
+   ],
+   "tips": [
+    "Cek skor minimum tiap kampus dan beasiswa sebelum memilih jadwal tes.",
+    "Jadwalkan tes dua sampai tiga bulan sebelum tenggat agar ada waktu mengulang."
+   ],
+   "hati": [
+    "Daftar hanya lewat pusat tes resmi; waspadai jasa yang menjanjikan skor atau menggantikan peserta."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "tes-toefl-ibt",
+   "nama": "TOEFL iBT",
+   "wilayah": "Global",
+   "jenis": "Tes bahasa Inggris",
+   "oleh": "ETS",
+   "ringkas": "Tes bahasa Inggris dari ETS untuk kuliah di luar negeri. Pendaftaran lewat akun ETS, dengan pilihan tes di pusat tes atau di rumah.",
+   "web": [
+    {"label": "Pendaftaran TOEFL iBT", "url": "https://www.ets.org/toefl/test-takers/ibt/register.html"}
+   ],
+   "syarat": [
+    "Identitas resmi yang sesuai ketentuan lokasi; syarat ID bergantung negara asal dan lokasi tes."
+   ],
+   "langkah": [
+    "Jika ingin tes di rumah, cek dulu persyaratan komputer dan ruangan.",
+    "Buat akun ETS dan daftar.",
+    "Cek biaya tes dan siapkan identitas.",
+    "Jadwalkan tes secara daring.",
+    "Ajukan akomodasi disabilitas bila perlu, lalu ikuti tes.",
+    "Unduh dan baca Information Bulletin sebelum tes."
+   ],
+   "tips": [
+    "Baca Bulletin lebih dulu karena memuat aturan identitas, skor, dan kebijakan ulang tes.",
+    "Cek apakah kampus tujuan menerima TOEFL iBT jenis di rumah."
+   ],
+   "hati": [
+    "Daftar hanya lewat ets.org. Jangan percaya jasa yang menjanjikan skor tertentu."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "visa-pelajar-inggris",
+   "nama": "Student visa Inggris",
+   "wilayah": "Inggris",
+   "jenis": "Visa pelajar",
+   "oleh": "Pemerintah Inggris (GOV.UK)",
+   "ringkas": "Contoh alur visa pelajar untuk kuliah mandiri di Inggris. Pola dokumen serupa berlaku untuk banyak negara, tetapi selalu cek aturan negara tujuan.",
+   "web": [
+    {"label": "Student visa di GOV.UK", "url": "https://www.gov.uk/student-visa"}
+   ],
+   "syarat": [
+    "Berusia minimal 16 tahun dan sudah diterima di kursus oleh sponsor pelajar berlisensi.",
+    "Memiliki dana cukup untuk biaya hidup dan kursus serta bukti kemampuan bahasa Inggris."
+   ],
+   "langkah": [
+    "Periksa kelayakan dan pastikan kursusmu termasuk yang bisa memakai visa ini.",
+    "Siapkan dokumen, termasuk bukti bahasa Inggris dan bila perlu tes TB atau sertifikat ATAS untuk program tertentu.",
+    "Ajukan secara daring pada periode yang diizinkan sebelum kursus dimulai.",
+    "Bayar biaya visa dan biaya layanan kesehatan sesuai tarif di situs resmi.",
+    "Setelah disetujui, akses eVisa dan hubungkan dokumen perjalananmu."
+   ],
+   "tips": [
+    "Cek tarif dan jangka waktu keputusan di situs resmi tepat saat mengajukan karena berubah.",
+    "Simpan bukti dana sesuai aturan dan jangan menunda pengajuan."
+   ],
+   "hati": [
+    "Ajukan visa hanya lewat situs resmi pemerintah; waspadai situs perantara yang menaikkan biaya atau menjanjikan visa pasti disetujui."
+   ],
+   "diperiksa": "2026-12"
+  }
+]
+}

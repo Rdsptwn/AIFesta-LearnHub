@@ -192,4 +192,15 @@ assert.ok(sapu([[0, 0], [100, 0]], kena, [3, 4], 5));
 assert.ok(!sapu([[0, 0], [100, 0]], kena, [50, 0], 5));
 assert.deepEqual([...kena], [1, 0]);
 
+for (const k of ['kerja-luar', 'kuliah', 'kursus', 'portal']) {
+  const d = JSON.parse(readFileSync(new URL(`../data/info-${k}.json`, import.meta.url), 'utf8'));
+  const idu = new Set();
+  assert.ok(d.judul && d.intro && d.item.length, `info-${k}`);
+  for (const i of d.item) {
+    assert.ok(!idu.has(i.id), `info-${k}: id kembar ${i.id}`); idu.add(i.id);
+    assert.ok(i.nama && i.wilayah && i.jenis && i.oleh && i.ringkas.length <= 280 && i.diperiksa, `info-${k}/${i.id}: field kurang`);
+    assert.ok(i.web?.length && i.web.every(w => /^https:\/\//.test(w.url) && w.label), `info-${k}/${i.id}: url`);
+  }
+}
+
 console.log(`OK: ${ids.length} paket, ${total} soal, ${kegiatan} aktivitas bergambar, penilaian dan ekspor CV lolos.`);

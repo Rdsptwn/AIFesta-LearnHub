@@ -9,6 +9,7 @@ import { mascot } from './mascot.js';
 import { rekamPage } from './rekam.js';
 import { jalurPage } from './jalur.js';
 import { cetakPage } from './cetak.js';
+import { infoPage } from './info.js';
 import { toeflPage, sayHtml, estimasiHtml } from './toefl.js';
 import { arab } from './arab.js';
 import { lembarPage, lembarTiles } from './lembar.js';
@@ -69,7 +70,7 @@ function home() {
     ${door('anak', '#/bermain', 'Anak TK dan SD', 'Belajar sambil bermain: hitung, huruf, hijaiyah, doa, dan lembar kerja bergambar.', [['#/bermain', 'Taman bermain'], ['#/latihan/sekolah/TK', 'Soal TK'], ['#/latihan/sekolah/SD', 'Soal SD 1–6']], mascot('hai', 'door-mascot'))}
     ${door('pelajar', '#/latihan/sekolah', 'Pelajar SMP, SMA, SMK', 'Soal per kelas dan jurusan, termasuk simulasi US dan UN per kurikulum.', [['#/latihan/sekolah/SMP', 'SMP'], ['#/latihan/sekolah/SMA', 'SMA (IPA, IPS, Bahasa)'], ['#/latihan/sekolah/SMK', 'SMK (10 bidang)'], ['#/latihan/sekolah/Kuliah', 'Kuliah']])}
     ${door('ujian', '#/ujian', 'Ujian dan seleksi', 'Simulasi CPNS, PPPK, BUMN, UTBK SNBT, TOEFL, dan tes luar negeri.', [['#/latihan/cpns', 'CPNS'], ['#/latihan/pppk', 'PPPK'], ['#/latihan/bumn', 'BUMN'], ['#/latihan/utbk', 'UTBK SNBT'], ['#/latihan/toefl', 'TOEFL'], ['#/latihan/luar', 'Luar negeri dan bahasa']])}
-    ${door('karier', '#/karier', 'Karier dan CV', 'Pembuat CV ATS, psikotes, simulator Kraepelin, dan tutorial wawancara.', [['#/cv', 'Buat CV ATS'], ['#/latihan/psikotes', 'Psikotes'], ['#/kraepelin', 'Kraepelin'], ['#/tutorial', 'Tutorial']])}
+    ${door('karier', '#/karier', 'Karier dan CV', 'Pembuat CV ATS, psikotes, simulator Kraepelin, dan tutorial wawancara.', [['#/cv', 'Buat CV ATS'], ['#/latihan/psikotes', 'Psikotes'], ['#/kraepelin', 'Kraepelin'], ['#/info', 'Info karier'], ['#/tutorial', 'Tutorial']])}
     <a class="jbanner" href="#/jalur"><b>Baru: Jalur belajar bahasa</b><span>Bahasa Inggris dan TOEFL ala Duolingo. Dengar, cocokkan pasangan, susun kalimat, kumpulkan XP dan streak.</span></a>
   </section>
   <section class="wrap hero try-row">
@@ -93,6 +94,7 @@ function karierHub() {
     <a class="card promo" href="#/cv"><b>Pembuat CV ATS</b><span>Ketik datamu, lihat hasilnya langsung, unduh sebagai PDF atau Word. Ada desain kreatif juga.</span></a>
     <a class="card promo" href="#/latihan/psikotes"><b>Latihan psikotes</b><span>${jml('psikotes')} soal: analogi, logika, deret, dan tes gambar.</span></a>
     <a class="card promo" href="#/kraepelin"><b>Simulator Kraepelin</b><span>Menjumlah angka berkolom dengan waktu, lengkap dengan grafik kecepatan.</span></a>
+    <a class="card promo" href="#/info"><b>Info karier</b><span>Kerja dan kuliah di luar negeri, kursus gratis, portal lowongan, lowongan terbaru.</span></a>
     <a class="card promo" href="#/tutorial"><b>Tutorial</b><span>Wawancara kerja, tes gambar, alur CPNS 2026, strategi TOEFL.</span></a>
   </div></section>`, 'Karier dan CV');
 }
@@ -490,15 +492,16 @@ function route() {
   if (page === 'main') return; // tautan "lewati ke isi"
   const bank = page === 'paket' ? banks.get(a) : page === 'kerjakan' ? banks.get(store.get('ah-session', null)?.id) : page === 'hasil' ? banks.get(store.get('ah-result', null)?.id) : null;
   const sekolah = page === 'latihan' ? (a === 'sekolah' || !a) : bank?.category === 'sekolah';
-  const zone = { '': '', bermain: 'anak', rekam: 'anak', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier', toefl: 'ujian', jalur: 'ujian', cetak: 'ujian' }[page] ?? (page === 'latihan' || bank
+  const zone = { '': '', bermain: 'anak', rekam: 'anak', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier', toefl: 'ujian', jalur: 'ujian', cetak: 'ujian', info: 'karier' }[page] ?? (page === 'latihan' || bank
     ? (['TK', 'SD'].includes(b) || ['TK', 'SD'].includes(bank?.level) ? 'anak' : sekolah ? 'pelajar' : 'ujian') : '');
   document.body.dataset.zone = zone;
-  const navKey = { bermain: 'bermain', rekam: 'bermain', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier', toefl: 'ujian', jalur: 'ujian', cetak: 'ujian', riwayat: 'riwayat' }[page] ?? (zone === 'anak' ? 'bermain' : { pelajar: 'belajar', ujian: 'ujian' }[zone] || '');
+  const navKey = { bermain: 'bermain', rekam: 'bermain', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier', toefl: 'ujian', jalur: 'ujian', cetak: 'ujian', info: 'karier', riwayat: 'riwayat' }[page] ?? (zone === 'anak' ? 'bermain' : { pelajar: 'belajar', ujian: 'ujian' }[zone] || '');
   document.querySelectorAll('[data-nav]').forEach(n => n.toggleAttribute('data-on', n.dataset.nav === navKey));
   const pages = {
     '': home, latihan: () => catalog(CATS[a] ? a : '', b, +c || 0, decodeURIComponent(d || '')), paket: () => pack(a), kerjakan: runner, hasil: resultPage,
     ujian: ujianHub, karier: karierHub, riwayat: historyPage, peringkat: () => rankPage(a), tutorial: () => tutorials(a),
     cetak: () => { cetakPage(main); },
+    info: () => { if (infoPage(main, a) === false) notFound(); },
     jalur: () => { cleanup = jalurPage(main, banks, a, b) || cleanup; },
     toefl: () => { cleanup = toeflPage(main, a) || cleanup; },
     cv: () => { document.title = 'Pembuat CV ATS · AIFesta LearnHub'; cleanup = cvPage(main) || cleanup; },

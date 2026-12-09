@@ -1,0 +1,594 @@
+{
+ "judul": "Kursus dan pelatihan gratis",
+ "intro": "Pilihan kursus dan pelatihan yang gratis atau punya jalur gratis resmi, dalam negeri dan global. Biaya sertifikat dan syarat berubah; cek situs resmi sebelum mendaftar.",
+ "umum": {
+  "tips": [
+   "Pilih kursus berdasarkan target (jenis pekerjaan atau tes), bukan jumlah sertifikat; baca silabus dan cek apakah ada proyek akhir.",
+   "Cantumkan sertifikat di CV dengan nama lembaga, nama program, dan tahun; letakkan juga kata kunci dari keterampilannya agar terbaca sistem ATS.",
+   "Tautkan proyek, repositori, atau portofolio karena itu bukti lebih kuat daripada sertifikat saja.",
+   "Jaga konsistensi dengan jadwal tetap (misalnya 30 sampai 60 menit per hari), satu kursus pada satu waktu, dan catat progres mingguan.",
+   "Simpan salinan sertifikat dan tautan verifikasinya agar mudah ditunjukkan saat diminta."
+  ],
+  "hati": [
+   "Waspadai kursus 'gratis' yang meminta biaya tersembunyi (admin, sertifikat, modul, uji coba berlanjut otomatis); baca ketentuan sebelum memasukkan kartu.",
+   "Sertifikat palsu atau penjual 'sertifikat instan' bisa merugikan; pastikan sertifikat berasal dari penyelenggara resmi dan bisa diverifikasi.",
+   "Hindari pelatihan berkedok MLM yang menjanjikan penghasilan besar sambil meminta setoran atau merekrut anggota.",
+   "Jangan bagikan OTP, password, atau data KTP ke pihak yang mengaku panitia di media sosial; daftar hanya lewat situs resmi."
+  ]
+ },
+ "item": [
+  {
+   "id": "kartu-prakerja",
+   "nama": "Kartu Prakerja",
+   "wilayah": "Dalam negeri",
+   "jenis": "Jalur pemerintah",
+   "oleh": "Pemerintah RI (Manajemen Pelaksana Kartu Prakerja)",
+   "ringkas": "Bantuan biaya pelatihan dari pemerintah yang dipakai di lembaga pelatihan mitra. Pelatihan dibayar dari bantuan, tetapi ada kuota dan seleksi gelombang.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://www.prakerja.go.id"
+    },
+    {
+     "label": "FAQ",
+     "url": "https://www.prakerja.go.id/faq"
+    }
+   ],
+   "syarat": [
+    "Warga negara Indonesia usia 18 tahun ke atas dan tidak sedang menempuh pendidikan formal (per FAQ situs resmi; aturan kelompok prioritas bisa berubah).",
+    "Kelompok yang dikecualikan (misalnya ASN, TNI/Polri) tertulis di FAQ; baca dulu sebelum mendaftar."
+   ],
+   "langkah": [
+    "Buat akun di prakerja.go.id dengan email dan verifikasi emailnya",
+    "Isi NIK, nomor KK, dan tanggal lahir, unggah KTP, lalu verifikasi nomor ponsel lewat OTP",
+    "Kerjakan tes motivasi dan kemampuan dasar yang disediakan di dashboard",
+    "Pilih gelombang sesuai domisili dan gabung; tunggu hasil seleksi di dashboard",
+    "Jika lolos, pilih pelatihan di lembaga mitra dan selesaikan dalam batas waktu yang ditentukan"
+   ],
+   "tips": [
+    "Daftar di gelombang yang kuotanya masih ada; kalau belum lolos, biasanya bisa ikut gelombang berikutnya tanpa mendaftar ulang.",
+    "Pilih pelatihan sesuai target kerja dan baca silabusnya dulu, karena sertifikat yang tampil di CV paling berguna kalau nyambung dengan lamaran."
+   ],
+   "hati": [
+    "Pendaftaran tidak dipungut biaya. Waspada akun yang menjual 'jalur cepat lolos' atau meminta kode OTP dan password."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "digital-talent-scholarship",
+   "nama": "Digital Talent Scholarship (DTS)",
+   "wilayah": "Dalam negeri",
+   "jenis": "Jalur pemerintah",
+   "oleh": "Kementerian Komunikasi dan Digital (Komdigi)",
+   "ringkas": "Program pelatihan talenta digital pemerintah dengan beragam akademi dan tema. Pelatihannya tanpa biaya, pesertanya diseleksi per periode.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://digitalent.komdigi.go.id"
+    },
+    {
+     "label": "FAQ",
+     "url": "https://digitalent.komdigi.go.id/faq"
+    }
+   ],
+   "syarat": [
+    "Syarat berbeda tiap akademi dan periode; baca halaman Jadwal dan Pendaftaran untuk pelatihan yang kamu pilih."
+   ],
+   "langkah": [
+    "Buka situs resmi dan buat akun lewat menu Daftar",
+    "Lengkapi profil dan dokumen yang diminta di akun",
+    "Cek menu Jadwal untuk pelatihan yang sedang membuka pendaftaran",
+    "Pilih pelatihan, kirim pendaftaran, lalu ikuti tes atau seleksi yang disyaratkan",
+    "Jika diterima, login dan ikuti pelatihan sesuai jadwal"
+   ],
+   "tips": [
+    "Lengkapi profil sebelum pendaftaran dibuka supaya tidak terburu-buru.",
+    "Pilih tema yang sesuai latar belakangmu; seleksi biasanya memperhatikan kecocokan dan kelengkapan data.",
+    "Simpan sertifikat pelatihan dan tautkan ke profil LinkedIn."
+   ],
+   "hati": [
+    "Pendaftaran hanya lewat situs resmi. Abaikan pihak yang menawarkan jatah kursi berbayar."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "pelatihan-kemnaker",
+   "nama": "Pelatihan Kemnaker (online dan tatap muka, BLK)",
+   "wilayah": "Dalam negeri",
+   "jenis": "Jalur pemerintah",
+   "oleh": "Kementerian Ketenagakerjaan RI",
+   "ringkas": "Portal pelatihan Kemnaker yang memuat pelatihan online dan tatap muka, termasuk di balai latihan kerja (BLK). Menurut situs resminya mencakup pelatihan gratis; cek biaya per program.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://pelatihan.kemnaker.go.id"
+    }
+   ],
+   "syarat": [
+    "Syarat berbeda tiap program (usia, pendidikan, domisili); baca keterangan pada halaman pelatihan yang dipilih."
+   ],
+   "langkah": [
+    "Buka pelatihan.kemnaker.go.id dan buat akun peserta",
+    "Lengkapi profil dan unggah dokumen identitas yang diminta",
+    "Telusuri daftar pelatihan, filter menurut lokasi, bidang, dan mode (online atau tatap muka)",
+    "Daftar ke pelatihan yang dibuka, lalu ikuti seleksi atau verifikasi bila ada",
+    "Ikuti pelatihan dan simpan sertifikat atau sertifikasi kompetensi bila disediakan"
+   ],
+   "tips": [
+    "Pilih BLK terdekat kalau ingin pelatihan praktik (las, otomotif, jahit, dan sejenisnya); kuota sering kecil, jadi pantau jadwal.",
+    "Tanyakan apakah ada uji kompetensi (BNSP) di akhir, karena itu lebih dihargai pemberi kerja dibanding sertifikat kehadiran."
+   ],
+   "hati": [
+    "Pelatihan resmi tidak meminta bayaran 'uang masuk' lewat rekening pribadi."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "dicoding",
+   "nama": "Dicoding Indonesia",
+   "wilayah": "Dalam negeri",
+   "jenis": "Platform belajar",
+   "oleh": "Dicoding Indonesia",
+   "ringkas": "Platform belajar pemrograman dan teknologi berbahasa Indonesia. Kelas dan program beasiswa yang gratis berubah dari waktu ke waktu; periksa label harga tiap kelas.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://www.dicoding.com"
+    },
+    {
+     "label": "Daftar kelas",
+     "url": "https://www.dicoding.com/academies/list"
+    }
+   ],
+   "syarat": [
+    "Cukup akun Dicoding; syarat program beasiswa tertulis di halaman programnya masing-masing."
+   ],
+   "langkah": [
+    "Buat akun di dicoding.com",
+    "Buka Jelajah Kelas dan cari kelas yang berlabel gratis atau yang masuk program beasiswa",
+    "Ikuti learning path secara berurutan dan kerjakan latihan serta submission",
+    "Cek halaman program/beasiswa untuk jadwal pendaftaran dan syarat tiap angkatan"
+   ],
+   "tips": [
+    "Isi profil dan pamerkan submission proyek sebagai portofolio; ini lebih berguna di lamaran daripada sertifikat saja.",
+    "Ikuti learning path utuh, bukan kelas acak, agar belajarmu runtut."
+   ],
+   "hati": [
+    "Sertifikat dan reviewer proyek pada sebagian kelas bisa berbayar; cek sebelum memulai. Keterangan gratis diambil dari halaman resmi yang bisa berubah."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "harvard-cs50",
+   "nama": "Harvard CS50",
+   "wilayah": "Global",
+   "jenis": "Gratis",
+   "oleh": "Harvard University",
+   "ringkas": "Kuliah pengantar ilmu komputer Harvard yang materinya bebas diakses. Sertifikat terverifikasi dan kredit akademik adalah jalur berbayar terpisah.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://cs50.harvard.edu/x"
+    }
+   ],
+   "syarat": [
+    "Tanpa prasyarat; cukup bahasa Inggris yang memadai untuk menonton kuliah dan membaca soal."
+   ],
+   "langkah": [
+    "Buka halaman CS50x dan tonton kuliah mingguan",
+    "Kerjakan problem set tiap minggu di lingkungan yang disediakan",
+    "Untuk mengirim tugas dan proyek akhir agar dinilai, buat akun edX",
+    "Kerjakan proyek akhir dan unggah"
+   ],
+   "tips": [
+    "Jadwalkan 1 minggu per minggu kalender; kuliahnya padat dan tugasnya makan waktu.",
+    "Gunakan subtitle dan transkrip kalau bahasa Inggrismu belum lancar."
+   ],
+   "hati": [
+    "Sertifikat terverifikasi dan jalur kredit (Harvard Extension/Summer School) dikenai biaya; bagian ini tidak gratis."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "freecodecamp",
+   "nama": "freeCodeCamp",
+   "wilayah": "Global",
+   "jenis": "Gratis",
+   "oleh": "freeCodeCamp",
+   "ringkas": "Kurikulum pemrograman dan web yang gratis seluruhnya, termasuk proyek dan sertifikasi yang bisa diverifikasi.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://www.freecodecamp.org"
+    }
+   ],
+   "syarat": [
+    "Cukup akun dan koneksi internet."
+   ],
+   "langkah": [
+    "Buka situs dan pilih Start Learning, lalu buat akun",
+    "Mulai dari kurikulum inti sesuai levelmu",
+    "Kerjakan lima proyek tiap sertifikasi dan lulus semua tesnya",
+    "Klaim sertifikat yang tersimpan di profilmu"
+   ],
+   "tips": [
+    "Mulai dari kurikulum awal meskipun sudah pernah belajar; urutannya membangun dasar yang rapi.",
+    "Pasang tautan profil dan proyek ke GitHub atau CV supaya pewawancara bisa melihatnya."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "mit-opencourseware",
+   "nama": "MIT OpenCourseWare",
+   "wilayah": "Global",
+   "jenis": "Gratis",
+   "oleh": "Massachusetts Institute of Technology",
+   "ringkas": "Materi kuliah MIT (catatan, soal, video) yang terbuka untuk umum tanpa registrasi. Tidak ada gelar atau kredit resmi.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://ocw.mit.edu"
+    }
+   ],
+   "syarat": [
+    "Tanpa pendaftaran; butuh bahasa Inggris dan latar belakang sesuai mata kuliah."
+   ],
+   "langkah": [
+    "Buka ocw.mit.edu dan cari mata kuliah menurut topik atau departemen",
+    "Cek prasyarat di halaman mata kuliah, lalu unduh atau buka silabus",
+    "Ikuti kuliah dan soal sesuai urutan minggu pada silabus",
+    "Kerjakan ujian lama sebagai uji pemahaman"
+   ],
+   "tips": [
+    "Pilih mata kuliah yang punya video kuliah dan kunci jawaban soal agar bisa belajar mandiri.",
+    "Buat jadwal mingguan seperti kuliah sungguhan karena tidak ada tenggat yang memaksa."
+   ],
+   "hati": [
+    "Materi ini bukan program bersertifikat; jangan percaya situs yang menjual 'sertifikat MIT OCW'."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "microsoft-learn",
+   "nama": "Microsoft Learn",
+   "wilayah": "Global",
+   "jenis": "Gratis",
+   "oleh": "Microsoft",
+   "ringkas": "Modul dan learning path mandiri untuk Azure, Microsoft 365, Power Platform, dan lainnya. Ujian sertifikasi resmi dikenai biaya.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://learn.microsoft.com/en-us/training/"
+    }
+   ],
+   "syarat": [
+    "Akun Microsoft untuk menyimpan progres."
+   ],
+   "langkah": [
+    "Buka learn.microsoft.com/training dan masuk dengan akun Microsoft",
+    "Pilih learning path atau career path sesuai peran yang dituju",
+    "Selesaikan modul berurutan dan simpan progres di profil",
+    "Jika ingin sertifikasi, cek jadwal dan biaya ujian di halaman sertifikasi"
+   ],
+   "tips": [
+    "Pelajari learning path yang diarahkan ke ujian tertentu; ini memudahkan persiapan sertifikasi.",
+    "Gunakan sandbox gratis di modul untuk praktik daripada sekadar membaca."
+   ],
+   "hati": [
+    "Belajar di Learn gratis, tetapi ujian sertifikasi berbayar; cek apakah ada voucher resmi sebelum membayar."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "khan-academy",
+   "nama": "Khan Academy",
+   "wilayah": "Global",
+   "jenis": "Gratis",
+   "oleh": "Khan Academy",
+   "ringkas": "Kursus matematika, sains, dan pelajaran lain dari tingkat dasar sampai awal kuliah, gratis, dengan latihan interaktif.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://www.khanacademy.org"
+    }
+   ],
+   "syarat": [
+    "Tanpa syarat khusus; akun gratis untuk menyimpan progres."
+   ],
+   "langkah": [
+    "Buka khanacademy.org dan buat akun gratis",
+    "Pilih mata pelajaran dan tingkat yang sesuai",
+    "Tonton pelajaran dan kerjakan latihan",
+    "Ikuti kuis dan tes unit untuk menguji penguasaan"
+   ],
+   "tips": [
+    "Pakai tes unit sebagai diagnosa; fokus ke topik yang berstatus belum dikuasai.",
+    "Cocok untuk memperkuat matematika dasar sebelum ujian masuk atau tes kerja."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "google-skillshop",
+   "nama": "Google Skillshop",
+   "wilayah": "Global",
+   "jenis": "Gratis",
+   "oleh": "Google",
+   "ringkas": "Pelatihan gratis untuk produk Google (misalnya Ads dan Analytics) dengan ujian sertifikasi produk.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://skillshop.withgoogle.com"
+    }
+   ],
+   "syarat": [
+    "Akun Google."
+   ],
+   "langkah": [
+    "Buka skillshop.withgoogle.com dan masuk dengan akun Google",
+    "Pilih jalur pelatihan produk yang dibutuhkan",
+    "Selesaikan modul dan kerjakan penilaian",
+    "Jika lulus, unduh sertifikat sesuai ketentuan di situs"
+   ],
+   "tips": [
+    "Ambil sertifikat yang relevan dengan lamaran (misalnya digital marketing) dan cantumkan tanggal kedaluwarsanya di CV.",
+    "Siapkan akun produk (misalnya Ads) agar bisa praktik."
+   ],
+   "hati": [
+    "Sertifikat Skillshop biasanya punya masa berlaku; cek di situs resmi."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "aws-skill-builder",
+   "nama": "AWS Skill Builder",
+   "wilayah": "Global",
+   "jenis": "Gratis",
+   "oleh": "Amazon Web Services",
+   "ringkas": "Pusat pelatihan cloud AWS dengan banyak kursus digital gratis. Fitur lanjutan dan ujian sertifikasi bisa berbayar.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://skillbuilder.aws"
+    }
+   ],
+   "syarat": [
+    "Akun AWS Builder ID atau akun AWS untuk masuk."
+   ],
+   "langkah": [
+    "Buka skillbuilder.aws dan buat akun",
+    "Pilih kursus gratis (misalnya Cloud Practitioner Essentials) dari katalog",
+    "Ikuti kursus dan kerjakan penilaian",
+    "Cek langganan atau ujian sertifikasi di situs bila ingin lanjut"
+   ],
+   "tips": [
+    "Mulai dari kursus fundamental sebelum kelas teknis.",
+    "Pastikan item yang dipilih berlabel gratis sebelum memulai."
+   ],
+   "hati": [
+    "Sebagian lab dan paket persiapan ujian memerlukan langganan; cek label pada tiap item."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "cisco-networking-academy",
+   "nama": "Cisco Networking Academy",
+   "wilayah": "Global",
+   "jenis": "Gratis",
+   "oleh": "Cisco",
+   "ringkas": "Program kursus jaringan, keamanan siber, dan Python. Beberapa kursus gratis; cek halaman tiap kursus.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://www.netacad.com"
+    }
+   ],
+   "syarat": [
+    "Akun Networking Academy; syarat berbeda tiap kursus."
+   ],
+   "langkah": [
+    "Buka netacad.com dan buat akun",
+    "Pilih kursus (misalnya Networking Basics atau Cybersecurity) dan periksa label gratis",
+    "Daftar ke kursus, lalu ikuti modul dan kuis",
+    "Selesaikan ujian akhir untuk mendapat lencana atau sertifikat"
+   ],
+   "tips": [
+    "Pilih kursus yang punya lab praktik; pakai Packet Tracer untuk latihan.",
+    "Pelajari silabus dulu agar cocok dengan sertifikasi yang dituju."
+   ],
+   "hati": [
+    "Ujian sertifikasi vendor di luar kursus dikenai biaya; cek di situs."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "alison",
+   "nama": "Alison",
+   "wilayah": "Global",
+   "jenis": "Gratis",
+   "oleh": "Alison",
+   "ringkas": "Platform kursus daring dengan ribuan kursus gratis. Sertifikat atau diploma digital dan cetak biasanya berbayar.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://alison.com"
+    }
+   ],
+   "syarat": [
+    "Akun gratis dengan email atau akun sosial."
+   ],
+   "langkah": [
+    "Buka alison.com dan klik Sign Up",
+    "Cari kursus dan daftarkan diri",
+    "Selesaikan modul dan lulus penilaian",
+    "Putuskan sendiri apakah ingin membeli sertifikat"
+   ],
+   "tips": [
+    "Pilih kursus yang sesuai kebutuhan kerja (bahasa, komputer, administrasi) dan kerjakan sampai tuntas.",
+    "Sertifikat berbayar tidak wajib; pamerkan keterampilan dengan tugas nyata."
+   ],
+   "hati": [
+    "Sertifikat berbayar; periksa harga sebelum menekan tombol beli."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "japan-foundation-minato",
+   "nama": "Minato (Japan Foundation)",
+   "wilayah": "Global",
+   "jenis": "Gratis",
+   "oleh": "The Japan Foundation",
+   "ringkas": "Kursus bahasa Jepang mandiri dari Japan Foundation. Banyak berlabel gratis, sementara kursus dengan tutor dikenai biaya.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://www.minato-jf.jp/"
+    },
+    {
+     "label": "Pendaftaran akun",
+     "url": "https://www.minato-jf.jp/AccountRegist/Index"
+    }
+   ],
+   "syarat": [
+    "Akun Minato; tersedia penjelasan dalam bahasa Indonesia dan bahasa lain."
+   ],
+   "langkah": [
+    "Buka Minato dan klik Sign Up untuk membuat akun",
+    "Login, lalu cari kursus berlabel Free Applications Open",
+    "Daftar kursus dan ikuti materi mandiri",
+    "Ulangi latihan bahasa sampai level yang dituju"
+   ],
+   "tips": [
+    "Pilih kursus level A1 sampai A2 bila baru belajar; sebagian ada B1 dan B2.",
+    "Cocok sebagai persiapan tes bahasa Jepang untuk kerja atau kuliah."
+   ],
+   "hati": [
+    "Kursus bertutor berbayar; pastikan labelnya gratis."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "coursera-financial-aid",
+   "nama": "Coursera (Financial Aid)",
+   "wilayah": "Global",
+   "jenis": "Jalur gratis resmi",
+   "oleh": "Coursera",
+   "ringkas": "Kursus universitas dan perusahaan. Banyak yang bisa dipratinjau gratis, dan Coursera menyediakan bantuan biaya agar kursus berbayar bisa diakses penuh.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://www.coursera.org/"
+    }
+   ],
+   "syarat": [
+    "Syarat Financial Aid mengikuti penilaian Coursera; baca keterangan di halaman kursus."
+   ],
+   "langkah": [
+    "Buat akun di coursera.org",
+    "Pilih kursus atau sertifikat dan lihat tautan bantuan biaya",
+    "Isi formulir bantuan biaya dan tunggu keputusan",
+    "Jika disetujui, akses kursus penuh sesuai ketentuan"
+   ],
+   "tips": [
+    "Tulis alasan kebutuhan dengan jelas dan jujur di formulir.",
+    "Ajukan sebelum jadwal belajar dimulai karena persetujuan butuh waktu."
+   ],
+   "hati": [
+    "Tanpa bantuan, mengakses sertifikat berbayar; jangan bayar lewat pihak ketiga."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "edx-audit",
+   "nama": "edX (jalur audit)",
+   "wilayah": "Global",
+   "jenis": "Jalur gratis resmi",
+   "oleh": "edX",
+   "ringkas": "Kursus dari universitas dan lembaga. Banyak kursus bisa diakses gratis (audit), sedangkan sertifikat terverifikasi berbayar.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://www.edx.org"
+    }
+   ],
+   "syarat": [
+    "Akun edX; ketersediaan audit berbeda tiap kursus."
+   ],
+   "langkah": [
+    "Buat akun di edx.org",
+    "Cari kursus dan baca keterangan jalur audit atau terverifikasi",
+    "Pilih jalur gratis (audit) bila tersedia",
+    "Ikuti materi sesuai ketentuan kursus"
+   ],
+   "tips": [
+    "Cek apakah audit membatasi akses tugas dan masa belajar.",
+    "Pilih kursus yang punya materi tersimpan sehingga tidak terburu-buru."
+   ],
+   "hati": [
+    "Sertifikat terverifikasi berbayar; jangan beli dari penjual tidak resmi."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "openwho",
+   "nama": "OpenWHO",
+   "wilayah": "Global",
+   "jenis": "Gratis",
+   "oleh": "World Health Organization (WHO)",
+   "ringkas": "Platform pelatihan kesehatan WHO dengan kursus gratis di berbagai bahasa. Cocok untuk kesehatan masyarakat dan tanggap darurat.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://openwho.org"
+    }
+   ],
+   "syarat": [
+    "Akun OpenWHO; tersedia kursus dalam beberapa bahasa."
+   ],
+   "langkah": [
+    "Buka openwho.org dan buat akun",
+    "Pilih kursus sesuai topik dan bahasa",
+    "Selesaikan modul dan penilaian",
+    "Cek ketentuan sertifikat pada halaman kursus"
+   ],
+   "tips": [
+    "Pilih kursus berbahasa yang kamu kuasai agar materi mudah dipahami.",
+    "Cocok untuk memperkaya CV di bidang kesehatan dan relawan."
+   ],
+   "hati": [
+    "Pastikan sertifikat berasal dari OpenWHO langsung."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "google-career-certificates",
+   "nama": "Google Career Certificates",
+   "wilayah": "Global",
+   "jenis": "Jalur gratis resmi",
+   "oleh": "Google (lewat Coursera)",
+   "ringkas": "Sertifikat karier (misalnya data analytics) yang diajarkan lewat Coursera. Berbayar berlangganan, dengan opsi bantuan biaya dan uji coba gratis.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://grow.google/certificates/"
+    }
+   ],
+   "syarat": [
+    "Akun Coursera; ketentuan biaya mengikuti halaman resmi."
+   ],
+   "langkah": [
+    "Buka halaman sertifikat di grow.google dan pilih sertifikat",
+    "Klik tautan menuju Coursera dan buat akun",
+    "Cek harga lokal dan opsi bantuan biaya di halaman kursus",
+    "Ikuti kursus sampai selesai dan klaim sertifikat"
+   ],
+   "tips": [
+    "Jika ada bantuan biaya, ajukan di halaman kursus sebelum membayar.",
+    "Cantumkan sertifikat dan proyek akhir di CV dan LinkedIn."
+   ],
+   "hati": [
+    "Ada uji coba gratis yang butuh metode pembayaran dan berlanjut berbayar bila tidak dibatalkan; baca ketentuan penagihannya."
+   ],
+   "diperiksa": "2026-12"
+  }
+ ]
+}

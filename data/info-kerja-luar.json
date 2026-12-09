@@ -1,0 +1,581 @@
+{
+ "judul": "Kerja di luar negeri: jalur resmi dan cara daftar",
+ "intro": "Panduan jalur legal bagi WNI yang ingin bekerja di luar negeri, dengan tautan ke situs resmi penyelenggara. Aturan, kuota, dan jadwal cepat berubah, jadi selalu cocokkan dengan situs resmi sebelum mendaftar.",
+ "umum": {
+  "tips": [
+   "Mulai dari sistem pemerintah: daftar di SIAPkerja, cek lowongan lewat Karirhub atau SISKOP2MI, dan pastikan P3MI yang menawarimu berizin aktif.",
+   "Pelajari bahasa negara tujuan sejak dini karena tes bahasa sering menjadi penentu lolos (JFT-Basic untuk Jepang, EPS-TOPIK untuk Korea, B1 Jerman untuk Ausbildung).",
+   "Simpan salinan paspor, ijazah, kontrak, dan bukti pembayaran; minta rincian biaya tertulis sebelum menyerahkan dokumen asli.",
+   "Bandingkan isi kontrak dengan lowongan resmi (gaji, jam kerja, lokasi, biaya) dan jangan tanda tangan sebelum dibaca.",
+   "Kerja jarak jauh untuk perusahaan asing: gunakan kontrak tertulis, pastikan perusahaan nyata (cek badan hukum dan alamat), terima bayaran lewat jalur yang bisa ditelusuri, dan laporkan penghasilan sebagai pajak di Indonesia; ini bukan jalur izin kerja di luar negeri.",
+   "Persiapkan dana cadangan dan kontak keluarga serta perwakilan RI (KBRI atau KJRI) di negara tujuan sebelum berangkat."
+  ],
+  "hati": [
+   "Calo dan perorangan: penempatan resmi hanya lewat P3MI berizin atau program pemerintah; jangan serahkan paspor atau uang ke perorangan.",
+   "Biaya penempatan: tanyakan rincian biaya tertulis; permintaan transfer ke rekening pribadi atau 'uang percepatan' adalah tanda bahaya.",
+   "Visa kunjungan atau turis tidak boleh dipakai bekerja; jika ditawari berangkat dengan visa seperti itu, anggap sebagai penipuan atau perdagangan orang.",
+   "Janji gaji besar, tanpa tes, tanpa bahasa, atau berangkat cepat hampir selalu bohong.",
+   "Cara memastikan P3MI resmi: cek izin SIP2MI dan lowongan terkait di SISKOP2MI, minta nomor lowongan, dan bandingkan dengan sistem resmi sebelum membayar.",
+   "Situs dan akun media sosial tiruan sering memakai nama mirip portal resmi; ketik alamat resmi sendiri dan jangan klik tautan kiriman.",
+   "Kebijakan penempatan ke Timur Tengah dan negara tertentu bisa berubah; cek pengumuman terbaru KP2MI sebelum menerima tawaran apa pun."
+  ]
+ },
+ "item": [
+  {
+   "id": "siapkerja-siskop2mi",
+   "nama": "Pendaftaran calon pekerja migran (SIAPkerja dan SISKOP2MI)",
+   "wilayah": "Dalam negeri",
+   "jenis": "Jalur pemerintah",
+   "oleh": "Kemnaker dan Kementerian P2MI (KP2MI)",
+   "ringkas": "Pintu resmi bagi WNI yang mau bekerja ke luar negeri lewat penempatan pemerintah atau P3MI. SISKOTKLN sudah ditutup sejak Juli 2023; pendaftaran calon pekerja kini lewat SIAPkerja, tahap penempatan lewat SISKOP2MI.",
+   "web": [
+    {
+     "label": "Situs resmi SIAPkerja",
+     "url": "https://siapkerja.kemnaker.go.id"
+    },
+    {
+     "label": "Portal Karirhub (tautan ke lowongan luar negeri)",
+     "url": "https://karirhub.kemnaker.go.id"
+    }
+   ],
+   "syarat": [
+    "WNI yang memenuhi syarat umur, kesehatan, dan dokumen sesuai negara dan jabatan tujuan; ketentuan rinci ada di tiap lowongan.",
+    "Bersedia ditempatkan hanya lewat P3MI berizin atau program pemerintah (G to G), bukan lewat perorangan."
+   ],
+   "langkah": [
+    "Buat akun di SIAPkerja dan lengkapi data diri dengan KTP, KK, ijazah, dan paspor bila sudah ada.",
+    "Cari lowongan luar negeri yang tercatat resmi (di Karirhub ada tautan ke SISKOP2MI) dan catat nama P3MI atau program pemerintah yang membuka lowongan.",
+    "Pastikan P3MI pemilik lowongan punya izin aktif (SIP2MI) dan lowongannya terdaftar di SISKOP2MI sebelum menyerahkan dokumen asli.",
+    "Ikuti pelatihan, uji kompetensi, dan pemeriksaan kesehatan di lembaga yang ditunjuk, lalu tanda tangani perjanjian penempatan hanya setelah isinya dibaca (gaji, jam kerja, biaya).",
+    "Selesaikan pencatatan dan pembekalan akhir sebelum berangkat; berangkat hanya dengan visa kerja, bukan visa kunjungan."
+   ],
+   "tips": [
+    "Pendaftaran lama di SISKOTKLN sudah tidak berlaku; yang belum selesai diminta mendaftar ulang di SIAPkerja.",
+    "Simpan tangkapan layar atau cetak bukti lowongan dan izin P3MI; bandingkan isi kontrak dengan lowongan resmi.",
+    "Mulai dari pelatihan bahasa dan keterampilan jauh sebelum lowongan dibuka, karena kuota G to G biasanya cepat penuh."
+   ],
+   "hati": [
+    "Pegawai resmi tidak meminta uang lewat rekening pribadi; biaya penempatan diatur pemerintah, tanyakan rinciannya tertulis.",
+    "Jangan percaya lowongan dari DM, grup chat, atau iklan media sosial yang tidak ada di sistem resmi.",
+    "Calon pekerja dilarang berangkat dengan visa turis atau kunjungan; itu pintu masuk utama perdagangan orang."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "karirhub-kemnaker",
+   "nama": "Karirhub Kemnaker",
+   "wilayah": "Global",
+   "jenis": "Portal",
+   "oleh": "Kementerian Ketenagakerjaan RI",
+   "ringkas": "Portal karier pemerintah dengan lowongan dalam negeri dan fitur pencocokan kerja. Lowongan luar negeri yang diverifikasi atase ketenagakerjaan ditautkan ke SISKOP2MI.",
+   "web": [
+    {
+     "label": "Situs resmi",
+     "url": "https://karirhub.kemnaker.go.id"
+    }
+   ],
+   "syarat": [
+    "Pencari kerja WNI dengan akun yang terdaftar dan data diri lengkap.",
+    "Untuk lowongan luar negeri, mengikuti syarat negara dan jabatan yang tertera di sistem penempatan resmi."
+   ],
+   "langkah": [
+    "Buka karirhub.kemnaker.go.id dan buat akun pencari kerja dengan data diri yang sesuai KTP.",
+    "Lengkapi profil: pendidikan, pengalaman, keterampilan, dan unggah dokumen yang diminta.",
+    "Gunakan daftar lowongan dan fitur pencocokan kerja untuk melihat kecocokan profil dengan kualifikasi pemberi kerja.",
+    "Untuk kerja ke luar negeri, buka menu lowongan luar negeri dan ikuti tautan ke SISKOP2MI, lalu lanjutkan sesuai prosedur penempatan resmi."
+   ],
+   "tips": [
+    "Isi profil sedetail mungkin dan sesuaikan kata kunci keterampilan dengan lowongan yang dituju agar muncul di pencocokan.",
+    "Simpan nomor lowongan; berguna saat memeriksa apakah P3MI yang menghubungimu benar-benar pemilik lowongan itu.",
+    "Perbarui profil tiap kali ada sertifikat baru (bahasa, kompetensi)."
+   ],
+   "hati": [
+    "Hanya login dari alamat resmi karirhub.kemnaker.go.id; situs tiruan sering memakai nama mirip.",
+    "Portal ini tidak memungut biaya untuk melamar; permintaan transfer uang atas nama portal adalah penipuan."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "jepang-ssw",
+   "nama": "Specified Skilled Worker (SSW) Jepang",
+   "wilayah": "Jepang",
+   "jenis": "Jalur kerja resmi",
+   "oleh": "Badan Imigrasi Jepang (ISA)",
+   "ringkas": "Status tinggal untuk pekerja asing di bidang yang kekurangan tenaga di Jepang, seperti perawatan lansia, pertanian, jasa makanan, akomodasi, dan perkeretaapian. Perlu lulus tes keterampilan dan tes bahasa Jepang.",
+   "web": [
+    {
+     "label": "Situs resmi SSW (Imigrasi Jepang)",
+     "url": "https://www.ssw.go.jp/en/"
+    }
+   ],
+   "syarat": [
+    "Lulus ujian keterampilan di bidang yang dituju (jadwal ada di situs SSW) atau memenuhi jalur lain yang diakui, misalnya lulus program magang tertentu.",
+    "Memenuhi syarat bahasa Jepang dasar; biasanya lewat JFT-Basic, cek ketentuan terbaru per bidang di situs resmi.",
+    "Punya kontrak kerja dengan perusahaan Jepang yang memenuhi syarat sebagai penerima."
+   ],
+   "langkah": [
+    "Pilih bidang dari daftar SSW dan lihat jadwal serta lokasi tes keterampilannya di situs resmi.",
+    "Daftar dan lulus tes keterampilan bidang itu, serta tes bahasa Jepang (lihat entri JFT-Basic).",
+    "Cari pemberi kerja, misalnya lewat acara pencocokan kerja yang diumumkan situs SSW atau lowongan resmi di SISKOP2MI, lalu tanda tangani kontrak kerja.",
+    "Perusahaan atau lembaga pendukung mengajukan Certificate of Eligibility ke imigrasi Jepang; kamu menyiapkan dokumen pribadi yang diminta.",
+    "Ajukan visa di Kedutaan Jepang dengan COE itu, lalu berangkat dan lapor sesuai arahan penerimamu."
+   ],
+   "tips": [
+    "Ikuti jadwal tes di situs resmi sejak dini; tes keterampilan per bidang punya kuota kursi terbatas.",
+    "Belajar bahasa Jepang sehari-hari (A2) lebih dulu, bukan hanya menghafal soal, karena wawancara kerja pakai bahasa Jepang.",
+    "Jepang menyiapkan sistem pengganti magang teknis (Ikusei Shuro); cek situs resmi dan Kemnaker untuk berlakunya dan syaratnya."
+   ],
+   "hati": [
+    "Pembayaran biaya tes hanya ke penyelenggara resmi; waspadai calo yang menjanjikan lulus tanpa tes.",
+    "Pastikan kontrak tertulis dan terdaftar; kalau ada potongan gaji untuk 'biaya agen' yang tidak ada di kontrak, tolak."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "jepang-jft-basic",
+   "nama": "Tes bahasa Jepang JFT-Basic",
+   "wilayah": "Jepang",
+   "jenis": "Tes bahasa",
+   "oleh": "Japan Foundation",
+   "ringkas": "Tes kemampuan bahasa Jepang sehari-hari yang diterima untuk visa SSW dan sistem Ikusei Shuro. Hasil langsung keluar, tes biasanya diadakan tiap bulan lewat Prometric.",
+   "web": [
+    {
+     "label": "Halaman JFT-Basic (Japan Foundation)",
+     "url": "https://www.jpf.go.jp/jft-basic/"
+    }
+   ],
+   "syarat": [
+    "Calon pekerja yang akan mengajukan visa SSW atau Ikusei Shuro (juga dipakai untuk masuk sekolah bahasa).",
+    "Skor lulus ditetapkan penyelenggara; cek angka terbaru di situs resmi karena bisa berubah."
+   ],
+   "langkah": [
+    "Buka situs Japan Foundation JFT-Basic dan baca bagian apa itu JFT-Basic serta alur tes.",
+    "Reservasi tes lewat situs Prometric yang ditautkan di halaman resmi, lalu pilih lokasi dan tanggal di Indonesia.",
+    "Siapkan identitas yang sama persis dengan data reservasi dan datang sesuai petunjuk lokasi tes.",
+    "Ambil hasil dan simpan sertifikatnya untuk pengajuan visa dan ke pemberi kerja."
+   ],
+   "tips": [
+    "Latih soal membaca singkat dan percakapan harian yang dipakai di tempat kerja, bukan tata bahasa tingkat tinggi.",
+    "Cek ulang ejaan nama di reservasi agar sama dengan paspor; selisih huruf bisa menyulitkan saat pengajuan visa.",
+    "Jadwalkan tes beberapa bulan sebelum target berangkat supaya ada waktu untuk mengulang."
+   ],
+   "hati": [
+    "Daftar hanya lewat situs yang ditautkan dari halaman resmi Japan Foundation, bukan lewat pihak yang menawarkan 'kursi jalur khusus'.",
+    "Tidak ada orang dalam yang bisa menjamin lulus; tawaran seperti itu penipuan."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "korea-eps",
+   "nama": "Employment Permit System (EPS) Korea Selatan",
+   "wilayah": "Korea Selatan",
+   "jenis": "Jalur pemerintah (G to G)",
+   "oleh": "HRD Korea dan pemerintah Indonesia",
+   "ringkas": "Program pemerintah ke pemerintah untuk pekerja Indonesia di sektor seperti manufaktur dan perikanan di Korea. Seleksi lewat tes EPS-TOPIK dan tes keterampilan; pendaftaran diumumkan pemerintah Indonesia.",
+   "web": [
+    {
+     "label": "Situs resmi HRD Korea",
+     "url": "https://www.hrdkorea.or.kr"
+    },
+    {
+     "label": "Portal pendaftaran Indonesia (SIAPkerja)",
+     "url": "https://siapkerja.kemnaker.go.id"
+    }
+   ],
+   "syarat": [
+    "WNI yang memenuhi syarat usia dan kesehatan yang diumumkan tiap pembukaan EPS.",
+    "Lulus EPS-TOPIK (tes bahasa Korea) dan tes keterampilan atau tahap lain sesuai sektor.",
+    "Tidak pernah melanggar aturan imigrasi Korea (syarat umum, cek pengumuman)."
+   ],
+   "langkah": [
+    "Pantau pengumuman pembukaan EPS dari KP2MI atau Kemnaker karena jadwal dan kuota berubah tiap tahun.",
+    "Daftar lewat sistem resmi yang diumumkan dan ikuti ujian EPS-TOPIK pada jadwal yang diberikan.",
+    "Ikuti tes keterampilan dan pemeriksaan lain sesuai sektor yang dipilih, lalu masuk daftar calon yang bisa dipilih pemberi kerja Korea.",
+    "Jika terpilih, tanda tangani kontrak standar, ikuti pembekalan, dan berangkat sesuai jadwal penempatan resmi."
+   ],
+   "tips": [
+    "Mulai belajar bahasa Korea sebelum pendaftaran dibuka; nilai EPS-TOPIK sangat menentukan peringkat.",
+    "Latih soal dari materi resmi lembaga penyelenggara dan ikuti simulasi waktu penuh.",
+    "Simpan bukti pendaftaran dan sertifikat tes; sertifikat bisa dibutuhkan berulang."
+   ],
+   "hati": [
+    "EPS tidak memungut 'uang kursi'; siapa pun yang menawarkan jalur cepat dengan bayaran adalah calo.",
+    "Informasi pembukaan hanya dari situs pemerintah, jangan dari media sosial tak resmi."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "taiwan-direct-hiring",
+   "nama": "Perekrutan langsung pekerja migran Indonesia ke Taiwan",
+   "wilayah": "Taiwan",
+   "jenis": "Jalur pemerintah (G to G)",
+   "oleh": "Kementerian Tenaga Kerja Taiwan (MOL) dan pemerintah Indonesia",
+   "ringkas": "Skema perekrutan langsung: pemberi kerja Taiwan mengajukan kebutuhan lewat satu pusat layanan, pemerintah Indonesia menyiapkan kandidat. Per Januari 2026 diperluas ke konstruksi, pemotongan hewan, dan perikanan laut.",
+   "web": [
+    {
+     "label": "Rilis resmi MOL Taiwan tentang direct hiring",
+     "url": "https://www.mol.gov.tw/1607/1632/1633/87388/"
+    },
+    {
+     "label": "Pendaftaran di Indonesia (SIAPkerja)",
+     "url": "https://siapkerja.kemnaker.go.id"
+    }
+   ],
+   "syarat": [
+    "WNI yang memenuhi kriteria jabatan, usia, dan kesehatan yang diumumkan untuk sektornya.",
+    "Terdaftar sebagai calon pekerja migran di sistem resmi dan mengikuti seleksi yang digelar pemerintah."
+   ],
+   "langkah": [
+    "Daftar sebagai calon pekerja migran di SIAPkerja dan cek lowongan Taiwan di sistem resmi (SISKOP2MI).",
+    "Ikuti seleksi dokumen atau wawancara video; pemberi kerja Taiwan memilih dari kandidat yang disiapkan pemerintah.",
+    "Jika terpilih, ikuti pembekalan dan urus dokumen lewat pemerintah, tanpa agen asing yang menagih uang.",
+    "Tanda tangani kontrak sesuai ketentuan Taiwan dan berangkat dengan visa kerja."
+   ],
+   "tips": [
+    "Siapkan wawancara video dengan latar rapi dan koneksi stabil; pemberi kerja menilai sikap dan keterampilan.",
+    "Latih sedikit bahasa Mandarin atau Inggris dasar sesuai pekerjaan.",
+    "Bawa bukti pengalaman kerja yang bisa diperlihatkan saat wawancara."
+   ],
+   "hati": [
+    "Menurut MOL, tujuan skema ini mengurangi biaya agen; jika ada yang meminta pembayaran besar di luar biaya resmi, tolak.",
+    "Cek bahwa lowongan tercatat di SISKOP2MI sebelum membayar apa pun."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "jerman-chancenkarte",
+   "nama": "Chancenkarte (Opportunity Card) Jerman",
+   "wilayah": "Jerman",
+   "jenis": "Visa pencarian kerja",
+   "oleh": "Make it in Germany (Pemerintah Federal Jerman)",
+   "ringkas": "Visa untuk mencari kerja di Jerman hingga maksimal satu tahun. Jika ijazah belum diakui setara, pelamar perlu memenuhi sistem poin dan membuktikan biaya hidup.",
+   "web": [
+    {
+     "label": "Halaman Opportunity Card",
+     "url": "https://www.make-it-in-germany.com/en/visa-residence/types/opportunity-card"
+    },
+    {
+     "label": "Portal Make it in Germany",
+     "url": "https://www.make-it-in-germany.com"
+    }
+   ],
+   "syarat": [
+    "Ijazah diakui setara, atau jika belum diakui, minimal 6 poin dalam sistem poin (per Desember 2026 menurut situs resmi).",
+    "Mampu membiayai diri sendiri selama masa kartu; jumlahnya dicek di situs resmi dan kedutaan.",
+    "Bahasa Jerman tidak wajib untuk kartunya sendiri, tetapi poin dan peluang kerja naik dengan bahasa."
+   ],
+   "langkah": [
+    "Periksa syarat dan hitung poin lewat pemeriksaan mandiri di Make it in Germany.",
+    "Urus pengakuan ijazah atau persiapkan dokumen pendukung poin (bahasa, pengalaman, usia).",
+    "Ajukan visa lewat portal layanan konsuler dan siapkan dokumen sesuai situs Kedutaan Jerman di Jakarta.",
+    "Hadiri janji temu di kedutaan, lalu masuk Jerman dengan visa yang terbit.",
+    "Setelah tiba, ajukan izin tinggal di Ausländerbehörde setempat sebelum visa habis."
+   ],
+   "tips": [
+    "Mulai pengakuan ijazah (anabin atau lembaga yang relevan) jauh sebelum mengajukan visa; prosesnya sering paling lama.",
+    "Belajar bahasa Jerman ke level B1 lebih dulu; wawancara kerja dan kontrak biasanya berbahasa Jerman.",
+    "Siapkan bukti dana dalam bentuk yang diakui (misalnya rekening terblokir) sebelum janji temu."
+   ],
+   "hati": [
+    "Visa pencarian kerja tidak otomatis memberi pekerjaan; jangan membayar 'agen' yang menjamin kontrak kerja.",
+    "Biaya visa dibayar ke kedutaan; tidak ada pungutan 'percepatan' dari pihak ketiga."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "jerman-ausbildung",
+   "nama": "Ausbildung di Jerman",
+   "wilayah": "Jerman",
+   "jenis": "Pelatihan kerja berbayar",
+   "oleh": "Make it in Germany dan Bundesagentur für Arbeit",
+   "ringkas": "Pelatihan kejuruan di Jerman (praktik di perusahaan plus sekolah kejuruan). Banyak peserta Ausbildung dual menerima tunjangan bulanan; syarat umum bahasa Jerman sekitar B1 dan ijazah sekolah yang diakui.",
+   "web": [
+    {
+     "label": "Visa Ausbildung",
+     "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/training"
+    },
+    {
+     "label": "Syarat dan jalur Ausbildung",
+     "url": "https://www.make-it-in-germany.com/en/study-vocational-training/training-in-germany"
+    },
+    {
+     "label": "Portal Bundesagentur für Arbeit",
+     "url": "https://www.arbeitsagentur.de"
+    }
+   ],
+   "syarat": [
+    "Ijazah sekolah yang diakui di Jerman dan kemampuan bahasa Jerman umumnya setara B1.",
+    "Kontrak atau tempat pelatihan yang pasti di Jerman, di perusahaan atau sekolah.",
+    "Bukti dana hidup; untuk pelatihan perusahaan, gaji pelatihan dihitung sebagai bukti, sisanya bisa ditutup rekening terblokir."
+   ],
+   "langkah": [
+    "Pilih profesi dan baca persyaratannya lewat Make it in Germany atau BERUFENET.",
+    "Mulai mencari tempat sekitar setahun sebelumnya (Ausbildung biasanya mulai Agustus atau September) dan kirim CV serta surat lamaran.",
+    "Setelah ada kontrak pelatihan, siapkan bukti bahasa B1, ijazah, dan bukti dana hidup.",
+    "Ajukan visa pelatihan lewat portal layanan konsuler Kementerian Luar Negeri Jerman dan hadiri janji temu di kedutaan.",
+    "Setelah tiba di Jerman, urus izin tinggal pelatihan."
+   ],
+   "tips": [
+    "Lamar ke banyak perusahaan dan pakai CV format Jerman; tanggal mulai biasanya Agustus atau September.",
+    "Bidang yang sering kekurangan tenaga: keperawatan, logistik, elektronik dan logam, konstruksi, perhotelan, dan ritel.",
+    "Cek pengakuan ijazah sekolahmu lebih awal lewat lembaga negara bagian terkait."
+   ],
+   "hati": [
+    "Jika memakai agen penempatan swasta, pastikan mereka tidak memungut biaya penempatan dari peserta, sesuai catatan di situs resmi.",
+    "Kontrak pelatihan harus tertulis dan jelas gajinya; jangan setor 'uang jaminan' ke perantara."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "australia-462",
+   "nama": "Work and Holiday visa (subclass 462) Australia",
+   "wilayah": "Australia",
+   "jenis": "Visa kerja-liburan",
+   "oleh": "Departemen Dalam Negeri Australia (Home Affairs)",
+   "ringkas": "Visa untuk anak muda yang ingin liburan lama sambil bekerja sementara. Pemegang paspor Indonesia kini harus melewati ballot pra-pendaftaran sebelum bisa melamar.",
+   "web": [
+    {
+     "label": "Halaman visa 462",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462"
+    },
+    {
+     "label": "Aturan 462 untuk paspor Indonesia",
+     "url": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/indonesian-passport-holders"
+    }
+   ],
+   "syarat": [
+    "Paspor Indonesia dan memenuhi syarat kelayakan yang tertera di halaman pra-pendaftaran Home Affairs.",
+    "Terpilih di ballot tahunan; letter of support tidak lagi diperlukan menurut situs resmi per Desember 2026.",
+    "Berada di luar Australia saat mengajukan dan saat keputusan dibuat."
+   ],
+   "langkah": [
+    "Baca aturan terbaru di halaman 462 untuk paspor Indonesia dan cek jadwal ballot tahun berjalan.",
+    "Daftar ballot pada periode yang dibuka (tahun 2026 diumumkan 1 sampai 21 Desember menurut situs resmi).",
+    "Jika terpilih dan memenuhi syarat, ajukan visa dalam 28 hari sejak tanggal undangan.",
+    "Tunggu keputusan di luar Australia, lalu berangkat bila visa disetujui."
+   ],
+   "tips": [
+    "Siapkan dokumen pendidikan, identitas, dan bukti dana sebelum ballot dibuka agar tidak terburu-buru setelah undangan.",
+    "Ingat batas 28 hari setelah undangan; lewat dari itu kesempatan hangus.",
+    "Baca halaman kelayakan lengkap karena syarat bisa direvisi."
+   ],
+   "hati": [
+    "Mendaftar ballot tidak menjamin terpilih, dan terpilih tidak menjamin visa disetujui; jangan bayar pihak yang 'menjamin lolos ballot'.",
+    "Ballot dan visa hanya lewat situs Home Affairs; tidak ada jalur dalam."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "australia-skills-in-demand",
+   "nama": "Skills in Demand visa (subclass 482) Australia",
+   "wilayah": "Australia",
+   "jenis": "Visa kerja dengan sponsor",
+   "oleh": "Departemen Dalam Negeri Australia (Home Affairs)",
+   "ringkas": "Visa kerja sementara untuk pekerja terampil yang disponsori pemberi kerja Australia yang tidak menemukan pekerja lokal. Ada beberapa jalur, salah satunya Core Skills.",
+   "web": [
+    {
+     "label": "Core Skills stream",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream"
+    }
+   ],
+   "syarat": [
+    "Ada pemberi kerja Australia yang mau mensponsori dan menominasi posisimu.",
+    "Memenuhi syarat keterampilan, pengalaman, dan bahasa Inggris untuk jabatan dan jalur yang dipilih (cek halaman resmi)."
+   ],
+   "langkah": [
+    "Cari lowongan dari pemberi kerja Australia yang bersedia mensponsori pekerja luar negeri.",
+    "Pastikan jabatanmu masuk daftar pekerjaan terampil dan kamu memenuhi syarat jalur Core Skills atau jalur lain.",
+    "Pemberi kerja mengajukan nominasi, lalu kamu mengajukan visa dengan dokumen kualifikasi dan bahasa Inggris.",
+    "Tunggu keputusan, lalu berangkat bila visa disetujui."
+   ],
+   "tips": [
+    "Siapkan bukti kualifikasi dan pengalaman kerja bersertifikat sejak awal; penilaian keterampilan sering lama.",
+    "Cek syarat gaji minimum pemberi kerja di situs resmi karena angkanya diindeks berkala.",
+    "Latih bahasa Inggris dan siapkan hasil tes jika diminta."
+   ],
+   "hati": [
+    "Pemberi kerja tidak boleh membebankan biaya sponsor kepada pekerja; tolak permintaan uang untuk 'nominasi'.",
+    "Waspadai lowongan palsu yang meminta bayaran lebih dulu."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "kanada-express-entry",
+   "nama": "Express Entry Kanada",
+   "wilayah": "Kanada",
+   "jenis": "Imigrasi pekerja terampil",
+   "oleh": "IRCC (Pemerintah Kanada)",
+   "ringkas": "Sistem seleksi online untuk tiga program: Canadian Experience Class, Federal Skilled Worker, dan Federal Skilled Trades. Kandidat dengan skor tertinggi diundang melamar tempat tinggal tetap.",
+   "web": [
+    {
+     "label": "Halaman Express Entry",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
+    }
+   ],
+   "syarat": [
+    "Memenuhi salah satu dari tiga program Express Entry (cek kelayakan di situs resmi).",
+    "Hasil tes bahasa Inggris atau Prancis yang diakui, plus dokumen kualifikasi dan pengalaman kerja."
+   ],
+   "langkah": [
+    "Cek kelayakan program dan hitung skor di situs IRCC.",
+    "Ikut tes bahasa dan siapkan dokumen (ijazah, bukti kerja, paspor).",
+    "Buat profil dan masuk pool Express Entry.",
+    "Jika diundang pada ronde seleksi, isi aplikasi lengkap dalam batas waktu undangan.",
+    "IRCC meninjau lamaran dan memutuskan."
+   ],
+   "tips": [
+    "Naikkan skor lewat tes bahasa yang lebih baik atau penilaian ijazah (ECA) sebelum membuat profil.",
+    "Siapkan semua dokumen sebelum diundang, karena batas waktu mengisi aplikasi pendek.",
+    "Cek skor undangan ronde terakhir di situs resmi, tetapi jangan menganggapnya pasti."
+   ],
+   "hati": [
+    "Undangan hanya datang lewat akun resmi IRCC; jangan bayar pihak yang menjanjikan undangan.",
+    "Biaya lamaran dibayar ke pemerintah Kanada, bukan ke perantara."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "kanada-tfwp",
+   "nama": "Temporary Foreign Worker Program (TFWP) Kanada",
+   "wilayah": "Kanada",
+   "jenis": "Izin kerja sementara",
+   "oleh": "Employment and Social Development Canada (ESDC)",
+   "ringkas": "Program ketika pemberi kerja Kanada mengajukan Labour Market Impact Assessment (LMIA) untuk mempekerjakan pekerja asing. Halaman resmi ini ditujukan untuk pemberi kerja.",
+   "web": [
+    {
+     "label": "Halaman TFWP (pemberi kerja)",
+     "url": "https://www.canada.ca/en/employment-social-development/services/foreign-workers.html"
+    }
+   ],
+   "syarat": [
+    "Ada tawaran kerja dari pemberi kerja Kanada yang mengajukan LMIA atau jalur sejenis.",
+    "Memenuhi syarat izin kerja dari imigrasi dan persyaratan jabatan."
+   ],
+   "langkah": [
+    "Cari pemberi kerja Kanada yang sah dan mau merekrut pekerja asing.",
+    "Pemberi kerja menentukan jenis aplikasi LMIA dan mengajukannya lewat LMIA Online.",
+    "Jika LMIA disetujui, kamu mengajukan izin kerja sesuai petunjuk IRCC.",
+    "Berangkat setelah izin kerja diterbitkan."
+   ],
+   "tips": [
+    "Tanyakan nomor LMIA dan cek kontraknya sebelum menyerahkan dokumen asli.",
+    "Perubahan aturan upah rendah mulai November 2026 menurut situs resmi; sektor dan wilayah tertentu dibatasi, jadi pahami dulu.",
+    "Simpan semua dokumen komunikasi dengan pemberi kerja."
+   ],
+   "hati": [
+    "Pemberi kerja tidak boleh meminta bayaran untuk LMIA dari pekerja; tolak tawaran 'beli LMIA'.",
+    "Waspadai tawaran kerja Kanada lewat media sosial tanpa perusahaan yang jelas."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "singapura-employment-pass",
+   "nama": "Employment Pass (EP) Singapura",
+   "wilayah": "Singapura",
+   "jenis": "Pass profesional",
+   "oleh": "Ministry of Manpower (MOM) Singapura",
+   "ringkas": "Pass kerja untuk profesional, manajer, dan eksekutif asing. Gaji minimal bulanan S$5.600 dan lolos penilaian COMPASS menurut MOM per Desember 2026.",
+   "web": [
+    {
+     "label": "Halaman Employment Pass",
+     "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass"
+    },
+    {
+     "label": "Daftar pass dan permit",
+     "url": "https://www.mom.gov.sg/passes-and-permits"
+    }
+   ],
+   "syarat": [
+    "Gaji tetap bulanan minimal S$5.600 (per Desember 2026, cek angka terbaru di MOM).",
+    "Lolos penilaian COMPASS yang dinilai MOM.",
+    "Mendapat tawaran kerja dari perusahaan Singapura yang memenuhi persyaratan."
+   ],
+   "langkah": [
+    "Cari lowongan dan wawancara dengan perusahaan Singapura.",
+    "Pemberi kerja mengiklankan posisi di MyCareersFuture dan mempertimbangkan kandidat secara adil.",
+    "Gunakan Self-Assessment Tool MOM untuk melihat kemungkinan lolos syarat gaji dan COMPASS.",
+    "Pemberi kerja mengajukan EP lewat MOM, kamu melengkapi dokumen yang diminta.",
+    "Setelah disetujui, urus visa atau masuk sesuai surat MOM."
+   ],
+   "tips": [
+    "Siapkan ijazah dan pengalaman yang bisa diverifikasi; COMPASS menilai kualifikasi dan komposisi tenaga kerja perusahaan.",
+    "Pakai alat penilaian mandiri MOM sebelum menerima tawaran.",
+    "Tanyakan ke calon pemberi kerja apakah sudah pernah mengajukan EP."
+   ],
+   "hati": [
+    "Bayaran untuk 'menjamin EP' adalah penipuan; hanya pemberi kerja yang mengajukan EP.",
+    "Cek keabsahan pass lewat layanan resmi MOM."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "singapura-s-pass",
+   "nama": "S Pass Singapura",
+   "wilayah": "Singapura",
+   "jenis": "Pass pekerja terampil",
+   "oleh": "Ministry of Manpower (MOM) Singapura",
+   "ringkas": "Pass untuk pekerja terampil tingkat menengah (teknisi dan associate professional). Gaji minimal bulanan S$3.300 per Desember 2026 menurut MOM, serta tunduk pada kuota perusahaan.",
+   "web": [
+    {
+     "label": "Halaman S Pass",
+     "url": "https://www.mom.gov.sg/passes-and-permits/s-pass"
+    }
+   ],
+   "syarat": [
+    "Gaji tetap bulanan minimal S$3.300 (cek angka terbaru di MOM).",
+    "Tawaran kerja dari pemberi kerja Singapura yang masih punya kuota S Pass.",
+    "Kualifikasi dan pengalaman sesuai jabatan teknisi atau associate professional."
+   ],
+   "langkah": [
+    "Cari lowongan dari perusahaan Singapura di jabatan teknisi atau sejenisnya.",
+    "Pemberi kerja mengiklankan posisi di MyCareersFuture dan mempertimbangkan kandidat secara adil.",
+    "Pemberi kerja mengajukan S Pass ke MOM; kamu menyiapkan dokumen pendukung.",
+    "Setelah disetujui, ikuti arahan MOM untuk masuk dan menyelesaikan pendaftaran."
+   ],
+   "tips": [
+    "Tanyakan apakah perusahaan masih punya kuota S Pass; ini sering jadi alasan penolakan.",
+    "Siapkan sertifikat dan surat keterangan kerja yang bisa diverifikasi.",
+    "Bandingkan gaji yang ditawarkan dengan ambang MOM."
+   ],
+   "hati": [
+    "Pengajuan dilakukan pemberi kerja; jangan setor uang ke perorangan untuk 'mengurus S Pass'.",
+    "Cek lowongan lewat MyCareersFuture dan situs perusahaan."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "singapura-work-permit",
+   "nama": "Work Permit pekerja asing Singapura",
+   "wilayah": "Singapura",
+   "jenis": "Pass pekerja",
+   "oleh": "Ministry of Manpower (MOM) Singapura",
+   "ringkas": "Pass untuk pekerja asing semi-terampil di sektor tertentu (konstruksi, manufaktur, galangan kapal, proses, jasa). Hanya untuk negara sumber yang disetujui MOM untuk tiap sektor.",
+   "web": [
+    {
+     "label": "Halaman Work Permit",
+     "url": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker"
+    }
+   ],
+   "syarat": [
+    "Berasal dari negara atau wilayah sumber yang disetujui MOM untuk sektor itu; cek halaman resmi apakah Indonesia termasuk.",
+    "Mengikuti aturan sektor, jaminan, kuota, dan levi yang ada di situs MOM."
+   ],
+   "langkah": [
+    "Cek di situs MOM apakah sektor dan negara asalmu masuk daftar sumber tenaga kerja yang disetujui.",
+    "Cari lowongan lewat jalur resmi (P3MI atau program pemerintah) sesuai sektor.",
+    "Pemberi kerja mengajukan Work Permit lewat sistem MOM; kamu melengkapi dokumen dan pemeriksaan yang diminta.",
+    "Setelah disetujui, ikuti arahan MOM dan berangkat sesuai surat persetujuan."
+   ],
+   "tips": [
+    "Baca bagian aturan sektor, kuota, dan levi untuk tahu siapa yang menanggung biaya.",
+    "Simpan salinan surat persetujuan dan kontrak yang diterima dari pemberi kerja.",
+    "Jangan menganggap semua sektor terbuka untuk WNI; periksa daftar sumber di MOM."
+   ],
+   "hati": [
+    "Pemberi kerja menanggung levi; tolak potongan gaji besar untuk 'biaya pass'.",
+    "Tawaran lewat orang tak resmi tanpa data perusahaan di MOM patut dicurigai."
+   ],
+   "diperiksa": "2026-12"
+  }
+ ]
+}
