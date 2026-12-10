@@ -1,0 +1,47 @@
+{
+ "id": "utbk-pk-3",
+ "title": "UTBK SNBT Set 3: Pengetahuan Kuantitatif",
+ "category": "utbk",
+ "desc": "Latihan aritmetika, aljabar, perbandingan, barisan, geometri, peluang, dan kecukupan data gaya SNBT.",
+ "minutes": 20,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Aritmetika dan persen",
+   0
+  ],
+  [
+   "Aljabar dan perbandingan",
+   3
+  ],
+  [
+   "Barisan dan deret",
+   6
+  ],
+  [
+   "Geometri dan peluang",
+   8
+  ],
+  [
+   "Kecukupan data",
+   11
+  ]
+ ],
+ "questions": [
+  {"q": "Harga sebuah barang dinaikkan 20%, kemudian diturunkan 20% dari harga setelah kenaikan. Dibandingkan harga semula, harga akhir barang tersebut ....", "o": ["lebih tinggi 4%", "sama dengan harga semula", "lebih rendah 40% dari harga semula", "lebih rendah 4%", "lebih rendah 2%"], "a": 3, "e": "Harga akhir = 1,2 x 0,8 = 0,96 kali harga semula, jadi lebih rendah 4%."},
+  {"q": "Tabungan Rp2.000.000 dibungakan dengan bunga tunggal 6% per tahun. Bunga yang diperoleh setelah 9 bulan adalah ....", "o": ["Rp108.000", "Rp1.080.000", "Rp120.000", "Rp60.000", "Rp90.000"], "a": 4, "e": "Bunga = 2.000.000 x 6% x 9/12 = Rp90.000 (waktu harus dalam tahun, yaitu 0,75)."},
+  {"q": "Rata-rata nilai ulangan kelas A yang berisi 20 siswa adalah 70, sedangkan rata-rata kelas B yang berisi 30 siswa adalah 80. Rata-rata nilai gabungan kedua kelas adalah ....", "o": ["76", "78", "74", "75", "77,5"], "a": 0, "e": "Jumlah nilai = 20 x 70 + 30 x 80 = 3.800, dibagi 50 siswa = 76 (bukan rata-rata sederhana 75)."},
+  {"q": "Harga 3 pensil dan 2 buku adalah Rp13.000, sedangkan harga 2 pensil dan 3 buku adalah Rp17.000. Harga 4 pensil dan 4 buku adalah ....", "o": ["Rp22.000", "Rp26.000", "Rp24.000", "Rp120.000", "Rp30.000"], "a": 2, "e": "Jumlahkan kedua persamaan: 5 pensil + 5 buku = Rp30.000, sehingga 1 pensil + 1 buku = Rp6.000 dan 4 pensil + 4 buku = Rp24.000."},
+  {"q": "Sebuah proyek direncanakan selesai dalam 18 hari oleh 8 pekerja. Setelah 6 hari, ditambahkan 4 pekerja dengan kemampuan sama. Sisa pekerjaan akan selesai dalam .... hari.", "o": ["9", "8", "12", "10", "6"], "a": 1, "e": "Sisa pekerjaan = 8 x 12 = 96 hari-orang. Dengan 12 pekerja, waktunya = 96 : 12 = 8 hari."},
+  {"q": "Jika x + y = 7 dan xy = 10, maka nilai x kuadrat + y kuadrat adalah ....", "o": ["49", "39", "69", "17", "29"], "a": 4, "e": "x kuadrat + y kuadrat = (x + y) kuadrat - 2xy = 49 - 20 = 29."},
+  {"q": "Pada barisan geometri, suku ke-2 adalah 6 dan suku ke-5 adalah 162. Jumlah lima suku pertama barisan tersebut adalah ....", "o": ["80", "486", "122", "242", "162"], "a": 3, "e": "r pangkat 3 = 162 : 6 = 27 sehingga r = 3 dan a = 2. S5 = 2(3 pangkat 5 - 1)/(3 - 1) = 242."},
+  {"q": "Pada barisan aritmetika, suku ke-3 adalah 7 dan suku ke-8 adalah 22. Jumlah sepuluh suku pertama adalah ....", "o": ["145", "150", "155", "175", "135"], "a": 0, "e": "Beda = (22 - 7)/5 = 3 dan a = 1. S10 = 10/2 x (2 x 1 + 9 x 3) = 5 x 29 = 145."},
+  {"q": "Sebuah lingkaran berada tepat di dalam persegi bersisi 14 cm (menyinggung keempat sisinya). Luas daerah di dalam persegi tetapi di luar lingkaran adalah .... (gunakan pi = 22/7)", "o": ["196 cm persegi", "42 cm persegi", "84 cm persegi", "154 cm persegi", "56 cm persegi"], "a": 1, "e": "Jari-jari lingkaran = 7 cm sehingga luasnya 154. Luas daerah yang ditanyakan = 196 - 154 = 42 cm persegi."},
+  {"q": "Sebuah kantong berisi 5 bola merah dan 3 bola biru. Dua bola diambil sekaligus secara acak. Peluang terambil satu bola merah dan satu bola biru adalah ....", "o": ["5/14", "3/8", "15/28", "13/28", "15/64"], "a": 2, "e": "Cara terambil = 5 x 3 = 15, dari seluruh cara C(8,2) = 28, sehingga peluangnya 15/28."},
+  {"q": "Dua kereta berangkat pada saat yang sama dari dua kota yang berjarak 300 km dan bergerak saling berlawanan arah, masing-masing dengan kecepatan tetap 70 km/jam dan 80 km/jam. Kedua kereta bertemu setelah .... jam.", "o": ["1,5", "3", "2,5", "4", "2"], "a": 4, "e": "Kecepatan gabungan = 70 + 80 = 150 km/jam, sehingga waktu bertemu = 300 : 150 = 2 jam."},
+  {"q": "Berapakah nilai x?\n(1) x kuadrat sama dengan 16.\n(2) x lebih besar dari 0.", "o": ["Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan", "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup untuk menjawab pertanyaan", "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup", "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup", "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup"], "a": 2, "e": "(1) saja memberi x = 4 atau -4, tidak cukup. (2) saja tidak cukup. Bersama-sama x = 4, sehingga cukup."},
+  {"q": "Berapakah nilai a + b?\n(1) 2a + 2b = 14.\n(2) a - b = 1.", "o": ["Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup", "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup untuk menjawab pertanyaan", "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup", "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan", "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup"], "a": 0, "e": "(1) dibagi 2 memberi a + b = 7, cukup. (2) saja tidak menentukan a + b."},
+  {"q": "Berapakah keliling persegi ABCD?\n(1) Luas persegi ABCD adalah 64 cm persegi.\n(2) Panjang diagonal persegi ABCD adalah 8 akar 2 cm.", "o": ["Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup", "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan", "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup", "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup untuk menjawab pertanyaan", "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup"], "a": 3, "e": "(1) sisi = 8 sehingga keliling 32, cukup. (2) diagonal = sisi x akar 2, sisi = 8, keliling 32, cukup."},
+  {"q": "Berapakah harga satu buku?\n(1) Harga 3 buku dan 2 pensil adalah Rp26.000.\n(2) Harga 5 buku adalah Rp30.000.", "o": ["Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup untuk menjawab pertanyaan", "Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup", "Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup", "DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup", "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan"], "a": 1, "e": "(2) memberi harga satu buku Rp6.000, cukup. (1) memuat dua variabel, tidak cukup."}
+ ]
+}
