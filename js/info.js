@@ -77,13 +77,13 @@ async function lowongan(main) {
   const st = { q: '' };
   const tgl = s => s ? new Date(s).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
   sec.insertAdjacentHTML('beforeend', `<div class="filter"><input type="search" placeholder="Cari posisi, perusahaan, atau lokasi" aria-label="Cari"></div><p class="muted" id="n"></p><div id="list"></div>
-    <p class="note">Sumber: ${(d.sumber || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.nama)}</a>`).join(', ')}. Diperbarui ${esc(tgl(d.diperbarui))}. Lowongan bisa sudah ditutup, jadi cek di halaman asalnya. Tidak ada biaya resmi untuk melamar; waspadai yang meminta uang.</p>`);
+    <p class="note">Sumber: ${(d.sumber || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.nama)}</a>`).join(', ')}. Diperbarui ${esc(tgl(d.diperbarui))}. Untuk lowongan dari situs perusahaan, tanggal berarti terakhir terlihat, bukan tanggal tayang, dan judul diambil otomatis sehingga bisa kurang rapi. Lowongan bisa sudah ditutup, jadi cek di halaman asalnya. Tidak ada biaya resmi untuk melamar; waspadai yang meminta uang.</p>`);
   sec.querySelector('.muted').remove();
   const draw = () => {
     const q = st.q.toLowerCase();
     const hit = d.jobs.filter(j => !q || [j.judul, j.perusahaan, j.lokasi, j.tipe].join(' ').toLowerCase().includes(q));
     sec.querySelector('#n').textContent = `${hit.length} lowongan`;
-    sec.querySelector('#list').innerHTML = hit.slice(0, 150).map(j => `<a class="job" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(j.judul)}</b><span>${esc([j.perusahaan, j.lokasi].filter(Boolean).join(' · '))}</span><small>${j.tipe ? esc(j.tipe) + ' · ' : ''}${esc(tgl(j.tanggal))} · via ${esc(j.sumber)}</small></a>`).join('');
+    sec.querySelector('#list').innerHTML = hit.slice(0, 300).map(j => `<a class="job" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(j.judul)}</b><span>${esc([j.perusahaan, j.lokasi].filter(Boolean).join(' · '))}</span><small>${j.tipe ? esc(j.tipe) + ' · ' : ''}${esc(tgl(j.tanggal))} · via ${esc(j.sumber)}</small></a>`).join('');
   };
   sec.querySelector('input').oninput = e => { st.q = e.target.value; draw(); };
   draw();
