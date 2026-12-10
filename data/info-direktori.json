@@ -223,6 +223,11 @@
      "nama": "DBS Indonesia",
      "url": "https://www.dbs.com/careers/default.page",
      "catatan": "Lowongan lewat Workday; ada Management Associate dan magang"
+    },
+    {
+     "nama": "Wings Group",
+     "url": "https://www.wingscareer.com/",
+     "catatan": "12 departemen; tombol Apply Now ke Vacancies; kontak hrd@wingscorp.com"
     }
    ]
   },
@@ -252,6 +257,11 @@
      "url": "https://hr.ffi.co.id/recruitment/vacancy",
      "catatan": "Portal rekrutmen resmi",
      "sejarah": "Masuk Indonesia 1979 lewat gerai pertama di Jakarta; Salim Group menjadi pemegang saham utama 1990 dan PT Fastfood Indonesia tercatat di bursa 1993."
+    },
+    {
+     "nama": "Matahari (MDS Retailing)",
+     "url": "https://mdsretailing.com/pages/growth-and-development",
+     "catatan": "Tautan Career di footer matahari.com"
     }
    ]
   },
@@ -347,6 +357,11 @@
      "nama": "Panasonic Gobel Indonesia",
      "url": "https://www.panasonic.com/id/corporate/careers.html",
      "catatan": "Halaman ini menautkan ke profil perusahaan di JobStreet"
+    },
+    {
+     "nama": "PLN",
+     "url": "https://www.pln.co.id/career-en-1",
+     "catatan": "Tautan Career di footer pln.co.id"
     }
    ]
   },
