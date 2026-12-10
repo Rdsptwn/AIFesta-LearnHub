@@ -2,6 +2,7 @@ name: Perbarui lowongan
 on:
   schedule:
     - cron: '0 1 * * *'
+    - cron: '15 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,7 +14,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node tools/tarik_lowongan.mjs
+      # jadwal jam-an hanya menarik Bukajobs; jadwal harian dan manual menarik semua sumber
+      - run: node tools/tarik_lowongan.mjs ${{ github.event.schedule == '15 * * * *' && '--cepat' || '' }}
       - name: Commit kalau berubah
         run: |
           git config user.name "github-actions[bot]"

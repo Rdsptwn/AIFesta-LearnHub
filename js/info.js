@@ -69,7 +69,7 @@ async function lowongan(main) {
     const q = st.q.toLowerCase();
     const hit = d.jobs.filter(j => !q || [j.judul, j.perusahaan, j.lokasi, j.tipe].join(' ').toLowerCase().includes(q));
     sec.querySelector('#n').textContent = `${hit.length} lowongan`;
-    sec.querySelector('#list').innerHTML = hit.slice(0, 150).map(j => `<a class="job" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(j.judul)}</b><span>${esc(j.perusahaan)}${j.lokasi ? ' · ' + esc(j.lokasi) : ''}</span><small>${j.tipe ? esc(j.tipe) + ' · ' : ''}${esc(tgl(j.tanggal))} · via ${esc(j.sumber)}</small></a>`).join('');
+    sec.querySelector('#list').innerHTML = hit.slice(0, 150).map(j => `<a class="job" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(j.judul)}</b><span>${esc([j.perusahaan, j.lokasi].filter(Boolean).join(' · '))}</span><small>${j.tipe ? esc(j.tipe) + ' · ' : ''}${esc(tgl(j.tanggal))} · via ${esc(j.sumber)}</small></a>`).join('');
   };
   sec.querySelector('input').oninput = e => { st.q = e.target.value; draw(); };
   draw();
