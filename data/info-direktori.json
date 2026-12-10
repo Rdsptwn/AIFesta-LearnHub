@@ -61,12 +61,6 @@
      "catatan": "Walk-in interview, cek tanggal"
     },
     {
-     "nama": "KFC Indonesia",
-     "url": "https://hr.ffi.co.id/recruitment/vacancy",
-     "catatan": "",
-     "sejarah": "Masuk Indonesia 1979 lewat gerai pertama di Jakarta; Salim Group menjadi pemegang saham utama 1990 dan PT Fastfood Indonesia tercatat di bursa 1993."
-    },
-    {
      "nama": "Nutrifood Indonesia",
      "url": "https://www.nutrifood.co.id/vacancy/",
      "catatan": "SMK ke atas",
@@ -229,6 +223,80 @@
      "nama": "DBS Indonesia",
      "url": "https://www.dbs.com/careers/default.page",
      "catatan": "Lowongan lewat Workday; ada Management Associate dan magang"
+    }
+   ]
+  },
+  {
+   "nama": "Makanan, minuman, dan ritel",
+   "item": [
+    {
+     "nama": "McDonald's Indonesia",
+     "url": "https://www.mcdonalds.co.id/career",
+     "catatan": "Tombol Lihat Lowongan di situs resmi",
+     "sejarah": "Gerai pertamanya di Indonesia dibuka 23 Februari 1991 di Gedung Sarinah, Jakarta Pusat."
+    },
+    {
+     "nama": "Starbucks Indonesia",
+     "url": "https://starbucks.co.id/about-us/career-center/support-center-careers",
+     "catatan": "Kantor pusat: kirim CV ke starbucks.recruit@starbucks.co.id; info lowongan toko lewat akun karier Starbucks",
+     "sejarah": "Merek globalnya berawal 30 Maret 1971 di Seattle sebagai pemanggang dan pengecer biji kopi; IPO 1992."
+    },
+    {
+     "nama": "Kopi Kenangan",
+     "url": "https://kopikenangan.com/career",
+     "catatan": "Dialihkan ke kenanganglobal.com/id/career",
+     "sejarah": "Didirikan 2017 oleh Edward Tirtanata, James Prananto, dan Cynthia Chaerunnisa; mempopulerkan kopi susu gula aren dan ekspansi ke Malaysia (2022), Singapura (2023), dan Filipina (2024)."
+    },
+    {
+     "nama": "KFC Indonesia (Fastfood Indonesia)",
+     "url": "https://hr.ffi.co.id/recruitment/vacancy",
+     "catatan": "Portal rekrutmen resmi",
+     "sejarah": "Masuk Indonesia 1979 lewat gerai pertama di Jakarta; Salim Group menjadi pemegang saham utama 1990 dan PT Fastfood Indonesia tercatat di bursa 1993."
+    }
+   ]
+  },
+  {
+   "nama": "Startup dan teknologi",
+   "item": [
+    {
+     "nama": "Tokopedia",
+     "url": "https://www.tokopedia.com/careers",
+     "catatan": "Tombol Join Us menuju daftar lowongan",
+     "sejarah": "Didirikan 6 Februari 2009 oleh William Tanuwijaya dan Leontinus Alpha Edison; bergabung dengan Gojek membentuk GoTo (2021) dan 75% sahamnya diambil TikTok pada Desember 2023."
+    },
+    {
+     "nama": "Shopee Indonesia",
+     "url": "https://careers.shopee.co.id",
+     "catatan": "Portal karir resmi",
+     "sejarah": "Dimiliki Sea Limited; diluncurkan pertama di Singapura pada 2015 lalu meluas ke Indonesia dan negara lain."
+    },
+    {
+     "nama": "Grab",
+     "url": "https://www.grab.careers/en",
+     "catatan": "Jelajahi lowongan di halaman Jobs, atau gabung talent community",
+     "sejarah": "Dulu bernama GrabTaxi; menjadi decacorn pertama di Asia Tenggara dan mengakuisisi Uber pada 26 Maret 2018."
+    },
+    {
+     "nama": "Ruangguru",
+     "url": "https://career.ruangguru.com",
+     "catatan": "",
+     "sejarah": "Didirikan April 2014 oleh Belva Devara dan Iman Usman sebagai platform mencari pembimbing belajar daring."
+    },
+    {
+     "nama": "Bank Jago",
+     "url": "https://www.jago.com/id/career",
+     "catatan": "Profesional lewat LinkedIn; mahasiswa lewat Jago Academy",
+     "sejarah": "Berdiri 1992 di Bandung sebagai PT Bank Artos Indonesia, bernama Bank Jago sejak 2020."
+    },
+    {
+     "nama": "Mekari (Talenta)",
+     "url": "https://mekari.com/careers",
+     "catatan": "Lamaran lewat portal Talenta; saat dicek belum ada lowongan mendesak"
+    },
+    {
+     "nama": "DANA Indonesia",
+     "url": "https://career.dana.id",
+     "catatan": "Halaman karir resmi DANA"
     }
    ]
   },
