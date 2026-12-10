@@ -35,17 +35,20 @@
     {
      "nama": "Indofood",
      "url": "https://career.indofood.com/",
-     "catatan": "SMK sampai S2"
+     "catatan": "SMK sampai S2",
+     "sejarah": "Didirikan 14 Agustus 1990 sebagai PT Panganjaya Intikusuma, berganti nama pada 1994 setelah 18 perusahaan Grup Salim (termasuk produsen Indomie dan Sarimi) digabungkan; IPO di Bursa Efek Jakarta Juli 1994."
     },
     {
      "nama": "Indomaret Group",
      "url": "https://career.indomaretgroup.com/jobs/staff/check-nik",
-     "catatan": "SMA sampai S2, seluruh Indonesia"
+     "catatan": "SMA sampai S2, seluruh Indonesia",
+     "sejarah": "Toko pertamanya, Indomart, dibuka 20 Juni 1988 di Ancol, Jakarta Utara; dioperasikan PT Indomarco Prismatama (Salim Group) dan mengembangkan bisnis waralaba pada 1997."
     },
     {
      "nama": "KAI (Kereta Api Indonesia)",
      "url": "http://recruitment.kai.id",
-     "catatan": "Registrasi akun dulu"
+     "catatan": "Registrasi akun dulu",
+     "sejarah": "Berakar dari pembangunan jalur Semarang–Tanggung oleh perusahaan kereta Hindia Belanda pada 1864; pekerja kereta mengambil alih operasi pada 1945, dan nama PT Kereta Api Indonesia dipakai sejak 2010."
     },
     {
      "nama": "KAI Group: PT Reska",
@@ -60,17 +63,20 @@
     {
      "nama": "KFC Indonesia",
      "url": "https://hr.ffi.co.id/recruitment/vacancy",
-     "catatan": ""
+     "catatan": "",
+     "sejarah": "Masuk Indonesia 1979 lewat gerai pertama di Jakarta; Salim Group menjadi pemegang saham utama 1990 dan PT Fastfood Indonesia tercatat di bursa 1993."
     },
     {
      "nama": "Nutrifood Indonesia",
      "url": "https://www.nutrifood.co.id/vacancy/",
-     "catatan": "SMK ke atas"
+     "catatan": "SMK ke atas",
+     "sejarah": "Didirikan Februari 1979 dan berkantor pusat di Jakarta."
     },
     {
      "nama": "Paragon",
      "url": "https://career.paragon-innovation.com/",
-     "catatan": "SMA sampai S2"
+     "catatan": "SMA sampai S2",
+     "sejarah": "Didirikan Nurhayati Subakat pada 1985 sebagai PT Pusaka Tradisi Ibu dengan merek perintis Putri untuk salon; Wardah diluncurkan 1995."
     },
     {
      "nama": "Dantosan Precon Perkasa",
@@ -95,7 +101,8 @@
     {
      "nama": "Toyota Astra Motor",
      "url": "https://recruitment.toyota.astra.co.id/",
-     "catatan": "SMA sampai S1"
+     "catatan": "SMA sampai S1",
+     "sejarah": "PT Toyota-Astra Motor diresmikan 2 April 1971 sebagai importir dan distributor Toyota di Indonesia."
     },
     {
      "nama": "Toyota Bushoku (TBINA)",
@@ -105,7 +112,8 @@
     {
      "nama": "Yamaha Motor Indonesia",
      "url": "https://www.yamaha-motor.co.id/corporate/career/#Job-Vacancies",
-     "catatan": "SMK sampai S1"
+     "catatan": "SMK sampai S1",
+     "sejarah": "PT Yamaha Indonesia Motor Manufacturing berdiri 6 Juli 1974, setelah perakitan bodi dan mesin sepeda motor dimulai sekitar 1969."
     },
     {
      "nama": "ISS Indonesia",
@@ -115,22 +123,26 @@
     {
      "nama": "Denso Indonesia",
      "url": "https://www.denso.com/id/id/careers/opportunities",
-     "catatan": "Menu Pekerjaan dan Lamaran"
+     "catatan": "Menu Pekerjaan dan Lamaran",
+     "sejarah": "DENSO didirikan 1949 sebagai Nippon Denso Co. Ltd. setelah dipisahkan dari Toyota Motor, dan memiliki pabrik di Indonesia."
     },
     {
      "nama": "CIMB Niaga",
      "url": "https://www.cimbniaga.co.id/id/tentang-kami/karier",
-     "catatan": "Program: pemagangan, The Complete Banker, development programme, profesional"
+     "catatan": "Program: pemagangan, The Complete Banker, development programme, profesional",
+     "sejarah": "Didirikan 26 September 1955 sebagai PT Bank Niaga; berganti nama menjadi CIMB Niaga pada 2008 saat LippoBank digabung."
     },
     {
      "nama": "Danamon",
      "url": "https://careers.danamon.co.id",
-     "catatan": "Profesional, management trainee, magang"
+     "catatan": "Profesional, management trainee, magang",
+     "sejarah": "Berdiri 16 Juli 1956 sebagai PT Bank Kopra Indonesia, bernama Bank Danamon sejak 1976; mayoritas dikuasai MUFG."
     },
     {
      "nama": "Telkomsel",
      "url": "https://career.telkomsel.com/",
-     "catatan": "Dialihkan dari telkomsel.com"
+     "catatan": "Dialihkan dari telkomsel.com",
+     "sejarah": "Lahir 1995 dari patungan Telkom Indonesia dan Indosat; pelopor layanan seluler prabayar di Asia (1997) dan 5G komersial pertama di Indonesia (2021)."
     },
     {
      "nama": "Nestlé Indonesia",
@@ -140,42 +152,83 @@
     {
      "nama": "Mayora Indah",
      "url": "https://www.mayoraindah.co.id/landing/Karier-18",
-     "catatan": "Situs menegaskan tidak memungut biaya"
+     "catatan": "Situs menegaskan tidak memungut biaya",
+     "sejarah": "Berakar dari usaha biskuit rumahan keluarga Atmadja sejak 1948; PT Mayora Indah didirikan 1977 dan melantai di bursa 1990."
     },
     {
      "nama": "Kimia Farma",
      "url": "https://rekrutmen.kimiafarma.co.id",
-     "catatan": "Daftar akun, buat resume, cari lowongan"
+     "catatan": "Daftar akun, buat resume, cari lowongan",
+     "sejarah": "Bermula dari nasionalisasi perusahaan farmasi pada 1960, digabung menjadi PN Bhinneka Kina Farma 1961 dan menjadi PT Kimia Farma pada 1971."
     },
     {
      "nama": "PELNI",
      "url": "https://karir.pelni.co.id",
-     "catatan": "Tidak memungut biaya dan tidak bekerja sama dengan biro perjalanan"
+     "catatan": "Tidak memungut biaya dan tidak bekerja sama dengan biro perjalanan",
+     "sejarah": "Didirikan 1952 setelah Yayasan PEPUSKA (1950) dibubarkan, sebagai pelayaran nasional pengganti KPM; persero sejak 1975."
     },
     {
      "nama": "Tiket.com",
      "url": "https://careers.tiket.com",
-     "catatan": "Lamaran lewat portal Workday"
+     "catatan": "Lamaran lewat portal Workday",
+     "sejarah": "Didirikan Agustus 2011 di Jakarta oleh Wenas Agusetiawan dan kawan-kawan sebagai agen perjalanan daring; dimiliki penuh GDP Venture (grup Djarum) sejak 2017."
     },
     {
      "nama": "Pegadaian",
      "url": "https://www.pegadaian.co.id/karir",
-     "catatan": "Saat dicek belum ada lowongan terbuka"
+     "catatan": "Saat dicek belum ada lowongan terbuka",
+     "sejarah": "Berakar dari Bank van Leening bentukan VOC di Batavia (1746); pegadaian pertama pemerintah dibuka di Sukabumi pada 1901, persero sejak 2011."
     },
     {
      "nama": "Garuda Indonesia",
      "url": "https://career.garuda-indonesia.com/home",
-     "catatan": "Daftar akun dulu; saat dicek belum ada lowongan terbuka"
+     "catatan": "Daftar akun dulu; saat dicek belum ada lowongan terbuka",
+     "sejarah": "Berdiri de facto 28 Desember 1949 sebagai Garuda Indonesian Airways (nama dari Presiden Soekarno), berakar dari KLM Interinsulair Bedrijf yang diserahkan pascaKonferensi Meja Bundar."
     },
     {
      "nama": "Pupuk Indonesia",
      "url": "https://www.pupuk-indonesia.com/career",
-     "catatan": "Rekrutmen lewat Rekrutmen Bersama BUMN"
+     "catatan": "Rekrutmen lewat Rekrutmen Bersama BUMN",
+     "sejarah": "Berawal 1959 dari PT Pupuk Sriwidjaja di Palembang; pabrik Pusri I beroperasi 1963 dan nama PT Pupuk Indonesia (Persero) dipakai sejak 2012."
     },
     {
      "nama": "Rekrutmen Bersama BUMN (FHCI)",
      "url": "https://rekrutmenbersama.fhcibumn.id",
      "catatan": "Portal bersama beberapa BUMN; situs ini ditunjuk resmi oleh Pupuk Indonesia, tapi belum terbaca dari sini"
+    },
+    {
+     "nama": "BRI",
+     "url": "https://e-recruitment.bri.co.id/",
+     "catatan": "Daftar akun, aktivasi lewat email, isi biodata, lalu lamar; BRI tidak memungut biaya",
+     "sejarah": "Berawal 16 Desember 1895 di Purwokerto, didirikan Raden Bei Aria Wirjaatmadja untuk mengelola dana kas masjid; menjadi Bank Rakyat Indonesia 1946 dan listing di bursa 2003."
+    },
+    {
+     "nama": "Maybank Indonesia",
+     "url": "https://www.maybank.co.id/career",
+     "catatan": "Lamaran lewat portal myhr2u.maybank.co.id",
+     "sejarah": "Berdiri 15 Mei 1959 sebagai Bank Internasional Indonesia (BII), diakuisisi Maybank 2008 dan berganti nama pada 2015."
+    },
+    {
+     "nama": "Bank Mega",
+     "url": "https://bankmega.com/id/karir/",
+     "catatan": "Program MMDP, OMDP, dan lainnya lewat career.bankmega.com",
+     "sejarah": "Didirikan 15 April 1969 di Surabaya sebagai PT Bank Karman, bernama Bank Mega sejak 1997 dan IPO 2000."
+    },
+    {
+     "nama": "Bank Muamalat",
+     "url": "https://www.bankmuamalat.co.id/karir",
+     "catatan": "Lamaran lewat portal mhpmobile.bankmuamalat.co.id",
+     "sejarah": "Didirikan 1 November 1991 atas prakarsa MUI dan pemerintah, beroperasi 1992 sebagai bank umum syariah pertama di Indonesia."
+    },
+    {
+     "nama": "Panin Bank",
+     "url": "https://www.panin.co.id/pages/306/karir-paninbank",
+     "catatan": "Jalur profesional dan experienced hire"
+    },
+    {
+     "nama": "DBS Indonesia",
+     "url": "https://www.dbs.com/careers/default.page",
+     "catatan": "Lowongan lewat Workday; ada Management Associate dan magang"
     }
    ]
   },
@@ -185,7 +238,8 @@
     {
      "nama": "BRIN",
      "url": "https://casn.brin.go.id/",
-     "catatan": ""
+     "catatan": "",
+     "sejarah": "Dibentuk 2019 (Perpres 74/2019) di bawah Kemenristek; pada April 2021 (Perpres 33/2021) menjadi lembaga mandiri dengan mengintegrasikan Kemenristek, BPPT, BATAN, LAPAN, dan LIPI."
     },
     {
      "nama": "BIN",

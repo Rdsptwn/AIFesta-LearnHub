@@ -28,7 +28,7 @@ function daftar(main, k, d) {
   const st = { q: '', w: '', j: '' };
   const uniq = f => [...new Set(d.item.map(i => i[f]).filter(Boolean))];
   const kartu = i => `<details class="info" id="${esc(i.id)}"><summary><b>${esc(i.nama)}</b><span class="tag">${esc(i.jenis)}</span><span class="tag alt">${esc(i.wilayah)}</span><small>${esc(i.ringkas)}</small></summary>
-    <div class="isi"><p><small>Penyelenggara: ${esc(i.oleh)}</small></p>
+    <div class="isi"><p><small>Penyelenggara: ${esc(i.oleh)}</small></p>${i.sejarah ? `<p class="sejarah"><b>Sekilas sejarah:</b> ${esc(i.sejarah)}</p>` : ''}
     <p class="web">${i.web.map(w => `<a class="btn primary" href="${esc(w.url)}" target="_blank" rel="noopener noreferrer">${esc(w.label)}</a>`).join(' ')}</p>
     ${i.syarat?.length ? `<h4>Syarat umum</h4>${ul(i.syarat)}` : ''}
     ${i.langkah?.length ? `<h4>Langkah daftar</h4><ol>${i.langkah.map(x => `<li>${esc(x)}</li>`).join('')}</ol>` : ''}
@@ -60,7 +60,7 @@ function direktori(main, d) {
     <div class="filter"><input type="search" placeholder="Cari perusahaan atau instansi" aria-label="Cari"></div><div id="list"></div><p class="muted"><small>Diperiksa: ${esc(d.diperiksa)}</small></p>`;
   const draw = q => sec.querySelector('#list').innerHTML = d.grup.map(g => {
     const it = g.item.filter(i => !q || (i.nama + ' ' + i.catatan).toLowerCase().includes(q));
-    return it.length ? `<h2>${esc(g.nama)} (${it.length})</h2><div class="links">${it.map(i => `<a class="job" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(i.nama)}</b>${i.catatan ? `<small>${esc(i.catatan)}</small>` : ''}</a>`).join('')}</div>` : '';
+    return it.length ? `<h2>${esc(g.nama)} (${it.length})</h2><div class="links">${it.map(i => `<a class="job" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(i.nama)}</b>${i.catatan ? `<small>${esc(i.catatan)}</small>` : ''}${i.sejarah ? `<small class="sejarah">${esc(i.sejarah)}</small>` : ''}</a>`).join('')}</div>` : '';
   }).join('') || '<p class="muted">Tidak ada yang cocok.</p>';
   sec.querySelector('input').oninput = e => draw(e.target.value.toLowerCase());
   draw('');

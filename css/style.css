@@ -721,3 +721,4 @@ details.umum .dua { display: grid; gap: 12px; grid-template-columns: repeat(auto
 .hub .note, .info-page .note { margin-top: 20px; font-size: .9rem; opacity: .85; }
 .info-page .links { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
 .info-page .links .job { margin: 0; }
+.info-page .sejarah { font-size: .9rem; opacity: .9; }
