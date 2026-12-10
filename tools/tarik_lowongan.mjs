@@ -15,6 +15,8 @@ const judulDariSlug = slug => slug.replace(/-[0-9a-f]{8}-[0-9a-f-]{27}$/, '').re
 // shortcut: heuristik umum (JSON-LD JobPosting lalu tautan yang mirip lowongan); situs yang dirender JavaScript atau butuh login akan menghasilkan 0 lowongan. Perbaiki per situs bila perlu.
 const UMUM = /^(lowongan|karir|karier|career|careers|jobs?|vacanc(y|ies)|lihat semua|selengkapnya|read more|daftar|masuk|login|home|beranda|apply|info lebih lanjut|more|cari karir|loker)$/i;
 const POSISI = /(staff|staf|operator|officer|manager|manajer|engineer|supervisor|analyst|admin|sales|driver|teknisi|technician|specialist|leader|executive|inspector|accounting|marketing|programmer|developer|guru|dokter|perawat|apoteker|penjaga|kasir|helper|cleaning|security|magang|intern|trainee|fresh ?graduate|management trainee|cpns|pppk|formasi|pengumuman)/i;
+// judul yang bukan lowongan: arsip, acara internal, tahun lama (2017-2025), unggah berkas peserta, atau cuma kata "Pengumuman"
+const BUANG = /(arsip|event|award|unggah|internal|leadership|\b20(1\d|2[0-5])\b|^pengumuman$|^formasi$|^kebutuhan formasi$)/i;
 const PATH = /(job|vacanc|lowongan|career|karir|karier|posisi|recruit|rekrut|cpns|pppk|pengumuman)/i;
 export function ekstrakSitus(html, base, nama) {
   const hasil = [];
@@ -35,7 +37,7 @@ export function ekstrakSitus(html, base, nama) {
     const teks = bersih(m[2].replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ');
     let u; try { u = new URL(m[1].replace(/&amp;/g, '&'), base); } catch { continue; }
     if (!/^https?:$/.test(u.protocol) || u.href.replace(/[#/]+$/, '') === base.replace(/[#/]+$/, '')) continue;
-    if (teks.length < 5 || teks.length > 90 || UMUM.test(teks) || !POSISI.test(teks) || !(PATH.test(u.pathname + u.search) || u.origin === new URL(base).origin)) continue;
+    if (teks.length < 5 || teks.length > 90 || UMUM.test(teks) || BUANG.test(teks) || !POSISI.test(teks) || !(PATH.test(u.pathname + u.search) || u.origin === new URL(base).origin)) continue;
     hasil.push({ judul: teks, perusahaan: nama, lokasi: '', tipe: '', tanggal: new Date().toISOString(), url: u.href });
   }
   return [...new Map(hasil.map(j => [j.url, j])).values()].slice(0, 15);
