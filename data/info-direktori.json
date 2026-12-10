@@ -301,6 +301,56 @@
    ]
   },
   {
+   "nama": "BUMN, energi, tambang, dan industri",
+   "item": [
+    {
+     "nama": "ANTAM",
+     "url": "https://www.antam.com/en/career",
+     "catatan": "Ada filter departemen dan lokasi; daftar lowongan dimuat dinamis",
+     "sejarah": "Didirikan 1968 sebagai PN Aneka Tambang dari gabungan perusahaan negara tambang; mayoritas sahamnya dialihkan ke MIND ID pada 2022."
+    },
+    {
+     "nama": "Semen Indonesia (SIG)",
+     "url": "https://sig.id/karir",
+     "catatan": "Lowongan terbaru di sig.id/lowongan-kerja",
+     "sejarah": "Didirikan negara 1953 untuk membangun pabrik semen di Gresik; menjadi holding bernama SIG pada 2013 sampai 2020."
+    },
+    {
+     "nama": "Pos Indonesia",
+     "url": "https://recruitment.posindonesia.co.id",
+     "catatan": "Daftar akun, lalu lihat menu Vacancy; ada juga program kemitraan PosIND",
+     "sejarah": "Didirikan VOC 26 Agustus 1746 dengan kantor pos pertama di Batavia; menjadi persero PT Pos Indonesia pada 1995."
+    },
+    {
+     "nama": "Transjakarta",
+     "url": "https://transjakarta.co.id/karir/",
+     "catatan": "Tidak ada langkah rinci di halaman; kontak 1500102"
+    },
+    {
+     "nama": "INKA (Industri Kereta Api)",
+     "url": "https://www.inka.co.id/karir",
+     "catatan": "Terakhir tertera rekrutmen PKWT 2025; kontak sekretariat@inka.co.id"
+    },
+    {
+     "nama": "XLSmart",
+     "url": "https://careers.xlsmart.co.id",
+     "catatan": "Pilih kategori lalu bergabung lewat Join Now (talent community)",
+     "sejarah": "XL Axiata berdiri 6 Oktober 1989 sebagai PT Grahametropolitan Lestari dan mulai beroperasi komersial 1996; merger dengan Smartfren membentuk XLSmart."
+    },
+    {
+     "nama": "Konimex",
+     "url": "https://www.konimex.com/content/career/",
+     "catatan": "Lowongan lewat tautan Job Opening; rekrutmen gratis",
+     "sejarah": "Didirikan Djoenaedi Joesoef 8 Juni 1967 sebagai perusahaan perdagangan obat, mulai memproduksi obat sendiri 1971."
+    },
+    {
+     "nama": "Panasonic Gobel Indonesia",
+     "url": "https://www.panasonic.com/id/corporate/careers.html",
+     "catatan": "Halaman ini menautkan ke profil perusahaan di JobStreet"
+    }
+   ]
+  },
+  {
    "nama": "CPNS: kementerian dan lembaga",
    "item": [
     {
@@ -337,7 +387,8 @@
     {
      "nama": "Kemenkes",
      "url": "https://casn.kemkes.go.id/",
-     "catatan": ""
+     "catatan": "",
+     "sejarah": "Berawal sebagai Departemen Kesehatan yang tercatat sejak 1945; namanya Kementerian Kesehatan sejak 2009."
     },
     {
      "nama": "Bappenas",
@@ -347,7 +398,8 @@
     {
      "nama": "Kejaksaan Agung",
      "url": "https://biropeg.kejaksaan.go.id/pengumuman/cpns",
-     "catatan": ""
+     "catatan": "",
+     "sejarah": "Secara yuridis formal ada sejak 17 Agustus 1945 (Pasal II Aturan Peralihan UUD 1945 dan PP 2/1945); pada 19 Agustus 1945 PPKI menempatkannya di bawah Departemen Kehakiman."
     },
     {
      "nama": "Kemendag",
