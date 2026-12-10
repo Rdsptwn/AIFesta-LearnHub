@@ -203,4 +203,8 @@ for (const k of ['kerja-luar', 'kuliah', 'kursus', 'portal']) {
   }
 }
 
+{
+  const d = JSON.parse(readFileSync(new URL('../data/info-direktori.json', import.meta.url), 'utf8'));
+  for (const g of d.grup) for (const i of g.item) assert.ok(i.nama && /^https?:\/\//.test(i.url), `direktori: ${i.nama}`);
+}
 console.log(`OK: ${ids.length} paket, ${total} soal, ${kegiatan} aktivitas bergambar, penilaian dan ekspor CV lolos.`);

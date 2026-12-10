@@ -1,0 +1,234 @@
+{
+ "judul": "Direktori situs karir perusahaan dan instansi",
+ "intro": "Kumpulan tautan langsung ke halaman rekrutmen perusahaan dan instansi pemerintah di Indonesia. Dikurasi dari rekap AILoker; tautan hanya mengantar ke situs resminya, jadi daftar dan seleksi tetap di sana.",
+ "umum": {
+  "tips": [
+   "Instansi CPNS/PPPK hanya membuka rekrutmen saat ada pengumuman; sering-sering cek pengumuman resminya",
+   "Banyak perusahaan hanya membolehkan satu kali melamar per periode; baca dulu syarat posisi sebelum klik kirim",
+   "Siapkan CV dan dokumen dalam satu folder supaya cepat saat lowongan dibuka"
+  ],
+  "hati": [
+   "Tautan di halaman ini belum dibuka satu per satu oleh LearnHub; kalau ada yang mati atau berubah, cek lewat situs induk perusahaannya",
+   "Lowongan resmi tidak memungut biaya; hindari yang meminta uang, termasuk keanggotaan berbayar untuk bisa melamar",
+   "Hanya gunakan alamat situs resmi; jangan mengisi data lewat formulir yang dikirim lewat grup chat tanpa verifikasi"
+  ]
+ },
+ "grup": [
+  {
+   "nama": "Perusahaan swasta dan BUMN",
+   "item": [
+    {
+     "nama": "AHM (Astra Honda Motor)",
+     "url": "https://recruitment.astra-honda.com/vacancies.htm",
+     "catatan": "D3 ke atas"
+    },
+    {
+     "nama": "Ajinomoto Indonesia",
+     "url": "https://www.ajinomoto.co.id/id/karir",
+     "catatan": "Staf ke atas"
+    },
+    {
+     "nama": "FDR Tire",
+     "url": "https://fdrtire.com/career/vacancies",
+     "catatan": "SMK sampai S1"
+    },
+    {
+     "nama": "Indofood",
+     "url": "https://career.indofood.com/",
+     "catatan": "SMK sampai S2"
+    },
+    {
+     "nama": "Indomaret Group",
+     "url": "https://career.indomaretgroup.com/jobs/staff/check-nik",
+     "catatan": "SMA sampai S2, seluruh Indonesia"
+    },
+    {
+     "nama": "KAI (Kereta Api Indonesia)",
+     "url": "http://recruitment.kai.id",
+     "catatan": "Registrasi akun dulu"
+    },
+    {
+     "nama": "KAI Group: PT Reska",
+     "url": "https://karir.reska.id/lowongan",
+     "catatan": ""
+    },
+    {
+     "nama": "KCIC (Kereta Cepat)",
+     "url": "https://kcic.co.id/karier/walk-interview-sdm-passenger-service/",
+     "catatan": "Walk-in interview, cek tanggal"
+    },
+    {
+     "nama": "KFC Indonesia",
+     "url": "https://hr.ffi.co.id/recruitment/vacancy",
+     "catatan": ""
+    },
+    {
+     "nama": "Nutrifood Indonesia",
+     "url": "https://www.nutrifood.co.id/vacancy/",
+     "catatan": "SMK ke atas"
+    },
+    {
+     "nama": "Paragon",
+     "url": "https://career.paragon-innovation.com/",
+     "catatan": "SMA sampai S2"
+    },
+    {
+     "nama": "Dantosan Precon Perkasa",
+     "url": "https://www.precon.co.id/karir",
+     "catatan": "SMA/SMK"
+    },
+    {
+     "nama": "Roti'O",
+     "url": "https://m.rotio.id/job-vacancy-detail.html?id=78&idloc=1",
+     "catatan": "SMA/SMK ke atas"
+    },
+    {
+     "nama": "Schott Igar Glass",
+     "url": "https://join.schott.com/job/Bekasi-Operator-%28L%29-JB/921590701",
+     "catatan": "Operator, Bekasi"
+    },
+    {
+     "nama": "Super Indo",
+     "url": "https://karir.superindo.co.id/",
+     "catatan": ""
+    },
+    {
+     "nama": "Toyota Astra Motor",
+     "url": "https://recruitment.toyota.astra.co.id/",
+     "catatan": "SMA sampai S1"
+    },
+    {
+     "nama": "Toyota Bushoku (TBINA)",
+     "url": "https://recruitment.tbina.co.id/index/career",
+     "catatan": ""
+    },
+    {
+     "nama": "Yamaha Motor Indonesia",
+     "url": "https://www.yamaha-motor.co.id/corporate/career/#Job-Vacancies",
+     "catatan": "SMK sampai S1"
+    },
+    {
+     "nama": "ISS Indonesia",
+     "url": "https://recruitment.id.issworld.com/",
+     "catatan": "Seluruh daerah"
+    }
+   ]
+  },
+  {
+   "nama": "CPNS: kementerian dan lembaga",
+   "item": [
+    {
+     "nama": "BRIN",
+     "url": "https://casn.brin.go.id/",
+     "catatan": ""
+    },
+    {
+     "nama": "BIN",
+     "url": "http://sscasn.bin.go.id/",
+     "catatan": ""
+    },
+    {
+     "nama": "ESDM",
+     "url": "https://casn.esdm.go.id/",
+     "catatan": ""
+    },
+    {
+     "nama": "Kemendagri",
+     "url": "https://infocasn.kemendagri.go.id/",
+     "catatan": ""
+    },
+    {
+     "nama": "Kemenhub",
+     "url": "https://cpns.dephub.go.id/",
+     "catatan": ""
+    },
+    {
+     "nama": "Kementerian Pertanian",
+     "url": "https://casn.pertanian.go.id",
+     "catatan": ""
+    },
+    {
+     "nama": "Kemenkes",
+     "url": "https://casn.kemkes.go.id/",
+     "catatan": ""
+    },
+    {
+     "nama": "Bappenas",
+     "url": "https://rekrutmen.bappenas.go.id/cpns",
+     "catatan": ""
+    },
+    {
+     "nama": "Kejaksaan Agung",
+     "url": "https://biropeg.kejaksaan.go.id/pengumuman/cpns",
+     "catatan": ""
+    },
+    {
+     "nama": "Kemendag",
+     "url": "https://rekrutmen.kemendag.go.id/cpns/offline/main",
+     "catatan": ""
+    },
+    {
+     "nama": "Kemenkum HAM",
+     "url": "https://cpns.kemenkumham.go.id/",
+     "catatan": ""
+    },
+    {
+     "nama": "Kemenag",
+     "url": "https://casn.kemenag.go.id/",
+     "catatan": ""
+    },
+    {
+     "nama": "Kemendikdasmen/Kemdikbud",
+     "url": "https://cpns.kemdikbud.go.id/",
+     "catatan": ""
+    },
+    {
+     "nama": "Kemhan",
+     "url": "https://www.kemhan.go.id/ropeg/category/pengadaan-cpns",
+     "catatan": ""
+    },
+    {
+     "nama": "Kemensos",
+     "url": "https://cpns.kemensos.go.id/",
+     "catatan": ""
+    },
+    {
+     "nama": "KPK",
+     "url": "https://rekrutmen.kpk.go.id/cpns",
+     "catatan": ""
+    },
+    {
+     "nama": "Mahkamah Agung",
+     "url": "https://rekrutmen.mahkamahagung.go.id/#alur-daftar",
+     "catatan": ""
+    },
+    {
+     "nama": "Kemenko Perekonomian",
+     "url": "https://rekrutmen.ekon.go.id",
+     "catatan": ""
+    }
+   ]
+  },
+  {
+   "nama": "PPPK",
+   "item": [
+    {
+     "nama": "PPPK Guru",
+     "url": "https://gurupppk.kemdikbud.go.id/",
+     "catatan": ""
+    },
+    {
+     "nama": "PPPK Kemenperin",
+     "url": "https://rekrutmen.kemenperin.go.id/",
+     "catatan": ""
+    },
+    {
+     "nama": "PPPK Kemenkeu",
+     "url": "https://rekrutmen.kemenkeu.go.id/",
+     "catatan": ""
+    }
+   ]
+  }
+ ],
+ "diperiksa": "2026-12"
+}

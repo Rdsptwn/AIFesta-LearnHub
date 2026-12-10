@@ -6,6 +6,7 @@ const HAL = {
   'kerja-luar': ['Kerja di luar negeri', 'Jalur resmi, syarat, langkah daftar, dan hal yang perlu diwaspadai.'],
   kuliah: ['Kuliah di dalam dan luar negeri', 'Seleksi masuk, beasiswa, dan tes bahasa, dengan langkah dari situs resminya.'],
   kursus: ['Kursus dan pelatihan gratis', 'Platform dan program pemerintah yang bisa dipakai tanpa bayar, dalam negeri dan luar negeri.'],
+  direktori: ['Direktori karir perusahaan dan instansi', 'Tautan langsung ke halaman rekrutmen puluhan perusahaan dan kementerian/lembaga (CPNS dan PPPK).'],
   portal: ['Situs karier dan portal lowongan', 'Portal pihak ketiga dan situs karier perusahaan, lengkap dengan cara melamarnya.'],
   lowongan: ['Lowongan terbaru', 'Daftar lowongan remote dan internasional yang diperbarui otomatis tiap hari.'],
 };
@@ -52,6 +53,19 @@ function daftar(main, k, d) {
   draw();
 }
 
+function direktori(main, d) {
+  const sec = document.createElement('section'); sec.className = 'wrap info-page'; main.replaceChildren(sec);
+  sec.innerHTML = `${nav}<h1>${esc(d.judul)}</h1><p class="lead">${esc(d.intro)}</p>
+    <details class="umum" open><summary>Tips dan kewaspadaan umum</summary><div class="dua"><div><h4>Tips</h4>${ul(d.umum.tips, 'tips')}</div><div><h4>Hati-hati</h4>${ul(d.umum.hati, 'hati')}</div></div></details>
+    <div class="filter"><input type="search" placeholder="Cari perusahaan atau instansi" aria-label="Cari"></div><div id="list"></div><p class="muted"><small>Diperiksa: ${esc(d.diperiksa)}</small></p>`;
+  const draw = q => sec.querySelector('#list').innerHTML = d.grup.map(g => {
+    const it = g.item.filter(i => !q || (i.nama + ' ' + i.catatan).toLowerCase().includes(q));
+    return it.length ? `<h2>${esc(g.nama)} (${it.length})</h2><div class="links">${it.map(i => `<a class="job" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(i.nama)}</b>${i.catatan ? `<small>${esc(i.catatan)}</small>` : ''}</a>`).join('')}</div>` : '';
+  }).join('') || '<p class="muted">Tidak ada yang cocok.</p>';
+  sec.querySelector('input').oninput = e => draw(e.target.value.toLowerCase());
+  draw('');
+}
+
 async function lowongan(main) {
   const sec = document.createElement('section'); sec.className = 'wrap info-page'; main.replaceChildren(sec);
   sec.innerHTML = `${nav}<h1>${HAL.lowongan[0]}</h1><p class="lead">${HAL.lowongan[1]}</p><p class="muted">Memuat...</p>`;
@@ -81,5 +95,5 @@ export function infoPage(main, k) {
   document.title = `${HAL[k][0]} · AIFesta LearnHub`;
   if (k === 'lowongan') { lowongan(main); return; }
   main.innerHTML = '<section class="wrap narrow"><p>Memuat...</p></section>';
-  muat(k).then(d => daftar(main, k, d)).catch(() => { main.innerHTML = '<section class="wrap narrow"><p>Data gagal dimuat. Coba muat ulang halaman.</p></section>'; });
+  muat(k).then(d => k === 'direktori' ? direktori(main, d) : daftar(main, k, d)).catch(() => { main.innerHTML = '<section class="wrap narrow"><p>Data gagal dimuat. Coba muat ulang halaman.</p></section>'; });
 }
