@@ -907,6 +907,134 @@
     "Lowongan resmi tidak memungut biaya; jangan transfer uang ke perekrut manapun"
    ],
    "diperiksa": "2026-12"
+  },
+  {
+   "wilayah": "Dalam negeri",
+   "jenis": "Situs karir perusahaan",
+   "diperiksa": "2026-12",
+   "id": "bca-karir",
+   "nama": "BCA Karir",
+   "oleh": "Bank Central Asia",
+   "ringkas": "Situs karir BCA: jalur Fresh Graduate (Program dan Staf), Experienced, Magang Bakti, dan Beasiswa BCA.",
+   "web": [
+    {
+     "label": "Situs karir",
+     "url": "https://karir.bca.co.id"
+    }
+   ],
+   "syarat": [
+    "Syarat tiap program ada di halaman lowongannya",
+    "Dokumen identitas dan ijazah"
+   ],
+   "langkah": [
+    "Buka karir.bca.co.id",
+    "Pilih jalur: Fresh Graduate, Experienced, Magang Bakti, atau Beasiswa BCA",
+    "Klik Daftar pada jalur itu atau Cari Karir untuk melihat lowongan",
+    "Masuk lewat tombol Masuk (buat akun kandidat bila belum punya)",
+    "Ikuti seleksi yang diumumkan di portal"
+   ],
+   "tips": [
+    "Magang Bakti dan Beasiswa BCA terbuka juga untuk lulusan SMA/SMK, jadi cek kalau belum kuliah",
+    "Pantau lowongan hanya di portal resmi"
+   ],
+   "hati": [
+    "BCA menyatakan tidak memungut biaya apa pun selama pendaftaran dan seleksi; email resminya recruitment@bca.co.id"
+   ]
+  },
+  {
+   "wilayah": "Dalam negeri",
+   "jenis": "Situs karir perusahaan",
+   "diperiksa": "2026-12",
+   "id": "astra-karir",
+   "nama": "Astra Karier",
+   "oleh": "Astra International",
+   "ringkas": "Portal karir grup Astra yang ditautkan dari astra.co.id (bagian People dan footer Astra Karier).",
+   "web": [
+    {
+     "label": "Portal karir",
+     "url": "https://career.astra.co.id"
+    },
+    {
+     "label": "Situs perusahaan",
+     "url": "https://www.astra.co.id/"
+    }
+   ],
+   "syarat": [
+    "Syarat tiap lowongan di halaman lowongannya"
+   ],
+   "langkah": [
+    "Masuk lewat tautan Astra Karier di astra.co.id atau langsung ke career.astra.co.id",
+    "Pilih lowongan dan baca syaratnya",
+    "Ikuti petunjuk lamaran di portal",
+    "Ikuti seleksi yang diumumkan"
+   ],
+   "tips": [
+    "Grup Astra besar (otomotif, keuangan, agribisnis, alat berat), jadi cek lowongan per unit usaha"
+   ],
+   "hati": [
+    "Masuk hanya lewat tautan di astra.co.id; waspadai akun yang mengatasnamakan Astra dan meminta uang"
+   ]
+  },
+  {
+   "wilayah": "Dalam negeri",
+   "jenis": "Situs karir perusahaan",
+   "diperiksa": "2026-12",
+   "id": "blibli-karir",
+   "nama": "Blibli Careers",
+   "oleh": "Blibli",
+   "ringkas": "Halaman karir Blibli untuk fresh graduate dan profesional berpengalaman.",
+   "web": [
+    {
+     "label": "Situs karir",
+     "url": "https://careers.blibli.com"
+    }
+   ],
+   "syarat": [
+    "Syarat tiap lowongan di halaman lowongannya"
+   ],
+   "langkah": [
+    "Buka careers.blibli.com",
+    "Cari posisi yang sesuai",
+    "Ikuti petunjuk lamaran di halaman lowongan",
+    "Ikuti seleksi yang diumumkan"
+   ],
+   "tips": [
+    "Siapkan portofolio atau proyek untuk posisi teknologi"
+   ],
+   "hati": [
+    "Hanya melamar lewat situs resmi; lowongan sah tidak memungut biaya"
+   ]
+  },
+  {
+   "wilayah": "Dalam negeri",
+   "jenis": "Pemerintah",
+   "diperiksa": "2026-12",
+   "id": "ojk-karir",
+   "nama": "OJK Karir",
+   "oleh": "Otoritas Jasa Keuangan",
+   "ringkas": "Halaman karir OJK dengan arsip program rekrutmen (PCAM, PCS, Multi Level Entry); saat dicek semua program sedang tertutup.",
+   "web": [
+    {
+     "label": "Halaman karir",
+     "url": "https://www.ojk.go.id/id/Karir/Default.aspx"
+    }
+   ],
+   "syarat": [
+    "Persyaratan ada di halaman detail tiap program"
+   ],
+   "langkah": [
+    "Buka halaman Karir di ojk.go.id",
+    "Pilih program yang sedang dibuka dan baca halaman detailnya",
+    "Ikuti petunjuk pendaftaran di halaman itu",
+    "Pantau halaman ini untuk pembukaan berikutnya"
+   ],
+   "tips": [
+    "Rekrutmen OJK dibuka berkala per angkatan, jadi cek halaman ini rutin",
+    "Latih soal kemampuan verbal, numerik, dan wawasan keuangan"
+   ],
+   "hati": [
+    "Informasi resmi hanya di ojk.go.id; abaikan tawaran lolos lewat perantara"
+   ]
   }
  ]
 }
