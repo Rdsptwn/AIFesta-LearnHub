@@ -737,3 +737,15 @@ details.umum .dua { display: grid; gap: 12px; grid-template-columns: repeat(auto
 .minggu li{display:grid;justify-items:center;gap:.2rem}
 .minggu i{width:1.6rem;height:1.6rem;border-radius:50%;background:var(--line,#dde2ee)}
 .minggu .on i{background:#f5a000;animation:bintang .4s calc(var(--n,0)*.1s + .3s) both}
+
+.opts.gbr{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.gbr .opt{display:grid;justify-items:center;gap:.3rem;padding:.8rem .3rem .5rem;position:relative;animation:masuk .4s calc(var(--n)*.1s) both cubic-bezier(.3,1.5,.5,1)}
+.gbr .opt b{position:absolute;top:.3rem;left:.4rem;font-size:.7rem;opacity:.6}
+.gbr .gmb{font-style:normal;font-size:clamp(2.6rem,14vw,4rem);line-height:1.1;display:block;animation:melayang 2.4s calc(var(--n)*.3s) infinite ease-in-out}
+.gbr .opt:not([disabled]):hover .gmb,.gbr .opt:not([disabled]):focus-visible .gmb{animation:goyang .5s}
+.gbr .opt.ok .gmb{animation:lompat .6s 2}
+.gbr .opt.bad{animation:geleng .3s}
+@keyframes masuk{from{opacity:0;transform:translateY(14px) scale(.85)}}
+@keyframes melayang{50%{transform:translateY(-5px)}}
+@keyframes goyang{25%{transform:rotate(-10deg) scale(1.1)}75%{transform:rotate(10deg) scale(1.1)}}
+@keyframes lompat{40%{transform:translateY(-14px) scale(1.2)}}

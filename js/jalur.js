@@ -42,6 +42,8 @@ export const JALUR = {
     ]
   }
 };
+// Gambar untuk soal "pilih gambar": kunci = arti Indonesia, jadi berlaku untuk semua bahasa.
+const GBR = Object.fromEntries(`nasi 🍚,roti 🍞,telur 🥚,ayam 🍗,ikan 🐟,susu 🥛,kopi ☕,buah 🍎,air 💧,daging 🥩,sayur 🥬,teh 🍵,rumah 🏠,pintu 🚪,jendela 🪟,tempat tidur 🛏️,kursi 🪑,kebun 🌻,buku 📖,pulpen 🖊️,guru 🧑‍🏫,siswa 🧑‍🎓,perpustakaan 📚,tangan ✋,mata 👁️,telinga 👂,mulut 👄,kaki 🦶,jantung ❤️,dokter 🧑‍⚕️,obat 💊,jalan 🛣️,pasar 🛒,bank 🏦,rumah sakit 🏥,stasiun 🚉,bandara ✈️,taman 🏞️,toko 🏪,jembatan 🌉,kota 🏙️,kemeja 👔,sepatu 👟,topi 🧢,gaun 👗,merah 🟥,biru 🟦,hijau 🟩,hitam ⬛,putih ⬜,kuning 🟨,matahari ☀️,hujan 🌧️,angin 💨,awan ☁️,gunung ⛰️,laut 🌊,pohon 🌳,panas 🔥,dingin ❄️,komputer 💻,surel 📧,rapat 👥,jadwal 📅,tidur 😴,makan 🍽️,minum 🥤,berlari 🏃,berjalan 🚶,mobil 🚗,telepon 📱,jam ⏰,tas 🎒,toilet 🚻,ibu 👩,ayah 👨,nenek 👵,kakek 👴,anak 🧒,keluarga 👪,teman 🧑‍🤝‍🧑,sekolah 🏫,kantor 🏢`.split(',').map(s => { const i = s.lastIndexOf(' '); return [s.slice(0, i), s.slice(i + 1)]; }));
 const UKURAN = 8, NYAWA = 5, KEY = 'ah-jalur';
 const hari = (d = new Date()) => d.toLocaleDateString('sv');
 const kemarin = () => hari(new Date(Date.now() - 864e5));
@@ -103,6 +105,12 @@ function latihanKosa(t, kata) {
   const dengar = w => ({ k: 'mcq', ucap: w[0], lang, auto: true, q: { q: t.kana ? 'Huruf apa yang kamu dengar? Pilih bunyinya' : 'Apa arti kata yang kamu dengar?', ...opsi(w, 1), e: ket(w) } });
   const terjemah = w => ({ k: 'mcq', lang, q: { q: t.kana ? `Pilih huruf untuk bunyi "${w[1]}"` : `Pilih kata untuk "${w[1]}"`, ...opsi(w, 0), e: ket(w) }, ucapJawab: true });
   const jwbKetik = w => t.kana ? w[1] : (w[2] || w[0]);
+  const gambarSoal = w => { // pilih gambar: tiga gambar, kata asing sebagai keterangan
+    const pakai = [...t.kata, ...pool].filter((x, n, a) => GBR[x[1]] && a.findIndex(y => y[1] === x[1]) === n);
+    const lain = acak(pakai.filter(x => x[1] !== w[1] && GBR[x[1]] !== GBR[w[1]])).slice(0, 2);
+    const o = acak([w, ...lain]);
+    return { k: 'mcq', lang, ucapJawab: true, gbr: o.map(x => GBR[x[1]]), q: { q: `Mana gambar untuk "${w[1]}"?`, o: o.map(x => x[0]), a: o.indexOf(w), e: ket(w) } };
+  };
   const ketik = w => ({ k: 'ketik', ucap: w[0], lang, auto: true, q: { q: lang.startsWith('en') ? (bisaSuara() ? 'Ketik kata yang kamu dengar' : `Ketik dalam bahasa asing: "${w[1]}"`) : (bisaSuara() ? 'Ketik yang kamu dengar dengan huruf latin' : `Ketik dengan huruf latin: ${w[0]}`), a: jwbKetik(w), e: ket(w) } });
   const cocok = ws => ({ k: 'match', lang, ws, m: { sel: null, done: [], bad: null, salah: false }, kanan: acak(ws.map((_, i) => i)) });
   const susunK = (k, i) => {
@@ -113,6 +121,8 @@ function latihanKosa(t, kata) {
   const lat = [cocok(W.slice(0, 5)), dengar(g(0)), terjemah(g(1)), dengar(g(2)), ketik(g(3)), terjemah(g(4)),
     cocok(W.slice(5)), dengar(g(5)), ketik(g(6)), terjemah(g(7)), dengar(g(8)), terjemah(g(9)),
     ...t.kalimat.map(susunK)];
+  const bergbr = W.filter(w => GBR[w[1]]);
+  if (!t.kana && bergbr.length >= 3) { lat.splice(1, 0, gambarSoal(bergbr[0])); lat.splice(9, 0, gambarSoal(bergbr[bergbr.length - 1])); }
   if (!t.kana && bisaKenali()) { // latihan bicara hanya muncul kalau browser bisa mengenali suara
     lat.splice(7, 0, bicara(g(2)[0], g(2)[1], g(2)[2]));
     lat.push(t.kalimat[0] ? bicara(t.kalimat[0][0], t.kalimat[0][1]) : bicara(g(8)[0], g(8)[1], g(8)[2]));
@@ -199,6 +209,7 @@ function pelajaran(main, banks, kode, pel, semua, kata) {
       const typed = e.k === 'ketik';
       isi = `${sayHtml(q, tertutup)}${q.p ? `<details class="passage" open><summary>Bacaan</summary><p>${esc(q.p)}</p></details>` : ''}<p class="qtext">${teks(q.q)}</p>${tombolSuara(e)}
         ${typed ? `<form class="typed"><input name="v" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ketik jawaban" ${tertutup ? `value="${esc(pilih)}" readonly` : ''}></form>`
+          : e.gbr ? `<div class="opts gbr">${q.o.map((o, i) => `<button type="button" class="opt ${tertutup && i === q.a ? 'ok' : ''} ${tertutup && i === pilih && i !== q.a ? 'bad' : ''}" style="--n:${i}" data-i="${i}" ${tertutup ? 'disabled' : ''}><i class="gmb" aria-hidden="true">${e.gbr[i]}</i><span>${esc(o)}</span><b>${i + 1}</b></button>`).join('')}</div>`
           : `<div class="opts">${q.o.map((o, i) => `<button type="button" class="opt ${tertutup && i === q.a ? 'ok' : ''} ${tertutup && i === pilih && i !== q.a ? 'bad' : ''}" data-i="${i}" ${tertutup ? 'disabled' : ''}><b>${i + 1}</b><span>${teks(o)}</span></button>`).join('')}</div>`}`;
       if (typed) kontrol = '<button type="button" class="btn primary" id="cek">Cek</button>';
     }
