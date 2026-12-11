@@ -722,3 +722,10 @@ details.umum .dua { display: grid; gap: 12px; grid-template-columns: repeat(auto
 .info-page .links { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
 .info-page .links .job { margin: 0; }
 .info-page .sejarah { font-size: .9rem; opacity: .9; }
+
+.lv{font-style:normal;font-size:.75rem;font-weight:700;background:var(--zone);color:#fff;border-radius:99px;padding:.1rem .45rem;letter-spacing:0}
+.stars.pop span{display:inline-block;transform:scale(0);animation:bintang .45s calc(var(--n)*.25s + .2s) forwards cubic-bezier(.3,1.6,.5,1)}
+@keyframes bintang{to{transform:scale(1)}}
+.lvup{font-weight:700;color:var(--zone);animation:bintang .5s .9s both}
+.akurasi span{width:var(--w);animation:isi 1s .2s both ease-out}
+@keyframes isi{from{width:0}}

@@ -4,6 +4,7 @@ import { esc, teks, store } from './app.js';
 import { isCorrect } from './score.js';
 import { sayHtml, stopSuara, ucapEn, bisaSuara, pilihSuaraHtml, pasangSuara, bisaKenali, kenali, LULUS, pesanGalat } from './toefl.js';
 import { mascot } from './mascot.js';
+import { confetti } from './anak.js';
 
 export const JALUR = {
   inggris: {
@@ -44,7 +45,9 @@ export const JALUR = {
 const UKURAN = 8, NYAWA = 5, KEY = 'ah-jalur';
 const hari = (d = new Date()) => d.toLocaleDateString('sv');
 const kemarin = () => hari(new Date(Date.now() - 864e5));
-const awal = () => ({ xp: 0, streak: 0, last: '', selesai: {}, xpHari: {} });
+const awal = () => ({ xp: 0, streak: 0, last: '', selesai: {}, xpHari: {}, lv: {}, kes: {} });
+const MAXLV = 5, nyawaLv = lv => Math.max(3, NYAWA - Math.floor((lv || 0) / 2)); // makin tinggi level, makin sedikit nyawa
+const lvUp = (p, id) => (p.lv[id] = Math.min(MAXLV, (p.lv[id] || 0) + 1));
 const baca = () => ({ ...awal(), ...store.get(KEY, {}) });
 const nama = t => t.replace(/^TOEFL (iBT 2026|ITP): /, '').replace(/^TOEFL /, '');
 
@@ -125,8 +128,9 @@ export function jalurPage(main, banks, kode, pelId) {
   (j.kata ? muatKata(j.kata) : Promise.resolve(null)).then(kata => {
     if (!hidup) return;
     const units = susun(banks, kode, kata), semua = units.flatMap(u => u.pel);
-    const pel = pelId && semua.find(p => p.id === decodeURIComponent(pelId));
-    pel ? pelajaran(main, banks, kode, pel, semua, kata) : peta(main, kode, j, units, semua);
+    const pid = pelId && decodeURIComponent(pelId), kes = baca().kes[kode] || [];
+    const pel = pid === 'salah' ? (kes.length ? { id: 'salah:' + kode, latihan: true, src: kes.slice(0, 10).map(k => k.split('#')), judul: 'Latihan dari kesalahan' } : null) : pid && semua.find(p => p.id === pid);
+    pel ? pelajaran(main, banks, kode, pel, semua, kata) : peta(main, kode, j, units, semua, kes.length);
   });
   return () => { hidup = false; stopSuara(); };
 }
@@ -140,7 +144,7 @@ function hub(main) {
     <h2>Persiapan tes</h2><div class="jurgrid">${kartu('toefl')}</div></section>`;
 }
 
-function peta(main, kode, j, units, semua) {
+function peta(main, kode, j, units, semua, nKes = 0) {
   const p = baca(), aktif = p.last === hari() || p.last === kemarin() ? p.streak : 0;
   const sudah = semua.filter(x => p.selesai[x.id]).length, lanjut = semua.find(x => !p.selesai[x.id]);
   main.innerHTML = `<section class="wrap narrow jalur">
@@ -150,9 +154,10 @@ function peta(main, kode, j, units, semua) {
     ${pilihSuaraHtml(kode === 'jepang' ? 'ja-JP' : 'en-US')}
     ${j.cetak ? '<p class="cetakbar"><a class="btn" href="#/cetak">Lembar cetak: bagan, lembar tulis, tes</a> <small>Untuk latihan dengan pensil atau pulpen.</small></p>' : ''}
     ${lanjut ? `<p><a class="btn primary" href="#/jalur/${kode}/${encodeURIComponent(lanjut.id)}">${sudah ? 'Lanjut' : 'Mulai'}: ${esc(lanjut.judul)}</a></p>` : '<p class="note">Semua pelajaran sudah selesai. Ulangi kapan saja untuk menjaga streak.</p>'}
+    ${nKes ? `<p><a class="btn" href="#/jalur/${kode}/salah">Latihan dari kesalahan (${nKes} soal)</a></p>` : ''}
     ${units.map((u, ui) => `<h2 class="junit">Unit ${ui + 1}: ${esc(u.judul)}</h2><ol class="jpath">${u.pel.map((x, i) => {
       const s = p.selesai[x.id], cur = x === lanjut;
-      return `<li style="--off:${[0, 1, 2, 1][i % 4]}"><a href="#/jalur/${kode}/${encodeURIComponent(x.id)}" class="${s ? 'done' : ''} ${cur ? 'cur' : ''}" aria-label="${esc(x.judul)}${s ? `, ${s} bintang` : ''}"><b>${i + 1}</b><small>${esc(x.judul)}</small><span aria-hidden="true">${s ? '★'.repeat(s) + '☆'.repeat(3 - s) : ''}</span></a></li>`;
+      return `<li style="--off:${[0, 1, 2, 1][i % 4]}"><a href="#/jalur/${kode}/${encodeURIComponent(x.id)}" class="${s ? 'done' : ''} ${cur ? 'cur' : ''}" aria-label="${esc(x.judul)}${s ? `, ${s} bintang` : ''}${p.lv[x.id] ? `, level ${p.lv[x.id]}` : ''}"><b>${i + 1}</b><small>${esc(x.judul)}</small><span aria-hidden="true">${p.lv[x.id] ? `<em class="lv">Lv ${p.lv[x.id]}</em> ` : ''}${s ? '★'.repeat(s) + '☆'.repeat(3 - s) : ''}</span></a></li>`;
     }).join('')}</ol>`).join('')}
     <p class="note">Progres dan streak tersimpan di browser ini saja. Streak naik tiap hari kamu menyelesaikan minimal satu pelajaran. Nyawa ${NYAWA} per pelajaran, dan soal yang salah diulang di akhir.</p>
   </section>`;
@@ -160,10 +165,12 @@ function peta(main, kode, j, units, semua) {
 }
 
 function pelajaran(main, banks, kode, pel, semua, kata) {
-  const ex = pel.kosa ? latihanKosa(pel.kosa, kata)
-    : pel.idx.map(i => banks.get(pel.bank).questions[i]).map(q => ({ k: typeof q.a === 'string' ? 'ketik' : 'mcq', q }));
+  const lv0 = pel.latihan ? 0 : baca().lv[pel.id] || 0, nyawaMax = nyawaLv(lv0);
+  let ex = pel.kosa ? latihanKosa(pel.kosa, kata)
+    : (pel.src || pel.idx.map(i => [pel.bank, i])).map(([b, i]) => ({ k: typeof banks.get(b).questions[i].a === 'string' ? 'ketik' : 'mcq', q: banks.get(b).questions[i], kunci: `${b}#${i}` }));
+  if (lv0 >= 1 && !pel.src && !ex.some(e => e.q?.p || e.q?.say)) ex = acak(ex); // level 1+: urutan diacak (kecuali soal berbacaan)
   let antre, nyawa, awalBenar, salah, tertutup, pilih, ok, combo, dilewati = 0;
-  const mulai = () => { antre = ex.map((_, i) => i); nyawa = NYAWA; awalBenar = 0; salah = new Set(); tertutup = false; pilih = null; ok = null; combo = 0; dilewati = 0; ex.forEach(e => { if (e.m) Object.assign(e.m, { sel: null, done: [], bad: null, salah: false }); if (e.pilih) e.pilih = []; }); };
+  const mulai = () => { antre = ex.map((_, i) => i); nyawa = nyawaMax; awalBenar = 0; salah = new Set(); tertutup = false; pilih = null; ok = null; combo = 0; dilewati = 0; ex.forEach(e => { if (e.m) Object.assign(e.m, { sel: null, done: [], bad: null, salah: false }); if (e.pilih) e.pilih = []; }); };
   mulai();
   const sec = document.createElement('section');
   sec.className = 'wrap narrow jalur lesson'; main.replaceChildren(sec);
@@ -258,17 +265,28 @@ function pelajaran(main, banks, kode, pel, semua, kata) {
   };
   const selesai = () => {
     const p = baca(), tgl = hari(), bintang = salah.size === 0 ? 3 : salah.size <= 2 ? 2 : 1;
-    const xp = awalBenar * 10 + 5;
+    const xp = awalBenar * 10 + 5, lvLama = lv0;
     p.streak = p.last === tgl ? p.streak : p.last === kemarin() ? p.streak + 1 : 1;
     p.last = tgl; p.xp += xp; p.xpHari[tgl] = (p.xpHari[tgl] || 0) + xp;
     p.xpHari = Object.fromEntries(Object.entries(p.xpHari).slice(-14));
-    p.selesai[pel.id] = Math.max(p.selesai[pel.id] || 0, bintang);
+    if (!pel.latihan) { p.selesai[pel.id] = Math.max(p.selesai[pel.id] || 0, bintang); if (bintang >= 2) lvUp(p, pel.id); }
+    // catat soal bank yang salah di percobaan pertama; yang kini benar dihapus dari daftar
+    const kes = new Set(p.kes[kode] || []);
+    ex.forEach((e, i) => { if (!e.kunci) return; if (salah.has(i)) kes.add(e.kunci); else kes.delete(e.kunci); });
+    p.kes[kode] = [...kes].slice(-60);
     store.set(KEY, p);
-    const i = semua.indexOf(pel), nx = semua[i + 1];
+    const lvBaru = p.lv[pel.id] || 0, naik = !pel.latihan && lvBaru > lvLama;
+    const i = semua.indexOf(pel), nx = semua[i + 1], benar = ex.length - dilewati - salah.size, dari = ex.length - dilewati;
     bunyi(true);
-    sec.innerHTML = `<div class="card jend">${mascot('senang', 'hero-mascot bob')}<h1>Pelajaran selesai</h1><p class="stars" aria-label="${bintang} bintang">${'★'.repeat(bintang)}${'☆'.repeat(3 - bintang)}</p>
-      <ul class="jstat"><li><b>+${xp}</b> XP</li><li><b>${p.streak}</b> hari beruntun</li><li><b>${ex.length - dilewati - salah.size}/${ex.length - dilewati}</b> benar di percobaan pertama</li></ul>
-      <p>${nx ? `<a class="btn primary" href="#/jalur/${kode}/${encodeURIComponent(nx.id)}">Pelajaran berikutnya</a> ` : ''}<a class="btn" href="#/jalur/${kode}">Peta jalur</a></p></div>`;
+    sec.innerHTML = `<div class="card jend">${mascot('senang', 'hero-mascot bob')}<h1>${pel.latihan ? 'Latihan selesai' : 'Pelajaran selesai'}</h1><p class="stars pop" aria-label="${bintang} bintang">${[0, 1, 2].map(n => `<span style="--n:${n}" class="${n < bintang ? 'on' : ''}">${n < bintang ? '★' : '☆'}</span>`).join('')}</p>
+      ${naik ? `<p class="lvup">Level ${lvBaru} dari ${MAXLV}${lvBaru === MAXLV ? ': penuh!' : ''}${nyawaLv(lvBaru) < nyawaLv(lvLama) ? ` Nyawa jadi ${nyawaLv(lvBaru)}.` : ''}</p>` : ''}
+      <ul class="jstat"><li><b class="hit" data-to="${xp}">+0</b> XP</li><li><b>${p.streak}</b> hari beruntun</li><li><b>${benar}/${dari}</b> benar di percobaan pertama</li></ul>
+      <div class="bar akurasi" aria-label="Akurasi ${dari ? Math.round(benar / dari * 100) : 0} persen"><span style="--w:${dari ? benar / dari * 100 : 0}%"></span></div>
+      <p>${nx && !pel.latihan ? `<a class="btn primary" href="#/jalur/${kode}/${encodeURIComponent(nx.id)}">Pelajaran berikutnya</a> ` : ''}${salah.size && !pel.latihan ? `<a class="btn" href="#/jalur/${kode}/salah">Latihan dari kesalahan</a> ` : ''}<a class="btn" href="#/jalur/${kode}">Peta jalur</a></p></div>`;
+    const hit = sec.querySelector('.hit'), t0 = performance.now();
+    const tik = now => { const f = Math.min(1, (now - t0) / 900); hit.textContent = '+' + Math.round(xp * f); if (f < 1) requestAnimationFrame(tik); };
+    requestAnimationFrame(tik);
+    if (bintang >= 2 || naik) confetti(sec);
   };
   gambar();
 }
