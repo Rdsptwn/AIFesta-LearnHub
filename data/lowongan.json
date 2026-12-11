@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T15:00:20.995Z",
+ "diperbarui": "2026-12-11T08:33:56.479Z",
  "sumber": [
   {
    "nama": "Situs perusahaan",
@@ -23,6 +23,69 @@
   }
  ],
  "jobs": [
+  {
+   "judul": "PT LG Electronics Indonesia",
+   "perusahaan": "",
+   "lokasi": "Bekasi, Jawa Barat, Operator Produksi, SWASTA",
+   "tipe": "SMK",
+   "tanggal": "2026-12-11T07:27:00.000Z",
+   "url": "https://bukajobs.com/pt-lg-electronics-indonesia/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Arnott&#8217;s Indonesia",
+   "perusahaan": "",
+   "lokasi": "Bekasi, Jawa Barat",
+   "tipe": "SMK",
+   "tanggal": "2026-12-11T07:16:58.000Z",
+   "url": "https://bukajobs.com/pt-arnotts-indonesia/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Nippon Indosari Corpindo (Sari Roti)",
+   "perusahaan": "",
+   "lokasi": "Bekasi, Bogor, Cikarang, Operator",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-11T06:30:00.000Z",
+   "url": "https://bukajobs.com/pt-nippon-indosari-corpindo-sari-roti/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Tirta Alam Segar",
+   "perusahaan": "",
+   "lokasi": "Bekasi, Cikarang, Jawa Barat, Operator",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-11T05:49:00.000Z",
+   "url": "https://bukajobs.com/pt-tirta-alam-segar/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Hwaseung Indonesia",
+   "perusahaan": "",
+   "lokasi": "Jawa Tengah, Operator Produksi",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-11T03:00:06.000Z",
+   "url": "https://bukajobs.com/pt-hwaseung-indonesia/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Astari Niagara Internasional",
+   "perusahaan": "",
+   "lokasi": "Banten, Operator Produksi, Tangerang",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-11T01:36:00.000Z",
+   "url": "https://bukajobs.com/pt-astari-niagara-internasional/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Ultra Sakti",
+   "perusahaan": "",
+   "lokasi": "Bekasi, Jakarta, Jawa Barat, Operator Produksi",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-11T00:41:57.000Z",
+   "url": "https://bukajobs.com/pt-ultra-sakti/",
+   "sumber": "Bukajobs"
+  },
   {
    "judul": "Community Officer Simalungun",
    "perusahaan": "",
@@ -699,33 +762,6 @@
    "sumber": "Jobicy"
   },
   {
-   "judul": "PT Dutagriya Sarana",
-   "perusahaan": "",
-   "lokasi": "Jawa Barat, Karawang, Operator Produksi",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-10T06:30:36.000Z",
-   "url": "https://bukajobs.com/pt-dutagriya-sarana/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Indofood Sukses Makmur Tbk",
-   "perusahaan": "",
-   "lokasi": "Jawa Timur, Operator",
-   "tipe": "",
-   "tanggal": "2026-12-10T06:19:00.000Z",
-   "url": "https://bukajobs.com/pt-indofood-sukses-makmur-tbk/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Sin A Sixfisteen",
-   "perusahaan": "",
-   "lokasi": "Jawa Timur, Operator Produksi, Pasuruan",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-10T06:07:23.000Z",
-   "url": "https://bukajobs.com/pt-sin-a-sixfisteen/",
-   "sumber": "Bukajobs"
-  },
-  {
    "judul": "Senior Site Reliability Engineer - AUS",
    "perusahaan": "Teleport",
    "lokasi": "Australia",
@@ -906,33 +942,6 @@
    "sumber": "Jobicy"
   },
   {
-   "judul": "PT Genero Pharmaceuticals",
-   "perusahaan": "",
-   "lokasi": "Cikarang, Jawa Barat, Operator Produksi, Packer",
-   "tipe": "D3",
-   "tanggal": "2026-12-09T14:02:08.000Z",
-   "url": "https://bukajobs.com/pt-genero-pharmaceuticals/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT QJmotor Industry Indonesia",
-   "perusahaan": "",
-   "lokasi": "Cikarang, Jawa Barat, Operator Produksi, Operator Warehouse",
-   "tipe": "SMK",
-   "tanggal": "2026-12-09T12:26:38.000Z",
-   "url": "https://bukajobs.com/pt-qjmotor-industry-indonesia/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Yamaha Indonesia Motor Manufacturing",
-   "perusahaan": "",
-   "lokasi": "Bali, Denpasar, Jakarta, Operator Produksi",
-   "tipe": "S1/SMA/SMK",
-   "tanggal": "2026-12-09T12:15:00.000Z",
-   "url": "https://bukajobs.com/pt-yamaha-indonesia-motor-manufacturing/",
-   "sumber": "Bukajobs"
-  },
-  {
    "judul": "OTC Trader, APAC",
    "perusahaan": "Anchorage Digital",
    "lokasi": "Singapore",
@@ -1003,15 +1012,6 @@
    "tanggal": "2026-12-09T11:23:53+00:00",
    "url": "https://jobicy.com/jobs/168172-account-manager-affiliate-marketing",
    "sumber": "Jobicy"
-  },
-  {
-   "judul": "PT Aneka Mitra Gemilang (Wings Group)",
-   "perusahaan": "",
-   "lokasi": "Admin Sparepart, Bekasi, Jawa Barat",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-09T10:32:11.000Z",
-   "url": "https://bukajobs.com/pt-aneka-mitra-gemilang-wings-group-2/",
-   "sumber": "Bukajobs"
   },
   {
    "judul": "MSME Business Analyst Intern",
