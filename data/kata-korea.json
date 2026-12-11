@@ -1,0 +1,937 @@
+{
+ "lang": "ko-KR",
+ "tema": [
+  {
+   "id": "v1",
+   "judul": "Hangul: Vokal dasar",
+   "kana": true,
+   "kata": [
+    [
+     "아",
+     "a",
+     ""
+    ],
+    [
+     "야",
+     "ya",
+     ""
+    ],
+    [
+     "어",
+     "eo",
+     ""
+    ],
+    [
+     "여",
+     "yeo",
+     ""
+    ],
+    [
+     "오",
+     "o",
+     ""
+    ],
+    [
+     "요",
+     "yo",
+     ""
+    ],
+    [
+     "우",
+     "u",
+     ""
+    ],
+    [
+     "유",
+     "yu",
+     ""
+    ],
+    [
+     "으",
+     "eu",
+     ""
+    ],
+    [
+     "이",
+     "i",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "v2",
+   "judul": "Hangul: Vokal lanjutan",
+   "kana": true,
+   "kata": [
+    [
+     "애",
+     "ae",
+     ""
+    ],
+    [
+     "얘",
+     "yae",
+     ""
+    ],
+    [
+     "에",
+     "e",
+     ""
+    ],
+    [
+     "예",
+     "ye",
+     ""
+    ],
+    [
+     "와",
+     "wa",
+     ""
+    ],
+    [
+     "왜",
+     "wae",
+     ""
+    ],
+    [
+     "외",
+     "oe",
+     ""
+    ],
+    [
+     "워",
+     "wo",
+     ""
+    ],
+    [
+     "웨",
+     "we",
+     ""
+    ],
+    [
+     "위",
+     "wi",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "c1",
+   "judul": "Hangul: Konsonan 1",
+   "kana": true,
+   "kata": [
+    [
+     "가",
+     "ga",
+     ""
+    ],
+    [
+     "나",
+     "na",
+     ""
+    ],
+    [
+     "다",
+     "da",
+     ""
+    ],
+    [
+     "라",
+     "ra",
+     ""
+    ],
+    [
+     "마",
+     "ma",
+     ""
+    ],
+    [
+     "바",
+     "ba",
+     ""
+    ],
+    [
+     "사",
+     "sa",
+     ""
+    ],
+    [
+     "자",
+     "ja",
+     ""
+    ],
+    [
+     "차",
+     "cha",
+     ""
+    ],
+    [
+     "카",
+     "ka",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "c2",
+   "judul": "Hangul: Konsonan 2",
+   "kana": true,
+   "kata": [
+    [
+     "타",
+     "ta",
+     ""
+    ],
+    [
+     "파",
+     "pa",
+     ""
+    ],
+    [
+     "하",
+     "ha",
+     ""
+    ],
+    [
+     "까",
+     "kka",
+     ""
+    ],
+    [
+     "따",
+     "tta",
+     ""
+    ],
+    [
+     "빠",
+     "ppa",
+     ""
+    ],
+    [
+     "싸",
+     "ssa",
+     ""
+    ],
+    [
+     "짜",
+     "jja",
+     ""
+    ],
+    [
+     "고",
+     "go",
+     ""
+    ],
+    [
+     "누",
+     "nu",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "salam",
+   "judul": "Salam dan perkenalan",
+   "kata": [
+    [
+     "안녕하세요",
+     "halo, selamat siang",
+     "annyeonghaseyo"
+    ],
+    [
+     "안녕히 가세요",
+     "selamat jalan",
+     "annyeonghi gaseyo"
+    ],
+    [
+     "감사합니다",
+     "terima kasih",
+     "gamsahamnida"
+    ],
+    [
+     "죄송합니다",
+     "maaf",
+     "joesonghamnida"
+    ],
+    [
+     "네",
+     "ya",
+     "ne"
+    ],
+    [
+     "아니요",
+     "tidak",
+     "aniyo"
+    ],
+    [
+     "부탁합니다",
+     "tolong",
+     "butakhamnida"
+    ],
+    [
+     "처음 뵙겠습니다",
+     "senang bertemu",
+     "cheoeum boepgetseumnida"
+    ],
+    [
+     "안녕히 계세요",
+     "selamat tinggal",
+     "annyeonghi gyeseyo"
+    ],
+    [
+     "실례합니다",
+     "permisi",
+     "sillyehamnida"
+    ]
+   ],
+   "kalimat": [
+    [
+     "저는 사리입니다",
+     "Saya Sari."
+    ],
+    [
+     "만나서 반갑습니다",
+     "Senang bertemu denganmu."
+    ],
+    [
+     "이름이 뭐예요",
+     "Siapa namamu?"
+    ]
+   ]
+  },
+  {
+   "id": "angka",
+   "judul": "Angka",
+   "kata": [
+    [
+     "일",
+     "satu",
+     "il"
+    ],
+    [
+     "이",
+     "dua",
+     "i"
+    ],
+    [
+     "삼",
+     "tiga",
+     "sam"
+    ],
+    [
+     "사",
+     "empat",
+     "sa"
+    ],
+    [
+     "오",
+     "lima",
+     "o"
+    ],
+    [
+     "육",
+     "enam",
+     "yuk"
+    ],
+    [
+     "칠",
+     "tujuh",
+     "chil"
+    ],
+    [
+     "팔",
+     "delapan",
+     "pal"
+    ],
+    [
+     "구",
+     "sembilan",
+     "gu"
+    ],
+    [
+     "십",
+     "sepuluh",
+     "sip"
+    ]
+   ],
+   "kalimat": [
+    [
+     "이것은 삼천 원입니다",
+     "Ini 3.000 won."
+    ],
+    [
+     "사 더하기 오는 구입니다",
+     "4 tambah 5 sama dengan 9."
+    ],
+    [
+     "오 번 버스를 타세요",
+     "Naiklah bus nomor 5."
+    ]
+   ]
+  },
+  {
+   "id": "keluarga",
+   "judul": "Keluarga dan orang",
+   "kata": [
+    [
+     "어머니",
+     "ibu",
+     "eomeoni"
+    ],
+    [
+     "아버지",
+     "ayah",
+     "abeoji"
+    ],
+    [
+     "형",
+     "kakak laki-laki (dari pria)",
+     "hyeong"
+    ],
+    [
+     "누나",
+     "kakak perempuan (dari pria)",
+     "nuna"
+    ],
+    [
+     "동생",
+     "adik",
+     "dongsaeng"
+    ],
+    [
+     "할머니",
+     "nenek",
+     "halmeoni"
+    ],
+    [
+     "할아버지",
+     "kakek",
+     "harabeoji"
+    ],
+    [
+     "아이",
+     "anak",
+     "ai"
+    ],
+    [
+     "친구",
+     "teman",
+     "chingu"
+    ],
+    [
+     "가족",
+     "keluarga",
+     "gajok"
+    ]
+   ],
+   "kalimat": [
+    [
+     "우리 가족은 네 명입니다",
+     "Keluarga kami empat orang."
+    ],
+    [
+     "어머니는 선생님입니다",
+     "Ibu saya seorang guru."
+    ],
+    [
+     "제 친구는 학생입니다",
+     "Teman saya seorang pelajar."
+    ]
+   ]
+  },
+  {
+   "id": "makanan",
+   "judul": "Makanan dan minuman",
+   "kata": [
+    [
+     "물",
+     "air",
+     "mul"
+    ],
+    [
+     "밥",
+     "nasi",
+     "bap"
+    ],
+    [
+     "빵",
+     "roti",
+     "ppang"
+    ],
+    [
+     "계란",
+     "telur",
+     "gyeran"
+    ],
+    [
+     "고기",
+     "daging",
+     "gogi"
+    ],
+    [
+     "생선",
+     "ikan",
+     "saengseon"
+    ],
+    [
+     "우유",
+     "susu",
+     "uyu"
+    ],
+    [
+     "커피",
+     "kopi",
+     "keopi"
+    ],
+    [
+     "과일",
+     "buah",
+     "gwail"
+    ],
+    [
+     "차",
+     "teh",
+     "cha"
+    ]
+   ],
+   "kalimat": [
+    [
+     "물 좀 주세요",
+     "Tolong beri saya air."
+    ],
+    [
+     "저는 커피를 마셔요",
+     "Saya minum kopi."
+    ],
+    [
+     "밥을 먹어요",
+     "Saya makan nasi."
+    ]
+   ]
+  },
+  {
+   "id": "tempat",
+   "judul": "Tempat",
+   "kata": [
+    [
+     "학교",
+     "sekolah",
+     "hakgyo"
+    ],
+    [
+     "집",
+     "rumah",
+     "jip"
+    ],
+    [
+     "역",
+     "stasiun",
+     "yeok"
+    ],
+    [
+     "가게",
+     "toko",
+     "gage"
+    ],
+    [
+     "병원",
+     "rumah sakit",
+     "byeongwon"
+    ],
+    [
+     "공원",
+     "taman",
+     "gongwon"
+    ],
+    [
+     "은행",
+     "bank",
+     "eunhaeng"
+    ],
+    [
+     "화장실",
+     "toilet",
+     "hwajangsil"
+    ],
+    [
+     "공항",
+     "bandara",
+     "gonghang"
+    ],
+    [
+     "도시",
+     "kota",
+     "dosi"
+    ]
+   ],
+   "kalimat": [
+    [
+     "화장실이 어디예요",
+     "Di mana toilet?"
+    ],
+    [
+     "저는 학교에 가요",
+     "Saya pergi ke sekolah."
+    ],
+    [
+     "은행은 역 옆에 있어요",
+     "Bank ada di sebelah stasiun."
+    ]
+   ]
+  },
+  {
+   "id": "kerja",
+   "judul": "Kata kerja",
+   "kata": [
+    [
+     "가다",
+     "pergi",
+     "gada"
+    ],
+    [
+     "오다",
+     "datang",
+     "oda"
+    ],
+    [
+     "보다",
+     "melihat",
+     "boda"
+    ],
+    [
+     "듣다",
+     "mendengar",
+     "deutda"
+    ],
+    [
+     "읽다",
+     "membaca",
+     "ikda"
+    ],
+    [
+     "쓰다",
+     "menulis",
+     "sseuda"
+    ],
+    [
+     "말하다",
+     "berbicara",
+     "malhada"
+    ],
+    [
+     "사다",
+     "membeli",
+     "sada"
+    ],
+    [
+     "자다",
+     "tidur",
+     "jada"
+    ],
+    [
+     "먹다",
+     "makan",
+     "meokda"
+    ]
+   ],
+   "kalimat": [
+    [
+     "저는 책을 읽어요",
+     "Saya membaca buku."
+    ],
+    [
+     "친구를 만나요",
+     "Saya bertemu teman."
+    ],
+    [
+     "저는 매일 한국어를 공부해요",
+     "Saya belajar bahasa Korea setiap hari."
+    ]
+   ]
+  },
+  {
+   "id": "sifat",
+   "judul": "Kata sifat",
+   "kata": [
+    [
+     "크다",
+     "besar",
+     "keuda"
+    ],
+    [
+     "작다",
+     "kecil",
+     "jakda"
+    ],
+    [
+     "새롭다",
+     "baru",
+     "saeropda"
+    ],
+    [
+     "오래되다",
+     "lama",
+     "oraedoeda"
+    ],
+    [
+     "비싸다",
+     "mahal",
+     "bissada"
+    ],
+    [
+     "싸다",
+     "murah",
+     "ssada"
+    ],
+    [
+     "맛있다",
+     "enak",
+     "masitda"
+    ],
+    [
+     "재미있다",
+     "menyenangkan",
+     "jaemiitda"
+    ],
+    [
+     "어렵다",
+     "sulit",
+     "eoryeopda"
+    ],
+    [
+     "쉽다",
+     "mudah",
+     "swipda"
+    ]
+   ],
+   "kalimat": [
+    [
+     "이 가방은 비싸요",
+     "Tas ini mahal."
+    ],
+    [
+     "한국어는 재미있어요",
+     "Bahasa Korea menyenangkan."
+    ],
+    [
+     "이 음식은 맛있어요",
+     "Makanan ini enak."
+    ]
+   ]
+  },
+  {
+   "id": "waktu",
+   "judul": "Waktu",
+   "kata": [
+    [
+     "오늘",
+     "hari ini",
+     "oneul"
+    ],
+    [
+     "내일",
+     "besok",
+     "naeil"
+    ],
+    [
+     "어제",
+     "kemarin",
+     "eoje"
+    ],
+    [
+     "지금",
+     "sekarang",
+     "jigeum"
+    ],
+    [
+     "아침",
+     "pagi",
+     "achim"
+    ],
+    [
+     "점심",
+     "siang",
+     "jeomsim"
+    ],
+    [
+     "저녁",
+     "malam",
+     "jeonyeok"
+    ],
+    [
+     "매일",
+     "setiap hari",
+     "maeil"
+    ],
+    [
+     "주말",
+     "akhir pekan",
+     "jumal"
+    ],
+    [
+     "올해",
+     "tahun ini",
+     "olhae"
+    ]
+   ],
+   "kalimat": [
+    [
+     "내일 학교에 가요",
+     "Besok saya pergi ke sekolah."
+    ],
+    [
+     "지금 몇 시예요",
+     "Sekarang jam berapa?"
+    ],
+    [
+     "주말에 친구를 만나요",
+     "Akhir pekan saya bertemu teman."
+    ]
+   ]
+  },
+  {
+   "id": "benda",
+   "judul": "Benda dan warna",
+   "kata": [
+    [
+     "빨간색",
+     "merah",
+     "ppalgansaek"
+    ],
+    [
+     "파란색",
+     "biru",
+     "paransaek"
+    ],
+    [
+     "하얀색",
+     "putih",
+     "hayansaek"
+    ],
+    [
+     "검은색",
+     "hitam",
+     "geomeunsaek"
+    ],
+    [
+     "책",
+     "buku",
+     "chaek"
+    ],
+    [
+     "가방",
+     "tas",
+     "gabang"
+    ],
+    [
+     "신발",
+     "sepatu",
+     "sinbal"
+    ],
+    [
+     "자동차",
+     "mobil",
+     "jadongcha"
+    ],
+    [
+     "전화",
+     "telepon",
+     "jeonhwa"
+    ],
+    [
+     "시계",
+     "jam",
+     "sigye"
+    ]
+   ],
+   "kalimat": [
+    [
+     "이것은 제 책입니다",
+     "Ini buku saya."
+    ],
+    [
+     "제 가방은 검은색이에요",
+     "Tas saya hitam."
+    ],
+    [
+     "신발이 커요",
+     "Sepatunya besar."
+    ]
+   ]
+  },
+  {
+   "id": "harian",
+   "judul": "Ungkapan sehari-hari",
+   "kata": [
+    [
+     "모르겠어요",
+     "saya tidak tahu",
+     "moreugesseoyo"
+    ],
+    [
+     "알겠어요",
+     "saya mengerti",
+     "algesseoyo"
+    ],
+    [
+     "다시 한번",
+     "sekali lagi",
+     "dasi hanbeon"
+    ],
+    [
+     "천천히",
+     "pelan-pelan",
+     "cheoncheonhi"
+    ],
+    [
+     "괜찮아요",
+     "tidak apa-apa",
+     "gwaenchanayo"
+    ],
+    [
+     "얼마예요",
+     "berapa harganya",
+     "eolmayeyo"
+    ],
+    [
+     "뭐",
+     "apa",
+     "mwo"
+    ],
+    [
+     "누구",
+     "siapa",
+     "nugu"
+    ],
+    [
+     "어디",
+     "di mana",
+     "eodi"
+    ],
+    [
+     "언제",
+     "kapan",
+     "eonje"
+    ]
+   ],
+   "kalimat": [
+    [
+     "천천히 말해 주세요",
+     "Tolong bicara pelan-pelan."
+    ],
+    [
+     "도서관은 어디예요",
+     "Di mana perpustakaan?"
+    ],
+    [
+     "괜찮아요, 천천히 하세요",
+     "Tidak apa-apa, silakan pelan-pelan."
+    ]
+   ]
+  }
+ ]
+}

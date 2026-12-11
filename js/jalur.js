@@ -28,6 +28,23 @@ export const JALUR = {
       ['Kata dan kalimat dasar (N5)', ['salam', 'angka', 'keluarga', 'makanan', 'tempat', 'kerja', 'sifat', 'waktu', 'benda', 'harian'].map(t => 'kosa:' + t)]
     ]
   },
+  korea: {
+    nama: 'Bahasa Korea', ket: 'Dari nol: huruf Hangul, lalu kata dan kalimat dasar setingkat TOPIK I.', suara: 'ko-KR',
+    kata: 'data/kata-korea.json',
+    unit: [
+      ['Hangul: vokal', ['v1', 'v2'].map(n => 'kosa:' + n)],
+      ['Hangul: konsonan', ['c1', 'c2'].map(n => 'kosa:' + n)],
+      ['Kata dan kalimat dasar', ['salam', 'angka', 'keluarga', 'makanan', 'tempat', 'kerja', 'sifat', 'waktu', 'benda', 'harian'].map(t => 'kosa:' + t)]
+    ]
+  },
+  jerman: {
+    nama: 'Bahasa Jerman', ket: 'Dari nol: salam, angka, kata benda dengan artikel, lalu kalimat dasar setingkat A1.', suara: 'de-DE',
+    kata: 'data/kata-jerman.json',
+    unit: [
+      ['Kata dan kalimat pertama', ['salam', 'angka', 'keluarga', 'makanan', 'rumah', 'sekolah', 'tubuh'].map(t => 'kosa:' + t)],
+      ['Sehari-hari', ['kota', 'pakaian', 'kerja', 'alam', 'waktu', 'kantor', 'harian'].map(t => 'kosa:' + t)]
+    ]
+  },
   toefl: {
     nama: 'TOEFL', ket: 'Dari dasar bahasa Inggris sampai format iBT 2026 dan ITP.',
     kata: 'data/kata-toefl.json',
@@ -111,7 +128,7 @@ function latihanKosa(t, kata) {
     const o = acak([w, ...lain]);
     return { k: 'mcq', lang, ucapJawab: true, gbr: o.map(x => GBR[x[1]]), q: { q: `Mana gambar untuk "${w[1]}"?`, o: o.map(x => x[0]), a: o.indexOf(w), e: ket(w) } };
   };
-  const ketik = w => ({ k: 'ketik', ucap: w[0], lang, auto: true, q: { q: lang.startsWith('en') ? (bisaSuara() ? 'Ketik kata yang kamu dengar' : `Ketik dalam bahasa asing: "${w[1]}"`) : (bisaSuara() ? 'Ketik yang kamu dengar dengan huruf latin' : `Ketik dengan huruf latin: ${w[0]}`), a: jwbKetik(w), e: ket(w) } });
+  const ketik = w => ({ k: 'ketik', ucap: w[0], lang, auto: true, q: { q: /^(en|de)/.test(lang) ? (bisaSuara() ? 'Ketik kata yang kamu dengar' : `Ketik dalam bahasa asing: "${w[1]}"`) : (bisaSuara() ? 'Ketik yang kamu dengar dengan huruf latin' : `Ketik dengan huruf latin: ${w[0]}`), a: jwbKetik(w), e: ket(w) } });
   const cocok = ws => ({ k: 'match', lang, ws, m: { sel: null, done: [], bad: null, salah: false }, kanan: acak(ws.map((_, i) => i)) });
   const susunK = (k, i) => {
     const en = k[0].replace(/[.?!]$/, ''), kata = en.split(' '), ekstra = acak(t.kalimat.filter((_, n) => n !== i).flatMap(x => x[0].replace(/[.?!]$/, '').split(' ')).filter(x => !kata.includes(x))).slice(0, 2);
@@ -150,7 +167,7 @@ function hub(main) {
   const p = baca(), kartu = k => `<a href="#/jalur/${k}"><b>${esc(JALUR[k].nama)}</b><small>${esc(JALUR[k].ket)}</small></a>`;
   main.innerHTML = `<section class="wrap narrow jalur"><h1>Belajar bahasa</h1><p>Pelajaran pendek berurutan, dengan XP dan streak harian. Jalur bahasa ada di bagian Luar negeri.</p>
     <ul class="jstat"><li><b>${p.last === hari() || p.last === kemarin() ? p.streak : 0}</b> hari beruntun</li><li><b>${p.xp}</b> XP</li></ul>
-    <h2>Bahasa</h2><div class="jurgrid">${kartu('inggris')}${kartu('jepang')}<a class="soon" aria-disabled="true"><b>Bahasa Korea</b><small>Menyusul</small></a></div>
+    <h2>Bahasa</h2><div class="jurgrid">${kartu('inggris')}${kartu('jepang')}${kartu('korea')}${kartu('jerman')}</div>
     <h2>Persiapan tes</h2><div class="jurgrid">${kartu('toefl')}</div></section>`;
 }
 
@@ -161,7 +178,7 @@ function peta(main, kode, j, units, semua, nKes = 0) {
     <div class="jhead">${mascot('hai', 'mini')}<div><h1>Jalur ${esc(j.nama)}</h1><p>${esc(j.ket)}</p></div></div>
     <ul class="jstat"><li><b>${aktif}</b> hari beruntun</li><li><b>${p.xp}</b> XP</li><li><b>${p.xpHari[hari()] || 0}</b> XP hari ini</li><li><b>${sudah}/${semua.length}</b> pelajaran</li></ul>
     <div class="bar"><span style="width:${sudah / semua.length * 100}%"></span></div>
-    ${pilihSuaraHtml(kode === 'jepang' ? 'ja-JP' : 'en-US')}
+    ${pilihSuaraHtml(j.suara || (kode === 'jepang' ? 'ja-JP' : 'en-US'))}
     ${j.cetak ? '<p class="cetakbar"><a class="btn" href="#/cetak">Lembar cetak: bagan, lembar tulis, tes</a> <small>Untuk latihan dengan pensil atau pulpen.</small></p>' : ''}
     ${lanjut ? `<p><a class="btn primary" href="#/jalur/${kode}/${encodeURIComponent(lanjut.id)}">${sudah ? 'Lanjut' : 'Mulai'}: ${esc(lanjut.judul)}</a></p>` : '<p class="note">Semua pelajaran sudah selesai. Ulangi kapan saja untuk menjaga streak.</p>'}
     ${nKes ? `<p><a class="btn" href="#/jalur/${kode}/salah">Latihan dari kesalahan (${nKes} soal)</a></p>` : ''}

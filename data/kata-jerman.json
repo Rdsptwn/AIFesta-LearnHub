@@ -1,0 +1,845 @@
+{
+ "lang": "de-DE",
+ "tema": [
+  {
+   "id": "salam",
+   "judul": "Salam dan perkenalan",
+   "kata": [
+    [
+     "Hallo",
+     "halo"
+    ],
+    [
+     "Guten Morgen",
+     "selamat pagi"
+    ],
+    [
+     "Guten Tag",
+     "selamat siang"
+    ],
+    [
+     "Guten Abend",
+     "selamat malam"
+    ],
+    [
+     "Tschüss",
+     "sampai jumpa"
+    ],
+    [
+     "Danke",
+     "terima kasih"
+    ],
+    [
+     "Bitte",
+     "tolong, silakan"
+    ],
+    [
+     "Entschuldigung",
+     "permisi, maaf"
+    ],
+    [
+     "Ja",
+     "ya"
+    ],
+    [
+     "Nein",
+     "tidak"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ich heiße Sari.",
+     "Nama saya Sari."
+    ],
+    [
+     "Wie geht es dir?",
+     "Apa kabar?"
+    ],
+    [
+     "Mir geht es gut.",
+     "Saya baik-baik saja."
+    ]
+   ]
+  },
+  {
+   "id": "angka",
+   "judul": "Angka",
+   "kata": [
+    [
+     "eins",
+     "satu"
+    ],
+    [
+     "zwei",
+     "dua"
+    ],
+    [
+     "drei",
+     "tiga"
+    ],
+    [
+     "vier",
+     "empat"
+    ],
+    [
+     "fünf",
+     "lima"
+    ],
+    [
+     "sechs",
+     "enam"
+    ],
+    [
+     "sieben",
+     "tujuh"
+    ],
+    [
+     "acht",
+     "delapan"
+    ],
+    [
+     "neun",
+     "sembilan"
+    ],
+    [
+     "zehn",
+     "sepuluh"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ich habe zwei Brüder.",
+     "Saya punya dua saudara laki-laki."
+    ],
+    [
+     "Das kostet fünf Euro.",
+     "Ini harganya lima euro."
+    ],
+    [
+     "Es ist acht Uhr.",
+     "Sekarang pukul delapan."
+    ]
+   ]
+  },
+  {
+   "id": "keluarga",
+   "judul": "Keluarga dan orang",
+   "kata": [
+    [
+     "die Mutter",
+     "ibu"
+    ],
+    [
+     "der Vater",
+     "ayah"
+    ],
+    [
+     "die Schwester",
+     "saudara perempuan"
+    ],
+    [
+     "der Bruder",
+     "saudara laki-laki"
+    ],
+    [
+     "die Großmutter",
+     "nenek"
+    ],
+    [
+     "der Großvater",
+     "kakek"
+    ],
+    [
+     "das Kind",
+     "anak"
+    ],
+    [
+     "die Familie",
+     "keluarga"
+    ],
+    [
+     "der Freund",
+     "teman"
+    ],
+    [
+     "der Lehrer",
+     "guru"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Meine Mutter ist Lehrerin.",
+     "Ibu saya seorang guru."
+    ],
+    [
+     "Das ist mein Bruder.",
+     "Ini saudara laki-laki saya."
+    ],
+    [
+     "Wir sind eine große Familie.",
+     "Kami keluarga besar."
+    ]
+   ]
+  },
+  {
+   "id": "makanan",
+   "judul": "Makanan dan minuman",
+   "kata": [
+    [
+     "das Wasser",
+     "air"
+    ],
+    [
+     "das Brot",
+     "roti"
+    ],
+    [
+     "das Ei",
+     "telur"
+    ],
+    [
+     "das Fleisch",
+     "daging"
+    ],
+    [
+     "der Fisch",
+     "ikan"
+    ],
+    [
+     "die Milch",
+     "susu"
+    ],
+    [
+     "der Kaffee",
+     "kopi"
+    ],
+    [
+     "der Tee",
+     "teh"
+    ],
+    [
+     "der Reis",
+     "nasi"
+    ],
+    [
+     "das Obst",
+     "buah"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ich trinke Wasser.",
+     "Saya minum air."
+    ],
+    [
+     "Ich esse gern Reis.",
+     "Saya suka makan nasi."
+    ],
+    [
+     "Der Kaffee ist heiß.",
+     "Kopinya panas."
+    ]
+   ]
+  },
+  {
+   "id": "rumah",
+   "judul": "Rumah",
+   "kata": [
+    [
+     "das Haus",
+     "rumah"
+    ],
+    [
+     "die Tür",
+     "pintu"
+    ],
+    [
+     "das Fenster",
+     "jendela"
+    ],
+    [
+     "die Küche",
+     "dapur"
+    ],
+    [
+     "das Schlafzimmer",
+     "kamar tidur"
+    ],
+    [
+     "das Badezimmer",
+     "kamar mandi"
+    ],
+    [
+     "der Tisch",
+     "meja"
+    ],
+    [
+     "der Stuhl",
+     "kursi"
+    ],
+    [
+     "das Bett",
+     "tempat tidur"
+    ],
+    [
+     "der Garten",
+     "kebun"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Das Haus ist groß.",
+     "Rumahnya besar."
+    ],
+    [
+     "Die Küche ist neu.",
+     "Dapurnya baru."
+    ],
+    [
+     "Ich schlafe im Schlafzimmer.",
+     "Saya tidur di kamar tidur."
+    ]
+   ]
+  },
+  {
+   "id": "sekolah",
+   "judul": "Sekolah",
+   "kata": [
+    [
+     "das Buch",
+     "buku"
+    ],
+    [
+     "der Stift",
+     "pulpen"
+    ],
+    [
+     "die Schule",
+     "sekolah"
+    ],
+    [
+     "der Schüler",
+     "siswa"
+    ],
+    [
+     "das Klassenzimmer",
+     "ruang kelas"
+    ],
+    [
+     "die Hausaufgabe",
+     "pekerjaan rumah"
+    ],
+    [
+     "die Prüfung",
+     "ujian"
+    ],
+    [
+     "der Unterricht",
+     "pelajaran"
+    ],
+    [
+     "die Bibliothek",
+     "perpustakaan"
+    ],
+    [
+     "lernen",
+     "belajar"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ich gehe zur Schule.",
+     "Saya pergi ke sekolah."
+    ],
+    [
+     "Die Prüfung ist morgen.",
+     "Ujiannya besok."
+    ],
+    [
+     "Ich lerne Deutsch.",
+     "Saya belajar bahasa Jerman."
+    ]
+   ]
+  },
+  {
+   "id": "tubuh",
+   "judul": "Tubuh dan kesehatan",
+   "kata": [
+    [
+     "der Kopf",
+     "kepala"
+    ],
+    [
+     "die Hand",
+     "tangan"
+    ],
+    [
+     "das Auge",
+     "mata"
+    ],
+    [
+     "das Ohr",
+     "telinga"
+    ],
+    [
+     "der Mund",
+     "mulut"
+    ],
+    [
+     "der Fuß",
+     "kaki"
+    ],
+    [
+     "das Herz",
+     "jantung"
+    ],
+    [
+     "krank",
+     "sakit"
+    ],
+    [
+     "der Arzt",
+     "dokter"
+    ],
+    [
+     "die Medizin",
+     "obat"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ich habe Kopfschmerzen.",
+     "Saya sakit kepala."
+    ],
+    [
+     "Der Arzt hilft mir.",
+     "Dokter membantu saya."
+    ],
+    [
+     "Meine Hand tut weh.",
+     "Tangan saya sakit."
+    ]
+   ]
+  },
+  {
+   "id": "kota",
+   "judul": "Kota",
+   "kata": [
+    [
+     "die Straße",
+     "jalan"
+    ],
+    [
+     "der Markt",
+     "pasar"
+    ],
+    [
+     "die Bank",
+     "bank"
+    ],
+    [
+     "das Krankenhaus",
+     "rumah sakit"
+    ],
+    [
+     "der Bahnhof",
+     "stasiun"
+    ],
+    [
+     "der Flughafen",
+     "bandara"
+    ],
+    [
+     "der Park",
+     "taman"
+    ],
+    [
+     "das Geschäft",
+     "toko"
+    ],
+    [
+     "die Brücke",
+     "jembatan"
+    ],
+    [
+     "die Stadt",
+     "kota"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Wo ist der Bahnhof?",
+     "Di mana stasiun?"
+    ],
+    [
+     "Der Park ist neben der Bank.",
+     "Taman ada di sebelah bank."
+    ],
+    [
+     "Ich fahre zum Flughafen.",
+     "Saya pergi ke bandara."
+    ]
+   ]
+  },
+  {
+   "id": "pakaian",
+   "judul": "Pakaian dan warna",
+   "kata": [
+    [
+     "das Hemd",
+     "kemeja"
+    ],
+    [
+     "der Schuh",
+     "sepatu"
+    ],
+    [
+     "die Mütze",
+     "topi"
+    ],
+    [
+     "das Kleid",
+     "gaun"
+    ],
+    [
+     "rot",
+     "merah"
+    ],
+    [
+     "blau",
+     "biru"
+    ],
+    [
+     "grün",
+     "hijau"
+    ],
+    [
+     "schwarz",
+     "hitam"
+    ],
+    [
+     "weiß",
+     "putih"
+    ],
+    [
+     "gelb",
+     "kuning"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Das Kleid ist rot.",
+     "Gaunnya merah."
+    ],
+    [
+     "Ich brauche neue Schuhe.",
+     "Saya butuh sepatu baru."
+    ],
+    [
+     "Mein Hemd ist weiß.",
+     "Kemeja saya putih."
+    ]
+   ]
+  },
+  {
+   "id": "kerja",
+   "judul": "Kata kerja",
+   "kata": [
+    [
+     "essen",
+     "makan"
+    ],
+    [
+     "trinken",
+     "minum"
+    ],
+    [
+     "schlafen",
+     "tidur"
+    ],
+    [
+     "gehen",
+     "pergi, berjalan"
+    ],
+    [
+     "laufen",
+     "berlari"
+    ],
+    [
+     "lesen",
+     "membaca"
+    ],
+    [
+     "schreiben",
+     "menulis"
+    ],
+    [
+     "öffnen",
+     "membuka"
+    ],
+    [
+     "kaufen",
+     "membeli"
+    ],
+    [
+     "helfen",
+     "membantu"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ich lese ein Buch.",
+     "Saya membaca buku."
+    ],
+    [
+     "Wir kaufen Brot.",
+     "Kami membeli roti."
+    ],
+    [
+     "Er hilft seiner Mutter.",
+     "Dia membantu ibunya."
+    ]
+   ]
+  },
+  {
+   "id": "alam",
+   "judul": "Alam dan cuaca",
+   "kata": [
+    [
+     "die Sonne",
+     "matahari"
+    ],
+    [
+     "der Regen",
+     "hujan"
+    ],
+    [
+     "der Wind",
+     "angin"
+    ],
+    [
+     "die Wolke",
+     "awan"
+    ],
+    [
+     "der Fluss",
+     "sungai"
+    ],
+    [
+     "der Berg",
+     "gunung"
+    ],
+    [
+     "das Meer",
+     "laut"
+    ],
+    [
+     "der Baum",
+     "pohon"
+    ],
+    [
+     "heiß",
+     "panas"
+    ],
+    [
+     "kalt",
+     "dingin"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Die Sonne scheint.",
+     "Matahari bersinar."
+    ],
+    [
+     "Heute regnet es.",
+     "Hari ini hujan."
+    ],
+    [
+     "Das Meer ist kalt.",
+     "Lautnya dingin."
+    ]
+   ]
+  },
+  {
+   "id": "waktu",
+   "judul": "Waktu",
+   "kata": [
+    [
+     "heute",
+     "hari ini"
+    ],
+    [
+     "morgen",
+     "besok"
+    ],
+    [
+     "gestern",
+     "kemarin"
+    ],
+    [
+     "jetzt",
+     "sekarang"
+    ],
+    [
+     "der Morgen",
+     "pagi"
+    ],
+    [
+     "der Mittag",
+     "siang"
+    ],
+    [
+     "der Abend",
+     "malam"
+    ],
+    [
+     "jeden Tag",
+     "setiap hari"
+    ],
+    [
+     "das Wochenende",
+     "akhir pekan"
+    ],
+    [
+     "dieses Jahr",
+     "tahun ini"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Heute ist Montag.",
+     "Hari ini hari Senin."
+    ],
+    [
+     "Morgen habe ich frei.",
+     "Besok saya libur."
+    ],
+    [
+     "Jetzt ist es zehn Uhr.",
+     "Sekarang pukul sepuluh."
+    ]
+   ]
+  },
+  {
+   "id": "kantor",
+   "judul": "Kantor dan kerja",
+   "kata": [
+    [
+     "das Büro",
+     "kantor"
+    ],
+    [
+     "arbeiten",
+     "bekerja"
+    ],
+    [
+     "der Chef",
+     "atasan"
+    ],
+    [
+     "die Besprechung",
+     "rapat"
+    ],
+    [
+     "die E-Mail",
+     "surel"
+    ],
+    [
+     "der Computer",
+     "komputer"
+    ],
+    [
+     "das Gehalt",
+     "gaji"
+    ],
+    [
+     "die Arbeit",
+     "pekerjaan"
+    ],
+    [
+     "der Termin",
+     "jadwal"
+    ],
+    [
+     "das Vorstellungsgespräch",
+     "wawancara"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ich arbeite im Büro.",
+     "Saya bekerja di kantor."
+    ],
+    [
+     "Die Besprechung beginnt um neun Uhr.",
+     "Rapat dimulai pukul sembilan."
+    ],
+    [
+     "Ich schreibe eine E-Mail.",
+     "Saya menulis surel."
+    ]
+   ]
+  },
+  {
+   "id": "harian",
+   "judul": "Ungkapan sehari-hari",
+   "kata": [
+    [
+     "Ich verstehe nicht.",
+     "saya tidak mengerti"
+    ],
+    [
+     "Ich verstehe.",
+     "saya mengerti"
+    ],
+    [
+     "Noch einmal, bitte.",
+     "sekali lagi"
+    ],
+    [
+     "Langsam, bitte.",
+     "pelan-pelan"
+    ],
+    [
+     "Kein Problem.",
+     "tidak apa-apa"
+    ],
+    [
+     "Wie viel kostet das?",
+     "berapa harganya"
+    ],
+    [
+     "Was",
+     "apa"
+    ],
+    [
+     "Wer",
+     "siapa"
+    ],
+    [
+     "Wo",
+     "di mana"
+    ],
+    [
+     "Wann",
+     "kapan"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Sprechen Sie bitte langsam.",
+     "Tolong bicara pelan-pelan."
+    ],
+    [
+     "Wo ist die Toilette?",
+     "Di mana toilet?"
+    ],
+    [
+     "Ich spreche ein bisschen Deutsch.",
+     "Saya bisa sedikit bahasa Jerman."
+    ]
+   ]
+  }
+ ]
+}

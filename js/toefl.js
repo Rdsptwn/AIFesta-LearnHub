@@ -74,7 +74,7 @@ export function ucapEn(text, selesai, lang = 'en-US') {
 }
 
 // pemilih suara; dipasang di halaman jalur
-const CONTOH = { 'ja-JP': 'こんにちは', 'en-US': 'How are you today?' };
+const CONTOH = { 'ja-JP': 'こんにちは', 'en-US': 'How are you today?', 'ko-KR': '안녕하세요', 'de-DE': 'Guten Tag' };
 export function pilihSuaraHtml(lang = 'en-US') {
   if (!bisaSuara()) return '';
   const cur = suaraDipilih();
