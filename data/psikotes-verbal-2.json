@@ -1,0 +1,66 @@
+{
+ "id": "psikotes-verbal-2",
+ "title": "Verbal dan bahasa kerja 2",
+ "category": "psikotes",
+ "desc": "Sinonim, antonim, analogi, istilah dunia kerja, kata baku, dan kalimat bermakna sama.",
+ "minutes": 20,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Sinonim",
+   0
+  ],
+  [
+   "Antonim",
+   6
+  ],
+  [
+   "Analogi kata",
+   11
+  ],
+  [
+   "Istilah dunia kerja",
+   17
+  ],
+  [
+   "Kata baku",
+   21
+  ],
+  [
+   "Kalimat bermakna sama",
+   26
+  ]
+ ],
+ "questions": [
+  {"q": "Persamaan kata (sinonim) GUNDAH adalah ....", "o": ["Lelah", "Segan", "Marah", "Tenang", "Resah"], "a": 4, "e": "Gundah berarti gelisah atau cemas, sepadan dengan resah."},
+  {"q": "Persamaan kata (sinonim) SIGAP adalah ....", "o": ["Cekatan", "Cermat", "Lamban", "Santun", "Tegas"], "a": 0, "e": "Sigap berarti tangkas atau cepat bertindak, sepadan dengan cekatan."},
+  {"q": "Persamaan kata (sinonim) KOMPETEN adalah ....", "o": ["Senior", "Disiplin", "Cakap", "Setia", "Ramah"], "a": 2, "e": "Kompeten berarti cakap atau mampu mengerjakan sesuatu, sepadan dengan cakap."},
+  {"q": "Persamaan kata (sinonim) MANGKIR adalah ....", "o": ["Datang terlambat ke kantor", "Tidak hadir tanpa kabar", "Tidak masuk karena sakit berat", "Pulang sebelum jam kerja berakhir", "Bekerja melebihi jam kerja"], "a": 1, "e": "Mangkir berarti tidak hadir atau tidak datang tanpa alasan atau keterangan yang jelas."},
+  {"q": "Persamaan kata (sinonim) GIGIH adalah ....", "o": ["Cermat", "Hemat", "Santai", "Ulet", "Angkuh"], "a": 3, "e": "Gigih berarti keras hati dan tekun berusaha, sepadan dengan ulet."},
+  {"q": "Persamaan kata (sinonim) AKUMULASI adalah ....", "o": ["Pembagian", "Pelaporan", "Pengurangan", "Pengumpulan", "Pemeriksaan"], "a": 3, "e": "Akumulasi berarti pengumpulan atau penimbunan, jadi sepadan dengan pengumpulan."},
+  {"q": "Lawan kata (antonim) BOROS adalah ....", "o": ["Murah", "Rakus", "Hemat", "Mewah", "Royal"], "a": 2, "e": "Boros berarti berlebihan dalam memakai uang atau barang; lawannya hemat."},
+  {"q": "Lawan kata (antonim) FLEKSIBEL adalah ....", "o": ["Luwes", "Kaku", "Sempit", "Lentur", "Ramping"], "a": 1, "e": "Fleksibel berarti lentur atau luwes; lawannya kaku."},
+  {"q": "Lawan kata (antonim) LALAI adalah ....", "o": ["Waspada", "Lambat", "Lengah", "Lelah", "Santai"], "a": 0, "e": "Lalai berarti kurang berhati-hati; lawannya waspada. Lengah justru sepadan dengan lalai."},
+  {"q": "Lawan kata (antonim) SURPLUS adalah ....", "o": ["Laba", "Saldo", "Kelebihan", "Anggaran", "Defisit"], "a": 4, "e": "Surplus berarti kelebihan, sedangkan defisit berarti kekurangan; keduanya berlawanan."},
+  {"q": "Lawan kata (antonim) ANTUSIAS adalah ....", "o": ["Apatis", "Skeptis", "Ambisius", "Pesimis", "Bersemangat"], "a": 0, "e": "Antusias berarti bergairah; lawannya apatis, yaitu acuh tak acuh."},
+  {"q": "Petani : Sawah = Nelayan : ....", "o": ["Jaring", "Perahu", "Ikan", "Pantai", "Laut"], "a": 4, "e": "Sawah adalah tempat kerja petani; tempat kerja nelayan adalah laut."},
+  {"q": "Gergaji : Memotong = Palu : ....", "o": ["Paku", "Tajam", "Memukul", "Kayu", "Bengkel"], "a": 2, "e": "Fungsi gergaji adalah memotong; fungsi palu adalah memukul."},
+  {"q": "Gaji : Karyawan = Upah : ....", "o": ["Pengusaha", "Uang", "Lembur", "Buruh", "Pabrik"], "a": 3, "e": "Gaji diterima karyawan, sedangkan upah diterima buruh; hubungannya sama."},
+  {"q": "Termometer : Suhu = Timbangan : ....", "o": ["Kilogram", "Berat", "Dagang", "Barang", "Pasar"], "a": 1, "e": "Termometer alat ukur suhu; timbangan alat ukur berat."},
+  {"q": "Notulen : Rapat = Kuitansi : ....", "o": ["Uang", "Pembayaran", "Toko", "Kasir", "Pajak"], "a": 1, "e": "Notulen adalah catatan atau bukti jalannya rapat; kuitansi adalah bukti pembayaran."},
+  {"q": "Ekspor : Impor = Hulu : ....", "o": ["Hilir", "Danau", "Gunung", "Aliran", "Sungai"], "a": 0, "e": "Ekspor berlawanan dengan impor; hulu berlawanan dengan hilir."},
+  {"q": "Pemindahan karyawan dari satu bagian atau cabang ke bagian atau cabang lain disebut ....", "o": ["Skorsing", "Pensiun", "Mutasi", "Promosi", "Lembur"], "a": 2, "e": "Mutasi berarti pemindahan pegawai; promosi justru kenaikan jabatan."},
+  {"q": "Orang yang belajar bekerja langsung di perusahaan untuk jangka waktu terbatas disebut ....", "o": ["Penyelia lapangan", "Pemasok barang", "Pelanggan tetap", "Pemegang saham", "Peserta magang"], "a": 4, "e": "Magang adalah kegiatan belajar bekerja langsung di perusahaan, sehingga pelakunya disebut peserta magang."},
+  {"q": "Padanan kata \"deadline\" dalam bahasa Indonesia yang baku adalah ....", "o": ["Jadwal", "Anggaran", "Target", "Tenggat", "Agenda"], "a": 3, "e": "Tenggat berarti batas waktu, padanan yang tepat untuk deadline."},
+  {"q": "Karyawan yang berhenti bekerja atas keinginan sendiri disebut ....", "o": ["Dimutasi", "Dipensiunkan", "Diberhentikan", "Dirumahkan", "Mengundurkan diri"], "a": 4, "e": "Berhenti atas kemauan sendiri disebut mengundurkan diri; pilihan lain terjadi atas keputusan perusahaan."},
+  {"q": "Penulisan yang baku untuk kata yang berarti tempat menjual obat adalah ....", "o": ["Apotex", "Apotik", "Aptek", "Apotek", "Apotheek"], "a": 3, "e": "Bentuk baku menurut KBBI adalah apotek, bukan apotik."},
+  {"q": "Penulisan yang baku untuk kata yang berarti mutu atau taraf adalah ....", "o": ["Kualitas", "Kuwalitas", "Kualitet", "Kwalitas", "Kwalitet"], "a": 0, "e": "Bentuk baku menurut KBBI adalah kualitas."},
+  {"q": "Penulisan yang baku untuk kata yang berarti akibat yang kurang menyenangkan adalah ....", "o": ["Resiko", "Risigo", "Risiko", "Resico", "Risico"], "a": 2, "e": "Bentuk baku menurut KBBI adalah risiko, bukan resiko."},
+  {"q": "Penulisan yang baku untuk kata yang berarti kata persilaan adalah ....", "o": ["Sillakan", "Silakan", "Sylakan", "Silahkan", "Silakhan"], "a": 1, "e": "Bentuk baku menurut KBBI adalah silakan, bukan silahkan."},
+  {"q": "Kalimat yang seluruh katanya baku adalah ....", "o": ["Pelamar wajib melampirkan fotokopi ijazah dan surat izin.", "Pelamar wajib melampirkan fotocopy ijazah dan surat izin.", "Pelamar wajib melampirkan fotokopi ijasah dan surat izin.", "Pelamar wajib melampirkan fotocopy ijasah dan surat ijin.", "Pelamar wajib melampirkan fotokopi ijazah dan surat ijin."], "a": 0, "e": "Bentuk baku menurut KBBI adalah fotokopi, ijazah, dan izin; pilihan lain memuat satu atau lebih bentuk tidak baku."},
+  {"q": "Karena mesin mati mendadak, produksi hari ini terhenti. Kalimat yang bermakna sama adalah ....", "o": ["Produksi hari ini tetap berjalan walaupun mesin mati mendadak.", "Mesin mati mendadak sebab produksi hari ini terhenti.", "Mesin sengaja dimatikan agar produksi hari ini terhenti.", "Produksi hari ini terhenti, lalu mesin dihidupkan kembali.", "Produksi hari ini terhenti sebab mesin mati mendadak."], "a": 4, "e": "Mesin mati adalah sebab, produksi terhenti adalah akibat; hanya pilihan pertama yang mempertahankan hubungan itu."},
+  {"q": "Tidak ada karyawan yang tidak mengikuti pelatihan. Kalimat yang bermakna sama adalah ....", "o": ["Sebagian karyawan tidak mengikuti pelatihan.", "Pelatihan hanya diikuti karyawan baru.", "Semua karyawan mengikuti pelatihan.", "Sebagian karyawan mengikuti pelatihan.", "Tidak ada karyawan yang mengikuti pelatihan."], "a": 2, "e": "Dua kali penyangkalan saling meniadakan: tidak ada yang tidak ikut berarti semuanya ikut."},
+  {"q": "Laporan itu baru dikirim setelah atasan menyetujuinya. Kalimat yang bermakna sama adalah ....", "o": ["Laporan itu tidak dikirim karena atasan menyetujuinya.", "Laporan itu dikirim lebih dulu, lalu atasan menyetujuinya.", "Laporan itu dikirim walaupun atasan belum menyetujuinya.", "Atasan menyetujui laporan itu lebih dulu, lalu laporan dikirim.", "Laporan itu dikirim dan disetujui atasan pada saat yang bersamaan."], "a": 3, "e": "Kata \"baru ... setelah\" berarti persetujuan terjadi lebih dulu, baru kemudian laporan dikirim."},
+  {"q": "Pabrik itu hanya menerima pelamar yang berpengalaman minimal dua tahun. Kalimat yang bermakna sama adalah ....", "o": ["Pelamar berpengalaman paling lama dua tahun yang diterima pabrik itu.", "Pelamar dengan pengalaman kurang dari dua tahun tidak diterima pabrik itu.", "Pabrik itu menerima pelamar tanpa memandang pengalaman kerjanya.", "Semua pelamar yang berpengalaman pasti diterima pabrik itu.", "Pelamar yang berpengalaman dua tahun tepat tidak diterima pabrik itu."], "a": 1, "e": "Syarat minimal dua tahun berarti pengalaman di bawah dua tahun ditolak; pengalaman tepat dua tahun masih memenuhi syarat."}
+ ]
+}

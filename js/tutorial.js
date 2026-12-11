@@ -155,6 +155,154 @@ export const TUTORIALS = [
 <p>Datang terlambat, ponsel berbunyi, menghindari tatapan, memotong pembicaraan, menjelekkan tempat kerja lama, dan tidak tahu apa pun tentang perusahaan.</p>`
   },
   {
+    slug: 'wawancara-pertanyaan', group: 'Kerja', title: '25 pertanyaan wawancara dan pola jawabannya',
+    desc: 'Pertanyaan yang paling sering keluar, apa yang sebenarnya dinilai, dan kerangka jawabannya.',
+    body: `
+<p>Pewawancara jarang mencari jawaban "benar". Mereka menilai tiga hal: kamu cocok dengan posisinya, kamu bisa bekerja dengan orang lain, dan kamu jujur serta bisa dipercaya. Hafalkan kerangkanya, bukan kalimatnya.</p>
+<h2>Tentang dirimu</h2>
+<div class="table-scroll"><table><thead><tr><th>Pertanyaan</th><th>Yang dinilai</th><th>Kerangka jawaban</th></tr></thead><tbody>
+<tr><td>Ceritakan tentang diri Anda</td><td>Kemampuan merangkum</td><td>Sekarang, dulu, rencana: kegiatan terbaru, pengalaman yang relevan, alasan melamar. Maksimal dua menit.</td></tr>
+<tr><td>Apa kelebihan Anda?</td><td>Kecocokan dengan posisi</td><td>Pilih yang dibutuhkan posisi itu, tambah satu contoh nyata.</td></tr>
+<tr><td>Apa kelemahan Anda?</td><td>Kesadaran diri</td><td>Satu kelemahan nyata yang tidak fatal untuk posisi itu, plus langkah perbaikan yang sedang berjalan.</td></tr>
+<tr><td>Prestasi terbesar Anda?</td><td>Ukuran keberhasilan</td><td>Satu cerita STAR dengan hasil terukur.</td></tr>
+<tr><td>Apa yang membuat Anda bangga akhir-akhir ini?</td><td>Nilai pribadi</td><td>Hal kecil yang jujur lebih meyakinkan daripada klaim besar.</td></tr>
+</tbody></table></div>
+<h2>Tentang pekerjaan dan perusahaan</h2>
+<div class="table-scroll"><table><thead><tr><th>Pertanyaan</th><th>Yang dinilai</th><th>Kerangka jawaban</th></tr></thead><tbody>
+<tr><td>Mengapa melamar ke sini?</td><td>Keseriusan</td><td>Satu hal spesifik tentang perusahaan, hubungkan dengan kemampuanmu.</td></tr>
+<tr><td>Apa yang Anda ketahui tentang kami?</td><td>Persiapan</td><td>Produk, pelanggan, berita terbaru, lalu satu pertanyaan balik.</td></tr>
+<tr><td>Mengapa kami harus memilih Anda?</td><td>Nilai tambah</td><td>Dua kemampuan paling relevan, masing-masing dengan bukti.</td></tr>
+<tr><td>Apa gambaran pekerjaan ini menurut Anda?</td><td>Pemahaman peran</td><td>Ulangi tugas utama dari lowongan dengan bahasamu sendiri.</td></tr>
+<tr><td>Rencana lima tahun ke depan?</td><td>Arah dan komitmen</td><td>Berkembang di bidang yang sama, mengambil tanggung jawab lebih besar. Jangan menyebut "pindah dari sini".</td></tr>
+<tr><td>Kapan Anda bisa mulai?</td><td>Kesiapan</td><td>Sebut tanggal nyata, hitung masa pemberitahuan di tempat lama.</td></tr>
+</tbody></table></div>
+<h2>Perilaku dan situasi</h2>
+<div class="table-scroll"><table><thead><tr><th>Pertanyaan</th><th>Yang dinilai</th><th>Kerangka jawaban</th></tr></thead><tbody>
+<tr><td>Ceritakan saat Anda gagal</td><td>Tanggung jawab</td><td>Akui bagianmu, jelaskan pelajaran, tunjukkan perubahan setelahnya.</td></tr>
+<tr><td>Pernah berselisih dengan rekan?</td><td>Cara mengelola konflik</td><td>Dengarkan dulu, cari kepentingan bersama, jangan menjelekkan orang itu.</td></tr>
+<tr><td>Bagaimana menghadapi tekanan dan tenggat?</td><td>Daya tahan</td><td>Prioritaskan, komunikasikan lebih awal kalau ada risiko, beri contoh.</td></tr>
+<tr><td>Saat atasan memberi perintah yang Anda anggap keliru?</td><td>Sikap profesional</td><td>Sampaikan data dengan sopan, ikuti keputusan akhir selama tidak melanggar aturan atau keselamatan.</td></tr>
+<tr><td>Kerja sendiri atau tim?</td><td>Fleksibilitas</td><td>Sebut keduanya punya tempat, beri satu contoh masing-masing.</td></tr>
+<tr><td>Pernah memimpin?</td><td>Inisiatif</td><td>Kepanitiaan, kelompok tugas, dan kerja lapangan juga dihitung.</td></tr>
+<tr><td>Bagaimana Anda belajar hal baru dengan cepat?</td><td>Kemauan belajar</td><td>Cara konkret: dokumentasi, bertanya ke senior, latihan kecil, lalu contoh.</td></tr>
+</tbody></table></div>
+<h2>Pertanyaan yang licin</h2>
+<ul>
+<li><b>Mengapa keluar dari tempat lama?</b> Bicara soal apa yang kamu cari, bukan soal keburukan tempat lama.</li>
+<li><b>Kenapa ada jeda di CV?</b> Jujur dan singkat: apa yang terjadi, apa yang kamu pelajari atau kerjakan selama itu.</li>
+<li><b>Lembur dan penempatan di luar kota?</b> Jawab sesuai kondisimu sebenarnya. Janji palsu akan ketahuan saat bekerja.</li>
+<li><b>Sudah punya tawaran lain?</b> Jujur jika ada, katakan posisi ini tetap pilihan utamamu bila memang begitu.</li>
+<li><b>Ada pertanyaan untuk kami?</b> Selalu ada. Lihat tutorial <a href="#/tutorial/wawancara-lanjutan">Wawancara: etika, gaji, daring, dan diskusi kelompok</a>.</li>
+</ul>
+<p class="note">Latih dengan suara keras, bukan hanya di kepala. Rekam dirimu, lalu dengar ulang. Jawaban lebih dari dua menit biasanya terlalu panjang.</p>
+<p><a class="btn" href="#/tutorial/wawancara">Dasar wawancara</a> <a class="btn" href="#/tutorial/star">Metode STAR</a></p>`
+  },
+  {
+    slug: 'star', group: 'Kerja', title: 'Metode STAR dengan contoh jawaban',
+    desc: 'Cara menyusun cerita pengalaman yang rapi, ditambah contoh sebelum dan sesudah dirapikan.',
+    body: `
+<p>Pertanyaan yang diawali "ceritakan saat Anda..." menuntut kejadian nyata. STAR membantu kamu bercerita tanpa berputar.</p>
+<div class="table-scroll"><table><thead><tr><th>Huruf</th><th>Isi</th><th>Porsi</th></tr></thead><tbody>
+<tr><td><b>S</b>ituasi</td><td>Latar singkat: kapan, di mana, apa masalahnya.</td><td>15%</td></tr>
+<tr><td><b>T</b>ugas</td><td>Bagianmu dan targetnya.</td><td>10%</td></tr>
+<tr><td><b>A</b>ksi</td><td>Langkah yang kamu ambil, pakai kata "saya", bukan "kami".</td><td>50%</td></tr>
+<tr><td><b>H</b>asil</td><td>Akibatnya, angka bila ada, dan pelajarannya.</td><td>25%</td></tr>
+</tbody></table></div>
+<h2>Contoh: kerja sama tim</h2>
+<p><b>Kurang kuat:</b> "Dulu saya sering kerja kelompok dan kami selalu kompak, jadi tugasnya selesai."</p>
+<p><b>Lebih kuat:</b> "Di semester lima, kelompok saya terlambat dua minggu untuk proyek akhir karena dua anggota sibuk magang (situasi). Saya ditunjuk memegang koordinasi (tugas). Saya membagi pekerjaan ulang per bagian kecil, membuat lembar pantau yang diperbarui tiap dua hari, dan mengambil bagian analisis yang tertunda (aksi). Proyek selesai tiga hari sebelum tenggat dan mendapat nilai A. Sejak itu saya selalu menanyakan kapasitas tiap orang di awal (hasil)."</p>
+<h2>Contoh: kegagalan</h2>
+<p>Pilih kegagalan kecil sampai sedang yang kamu pelajari, bukan kegagalan yang menunjukkan kamu tidak jujur. Fokuskan separuh jawaban pada apa yang kamu ubah sesudahnya.</p>
+<h2>Cara membuat bank cerita</h2>
+<ul>
+<li>Tulis 6 kejadian: satu tentang tim, konflik, tekanan waktu, kesalahan, inisiatif, dan pelanggan.</li>
+<li>Untuk tiap kejadian, tulis empat kalimat, satu untuk tiap huruf STAR.</li>
+<li>Setiap cerita bisa dipakai untuk beberapa pertanyaan. Siapkan tiga sudut berbeda.</li>
+<li>Tidak punya pengalaman kerja? Pakai organisasi, magang, proyek kuliah atau sekolah, kerja paruh waktu, dan kegiatan keluarga.</li>
+</ul>
+<p class="note">Jangan mengarang. Pewawancara sering menggali dengan "lalu apa yang Anda lakukan?" dan "apa hasilnya?". Cerita palsu runtuh di pertanyaan kedua.</p>
+<p><a class="btn" href="#/tutorial/wawancara-pertanyaan">25 pertanyaan wawancara</a></p>`
+  },
+  {
+    slug: 'wawancara-lanjutan', group: 'Kerja', title: 'Wawancara: etika, gaji, daring, dan diskusi kelompok',
+    desc: 'Pertanyaan balik, etika, wawancara video, diskusi tanpa pemimpin, dan penutup yang rapi.',
+    body: `
+<h2>Pertanyaan yang kamu ajukan</h2>
+<ul>
+<li>Seperti apa pekerjaan sehari-hari di posisi ini?</li>
+<li>Apa tantangan terbesar tim dalam enam bulan ke depan?</li>
+<li>Bagaimana kinerja dinilai pada masa percobaan?</li>
+<li>Apa tahap seleksi berikutnya dan kapan kabarnya?</li>
+</ul>
+<p>Tunda pertanyaan soal cuti dan fasilitas sampai pembicaraan sudah mengarah ke penawaran.</p>
+<h2>Etika dan sikap</h2>
+<ul>
+<li>Datang 10 sampai 15 menit lebih awal. Sapa semua orang dengan ramah, termasuk resepsionis.</li>
+<li>Jabat tangan seperlunya, duduk tegak, tatap mata secara wajar.</li>
+<li>Dengarkan sampai pertanyaan selesai. Boleh diam beberapa detik sebelum menjawab.</li>
+<li>Kalau tidak tahu jawabannya, katakan, lalu jelaskan bagaimana kamu akan mencarinya.</li>
+<li>Jangan membicarakan gaji lebih dulu, politik, atau agama kecuali ditanya dan relevan.</li>
+<li>Kirim ucapan terima kasih singkat lewat surel dalam 24 jam.</li>
+</ul>
+<h2>Wawancara daring</h2>
+<ul>
+<li>Uji kamera, mikrofon, dan koneksi sehari sebelumnya. Siapkan paket data cadangan.</li>
+<li>Kamera sejajar mata, cahaya dari depan, latar belakang rapi.</li>
+<li>Pakaian lengkap dari atas sampai bawah, siapa tahu harus berdiri.</li>
+<li>Tutup notifikasi. Catatan boleh ada, tapi jangan dibaca sambil menunduk.</li>
+<li>Kalau terputus, hubungi lewat kontak yang diberikan dan jelaskan singkat.</li>
+</ul>
+<h2>Gaji</h2>
+<p>Riset kisaran gaji untuk posisi dan kota yang sama. Sebutkan kisaran, bukan satu angka kaku. Bila ditanya lebih dulu, balik tanya kisaran yang disiapkan perusahaan. Lihat juga <a href="#/tutorial/wawancara">Wawancara kerja</a>.</p>
+<h2>Diskusi kelompok tanpa pemimpin (LGD)</h2>
+<p>Beberapa pelamar diberi kasus dan diminta mencapai kesepakatan sambil diamati. Yang dinilai bukan siapa paling keras, tapi siapa yang membuat diskusi bergerak.</p>
+<ul>
+<li>Baca kasus dengan teliti, catat dua atau tiga poin sendiri sebelum bicara.</li>
+<li>Bicara di awal sekali agar terlihat, tapi tidak mendominasi.</li>
+<li>Sebut nama rekan saat menanggapi: "Setuju dengan Dina, saya tambahkan...".</li>
+<li>Ajak peserta yang diam untuk bicara, dan rangkum saat diskusi mulai berputar.</li>
+<li>Jaga waktu. Usulkan kesimpulan sebelum waktu habis.</li>
+<li>Bila tidak setuju, bantah argumennya, bukan orangnya.</li>
+</ul>
+<p><a class="btn" href="#/tutorial/wawancara-pertanyaan">25 pertanyaan wawancara</a> <a class="btn" href="#/paket/psikotes-situasi-kerja">Latihan penilaian situasi kerja</a></p>`
+  },
+  {
+    slug: 'psikotes-kerja', group: 'Psikotes', title: 'Psikotes kerja: jenis tes dan cara menyiapkannya',
+    desc: 'Tes kemampuan, kepribadian, dan situasi kerja, dengan strategi per jenis dan jalur latihan di situs ini.',
+    body: `
+<p>Psikotes kerja biasanya terdiri atas beberapa bagian. Urutannya berbeda-beda, tapi jenisnya mirip.</p>
+<div class="table-scroll"><table><thead><tr><th>Jenis</th><th>Contoh</th><th>Strategi</th></tr></thead><tbody>
+<tr><td>Kemampuan hitung</td><td>Deret angka, soal cerita, hitung cepat</td><td>Kuasai tabel kali dan persen. Lewati soal yang menghabiskan lebih dari satu menit, kembali bila ada waktu.</td></tr>
+<tr><td>Kemampuan verbal</td><td>Sinonim, antonim, analogi</td><td>Perbanyak bacaan. Bila ragu, eliminasi dua pilihan yang jelas salah.</td></tr>
+<tr><td>Logika</td><td>Silogisme, urutan, jika-maka</td><td>Gambar diagram atau tabel kecil di kertas coretan.</td></tr>
+<tr><td>Ketelitian dan ketahanan</td><td>Koran, Kraepelin, Pauli</td><td>Ritme stabil lebih baik daripada ngebut lalu kendur.</td></tr>
+<tr><td>Kepribadian</td><td>Pilihan pernyataan, Enneagram, DISC</td><td>Jawab jujur dan konsisten.</td></tr>
+<tr><td>Tes gambar</td><td>Pohon, orang, rumah, Wartegg</td><td>Gambar dengan tenang dan lengkap.</td></tr>
+<tr><td>Situasi kerja</td><td>Kasus di kantor atau lapangan</td><td>Pilih tindakan yang jujur, aman, dan bertanggung jawab.</td></tr>
+</tbody></table></div>
+<h2>Tes kepribadian: jujur, bukan sempurna</h2>
+<ul>
+<li>Pernyataan yang mirip akan diulang dengan kata berbeda untuk mengecek konsistensi.</li>
+<li>Jawaban "paling sempurna" justru mencurigakan. Tidak ada orang tanpa kelemahan.</li>
+<li>Jangan menebak profil yang diinginkan. Perusahaan biasanya mencari kecocokan, bukan satu tipe.</li>
+<li>Tidur cukup dan makan dulu. Kondisi tubuh memengaruhi hasil lebih besar daripada yang disangka.</li>
+</ul>
+<h2>Hari tes</h2>
+<ul>
+<li>Bawa pensil, penghapus, dan alat tulis cadangan. Cek ketentuan di undangan.</li>
+<li>Dengarkan instruksi sampai selesai, jangan mulai sebelum aba-aba.</li>
+<li>Tes bertingkat waktu: pegang jam dan bagi waktu per bagian.</li>
+<li>Jangan membandingkan dengan peserta lain di tengah tes.</li>
+</ul>
+<h2>Latihan di situs ini</h2>
+<ul>
+<li><a href="#/paket/psikotes-deret-2">Deret angka dan huruf 2</a> dan <a href="#/paket/psikotes-numerik-2">Soal cerita dan hitungan kerja</a></li>
+<li><a href="#/paket/psikotes-logika-2">Logika penalaran 2</a> dan <a href="#/paket/psikotes-verbal-2">Verbal dan bahasa kerja</a></li>
+<li><a href="#/paket/psikotes-situasi-kerja">Penilaian situasi kerja</a></li>
+</ul>
+<p>Tutorial terkait: <a href="#/tutorial/tes-gambar">tes gambar</a>, <a href="#/tutorial/kraepelin">Kraepelin dan Pauli</a>, <a href="#/tutorial/ketelitian">ketelitian</a>, <a href="#/tutorial/wawancara-pertanyaan">wawancara</a>.</p>`
+  },
+  {
     slug: 'tes-gambar', group: 'Psikotes', title: 'Tes gambar: pohon, rumah, orang, Wartegg',
     desc: 'Apa yang diminta dan cara mengerjakannya dengan tenang.',
     body: `

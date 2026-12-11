@@ -1,0 +1,66 @@
+{
+ "id": "psikotes-deret-2",
+ "title": "Deret angka dan huruf 2",
+ "category": "psikotes",
+ "desc": "Latihan deret angka, huruf, dan campuran huruf-angka dengan berbagai pola, dari yang sederhana sampai bertingkat.",
+ "minutes": 25,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Deret aritmetika dan geometri",
+   0
+  ],
+  [
+   "Selisih bertingkat",
+   4
+  ],
+  [
+   "Selang-seling dua pola",
+   9
+  ],
+  [
+   "Kuadrat, kubik, prima, dan fibonacci",
+   14
+  ],
+  [
+   "Deret huruf",
+   23
+  ],
+  [
+   "Campuran huruf dan angka",
+   28
+  ]
+ ],
+ "questions": [
+  {"q": "Angka berikutnya dari deret 7, 12, 17, 22, 27 adalah ....", "o": ["31", "32", "35", "37", "33"], "a": 1, "e": "Tiap suku bertambah 5, sehingga setelah 27 adalah 27 + 5 = 32."},
+  {"q": "Angka berikutnya dari deret 3, 6, 12, 24, 48 adalah ....", "o": ["96", "72", "84", "60", "52"], "a": 0, "e": "Tiap suku dikali 2, sehingga setelah 48 adalah 48 x 2 = 96."},
+  {"q": "Angka berikutnya dari deret 100, 93, 86, 79, 72 adalah ....", "o": ["66", "64", "65", "69", "62"], "a": 2, "e": "Tiap suku berkurang 7, sehingga setelah 72 adalah 72 - 7 = 65."},
+  {"q": "Angka berikutnya dari deret 2, 6, 18, 54, 162 adalah ....", "o": ["448", "324", "216", "512", "486"], "a": 4, "e": "Tiap suku dikali 3, sehingga setelah 162 adalah 162 x 3 = 486."},
+  {"q": "Angka berikutnya dari deret 2, 3, 5, 8, 12, 17 adalah ....", "o": ["24", "22", "25", "23", "21"], "a": 3, "e": "Selisihnya 1, 2, 3, 4, 5, jadi selisih berikutnya 6 dan suku berikutnya 17 + 6 = 23."},
+  {"q": "Angka berikutnya dari deret 1, 3, 6, 10, 15, 21 adalah ....", "o": ["28", "26", "27", "30", "29"], "a": 0, "e": "Selisihnya 2, 3, 4, 5, 6, jadi selisih berikutnya 7 dan suku berikutnya 21 + 7 = 28."},
+  {"q": "Angka berikutnya dari deret 2, 6, 12, 20, 30, 42 adalah ....", "o": ["54", "58", "56", "48", "52"], "a": 2, "e": "Selisihnya 4, 6, 8, 10, 12, jadi selisih berikutnya 14 dan suku berikutnya 42 + 14 = 56."},
+  {"q": "Angka berikutnya dari deret 2, 5, 11, 23, 47 adalah ....", "o": ["94", "95", "90", "99", "93"], "a": 1, "e": "Tiap suku dikali 2 lalu ditambah 1: 47 x 2 + 1 = 95."},
+  {"q": "Angka berikutnya dari deret 2, 3, 5, 9, 17, 33 adalah ....", "o": ["64", "63", "49", "66", "65"], "a": 4, "e": "Selisihnya 1, 2, 4, 8, 16, jadi selisih berikutnya 32 dan suku berikutnya 33 + 32 = 65."},
+  {"q": "Angka berikutnya dari deret 3, 10, 6, 13, 9, 16 adalah ....", "o": ["11", "13", "19", "12", "10"], "a": 3, "e": "Suku ke-1, 3, 5 membentuk 3, 6, 9 (+3) sehingga berikutnya 12; suku genap 10, 13, 16 (+3)."},
+  {"q": "Angka berikutnya dari deret 80, 5, 70, 10, 60, 15 adalah ....", "o": ["25", "45", "55", "50", "20"], "a": 3, "e": "Suku ganjil turun 10 (80, 70, 60) sehingga berikutnya 50; suku genap naik 5 (5, 10, 15)."},
+  {"q": "Angka berikutnya dari deret 5, 10, 7, 14, 11, 22 adalah ....", "o": ["18", "20", "19", "44", "17"], "a": 2, "e": "Pola dikali 2 lalu dikurang 3: 5 x 2 = 10, 10 - 3 = 7, 7 x 2 = 14, 14 - 3 = 11, 11 x 2 = 22, 22 - 3 = 19."},
+  {"q": "Angka berikutnya dari deret 2, 1, 4, 3, 8, 5, 16 adalah ....", "o": ["7", "9", "6", "32", "10"], "a": 0, "e": "Suku ganjil dikali 2 (2, 4, 8, 16) dan suku genap bertambah 2 (1, 3, 5), jadi berikutnya 5 + 2 = 7."},
+  {"q": "Angka berikutnya dari deret 2, 20, 4, 18, 8, 14, 16 adalah ....", "o": ["10", "6", "8", "12", "32"], "a": 1, "e": "Suku ganjil dikali 2 (2, 4, 8, 16); suku genap turun 2, 4 lalu 8 (20, 18, 14), jadi berikutnya 14 - 8 = 6."},
+  {"q": "Angka berikutnya dari deret 1, 8, 27, 64, 125 adalah ....", "o": ["256", "343", "225", "196", "216"], "a": 4, "e": "Deret bilangan kubik 1^3, 2^3, 3^3, 4^3, 5^3, jadi berikutnya 6^3 = 216."},
+  {"q": "Angka berikutnya dari deret 2, 3, 5, 7, 11, 13 adalah ....", "o": ["18", "16", "19", "17", "15"], "a": 3, "e": "Deret bilangan prima; setelah 13 bilangan prima berikutnya adalah 17 (15 dan 16 bukan prima)."},
+  {"q": "Angka berikutnya dari deret 4, 9, 16, 25, 36 adalah ....", "o": ["64", "42", "47", "48", "49"], "a": 4, "e": "Deret kuadrat 2^2, 3^2, 4^2, 5^2, 6^2, jadi berikutnya 7^2 = 49."},
+  {"q": "Angka berikutnya dari deret 2, 3, 5, 8, 13, 21 adalah ....", "o": ["34", "29", "33", "42", "31"], "a": 0, "e": "Tiap suku adalah jumlah dua suku sebelumnya: 13 + 21 = 34."},
+  {"q": "Angka berikutnya dari deret 0, 3, 8, 15, 24, 35 adalah ....", "o": ["49", "45", "48", "46", "50"], "a": 2, "e": "Tiap suku adalah kuadrat dikurangi 1: 1, 4, 9, 16, 25, 36 dikurangi 1, jadi berikutnya 7^2 - 1 = 48."},
+  {"q": "Angka berikutnya dari deret 100, 81, 64, 49, 36 adalah ....", "o": ["16", "25", "32", "30", "28"], "a": 1, "e": "Kuadrat mundur 10^2, 9^2, 8^2, 7^2, 6^2, jadi berikutnya 5^2 = 25."},
+  {"q": "Angka berikutnya dari deret 1, 2, 6, 24, 120 adalah ....", "o": ["480", "720", "600", "840", "240"], "a": 1, "e": "Suku dikali 2, 3, 4, 5, jadi berikutnya dikali 6: 120 x 6 = 720."},
+  {"q": "Angka berikutnya dari deret 1, 2, 4, 7, 12, 20 adalah ....", "o": ["28", "30", "33", "32", "31"], "a": 2, "e": "Selisihnya 1, 2, 3, 5, 8 (deret Fibonacci), jadi selisih berikutnya 13 dan suku berikutnya 20 + 13 = 33."},
+  {"q": "Angka berikutnya dari deret 2, 3, 5, 10, 18, 33 adalah ....", "o": ["66", "58", "51", "56", "61"], "a": 4, "e": "Tiap suku adalah jumlah tiga suku sebelumnya: 10 + 18 + 33 = 61."},
+  {"q": "Huruf berikutnya dari deret B, D, F, H, J adalah ....", "o": ["L", "I", "M", "K", "N"], "a": 0, "e": "Loncat 2 huruf tiap suku (B+2 = D, ... J+2), sehingga berikutnya L."},
+  {"q": "Huruf berikutnya dari deret Z, X, V, T, R adalah ....", "o": ["O", "Q", "N", "P", "S"], "a": 3, "e": "Mundur 2 huruf tiap suku, sehingga setelah R adalah P."},
+  {"q": "Huruf berikutnya dari deret A, C, F, J, O adalah ....", "o": ["S", "U", "V", "R", "T"], "a": 1, "e": "Loncatan bertambah: 2, 3, 4, 5, jadi berikutnya loncat 6 dari O (urutan ke-15) yaitu urutan ke-21 = U."},
+  {"q": "Huruf berikutnya dari deret Z, A, Y, B, X, C adalah ....", "o": ["Y", "U", "D", "V", "W"], "a": 4, "e": "Dua pola bergantian: Z, Y, X turun dan A, B, C naik; setelah C kembali ke pola turun, yaitu W."},
+  {"q": "Pasangan huruf berikutnya dari deret CD, EF, GH, IJ adalah ....", "o": ["LM", "KM", "JK", "KL", "IK"], "a": 3, "e": "Tiap pasangan naik 2 huruf: CD, EF, GH, IJ, jadi berikutnya KL."},
+  {"q": "Suku berikutnya dari deret A, 2, C, 4, E, 6, G adalah ....", "o": ["7", "9", "8", "H", "I"], "a": 2, "e": "Suku ganjil huruf loncat 2 (A, C, E, G) dan suku genap angka +2 (2, 4, 6); setelah G muncul angka 8."},
+  {"q": "Suku berikutnya dari deret 1, A, 3, C, 5, E, 7 adalah ....", "o": ["G", "H", "9", "F", "8"], "a": 0, "e": "Suku ganjil angka +2 (1, 3, 5, 7) dan suku genap huruf loncat 2 (A, C, E); setelah 7 muncul G."}
+ ]
+}

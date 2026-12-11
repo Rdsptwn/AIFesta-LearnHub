@@ -1,0 +1,66 @@
+{
+ "id": "psikotes-numerik-2",
+ "title": "Soal cerita dan hitungan kerja",
+ "category": "psikotes",
+ "desc": "Persen, untung-rugi, perbandingan, kecepatan, usaha, rata-rata, bunga, skala, dan konversi dalam konteks dunia kerja.",
+ "minutes": 35,
+ "source": "AIFesta LearnHub",
+ "topik": [
+  [
+   "Persen dan untung-rugi",
+   0
+  ],
+  [
+   "Perbandingan dan skala",
+   10
+  ],
+  [
+   "Kecepatan, jarak, dan waktu",
+   14
+  ],
+  [
+   "Rata-rata dan bunga sederhana",
+   18
+  ],
+  [
+   "Konversi satuan dan hitung cepat",
+   23
+  ],
+  [
+   "Usaha dan pekerjaan",
+   27
+  ]
+ ],
+ "questions": [
+  {"q": "Gaji pokok seorang staf gudang Rp4.800.000 dan ia menerima tunjangan 25% dari gaji pokok. Total penghasilannya sebulan adalah ....", "o": ["Rp7.200.000", "Rp6.000.000", "Rp5.000.000", "Rp5.400.000", "Rp4.825.000"], "a": 1, "e": "Tunjangan = 25% x 4.800.000 = 1.200.000. Total = 4.800.000 + 1.200.000 = Rp6.000.000."},
+  {"q": "Stok kardus di gudang berjumlah 250 buah. Sebanyak 36% sudah terjual. Sisa kardus adalah ....", "o": ["160 buah", "90 buah", "164 buah", "150 buah", "214 buah"], "a": 0, "e": "Terjual = 36% x 250 = 90 buah. Sisa = 250 - 90 = 160 buah."},
+  {"q": "Seorang pedagang membeli sebuah tas seharga Rp80.000 dan menjualnya Rp92.000. Persentase keuntungannya adalah ....", "o": ["12%", "20%", "13%", "15%", "17,5%"], "a": 3, "e": "Untung = 92.000 - 80.000 = 12.000. Persentase = 12.000 : 80.000 x 100% = 15%."},
+  {"q": "Gaji pokok seorang operator Rp3.500.000 per bulan. Bulan ini ia lembur 12 jam dengan upah lembur Rp22.500 per jam. Total yang ia terima bulan ini adalah ....", "o": ["Rp3.830.000", "Rp3.700.000", "Rp3.800.000", "Rp3.675.000", "Rp3.770.000"], "a": 4, "e": "Upah lembur = 12 x 22.500 = 270.000. Total = 3.500.000 + 270.000 = 3.770.000."},
+  {"q": "Harga sebuah mesin jahit Rp500.000. Toko memberi diskon 20%, lalu diskon tambahan 10% dari harga setelah diskon pertama. Harga yang dibayar adalah ....", "o": ["Rp400.000", "Rp350.000", "Rp360.000", "Rp370.000", "Rp450.000"], "a": 2, "e": "Setelah diskon 20%: 500.000 x 0,8 = 400.000. Setelah diskon 10%: 400.000 x 0,9 = 360.000."},
+  {"q": "Pedagang membeli 40 kg jeruk seharga Rp12.000 per kg. Sebanyak 5 kg busuk dan dibuang, sisanya dijual Rp15.000 per kg. Keuntungan pedagang adalah ....", "o": ["Rp25.000", "Rp120.000", "Rp75.000", "Rp30.000", "Rp45.000"], "a": 4, "e": "Modal = 40 x 12.000 = 480.000. Pendapatan = 35 x 15.000 = 525.000. Untung = 525.000 - 480.000 = 45.000."},
+  {"q": "Gaji seorang pegawai naik dari Rp4.000.000 menjadi Rp4.500.000. Persentase kenaikan gajinya adalah ....", "o": ["12,5%", "10%", "15%", "11,1%", "12%"], "a": 0, "e": "Kenaikan = 500.000. Persentase = 500.000 : 4.000.000 x 100% = 12,5%."},
+  {"q": "Sebuah barang dibeli seharga Rp250.000 dan terpaksa dijual rugi 12% dari harga beli. Harga jualnya adalah ....", "o": ["Rp210.000", "Rp212.500", "Rp220.000", "Rp230.000", "Rp238.000"], "a": 2, "e": "Rugi = 12% x 250.000 = 30.000. Harga jual = 250.000 - 30.000 = 220.000."},
+  {"q": "Harga sebuah bahan baku naik 20%, kemudian turun 25% dari harga setelah naik. Dibandingkan harga semula, harga akhir ....", "o": ["tetap sama", "turun 4%", "naik 5%", "turun 10%", "turun 5%"], "a": 3, "e": "Misal harga semula 100. Naik 20% menjadi 120. Turun 25% menjadi 120 x 0,75 = 90. Jadi turun 10%."},
+  {"q": "Sebanyak 20 liter larutan pembersih berkadar 30% dicampur dengan 10 liter larutan pembersih berkadar 60%. Kadar larutan campuran adalah ....", "o": ["45%", "40%", "36,7%", "42%", "50%"], "a": 1, "e": "Zat aktif = 20 x 30% + 10 x 60% = 6 + 6 = 12 liter. Kadar = 12 : 30 x 100% = 40%."},
+  {"q": "Perbandingan jumlah karyawan laki-laki dan perempuan di sebuah toko adalah 3 : 2. Jika seluruh karyawan 40 orang, jumlah karyawan perempuan adalah ....", "o": ["20 orang", "12 orang", "16 orang", "8 orang", "24 orang"], "a": 2, "e": "Perempuan = 2/(3+2) x 40 = 2/5 x 40 = 16 orang."},
+  {"q": "Pada peta berskala 1 : 200.000, jarak dua gudang adalah 6 cm. Jarak sebenarnya kedua gudang adalah ....", "o": ["3 km", "24 km", "120 km", "1,2 km", "12 km"], "a": 4, "e": "Jarak sebenarnya = 6 x 200.000 = 1.200.000 cm = 12.000 m = 12 km."},
+  {"q": "Tiga mitra usaha, A, B, dan C, menanam modal dengan perbandingan 2 : 3 : 5. Jika laba usaha Rp8.000.000 dibagi sesuai modal, bagian B adalah ....", "o": ["Rp4.000.000", "Rp2.400.000", "Rp3.200.000", "Rp1.600.000", "Rp2.000.000"], "a": 1, "e": "Jumlah perbandingan = 2 + 3 + 5 = 10. Bagian B = 3/10 x 8.000.000 = 2.400.000."},
+  {"q": "Sebuah gudang berukuran 20 m x 12,5 m digambar pada denah berskala 1 : 250. Ukuran gudang pada denah adalah ....", "o": ["80 cm x 50 cm", "5 cm x 3,2 cm", "16 cm x 10 cm", "8 cm x 5 cm", "4 cm x 2,5 cm"], "a": 3, "e": "20 m = 2.000 cm dan 12,5 m = 1.250 cm. Pada denah: 2.000 : 250 = 8 cm dan 1.250 : 250 = 5 cm."},
+  {"q": "Sebuah mobil pengantar barang melaju dengan kecepatan tetap 60 km/jam selama 2,5 jam. Jarak yang ditempuh adalah ....", "o": ["150 km", "135 km", "120 km", "180 km", "24 km"], "a": 0, "e": "Jarak = kecepatan x waktu = 60 x 2,5 = 150 km."},
+  {"q": "Sebuah truk berangkat dari gudang pukul 07.30 menuju kota tujuan sejauh 180 km dengan kecepatan tetap 72 km/jam. Truk tiba pukul ....", "o": ["10.00", "10.15", "10.30", "09.30", "09.50"], "a": 0, "e": "Waktu = 180 : 72 = 2,5 jam = 2 jam 30 menit. Tiba pukul 07.30 + 2.30 = 10.00."},
+  {"q": "Dua kurir berangkat bersamaan dari dua kota yang berjarak 300 km dan saling berlawanan arah. Kecepatan kurir pertama 50 km/jam dan kurir kedua 70 km/jam. Mereka berpapasan setelah ....", "o": ["2 jam", "2,5 jam", "3 jam", "3,5 jam", "6 jam"], "a": 1, "e": "Kecepatan gabungan = 50 + 70 = 120 km/jam. Waktu bertemu = 300 : 120 = 2,5 jam."},
+  {"q": "Seorang kurir pergi ke suatu tempat dengan kecepatan 60 km/jam dan pulang lewat jalan yang sama dengan kecepatan 40 km/jam. Kecepatan rata-rata seluruh perjalanan adalah ....", "o": ["45 km/jam", "52 km/jam", "48 km/jam", "50 km/jam", "44 km/jam"], "a": 2, "e": "Misal jarak 120 km. Pergi 2 jam, pulang 3 jam. Kecepatan rata-rata = 240 : 5 = 48 km/jam."},
+  {"q": "Nilai empat kali tes seorang pelamar adalah 70, 80, 85, dan 65. Nilai rata-ratanya adalah ....", "o": ["80", "76", "78", "70", "75"], "a": 4, "e": "Jumlah = 70 + 80 + 85 + 65 = 300. Rata-rata = 300 : 4 = 75."},
+  {"q": "Rata-rata nilai tes 8 pelamar adalah 72. Setelah satu pelamar lagi mengikuti tes, rata-rata nilai 9 pelamar menjadi 74. Nilai pelamar terakhir adalah ....", "o": ["82", "74", "88", "90", "92"], "a": 3, "e": "Jumlah 9 nilai = 9 x 74 = 666. Jumlah 8 nilai = 8 x 72 = 576. Nilai terakhir = 666 - 576 = 90."},
+  {"q": "Seorang karyawan meminjam Rp6.000.000 ke koperasi dengan bunga tunggal 1,5% per bulan. Total yang harus ia kembalikan setelah 8 bulan adalah ....", "o": ["Rp6.720.000", "Rp6.120.000", "Rp7.200.000", "Rp6.540.000", "Rp720.000"], "a": 0, "e": "Bunga = 6.000.000 x 1,5% x 8 = 720.000. Total = 6.000.000 + 720.000 = 6.720.000."},
+  {"q": "Tabungan Rp8.000.000 berbunga tunggal 9% per tahun. Saldo tabungan menjadi Rp8.480.000 setelah ....", "o": ["10 bulan", "12 bulan", "6 bulan", "9 bulan", "8 bulan"], "a": 4, "e": "Bunga = 8.480.000 - 8.000.000 = 480.000. Bunga per tahun = 9% x 8.000.000 = 720.000, jadi lamanya = 480.000 : 720.000 tahun = 2/3 tahun = 8 bulan."},
+  {"q": "Rata-rata gaji 5 karyawan sebuah bagian adalah Rp4.200.000. Seorang karyawan bergaji Rp6.000.000 keluar dan digantikan karyawan baru, sehingga rata-rata gaji menjadi Rp4.080.000. Gaji karyawan pengganti adalah ....", "o": ["Rp3.600.000", "Rp5.400.000", "Rp5.880.000", "Rp4.800.000", "Rp5.100.000"], "a": 1, "e": "Jumlah awal = 5 x 4.200.000 = 21.000.000. Jumlah baru = 5 x 4.080.000 = 20.400.000. Selisih 600.000, jadi gaji pengganti = 6.000.000 - 600.000 = 5.400.000."},
+  {"q": "3,5 jam sama dengan ... menit.", "o": ["305", "180", "210", "215", "350"], "a": 2, "e": "3,5 jam = 3 jam + 0,5 jam = 180 menit + 30 menit = 210 menit."},
+  {"q": "15% dari 360 adalah ....", "o": ["52", "56", "60", "54", "45"], "a": 3, "e": "10% dari 360 = 36 dan 5% = 18, sehingga 15% = 36 + 18 = 54."},
+  {"q": "Pabrik gula mengemas 2,4 ton gula ke dalam bungkus berisi 250 gram. Banyak bungkus yang dihasilkan adalah ....", "o": ["9.600 bungkus", "10.000 bungkus", "96.000 bungkus", "960 bungkus", "8.400 bungkus"], "a": 0, "e": "2,4 ton = 2.400 kg = 2.400.000 gram. Banyak bungkus = 2.400.000 : 250 = 9.600."},
+  {"q": "Tarif ongkos kirim sebuah ekspedisi Rp12.000 untuk kilogram pertama dan Rp5.000 untuk setiap kilogram berikutnya. Berat dibulatkan ke atas ke kilogram penuh. Ongkos kirim paket seberat 5,2 kg adalah ....", "o": ["Rp72.000", "Rp37.000", "Rp62.400", "Rp42.000", "Rp33.000"], "a": 1, "e": "5,2 kg dibulatkan menjadi 6 kg. Ongkos = 12.000 + 5 x 5.000 = 37.000."},
+  {"q": "Enam pekerja menyelesaikan pemasangan rak dalam 15 hari. Jika pekerjaan yang sama dikerjakan 9 pekerja dengan kecepatan kerja sama, pekerjaan selesai dalam ....", "o": ["8 hari", "22,5 hari", "12 hari", "10 hari", "9 hari"], "a": 3, "e": "Beban kerja = 6 x 15 = 90 orang-hari. Dengan 9 pekerja: 90 : 9 = 10 hari."},
+  {"q": "Mesin A menyelesaikan satu pesanan dalam 12 jam, sedangkan mesin B dalam 6 jam. Jika kedua mesin bekerja bersamaan, pesanan selesai dalam ....", "o": ["3 jam", "6 jam", "9 jam", "8 jam", "4 jam"], "a": 4, "e": "Kecepatan gabungan = 1/12 + 1/6 = 3/12 = 1/4 pesanan per jam. Waktu = 4 jam."},
+  {"q": "Pekerja A dapat menyelesaikan satu proyek dalam 12 hari dan pekerja B dalam 24 hari. A mengerjakan sendirian selama 3 hari, lalu B membantu hingga proyek selesai. Lama seluruh pengerjaan sejak awal adalah ....", "o": ["6 hari", "7 hari", "9 hari", "8 hari", "10 hari"], "a": 2, "e": "Dalam 3 hari A mengerjakan 3/12 = 1/4 bagian. Sisa 3/4 dikerjakan bersama (1/12 + 1/24 = 1/8 per hari): 3/4 : 1/8 = 6 hari. Total = 3 + 6 = 9 hari."}
+ ]
+}
