@@ -729,3 +729,11 @@ details.umum .dua { display: grid; gap: 12px; grid-template-columns: repeat(auto
 .lvup{font-weight:700;color:var(--zone);animation:bintang .5s .9s both}
 .akurasi span{width:var(--w);animation:isi 1s .2s both ease-out}
 @keyframes isi{from{width:0}}
+
+.bicara{display:flex;align-items:center;gap:.6rem;margin:.5rem 0}
+.gelembung{position:relative;margin:0;padding:.6rem .9rem;border:2px solid var(--line,#cfd6e6);border-radius:14px;background:var(--card,#fff)}
+.gelembung::before{content:"";position:absolute;left:-8px;top:50%;width:12px;height:12px;background:inherit;border-left:2px solid var(--line,#cfd6e6);border-bottom:2px solid var(--line,#cfd6e6);transform:translateY(-50%) rotate(45deg)}
+.minggu{display:flex;justify-content:center;gap:.6rem;list-style:none;padding:0;margin:.5rem 0}
+.minggu li{display:grid;justify-items:center;gap:.2rem}
+.minggu i{width:1.6rem;height:1.6rem;border-radius:50%;background:var(--line,#dde2ee)}
+.minggu .on i{background:#f5a000;animation:bintang .4s calc(var(--n,0)*.1s + .3s) both}

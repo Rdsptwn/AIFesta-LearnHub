@@ -191,7 +191,7 @@ function pelajaran(main, banks, kode, pel, semua, kata) {
         <p><button type="button" class="btn primary mic" id="mic" ${tertutup ? 'disabled' : ''}>Tekan lalu bicara</button></p><p class="status" id="stmic" aria-live="polite">${tertutup ? '' : 'Dengarkan contohnya dulu kalau perlu.'}</p>`;
       kontrol = tertutup ? '' : '<button type="button" class="btn" id="lewati">Tidak bisa bicara sekarang</button>';
     } else if (e.k === 'susun') {
-      isi = `<p class="qtext">Susun kalimat ini dalam bahasa Inggris</p><p class="prompt">${esc(e.id)}</p>${tombolSuara(e)}
+      isi = `<p class="qtext">Susun kalimat ini dalam bahasa Inggris</p><div class="bicara">${mascot('hai', 'mini')}<p class="prompt gelembung">${esc(e.id)}</p></div>${tombolSuara(e)}
         <div class="susun jawab" aria-label="Jawabanmu">${e.pilih.map(i => `<button type="button" class="chip" data-un="${i}" ${tertutup ? 'disabled' : ''}>${esc(e.chips[i])}</button>`).join('')}</div>
         <div class="susun bank">${e.chips.map((c, i) => `<button type="button" class="chip" data-add="${i}" ${e.pilih.includes(i) || tertutup ? 'disabled' : ''}>${esc(c)}</button>`).join('')}</div>`;
       kontrol = tertutup ? '' : `<button type="button" class="btn primary" id="cekS" ${e.pilih.length ? '' : 'disabled'}>Cek</button>`;
@@ -199,7 +199,7 @@ function pelajaran(main, banks, kode, pel, semua, kata) {
       const typed = e.k === 'ketik';
       isi = `${sayHtml(q, tertutup)}${q.p ? `<details class="passage" open><summary>Bacaan</summary><p>${esc(q.p)}</p></details>` : ''}<p class="qtext">${teks(q.q)}</p>${tombolSuara(e)}
         ${typed ? `<form class="typed"><input name="v" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ketik jawaban" ${tertutup ? `value="${esc(pilih)}" readonly` : ''}></form>`
-          : `<div class="opts">${q.o.map((o, i) => `<button type="button" class="opt ${tertutup && i === q.a ? 'ok' : ''} ${tertutup && i === pilih && i !== q.a ? 'bad' : ''}" data-i="${i}" ${tertutup ? 'disabled' : ''}><b>${'ABCDEFGH'[i]}</b><span>${teks(o)}</span></button>`).join('')}</div>`}`;
+          : `<div class="opts">${q.o.map((o, i) => `<button type="button" class="opt ${tertutup && i === q.a ? 'ok' : ''} ${tertutup && i === pilih && i !== q.a ? 'bad' : ''}" data-i="${i}" ${tertutup ? 'disabled' : ''}><b>${i + 1}</b><span>${teks(o)}</span></button>`).join('')}</div>`}`;
       if (typed) kontrol = '<button type="button" class="btn primary" id="cek">Cek</button>';
     }
     const jwb = e.k === 'susun' ? e.target + '.' : typeof q?.a === 'string' ? q.a : '';
@@ -257,6 +257,14 @@ function pelajaran(main, banks, kode, pel, semua, kata) {
     if (x.k === 'ketik') { if (t.id === 'cek') { const v = sec.querySelector('input').value; if (v.trim()) { pilih = v; akhiri(cocok(x, v)); } } return; }
     if (o) { pilih = +o.dataset.i; if (x.ucapJawab) ucap(x.q.o[pilih], x.lang); akhiri(cocok(x, pilih)); }
   };
+  // tombol keyboard: 1-9 memilih opsi, Enter melanjutkan setelah dijawab
+  const kunci = ev => {
+    if (!sec.isConnected) return document.removeEventListener('keydown', kunci);
+    if (/input|textarea/i.test(ev.target.tagName) || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    if (ev.key === 'Enter' && sec.querySelector('#lanjut')) { ev.preventDefault(); return sec.querySelector('#lanjut').click(); }
+    if (/^[1-9]$/.test(ev.key)) sec.querySelectorAll('.opts .opt:not([disabled])')[+ev.key - 1]?.click();
+  };
+  document.addEventListener('keydown', kunci);
   sec.onsubmit = e => { e.preventDefault(); if (!tertutup) sec.querySelector('#cek')?.click(); else sec.querySelector('#lanjut')?.click(); };
 
   const habis = () => {
@@ -280,6 +288,7 @@ function pelajaran(main, banks, kode, pel, semua, kata) {
     bunyi(true);
     sec.innerHTML = `<div class="card jend">${mascot('senang', 'hero-mascot bob')}<h1>${pel.latihan ? 'Latihan selesai' : 'Pelajaran selesai'}</h1><p class="stars pop" aria-label="${bintang} bintang">${[0, 1, 2].map(n => `<span style="--n:${n}" class="${n < bintang ? 'on' : ''}">${n < bintang ? '★' : '☆'}</span>`).join('')}</p>
       ${naik ? `<p class="lvup">Level ${lvBaru} dari ${MAXLV}${lvBaru === MAXLV ? ': penuh!' : ''}${nyawaLv(lvBaru) < nyawaLv(lvLama) ? ` Nyawa jadi ${nyawaLv(lvBaru)}.` : ''}</p>` : ''}
+      <ul class="minggu" aria-label="Tujuh hari terakhir">${[6, 5, 4, 3, 2, 1, 0].map(n => { const d = new Date(Date.now() - n * 864e5); return `<li class="${p.xpHari[hari(d)] ? 'on' : ''}"><i></i><small>${d.toLocaleDateString('id-ID', { weekday: 'narrow' })}</small></li>`; }).join('')}</ul>
       <ul class="jstat"><li><b class="hit" data-to="${xp}">+0</b> XP</li><li><b>${p.streak}</b> hari beruntun</li><li><b>${benar}/${dari}</b> benar di percobaan pertama</li></ul>
       <div class="bar akurasi" aria-label="Akurasi ${dari ? Math.round(benar / dari * 100) : 0} persen"><span style="--w:${dari ? benar / dari * 100 : 0}%"></span></div>
       <p>${nx && !pel.latihan ? `<a class="btn primary" href="#/jalur/${kode}/${encodeURIComponent(nx.id)}">Pelajaran berikutnya</a> ` : ''}${salah.size && !pel.latihan ? `<a class="btn" href="#/jalur/${kode}/salah">Latihan dari kesalahan</a> ` : ''}<a class="btn" href="#/jalur/${kode}">Peta jalur</a></p></div>`;
