@@ -576,6 +576,82 @@
     "Tawaran lewat orang tak resmi tanpa data perusahaan di MOM patut dicurigai."
    ],
    "diperiksa": "2026-12"
+  },
+  {
+   "id": "belanda-kennismigrant",
+   "nama": "Highly skilled migrant (kennismigrant) Belanda",
+   "wilayah": "Belanda",
+   "jenis": "Izin tinggal kerja dengan sponsor",
+   "oleh": "IND (Dinas Imigrasi dan Naturalisasi Belanda)",
+   "ringkas": "Izin kerja untuk tenaga terampil yang dilamar oleh perusahaan Belanda yang sudah diakui IND sebagai sponsor. Ada syarat gaji bulanan minimum yang naik tiap tahun, dan izin berlaku selama kontrak (maksimal 5 tahun).",
+   "web": [
+    {
+     "label": "Halaman highly skilled migrant (IND)",
+     "url": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant"
+    },
+    {
+     "label": "Batas gaji dan biaya 2026 (IND)",
+     "url": "https://ind.nl/en/news/fees-and-required-amounts-for-2026-known"
+    }
+   ],
+   "syarat": [
+    "Punya kontrak kerja dengan perusahaan Belanda yang diakui IND sebagai sponsor (recognised sponsor).",
+    "Gaji bruto per bulan tanpa uang liburan minimal sesuai batas IND. Tahun 2026: €5.942 untuk usia 30 tahun ke atas, €4.357 untuk di bawah 30 tahun, dan €3.122 untuk kriteria yang diturunkan (misalnya lulusan yang memakai izin tahun orientasi). Batas ini berubah tiap 1 Januari.",
+    "Gaji sesuai standar pasar, dan sebagian profesi kesehatan butuh registrasi BIG.",
+    "Memenuhi syarat umum izin tinggal Belanda (paspor berlaku, tidak ada catatan yang menghalangi)."
+   ],
+   "langkah": [
+    "Cari lowongan dari perusahaan yang tercantum sebagai recognised sponsor di daftar resmi IND, atau tanyakan langsung ke perusahaan apakah mereka sponsor.",
+    "Setelah ditawari kerja, perusahaan yang mengajukan izin lewat portal bisnis IND, bukan kamu sendiri.",
+    "Siapkan dokumen yang diminta (paspor, ijazah, kontrak) dan ikuti arahan perusahaan serta IND untuk visa MVV bila diperlukan.",
+    "Setelah disetujui, ambil izin tinggal dan mulai bekerja sesuai kontrak."
+   ],
+   "tips": [
+    "Mulai dari daftar recognised sponsor di situs IND, lalu cocokkan dengan lowongan di situs karier perusahaan.",
+    "Cantumkan di CV bahwa kamu butuh sponsor visa agar perusahaan tahu sejak awal.",
+    "Setelah izin habis karena kehilangan pekerjaan, masa mencari kerja sampai 3 bulan menurut IND (sampai 6 bulan bila sudah memegang izin 2 tahun atau lebih dan menganggur pada atau setelah 22 Mei 2026); cek halaman resmi untuk aturan terbaru."
+   ],
+   "hati": [
+    "Yang mengajukan izin adalah perusahaan; jangan bayar pihak yang mengaku bisa 'mengurus izin kerja Belanda' untukmu.",
+    "Gaji di bawah batas IND tidak bisa dipakai untuk jalur ini; tawaran yang di bawah batas patut dicurigai.",
+    "Angka gaji dan syarat bisa berubah; selalu cek halaman IND sebelum melamar."
+   ],
+   "diperiksa": "2026-12"
+  },
+  {
+   "id": "belanda-zoekjaar",
+   "nama": "Izin tahun orientasi (zoekjaar) Belanda",
+   "wilayah": "Belanda",
+   "jenis": "Izin cari kerja setelah lulus",
+   "oleh": "IND (Dinas Imigrasi dan Naturalisasi Belanda)",
+   "ringkas": "Izin satu tahun untuk lulusan Belanda atau universitas asing berperingkat tinggi supaya bisa mencari dan mengambil pekerjaan di Belanda tanpa izin kerja terpisah.",
+   "web": [
+    {
+     "label": "Halaman izin tahun orientasi (IND)",
+     "url": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year"
+    }
+   ],
+   "syarat": [
+    "Lulus (dalam 3 tahun terakhir) program S1 atau S2 terakreditasi di Belanda, atau program master, doktor, atau pasca-master di lembaga asing yang masuk 200 besar menurut sedikitnya 2 dari 3 peringkat (THE, QS, ShanghaiRanking) pada tanggal kelulusan.",
+    "Skor bahasa Inggris minimal IELTS 6.0 atau setara, kecuali programmu berbahasa Inggris atau Belanda.",
+    "Ijazah asing dievaluasi oleh Nuffic.",
+    "Belum pernah memakai izin tahun orientasi untuk program atau penelitian yang sama."
+   ],
+   "langkah": [
+    "Cek syarat dan daftar lembaga yang diakui di halaman IND.",
+    "Kumpulkan dokumen: ijazah, evaluasi Nuffic, bukti bahasa bila diminta.",
+    "Ajukan lewat formulir daring (perlu DigiD bila kamu sudah di Belanda) atau formulir kertas 9571, lalu bayar biaya.",
+    "Tunggu keputusan, lalu ambil izin."
+   ],
+   "tips": [
+    "Izin ini berlaku 1 tahun dan tidak bisa diperpanjang, jadi rencanakan: cari perusahaan sponsor sebelum masa habis agar bisa pindah ke jalur kennismigrant.",
+    "Dengan izin ini kamu boleh bekerja bebas, magang, atau freelance tanpa TWV."
+   ],
+   "hati": [
+    "Cek ulang peringkat kampusmu pada tanggal kelulusan; peringkat yang berubah bisa memengaruhi kelayakan.",
+    "Biaya resmi ada di halaman biaya IND; jangan percaya angka dari pihak ketiga."
+   ],
+   "diperiksa": "2026-12"
   }
  ]
 }

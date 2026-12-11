@@ -1,0 +1,845 @@
+{
+ "lang": "nl-NL",
+ "tema": [
+  {
+   "id": "salam",
+   "judul": "Salam dan perkenalan",
+   "kata": [
+    [
+     "hallo",
+     "halo"
+    ],
+    [
+     "goedemorgen",
+     "selamat pagi"
+    ],
+    [
+     "goedemiddag",
+     "selamat siang"
+    ],
+    [
+     "goedenavond",
+     "selamat malam"
+    ],
+    [
+     "tot ziens",
+     "sampai jumpa"
+    ],
+    [
+     "dank je wel",
+     "terima kasih"
+    ],
+    [
+     "alsjeblieft",
+     "tolong, silakan"
+    ],
+    [
+     "sorry",
+     "maaf"
+    ],
+    [
+     "ja",
+     "ya"
+    ],
+    [
+     "nee",
+     "tidak"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ik heet Sari.",
+     "Nama saya Sari."
+    ],
+    [
+     "Hoe gaat het met je?",
+     "Apa kabar?"
+    ],
+    [
+     "Het gaat goed.",
+     "Baik-baik saja."
+    ]
+   ]
+  },
+  {
+   "id": "angka",
+   "judul": "Angka",
+   "kata": [
+    [
+     "een",
+     "satu"
+    ],
+    [
+     "twee",
+     "dua"
+    ],
+    [
+     "drie",
+     "tiga"
+    ],
+    [
+     "vier",
+     "empat"
+    ],
+    [
+     "vijf",
+     "lima"
+    ],
+    [
+     "zes",
+     "enam"
+    ],
+    [
+     "zeven",
+     "tujuh"
+    ],
+    [
+     "acht",
+     "delapan"
+    ],
+    [
+     "negen",
+     "sembilan"
+    ],
+    [
+     "tien",
+     "sepuluh"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ik heb twee broers.",
+     "Saya punya dua saudara laki-laki."
+    ],
+    [
+     "Dat kost vijf euro.",
+     "Itu harganya lima euro."
+    ],
+    [
+     "Het is acht uur.",
+     "Sekarang pukul delapan."
+    ]
+   ]
+  },
+  {
+   "id": "keluarga",
+   "judul": "Keluarga dan orang",
+   "kata": [
+    [
+     "de moeder",
+     "ibu"
+    ],
+    [
+     "de vader",
+     "ayah"
+    ],
+    [
+     "de zus",
+     "saudara perempuan"
+    ],
+    [
+     "de broer",
+     "saudara laki-laki"
+    ],
+    [
+     "de oma",
+     "nenek"
+    ],
+    [
+     "de opa",
+     "kakek"
+    ],
+    [
+     "het kind",
+     "anak"
+    ],
+    [
+     "het gezin",
+     "keluarga"
+    ],
+    [
+     "de vriend",
+     "teman"
+    ],
+    [
+     "de leraar",
+     "guru"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Mijn moeder is lerares.",
+     "Ibu saya seorang guru."
+    ],
+    [
+     "Dit is mijn broer.",
+     "Ini saudara laki-laki saya."
+    ],
+    [
+     "Wij hebben een groot gezin.",
+     "Kami punya keluarga besar."
+    ]
+   ]
+  },
+  {
+   "id": "makanan",
+   "judul": "Makanan dan minuman",
+   "kata": [
+    [
+     "het water",
+     "air"
+    ],
+    [
+     "het brood",
+     "roti"
+    ],
+    [
+     "het ei",
+     "telur"
+    ],
+    [
+     "het vlees",
+     "daging"
+    ],
+    [
+     "de vis",
+     "ikan"
+    ],
+    [
+     "de melk",
+     "susu"
+    ],
+    [
+     "de koffie",
+     "kopi"
+    ],
+    [
+     "de thee",
+     "teh"
+    ],
+    [
+     "de rijst",
+     "nasi"
+    ],
+    [
+     "het fruit",
+     "buah"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ik drink water.",
+     "Saya minum air."
+    ],
+    [
+     "Ik eet graag rijst.",
+     "Saya suka makan nasi."
+    ],
+    [
+     "De koffie is heet.",
+     "Kopinya panas."
+    ]
+   ]
+  },
+  {
+   "id": "rumah",
+   "judul": "Rumah",
+   "kata": [
+    [
+     "het huis",
+     "rumah"
+    ],
+    [
+     "de deur",
+     "pintu"
+    ],
+    [
+     "het raam",
+     "jendela"
+    ],
+    [
+     "de keuken",
+     "dapur"
+    ],
+    [
+     "de slaapkamer",
+     "kamar tidur"
+    ],
+    [
+     "de badkamer",
+     "kamar mandi"
+    ],
+    [
+     "de tafel",
+     "meja"
+    ],
+    [
+     "de stoel",
+     "kursi"
+    ],
+    [
+     "het bed",
+     "tempat tidur"
+    ],
+    [
+     "de tuin",
+     "kebun"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Het huis is groot.",
+     "Rumahnya besar."
+    ],
+    [
+     "De keuken is nieuw.",
+     "Dapurnya baru."
+    ],
+    [
+     "Ik slaap in de slaapkamer.",
+     "Saya tidur di kamar tidur."
+    ]
+   ]
+  },
+  {
+   "id": "sekolah",
+   "judul": "Sekolah",
+   "kata": [
+    [
+     "het boek",
+     "buku"
+    ],
+    [
+     "de pen",
+     "pulpen"
+    ],
+    [
+     "de school",
+     "sekolah"
+    ],
+    [
+     "de leerling",
+     "siswa"
+    ],
+    [
+     "het klaslokaal",
+     "ruang kelas"
+    ],
+    [
+     "het huiswerk",
+     "pekerjaan rumah"
+    ],
+    [
+     "het examen",
+     "ujian"
+    ],
+    [
+     "de les",
+     "pelajaran"
+    ],
+    [
+     "de bibliotheek",
+     "perpustakaan"
+    ],
+    [
+     "leren",
+     "belajar"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ik ga naar school.",
+     "Saya pergi ke sekolah."
+    ],
+    [
+     "Het examen is morgen.",
+     "Ujiannya besok."
+    ],
+    [
+     "Ik leer Nederlands.",
+     "Saya belajar bahasa Belanda."
+    ]
+   ]
+  },
+  {
+   "id": "tubuh",
+   "judul": "Tubuh dan kesehatan",
+   "kata": [
+    [
+     "het hoofd",
+     "kepala"
+    ],
+    [
+     "de hand",
+     "tangan"
+    ],
+    [
+     "het oog",
+     "mata"
+    ],
+    [
+     "het oor",
+     "telinga"
+    ],
+    [
+     "de mond",
+     "mulut"
+    ],
+    [
+     "de voet",
+     "kaki"
+    ],
+    [
+     "het hart",
+     "jantung"
+    ],
+    [
+     "ziek",
+     "sakit"
+    ],
+    [
+     "de dokter",
+     "dokter"
+    ],
+    [
+     "het medicijn",
+     "obat"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ik heb hoofdpijn.",
+     "Saya sakit kepala."
+    ],
+    [
+     "De dokter helpt mij.",
+     "Dokter membantu saya."
+    ],
+    [
+     "Mijn hand doet pijn.",
+     "Tangan saya sakit."
+    ]
+   ]
+  },
+  {
+   "id": "kota",
+   "judul": "Kota",
+   "kata": [
+    [
+     "de straat",
+     "jalan"
+    ],
+    [
+     "de markt",
+     "pasar"
+    ],
+    [
+     "de bank",
+     "bank"
+    ],
+    [
+     "het ziekenhuis",
+     "rumah sakit"
+    ],
+    [
+     "het station",
+     "stasiun"
+    ],
+    [
+     "het vliegveld",
+     "bandara"
+    ],
+    [
+     "het park",
+     "taman"
+    ],
+    [
+     "de winkel",
+     "toko"
+    ],
+    [
+     "de brug",
+     "jembatan"
+    ],
+    [
+     "de stad",
+     "kota"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Waar is het station?",
+     "Di mana stasiun?"
+    ],
+    [
+     "Het park is naast de bank.",
+     "Taman ada di sebelah bank."
+    ],
+    [
+     "Ik ga naar het vliegveld.",
+     "Saya pergi ke bandara."
+    ]
+   ]
+  },
+  {
+   "id": "pakaian",
+   "judul": "Pakaian dan warna",
+   "kata": [
+    [
+     "het overhemd",
+     "kemeja"
+    ],
+    [
+     "de schoen",
+     "sepatu"
+    ],
+    [
+     "de muts",
+     "topi"
+    ],
+    [
+     "de jurk",
+     "gaun"
+    ],
+    [
+     "rood",
+     "merah"
+    ],
+    [
+     "blauw",
+     "biru"
+    ],
+    [
+     "groen",
+     "hijau"
+    ],
+    [
+     "zwart",
+     "hitam"
+    ],
+    [
+     "wit",
+     "putih"
+    ],
+    [
+     "geel",
+     "kuning"
+    ]
+   ],
+   "kalimat": [
+    [
+     "De jurk is rood.",
+     "Gaunnya merah."
+    ],
+    [
+     "Ik heb nieuwe schoenen nodig.",
+     "Saya butuh sepatu baru."
+    ],
+    [
+     "Mijn overhemd is wit.",
+     "Kemeja saya putih."
+    ]
+   ]
+  },
+  {
+   "id": "kerja",
+   "judul": "Kata kerja",
+   "kata": [
+    [
+     "eten",
+     "makan"
+    ],
+    [
+     "drinken",
+     "minum"
+    ],
+    [
+     "slapen",
+     "tidur"
+    ],
+    [
+     "gaan",
+     "pergi"
+    ],
+    [
+     "rennen",
+     "berlari"
+    ],
+    [
+     "lezen",
+     "membaca"
+    ],
+    [
+     "schrijven",
+     "menulis"
+    ],
+    [
+     "openen",
+     "membuka"
+    ],
+    [
+     "kopen",
+     "membeli"
+    ],
+    [
+     "helpen",
+     "membantu"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ik lees een boek.",
+     "Saya membaca buku."
+    ],
+    [
+     "Wij kopen brood.",
+     "Kami membeli roti."
+    ],
+    [
+     "Hij helpt zijn moeder.",
+     "Dia membantu ibunya."
+    ]
+   ]
+  },
+  {
+   "id": "alam",
+   "judul": "Alam dan cuaca",
+   "kata": [
+    [
+     "de zon",
+     "matahari"
+    ],
+    [
+     "de regen",
+     "hujan"
+    ],
+    [
+     "de wind",
+     "angin"
+    ],
+    [
+     "de wolk",
+     "awan"
+    ],
+    [
+     "de rivier",
+     "sungai"
+    ],
+    [
+     "de berg",
+     "gunung"
+    ],
+    [
+     "de zee",
+     "laut"
+    ],
+    [
+     "de boom",
+     "pohon"
+    ],
+    [
+     "warm",
+     "panas"
+    ],
+    [
+     "koud",
+     "dingin"
+    ]
+   ],
+   "kalimat": [
+    [
+     "De zon schijnt.",
+     "Matahari bersinar."
+    ],
+    [
+     "Vandaag regent het.",
+     "Hari ini hujan."
+    ],
+    [
+     "De zee is koud.",
+     "Lautnya dingin."
+    ]
+   ]
+  },
+  {
+   "id": "waktu",
+   "judul": "Waktu",
+   "kata": [
+    [
+     "vandaag",
+     "hari ini"
+    ],
+    [
+     "morgen",
+     "besok"
+    ],
+    [
+     "gisteren",
+     "kemarin"
+    ],
+    [
+     "nu",
+     "sekarang"
+    ],
+    [
+     "de ochtend",
+     "pagi"
+    ],
+    [
+     "de middag",
+     "siang"
+    ],
+    [
+     "de avond",
+     "malam"
+    ],
+    [
+     "elke dag",
+     "setiap hari"
+    ],
+    [
+     "het weekend",
+     "akhir pekan"
+    ],
+    [
+     "dit jaar",
+     "tahun ini"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Vandaag is het maandag.",
+     "Hari ini hari Senin."
+    ],
+    [
+     "Morgen heb ik vrij.",
+     "Besok saya libur."
+    ],
+    [
+     "Het is nu tien uur.",
+     "Sekarang pukul sepuluh."
+    ]
+   ]
+  },
+  {
+   "id": "kantor",
+   "judul": "Kantor dan kerja",
+   "kata": [
+    [
+     "het kantoor",
+     "kantor"
+    ],
+    [
+     "werken",
+     "bekerja"
+    ],
+    [
+     "de baas",
+     "atasan"
+    ],
+    [
+     "de vergadering",
+     "rapat"
+    ],
+    [
+     "de e-mail",
+     "surel"
+    ],
+    [
+     "de computer",
+     "komputer"
+    ],
+    [
+     "het salaris",
+     "gaji"
+    ],
+    [
+     "het werk",
+     "pekerjaan"
+    ],
+    [
+     "de afspraak",
+     "jadwal, janji"
+    ],
+    [
+     "het sollicitatiegesprek",
+     "wawancara kerja"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ik werk op kantoor.",
+     "Saya bekerja di kantor."
+    ],
+    [
+     "De vergadering begint om negen uur.",
+     "Rapat dimulai pukul sembilan."
+    ],
+    [
+     "Ik schrijf een e-mail.",
+     "Saya menulis surel."
+    ]
+   ]
+  },
+  {
+   "id": "harian",
+   "judul": "Ungkapan sehari-hari",
+   "kata": [
+    [
+     "Ik begrijp het niet.",
+     "saya tidak mengerti"
+    ],
+    [
+     "Ik begrijp het.",
+     "saya mengerti"
+    ],
+    [
+     "Nog een keer, alsjeblieft.",
+     "sekali lagi"
+    ],
+    [
+     "Langzaam, alsjeblieft.",
+     "pelan-pelan"
+    ],
+    [
+     "Geen probleem.",
+     "tidak apa-apa"
+    ],
+    [
+     "Hoeveel kost dat?",
+     "berapa harganya"
+    ],
+    [
+     "Wat",
+     "apa"
+    ],
+    [
+     "Wie",
+     "siapa"
+    ],
+    [
+     "Waar",
+     "di mana"
+    ],
+    [
+     "Wanneer",
+     "kapan"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Spreek alsjeblieft langzaam.",
+     "Tolong bicara pelan-pelan."
+    ],
+    [
+     "Waar is het toilet?",
+     "Di mana toilet?"
+    ],
+    [
+     "Ik spreek een beetje Nederlands.",
+     "Saya bisa sedikit bahasa Belanda."
+    ]
+   ]
+  }
+ ]
+}
