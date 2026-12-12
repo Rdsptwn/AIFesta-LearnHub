@@ -1,11 +1,15 @@
-// Membuat audio suara (Google Cloud Text-to-Speech) untuk semua kata, kalimat, dan soal dengar.
+// Membuat audio suara (Google Cloud Text-to-Speech, atau edge-tts tanpa akun/kartu) untuk semua kata, kalimat, dan soal dengar.
 // Hanya teks yang belum punya berkas yang dikirim, jadi aman dijalankan berulang (dan otomatis oleh GitHub Action).
 // Pakai: GOOGLE_TTS_KEY=... node tools/suara_google.mjs   |   node tools/suara_google.mjs --hitung (hanya menghitung)
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
 
 const KEY = process.env.GOOGLE_TTS_KEY, BASE = process.env.TTS_BASE || 'https://texttospeech.googleapis.com/v1';
 const MAX_CHAR = +(process.env.MAX_CHAR || 150000); // pagar per jalan supaya kuota gratis tidak jebol
+const ENGINE = process.env.ENGINE || (KEY ? 'google' : 'edge'); // tanpa kunci Google dipakai edge-tts (pip install edge-tts)
+const EDGE = { en: ['en-US-AriaNeural', 'en-US-GuyNeural'], ja: ['ja-JP-NanamiNeural', 'ja-JP-KeitaNeural'], ko: ['ko-KR-SunHiNeural', 'ko-KR-InJoonNeural'], de: ['de-DE-KatjaNeural', 'de-DE-ConradNeural'], nl: ['nl-NL-ColetteNeural', 'nl-NL-MaartenNeural'], ms: ['ms-MY-YasminNeural', 'ms-MY-OsmanNeural'], zh: ['zh-TW-HsiaoChenNeural', 'zh-TW-YunJheNeural'], ar: ['ar-SA-ZariyahNeural', 'ar-SA-HamedNeural'], ru: ['ru-RU-SvetlanaNeural', 'ru-RU-DmitryNeural'] };
 const OUT = 'suara/g', HITUNG = process.argv.includes('--hitung');
 const KODE = { en: 'en-US', ja: 'ja-JP', ko: 'ko-KR', de: 'de-DE', nl: 'nl-NL', ms: 'ms-MY', zh: 'cmn-TW', ar: 'ar-XA', ru: 'ru-RU' };
 const TINGKAT = ['Chirp3-HD', 'Neural2', 'Wavenet', 'Standard']; // suara terbaik dulu
@@ -42,7 +46,7 @@ for (const it of items) for (const v of ['w', 'p']) { const k = kunci(it.l, it.t
 const huruf = kurang.reduce((a, x) => a + x.t.length, 0);
 console.log(`Teks unik: ${items.length}. Berkas belum ada: ${kurang.length} (${huruf} karakter).`);
 if (HITUNG || !kurang.length) process.exit(0);
-if (!KEY) { console.log('GOOGLE_TTS_KEY belum diisi, dilewati.'); process.exit(0); }
+if (ENGINE === 'google' && !KEY) { console.log('GOOGLE_TTS_KEY belum diisi, dilewati.'); process.exit(0); }
 
 const api = async (url, body) => {
   for (let i = 0; i < 4; i++) {
@@ -75,8 +79,12 @@ await Promise.all(Array.from({ length: 4 }, async () => {
     if (dipakai + x.t.length > MAX_CHAR) { antre.length = 0; console.log('Batas karakter per jalan tercapai; sisanya di jalan berikutnya.'); break; }
     dipakai += x.t.length;
     try {
-      const s = await pilihSuara(x.l), b64 = await sintesis(s, x.v, x.t);
-      const f = `${OUT}/${x.l}/${x.v}/${x.k}.mp3`; fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, Buffer.from(b64, 'base64'));
+      const f = `${OUT}/${x.l}/${x.v}/${x.k}.mp3`; fs.mkdirSync(path.dirname(f), { recursive: true });
+      if (ENGINE === 'edge') {
+        const nama = EDGE[x.l][x.v === 'w' ? 0 : 1]; suara[x.l] = { kode: 'edge', w: EDGE[x.l][0], p: EDGE[x.l][1] };
+        await promisify(execFile)('edge-tts', ['--voice', nama, '--rate=-10%', `--text=${x.t}`, '--write-media', f]);
+        if (!fs.existsSync(f) || !fs.statSync(f).size) throw new Error('berkas kosong');
+      } else { const s = await pilihSuara(x.l); fs.writeFileSync(f, Buffer.from(await sintesis(s, x.v, x.t), 'base64')); }
       ((idx[x.l] ??= {})[x.v] ??= []).push(x.k); jadi++;
     } catch (e) { gagal++; console.log(`Gagal "${x.t.slice(0, 30)}": ${e.message}`); }
   }
