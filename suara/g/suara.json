@@ -1,0 +1,47 @@
+{
+ "ar": {
+  "kode": "edge",
+  "w": "ar-SA-ZariyahNeural",
+  "p": "ar-SA-HamedNeural"
+ },
+ "nl": {
+  "kode": "edge",
+  "w": "nl-NL-ColetteNeural",
+  "p": "nl-NL-MaartenNeural"
+ },
+ "en": {
+  "kode": "edge",
+  "w": "en-US-AriaNeural",
+  "p": "en-US-GuyNeural"
+ },
+ "ja": {
+  "kode": "edge",
+  "w": "ja-JP-NanamiNeural",
+  "p": "ja-JP-KeitaNeural"
+ },
+ "de": {
+  "kode": "edge",
+  "w": "de-DE-KatjaNeural",
+  "p": "de-DE-ConradNeural"
+ },
+ "ko": {
+  "kode": "edge",
+  "w": "ko-KR-SunHiNeural",
+  "p": "ko-KR-InJoonNeural"
+ },
+ "zh": {
+  "kode": "edge",
+  "w": "zh-TW-HsiaoChenNeural",
+  "p": "zh-TW-YunJheNeural"
+ },
+ "ms": {
+  "kode": "edge",
+  "w": "ms-MY-YasminNeural",
+  "p": "ms-MY-OsmanNeural"
+ },
+ "ru": {
+  "kode": "edge",
+  "w": "ru-RU-SvetlanaNeural",
+  "p": "ru-RU-DmitryNeural"
+ }
+}
