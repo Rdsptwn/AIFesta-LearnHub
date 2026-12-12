@@ -53,6 +53,42 @@ export const JALUR = {
       ['Sehari-hari', ['kota', 'pakaian', 'kerja', 'alam', 'waktu', 'kantor', 'harian'].map(t => 'kosa:' + t)]
     ]
   },
+  melayu: {
+    nama: 'Bahasa Melayu', ket: 'Dari nol, untuk kerja di Malaysia: kata yang beda dari bahasa Indonesia dan istilah tempat kerja.', suara: 'ms-MY',
+    kata: 'data/kata-melayu.json',
+    unit: [
+      ['Dasar', ['salam', 'angka', 'keluarga', 'makanan', 'rumah', 'tubuh'].map(t => 'kosa:' + t)],
+      ['Sehari-hari', ['kota', 'pakaian', 'kerja', 'waktu', 'harian'].map(t => 'kosa:' + t)],
+      ['Tempat kerja dan kata yang beda', ['tempatkerja', 'beda1', 'beda2'].map(t => 'kosa:' + t)]
+    ]
+  },
+  mandarin: {
+    nama: 'Bahasa Mandarin', ket: 'Dari nol, untuk kerja di Taiwan: aksara tradisional dengan pinyin, termasuk istilah perawatan lansia.', suara: 'zh-TW',
+    kata: 'data/kata-mandarin.json',
+    unit: [
+      ['Dasar', ['salam', 'angka', 'keluarga', 'makanan', 'rumah', 'tubuh'].map(t => 'kosa:' + t)],
+      ['Sehari-hari', ['kota', 'pakaian', 'kerja', 'waktu', 'harian', 'pinyin1'].map(t => 'kosa:' + t)],
+      ['Tempat kerja', ['tempatkerja', 'perawatan'].map(t => 'kosa:' + t)]
+    ]
+  },
+  arab: {
+    nama: 'Bahasa Arab', ket: 'Dari nol: huruf hijaiyah, lalu kata dan kalimat dasar, termasuk istilah kerja rumah tangga.', suara: 'ar-SA',
+    kata: 'data/kata-arab.json',
+    unit: [
+      ['Huruf hijaiyah', ['a1', 'a2', 'a3'].map(t => 'kosa:' + t)],
+      ['Dasar', ['salam', 'angka', 'keluarga', 'makanan', 'rumah', 'tubuh'].map(t => 'kosa:' + t)],
+      ['Sehari-hari dan kerja', ['kota', 'kerja', 'waktu', 'rumahtangga', 'tempatkerja', 'harian'].map(t => 'kosa:' + t)]
+    ]
+  },
+  rusia: {
+    nama: 'Bahasa Rusia', ket: 'Dari nol: huruf Cyrillic, lalu kata dan kalimat dasar.', suara: 'ru-RU',
+    kata: 'data/kata-rusia.json',
+    unit: [
+      ['Huruf Cyrillic', ['r1', 'r2', 'r3', 'r4'].map(t => 'kosa:' + t)],
+      ['Kata dan kalimat dasar', ['salam', 'angka', 'keluarga', 'makanan', 'rumah', 'tubuh'].map(t => 'kosa:' + t)],
+      ['Sehari-hari', ['kota', 'kerja', 'waktu', 'harian'].map(t => 'kosa:' + t)]
+    ]
+  },
   toefl: {
     nama: 'TOEFL', ket: 'Dari dasar bahasa Inggris sampai format iBT 2026 dan ITP.',
     kata: 'data/kata-toefl.json',
@@ -136,13 +172,13 @@ function latihanKosa(t, kata) {
     const o = acak([w, ...lain]);
     return { k: 'mcq', lang, ucapJawab: true, gbr: o.map(x => GBR[x[1]]), q: { q: `Mana gambar untuk "${w[1]}"?`, o: o.map(x => x[0]), a: o.indexOf(w), e: ket(w) } };
   };
-  const ketik = w => ({ k: 'ketik', ucap: w[0], lang, auto: true, q: { q: /^(en|de|nl)/.test(lang) ? (bisaSuara() ? 'Ketik kata yang kamu dengar' : `Ketik dalam bahasa asing: "${w[1]}"`) : (bisaSuara() ? 'Ketik yang kamu dengar dengan huruf latin' : `Ketik dengan huruf latin: ${w[0]}`), a: jwbKetik(w), e: ket(w) } });
+  const ketik = w => ({ k: 'ketik', ucap: w[0], lang, auto: true, q: { q: /^(en|de|nl|ms)/.test(lang) ? (bisaSuara() ? 'Ketik kata yang kamu dengar' : `Ketik dalam bahasa asing: "${w[1]}"`) : (bisaSuara() ? 'Ketik yang kamu dengar dengan huruf latin' : `Ketik dengan huruf latin: ${w[0]}`), a: jwbKetik(w), e: ket(w) } });
   const cocok = ws => ({ k: 'match', lang, ws, m: { sel: null, done: [], bad: null, salah: false }, kanan: acak(ws.map((_, i) => i)) });
   const susunK = (k, i) => {
     const en = k[0].replace(/[.?!]$/, ''), kata = en.split(' '), ekstra = acak(t.kalimat.filter((_, n) => n !== i).flatMap(x => x[0].replace(/[.?!]$/, '').split(' ')).filter(x => !kata.includes(x))).slice(0, 2);
     return { k: 'susun', lang, ucap: k[0], target: en, chips: acak([...kata, ...ekstra]), pilih: [], id: k[1] };
   };
-  const bicara = (teks, arti, rom) => ({ k: 'bicara', lang, ucap: teks, teks: lang.startsWith('ja') ? teks.replace(/ /g, '') : teks, arti, rom });
+  const bicara = (teks, arti, rom) => ({ k: 'bicara', lang, ucap: teks, teks: /^(ja|zh)/.test(lang) ? teks.replace(/ /g, '') : teks, arti, rom });
   const lat = [cocok(W.slice(0, 5)), dengar(g(0)), terjemah(g(1)), dengar(g(2)), ketik(g(3)), terjemah(g(4)),
     cocok(W.slice(5)), dengar(g(5)), ketik(g(6)), terjemah(g(7)), dengar(g(8)), terjemah(g(9)),
     ...t.kalimat.map(susunK)];
@@ -175,7 +211,7 @@ function hub(main) {
   const p = baca(), kartu = k => `<a href="#/jalur/${k}"><b>${esc(JALUR[k].nama)}</b><small>${esc(JALUR[k].ket)}</small></a>`;
   main.innerHTML = `<section class="wrap narrow jalur"><h1>Belajar bahasa</h1><p>Pelajaran pendek berurutan, dengan XP dan streak harian. Jalur bahasa ada di bagian Luar negeri.</p>
     <ul class="jstat"><li><b>${p.last === hari() || p.last === kemarin() ? p.streak : 0}</b> hari beruntun</li><li><b>${p.xp}</b> XP</li></ul>
-    <h2>Bahasa</h2><div class="jurgrid">${kartu('inggris')}${kartu('jepang')}${kartu('korea')}${kartu('jerman')}${kartu('belanda')}</div>
+    <h2>Bahasa</h2><div class="jurgrid">${kartu('inggris')}${kartu('jepang')}${kartu('korea')}${kartu('jerman')}${kartu('belanda')}${kartu('melayu')}${kartu('mandarin')}${kartu('arab')}${kartu('rusia')}</div>
     <h2>Persiapan tes</h2><div class="jurgrid">${kartu('toefl')}</div></section>`;
 }
 

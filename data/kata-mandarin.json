@@ -1,0 +1,985 @@
+{
+ "lang": "zh-TW",
+ "tema": [
+  {
+   "id": "salam",
+   "judul": "Salam dan perkenalan",
+   "kata": [
+    [
+     "你好",
+     "halo",
+     "nǐ hǎo"
+    ],
+    [
+     "早安",
+     "selamat pagi",
+     "zǎo ān"
+    ],
+    [
+     "午安",
+     "selamat siang",
+     "wǔ ān"
+    ],
+    [
+     "晚安",
+     "selamat malam",
+     "wǎn ān"
+    ],
+    [
+     "再見",
+     "sampai jumpa",
+     "zài jiàn"
+    ],
+    [
+     "謝謝",
+     "terima kasih",
+     "xièxie"
+    ],
+    [
+     "不客氣",
+     "sama-sama",
+     "bú kèqi"
+    ],
+    [
+     "對不起",
+     "maaf",
+     "duìbuqǐ"
+    ],
+    [
+     "是",
+     "ya, adalah",
+     "shì"
+    ],
+    [
+     "不是",
+     "bukan",
+     "bú shì"
+    ]
+   ],
+   "kalimat": [
+    [
+     "我 叫 阿美。",
+     "Nama saya Ami."
+    ],
+    [
+     "你 好 嗎？",
+     "Apa kabar?"
+    ],
+    [
+     "我 很 好。",
+     "Saya baik-baik saja."
+    ]
+   ]
+  },
+  {
+   "id": "angka",
+   "judul": "Angka",
+   "kata": [
+    [
+     "一",
+     "satu",
+     "yī"
+    ],
+    [
+     "二",
+     "dua",
+     "èr"
+    ],
+    [
+     "三",
+     "tiga",
+     "sān"
+    ],
+    [
+     "四",
+     "empat",
+     "sì"
+    ],
+    [
+     "五",
+     "lima",
+     "wǔ"
+    ],
+    [
+     "六",
+     "enam",
+     "liù"
+    ],
+    [
+     "七",
+     "tujuh",
+     "qī"
+    ],
+    [
+     "八",
+     "delapan",
+     "bā"
+    ],
+    [
+     "九",
+     "sembilan",
+     "jiǔ"
+    ],
+    [
+     "十",
+     "sepuluh",
+     "shí"
+    ]
+   ],
+   "kalimat": [
+    [
+     "我 要 五 個。",
+     "Saya mau lima."
+    ],
+    [
+     "這 個 多少 錢？",
+     "Berapa harga ini?"
+    ],
+    [
+     "今天 十 號。",
+     "Hari ini tanggal 10."
+    ]
+   ]
+  },
+  {
+   "id": "keluarga",
+   "judul": "Keluarga",
+   "kata": [
+    [
+     "爸爸",
+     "ayah",
+     "bàba"
+    ],
+    [
+     "媽媽",
+     "ibu",
+     "māma"
+    ],
+    [
+     "哥哥",
+     "kakak laki-laki",
+     "gēge"
+    ],
+    [
+     "姐姐",
+     "kakak perempuan",
+     "jiějie"
+    ],
+    [
+     "弟弟",
+     "adik laki-laki",
+     "dìdi"
+    ],
+    [
+     "妹妹",
+     "adik perempuan",
+     "mèimei"
+    ],
+    [
+     "爺爺",
+     "kakek",
+     "yéye"
+    ],
+    [
+     "奶奶",
+     "nenek",
+     "nǎinai"
+    ],
+    [
+     "孩子",
+     "anak",
+     "háizi"
+    ],
+    [
+     "家人",
+     "keluarga",
+     "jiārén"
+    ]
+   ],
+   "kalimat": [
+    [
+     "我 有 一 個 姐姐。",
+     "Saya punya satu kakak perempuan."
+    ],
+    [
+     "這 是 我 媽媽。",
+     "Ini ibu saya."
+    ],
+    [
+     "我 愛 我 的 家人。",
+     "Saya sayang keluarga saya."
+    ]
+   ]
+  },
+  {
+   "id": "makanan",
+   "judul": "Makanan dan minuman",
+   "kata": [
+    [
+     "飯",
+     "nasi",
+     "fàn"
+    ],
+    [
+     "麵",
+     "mi",
+     "miàn"
+    ],
+    [
+     "肉",
+     "daging",
+     "ròu"
+    ],
+    [
+     "雞蛋",
+     "telur",
+     "jīdàn"
+    ],
+    [
+     "魚",
+     "ikan",
+     "yú"
+    ],
+    [
+     "青菜",
+     "sayur",
+     "qīngcài"
+    ],
+    [
+     "水果",
+     "buah",
+     "shuǐguǒ"
+    ],
+    [
+     "水",
+     "air",
+     "shuǐ"
+    ],
+    [
+     "茶",
+     "teh",
+     "chá"
+    ],
+    [
+     "好吃",
+     "enak",
+     "hǎochī"
+    ]
+   ],
+   "kalimat": [
+    [
+     "我 想 吃 飯。",
+     "Saya mau makan nasi."
+    ],
+    [
+     "這 個 很 好吃。",
+     "Ini enak sekali."
+    ],
+    [
+     "我 不 吃 肉。",
+     "Saya tidak makan daging."
+    ]
+   ]
+  },
+  {
+   "id": "rumah",
+   "judul": "Rumah",
+   "kata": [
+    [
+     "房間",
+     "kamar",
+     "fángjiān"
+    ],
+    [
+     "門",
+     "pintu",
+     "mén"
+    ],
+    [
+     "窗戶",
+     "jendela",
+     "chuānghu"
+    ],
+    [
+     "床",
+     "tempat tidur",
+     "chuáng"
+    ],
+    [
+     "桌子",
+     "meja",
+     "zhuōzi"
+    ],
+    [
+     "椅子",
+     "kursi",
+     "yǐzi"
+    ],
+    [
+     "廚房",
+     "dapur",
+     "chúfáng"
+    ],
+    [
+     "廁所",
+     "toilet",
+     "cèsuǒ"
+    ],
+    [
+     "浴室",
+     "kamar mandi",
+     "yùshì"
+    ],
+    [
+     "家",
+     "rumah",
+     "jiā"
+    ]
+   ],
+   "kalimat": [
+    [
+     "廁所 在 哪裡？",
+     "Toilet di mana?"
+    ],
+    [
+     "我 的 房間 很 小。",
+     "Kamar saya kecil."
+    ],
+    [
+     "請 關 門。",
+     "Tolong tutup pintu."
+    ]
+   ]
+  },
+  {
+   "id": "tubuh",
+   "judul": "Tubuh",
+   "kata": [
+    [
+     "頭",
+     "kepala",
+     "tóu"
+    ],
+    [
+     "眼睛",
+     "mata",
+     "yǎnjing"
+    ],
+    [
+     "耳朵",
+     "telinga",
+     "ěrduo"
+    ],
+    [
+     "鼻子",
+     "hidung",
+     "bízi"
+    ],
+    [
+     "嘴巴",
+     "mulut",
+     "zuǐba"
+    ],
+    [
+     "手",
+     "tangan",
+     "shǒu"
+    ],
+    [
+     "腳",
+     "kaki",
+     "jiǎo"
+    ],
+    [
+     "肚子",
+     "perut",
+     "dùzi"
+    ],
+    [
+     "背",
+     "punggung",
+     "bèi"
+    ],
+    [
+     "牙齒",
+     "gigi",
+     "yáchǐ"
+    ]
+   ],
+   "kalimat": [
+    [
+     "我 頭 痛。",
+     "Kepala saya sakit."
+    ],
+    [
+     "我 肚子 痛。",
+     "Perut saya sakit."
+    ],
+    [
+     "我 的 手 很 痛。",
+     "Tangan saya sakit sekali."
+    ]
+   ]
+  },
+  {
+   "id": "kota",
+   "judul": "Kota dan transportasi",
+   "kata": [
+    [
+     "公車",
+     "bus",
+     "gōngchē"
+    ],
+    [
+     "捷運",
+     "MRT, kereta kota",
+     "jiéyùn"
+    ],
+    [
+     "火車",
+     "kereta api",
+     "huǒchē"
+    ],
+    [
+     "計程車",
+     "taksi",
+     "jìchéngchē"
+    ],
+    [
+     "機車",
+     "sepeda motor",
+     "jīchē"
+    ],
+    [
+     "車站",
+     "stasiun, halte",
+     "chēzhàn"
+    ],
+    [
+     "馬路",
+     "jalan raya",
+     "mǎlù"
+    ],
+    [
+     "銀行",
+     "bank",
+     "yínháng"
+    ],
+    [
+     "郵局",
+     "kantor pos",
+     "yóujú"
+    ],
+    [
+     "夜市",
+     "pasar malam",
+     "yèshì"
+    ]
+   ],
+   "kalimat": [
+    [
+     "我 要 去 車站。",
+     "Saya mau ke stasiun."
+    ],
+    [
+     "我 坐 捷運 上班。",
+     "Saya naik MRT untuk bekerja."
+    ],
+    [
+     "夜市 在 哪裡？",
+     "Pasar malam di mana?"
+    ]
+   ]
+  },
+  {
+   "id": "pakaian",
+   "judul": "Pakaian dan warna",
+   "kata": [
+    [
+     "衣服",
+     "baju",
+     "yīfu"
+    ],
+    [
+     "褲子",
+     "celana",
+     "kùzi"
+    ],
+    [
+     "裙子",
+     "rok",
+     "qúnzi"
+    ],
+    [
+     "鞋子",
+     "sepatu",
+     "xiézi"
+    ],
+    [
+     "帽子",
+     "topi",
+     "màozi"
+    ],
+    [
+     "紅色",
+     "merah",
+     "hóngsè"
+    ],
+    [
+     "藍色",
+     "biru",
+     "lánsè"
+    ],
+    [
+     "黑色",
+     "hitam",
+     "hēisè"
+    ],
+    [
+     "白色",
+     "putih",
+     "báisè"
+    ],
+    [
+     "綠色",
+     "hijau",
+     "lǜsè"
+    ]
+   ],
+   "kalimat": [
+    [
+     "我 要 穿 衣服。",
+     "Saya mau memakai baju."
+    ],
+    [
+     "這 件 衣服 很 好看。",
+     "Baju ini bagus."
+    ],
+    [
+     "我 喜歡 藍色。",
+     "Saya suka warna biru."
+    ]
+   ]
+  },
+  {
+   "id": "kerja",
+   "judul": "Kata kerja",
+   "kata": [
+    [
+     "做",
+     "membuat, melakukan",
+     "zuò"
+    ],
+    [
+     "去",
+     "pergi",
+     "qù"
+    ],
+    [
+     "來",
+     "datang",
+     "lái"
+    ],
+    [
+     "吃",
+     "makan",
+     "chī"
+    ],
+    [
+     "喝",
+     "minum",
+     "hē"
+    ],
+    [
+     "看",
+     "melihat",
+     "kàn"
+    ],
+    [
+     "買",
+     "membeli",
+     "mǎi"
+    ],
+    [
+     "說",
+     "berkata, bicara",
+     "shuō"
+    ],
+    [
+     "洗",
+     "mencuci",
+     "xǐ"
+    ],
+    [
+     "打掃",
+     "membersihkan",
+     "dǎsǎo"
+    ]
+   ],
+   "kalimat": [
+    [
+     "我 去 工作。",
+     "Saya pergi bekerja."
+    ],
+    [
+     "我 要 洗 衣服。",
+     "Saya mau mencuci baju."
+    ],
+    [
+     "我 在 打掃。",
+     "Saya sedang bersih-bersih."
+    ]
+   ]
+  },
+  {
+   "id": "waktu",
+   "judul": "Waktu",
+   "kata": [
+    [
+     "今天",
+     "hari ini",
+     "jīntiān"
+    ],
+    [
+     "明天",
+     "besok",
+     "míngtiān"
+    ],
+    [
+     "昨天",
+     "kemarin",
+     "zuótiān"
+    ],
+    [
+     "現在",
+     "sekarang",
+     "xiànzài"
+    ],
+    [
+     "早上",
+     "pagi",
+     "zǎoshang"
+    ],
+    [
+     "中午",
+     "siang",
+     "zhōngwǔ"
+    ],
+    [
+     "晚上",
+     "malam",
+     "wǎnshang"
+    ],
+    [
+     "星期",
+     "minggu, hari",
+     "xīngqí"
+    ],
+    [
+     "小時",
+     "jam (lamanya)",
+     "xiǎoshí"
+    ],
+    [
+     "點",
+     "pukul",
+     "diǎn"
+    ]
+   ],
+   "kalimat": [
+    [
+     "現在 幾 點？",
+     "Sekarang jam berapa?"
+    ],
+    [
+     "我 明天 上班。",
+     "Besok saya masuk kerja."
+    ],
+    [
+     "今天 星期 三。",
+     "Hari ini hari Rabu."
+    ]
+   ]
+  },
+  {
+   "id": "tempatkerja",
+   "judul": "Tempat kerja",
+   "kata": [
+    [
+     "老闆",
+     "bos",
+     "lǎobǎn"
+    ],
+    [
+     "薪水",
+     "gaji",
+     "xīnshuǐ"
+    ],
+    [
+     "休假",
+     "cuti, libur",
+     "xiūjià"
+    ],
+    [
+     "加班",
+     "lembur",
+     "jiābān"
+    ],
+    [
+     "合約",
+     "kontrak",
+     "héyuē"
+    ],
+    [
+     "護照",
+     "paspor",
+     "hùzhào"
+    ],
+    [
+     "工廠",
+     "pabrik",
+     "gōngchǎng"
+    ],
+    [
+     "同事",
+     "rekan kerja",
+     "tóngshì"
+    ],
+    [
+     "仲介",
+     "agen tenaga kerja",
+     "zhòngjiè"
+    ],
+    [
+     "工作",
+     "pekerjaan, bekerja",
+     "gōngzuò"
+    ]
+   ],
+   "kalimat": [
+    [
+     "老闆 在 工廠。",
+     "Bos ada di pabrik."
+    ],
+    [
+     "我 今天 要 加班。",
+     "Hari ini saya harus lembur."
+    ],
+    [
+     "什麼 時候 發 薪水？",
+     "Kapan gajian?"
+    ]
+   ]
+  },
+  {
+   "id": "perawatan",
+   "judul": "Merawat lansia",
+   "kata": [
+    [
+     "阿公",
+     "kakek",
+     "āgōng"
+    ],
+    [
+     "阿嬤",
+     "nenek",
+     "āmà"
+    ],
+    [
+     "吃藥",
+     "minum obat",
+     "chī yào"
+    ],
+    [
+     "洗澡",
+     "mandi",
+     "xǐzǎo"
+    ],
+    [
+     "輪椅",
+     "kursi roda",
+     "lúnyǐ"
+    ],
+    [
+     "醫院",
+     "rumah sakit",
+     "yīyuàn"
+    ],
+    [
+     "醫生",
+     "dokter",
+     "yīshēng"
+    ],
+    [
+     "睡覺",
+     "tidur",
+     "shuìjiào"
+    ],
+    [
+     "尿布",
+     "popok",
+     "niàobù"
+    ],
+    [
+     "血壓",
+     "tekanan darah",
+     "xuèyā"
+    ]
+   ],
+   "kalimat": [
+    [
+     "阿公 要 吃藥。",
+     "Kakek harus minum obat."
+    ],
+    [
+     "阿嬤 想 洗澡。",
+     "Nenek mau mandi."
+    ],
+    [
+     "我 帶 阿公 去 醫院。",
+     "Saya antar kakek ke rumah sakit."
+    ]
+   ]
+  },
+  {
+   "id": "harian",
+   "judul": "Ungkapan sehari-hari",
+   "kata": [
+    [
+     "慢一點",
+     "pelan-pelan",
+     "màn yìdiǎn"
+    ],
+    [
+     "不好意思",
+     "permisi, maaf",
+     "bù hǎoyìsi"
+    ],
+    [
+     "請問",
+     "permisi, boleh tanya",
+     "qǐngwèn"
+    ],
+    [
+     "沒關係",
+     "tidak apa-apa",
+     "méi guānxi"
+    ],
+    [
+     "可以",
+     "boleh, bisa",
+     "kěyǐ"
+    ],
+    [
+     "不要",
+     "tidak mau",
+     "búyào"
+    ],
+    [
+     "不懂",
+     "tidak paham",
+     "bù dǒng"
+    ],
+    [
+     "請",
+     "tolong, silakan",
+     "qǐng"
+    ],
+    [
+     "幫忙",
+     "membantu",
+     "bāngmáng"
+    ],
+    [
+     "等一下",
+     "tunggu sebentar",
+     "děng yíxià"
+    ]
+   ],
+   "kalimat": [
+    [
+     "我 聽 不 懂。",
+     "Saya tidak mengerti."
+    ],
+    [
+     "請 說 慢 一點。",
+     "Tolong bicara lebih pelan."
+    ],
+    [
+     "可以 幫 我 嗎？",
+     "Bisa bantu saya?"
+    ]
+   ]
+  },
+  {
+   "id": "pinyin1",
+   "judul": "Hanzi paling umum",
+   "kata": [
+    [
+     "人",
+     "orang",
+     "rén"
+    ],
+    [
+     "大",
+     "besar",
+     "dà"
+    ],
+    [
+     "小",
+     "kecil",
+     "xiǎo"
+    ],
+    [
+     "水",
+     "air",
+     "shuǐ"
+    ],
+    [
+     "火",
+     "api",
+     "huǒ"
+    ],
+    [
+     "山",
+     "gunung",
+     "shān"
+    ],
+    [
+     "日",
+     "matahari, hari",
+     "rì"
+    ],
+    [
+     "月",
+     "bulan",
+     "yuè"
+    ],
+    [
+     "木",
+     "kayu, pohon",
+     "mù"
+    ],
+    [
+     "口",
+     "mulut",
+     "kǒu"
+    ]
+   ],
+   "kalimat": [
+    [
+     "山 很 大。",
+     "Gunungnya besar."
+    ],
+    [
+     "火 很 小。",
+     "Apinya kecil."
+    ],
+    [
+     "我 喝 水。",
+     "Saya minum air."
+    ]
+   ]
+  }
+ ]
+}

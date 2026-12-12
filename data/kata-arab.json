@@ -1,0 +1,1009 @@
+{
+ "lang": "ar-SA",
+ "tema": [
+  {
+   "id": "a1",
+   "judul": "Huruf Arab 1",
+   "kana": true,
+   "kata": [
+    [
+     "ا",
+     "alif",
+     ""
+    ],
+    [
+     "ب",
+     "ba",
+     ""
+    ],
+    [
+     "ت",
+     "ta",
+     ""
+    ],
+    [
+     "ث",
+     "tsa",
+     ""
+    ],
+    [
+     "ج",
+     "jim",
+     ""
+    ],
+    [
+     "ح",
+     "ha",
+     ""
+    ],
+    [
+     "خ",
+     "kha",
+     ""
+    ],
+    [
+     "د",
+     "dal",
+     ""
+    ],
+    [
+     "ذ",
+     "dzal",
+     ""
+    ],
+    [
+     "ر",
+     "ra",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "a2",
+   "judul": "Huruf Arab 2",
+   "kana": true,
+   "kata": [
+    [
+     "ز",
+     "zai",
+     ""
+    ],
+    [
+     "س",
+     "sin",
+     ""
+    ],
+    [
+     "ش",
+     "syin",
+     ""
+    ],
+    [
+     "ص",
+     "shad",
+     ""
+    ],
+    [
+     "ض",
+     "dhad",
+     ""
+    ],
+    [
+     "ط",
+     "tha",
+     ""
+    ],
+    [
+     "ظ",
+     "zha",
+     ""
+    ],
+    [
+     "ع",
+     "ain",
+     ""
+    ],
+    [
+     "غ",
+     "ghain",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "a3",
+   "judul": "Huruf Arab 3",
+   "kana": true,
+   "kata": [
+    [
+     "ف",
+     "fa",
+     ""
+    ],
+    [
+     "ق",
+     "qaf",
+     ""
+    ],
+    [
+     "ك",
+     "kaf",
+     ""
+    ],
+    [
+     "ل",
+     "lam",
+     ""
+    ],
+    [
+     "م",
+     "mim",
+     ""
+    ],
+    [
+     "ن",
+     "nun",
+     ""
+    ],
+    [
+     "ه",
+     "ha2",
+     ""
+    ],
+    [
+     "و",
+     "wau",
+     ""
+    ],
+    [
+     "ي",
+     "ya",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "salam",
+   "judul": "Salam dan perkenalan",
+   "kata": [
+    [
+     "مَرْحَبًا",
+     "halo",
+     "marhaban"
+    ],
+    [
+     "السَّلَامُ عَلَيْكُمْ",
+     "semoga damai atas kalian",
+     "assalamu alaikum"
+    ],
+    [
+     "صَبَاحُ الْخَيْرِ",
+     "selamat pagi",
+     "shabahul khair"
+    ],
+    [
+     "مَسَاءُ الْخَيْرِ",
+     "selamat sore",
+     "masaul khair"
+    ],
+    [
+     "شُكْرًا",
+     "terima kasih",
+     "syukran"
+    ],
+    [
+     "عَفْوًا",
+     "sama-sama, maaf",
+     "afwan"
+    ],
+    [
+     "نَعَمْ",
+     "ya",
+     "na'am"
+    ],
+    [
+     "لَا",
+     "tidak",
+     "la"
+    ],
+    [
+     "مَعَ السَّلَامَةِ",
+     "selamat tinggal",
+     "ma'as salamah"
+    ],
+    [
+     "مِنْ فَضْلِكَ",
+     "tolong",
+     "min fadhlik"
+    ]
+   ],
+   "kalimat": [
+    [
+     "اِسْمِي سَارِي مِنْ إِنْدُونِيسِيَا",
+     "Namaku Sari dari Indonesia."
+    ],
+    [
+     "كَيْفَ حَالُكَ الْيَوْمَ؟",
+     "Apa kabarmu hari ini?"
+    ],
+    [
+     "أَنَا بِخَيْرٍ شُكْرًا",
+     "Saya baik, terima kasih."
+    ]
+   ]
+  },
+  {
+   "id": "angka",
+   "judul": "Angka",
+   "kata": [
+    [
+     "وَاحِدٌ",
+     "satu",
+     "wahid"
+    ],
+    [
+     "اِثْنَانِ",
+     "dua",
+     "itsnan"
+    ],
+    [
+     "ثَلَاثَةٌ",
+     "tiga",
+     "tsalatsah"
+    ],
+    [
+     "أَرْبَعَةٌ",
+     "empat",
+     "arba'ah"
+    ],
+    [
+     "خَمْسَةٌ",
+     "lima",
+     "khamsah"
+    ],
+    [
+     "سِتَّةٌ",
+     "enam",
+     "sittah"
+    ],
+    [
+     "سَبْعَةٌ",
+     "tujuh",
+     "sab'ah"
+    ],
+    [
+     "ثَمَانِيَةٌ",
+     "delapan",
+     "tsamaniyah"
+    ],
+    [
+     "تِسْعَةٌ",
+     "sembilan",
+     "tis'ah"
+    ],
+    [
+     "عَشَرَةٌ",
+     "sepuluh",
+     "'asyarah"
+    ]
+   ],
+   "kalimat": [
+    [
+     "عِنْدِي ثَلَاثَةُ أَوْلَادٍ",
+     "Saya punya tiga anak."
+    ],
+    [
+     "كَمْ سِعْرُ هَذَا؟",
+     "Berapa harga ini?"
+    ],
+    [
+     "هَذَا خَمْسَةُ رِيَالَاتٍ",
+     "Ini lima riyal."
+    ]
+   ]
+  },
+  {
+   "id": "keluarga",
+   "judul": "Keluarga",
+   "kata": [
+    [
+     "أَبٌ",
+     "ayah",
+     "ab"
+    ],
+    [
+     "أُمٌّ",
+     "ibu",
+     "umm"
+    ],
+    [
+     "أَخٌ",
+     "saudara laki-laki",
+     "akh"
+    ],
+    [
+     "أُخْتٌ",
+     "saudara perempuan",
+     "ukht"
+    ],
+    [
+     "اِبْنٌ",
+     "anak laki-laki",
+     "ibn"
+    ],
+    [
+     "بِنْتٌ",
+     "anak perempuan",
+     "bint"
+    ],
+    [
+     "زَوْجٌ",
+     "suami",
+     "zauj"
+    ],
+    [
+     "زَوْجَةٌ",
+     "istri",
+     "zaujah"
+    ],
+    [
+     "جَدٌّ",
+     "kakek",
+     "jadd"
+    ],
+    [
+     "جَدَّةٌ",
+     "nenek",
+     "jaddah"
+    ]
+   ],
+   "kalimat": [
+    [
+     "هَذَا أَبِي وَهَذِهِ أُمِّي",
+     "Ini ayahku dan ini ibuku."
+    ],
+    [
+     "عِنْدِي أَخٌ وَأُخْتٌ",
+     "Saya punya kakak/adik laki-laki dan perempuan."
+    ],
+    [
+     "أَيْنَ بِنْتُكَ الْآنَ؟",
+     "Di mana putrimu sekarang?"
+    ]
+   ]
+  },
+  {
+   "id": "makanan",
+   "judul": "Makanan dan minuman",
+   "kata": [
+    [
+     "خُبْزٌ",
+     "roti",
+     "khubz"
+    ],
+    [
+     "أَرُزٌّ",
+     "nasi",
+     "aruzz"
+    ],
+    [
+     "مَاءٌ",
+     "air",
+     "ma'"
+    ],
+    [
+     "لَحْمٌ",
+     "daging",
+     "lahm"
+    ],
+    [
+     "دَجَاجٌ",
+     "ayam",
+     "dajaj"
+    ],
+    [
+     "سَمَكٌ",
+     "ikan",
+     "samak"
+    ],
+    [
+     "بَيْضٌ",
+     "telur",
+     "baidh"
+    ],
+    [
+     "حَلِيبٌ",
+     "susu",
+     "halib"
+    ],
+    [
+     "قَهْوَةٌ",
+     "kopi",
+     "qahwah"
+    ],
+    [
+     "تَمْرٌ",
+     "kurma",
+     "tamr"
+    ]
+   ],
+   "kalimat": [
+    [
+     "أُرِيدُ كُوبَ مَاءٍ",
+     "Saya mau segelas air."
+    ],
+    [
+     "أَنَا جَائِعٌ الْآنَ",
+     "Saya lapar sekarang."
+    ],
+    [
+     "الْأَكْلُ لَذِيذٌ جِدًّا",
+     "Makanannya sangat enak."
+    ]
+   ]
+  },
+  {
+   "id": "rumah",
+   "judul": "Rumah",
+   "kata": [
+    [
+     "بَيْتٌ",
+     "rumah",
+     "bait"
+    ],
+    [
+     "بَابٌ",
+     "pintu",
+     "bab"
+    ],
+    [
+     "نَافِذَةٌ",
+     "jendela",
+     "nafidzah"
+    ],
+    [
+     "غُرْفَةٌ",
+     "kamar",
+     "ghurfah"
+    ],
+    [
+     "سَرِيرٌ",
+     "tempat tidur",
+     "sarir"
+    ],
+    [
+     "مَطْبَخٌ",
+     "dapur",
+     "mathbakh"
+    ],
+    [
+     "حَمَّامٌ",
+     "kamar mandi",
+     "hammam"
+    ],
+    [
+     "طَاوِلَةٌ",
+     "meja",
+     "thawilah"
+    ],
+    [
+     "كُرْسِيٌّ",
+     "kursi",
+     "kursi"
+    ],
+    [
+     "مِفْتَاحٌ",
+     "kunci",
+     "miftah"
+    ]
+   ],
+   "kalimat": [
+    [
+     "الْبَابُ مَفْتُوحٌ الْآنَ",
+     "Pintunya terbuka sekarang."
+    ],
+    [
+     "أَيْنَ مِفْتَاحُ الْبَيْتِ؟",
+     "Di mana kunci rumah?"
+    ],
+    [
+     "الْغُرْفَةُ كَبِيرَةٌ جِدًّا",
+     "Kamarnya sangat besar."
+    ]
+   ]
+  },
+  {
+   "id": "tubuh",
+   "judul": "Tubuh dan kesehatan",
+   "kata": [
+    [
+     "رَأْسٌ",
+     "kepala",
+     "ra's"
+    ],
+    [
+     "عَيْنٌ",
+     "mata",
+     "'ain"
+    ],
+    [
+     "أُذُنٌ",
+     "telinga",
+     "udzun"
+    ],
+    [
+     "أَنْفٌ",
+     "hidung",
+     "anf"
+    ],
+    [
+     "فَمٌ",
+     "mulut",
+     "fam"
+    ],
+    [
+     "يَدٌ",
+     "tangan",
+     "yad"
+    ],
+    [
+     "رِجْلٌ",
+     "kaki",
+     "rijl"
+    ],
+    [
+     "بَطْنٌ",
+     "perut",
+     "bathn"
+    ],
+    [
+     "ظَهْرٌ",
+     "punggung",
+     "zhahr"
+    ],
+    [
+     "قَلْبٌ",
+     "jantung, hati",
+     "qalb"
+    ]
+   ],
+   "kalimat": [
+    [
+     "عِنْدِي أَلَمٌ فِي بَطْنِي",
+     "Perut saya sakit."
+    ],
+    [
+     "أَحْتَاجُ إِلَى طَبِيبٍ",
+     "Saya butuh dokter."
+    ],
+    [
+     "ظَهْرِي يُؤْلِمُنِي كَثِيرًا",
+     "Punggung saya sangat sakit."
+    ]
+   ]
+  },
+  {
+   "id": "kota",
+   "judul": "Kota dan tempat",
+   "kata": [
+    [
+     "مَدِينَةٌ",
+     "kota",
+     "madinah"
+    ],
+    [
+     "شَارِعٌ",
+     "jalan",
+     "syari'"
+    ],
+    [
+     "سُوقٌ",
+     "pasar",
+     "suq"
+    ],
+    [
+     "مَسْجِدٌ",
+     "masjid",
+     "masjid"
+    ],
+    [
+     "مُسْتَشْفَى",
+     "rumah sakit",
+     "mustasyfa"
+    ],
+    [
+     "مَطَارٌ",
+     "bandara",
+     "mathar"
+    ],
+    [
+     "بَنْكٌ",
+     "bank",
+     "bank"
+    ],
+    [
+     "سَيَّارَةٌ",
+     "mobil",
+     "sayyarah"
+    ],
+    [
+     "حَافِلَةٌ",
+     "bus",
+     "hafilah"
+    ],
+    [
+     "مَدْرَسَةٌ",
+     "sekolah",
+     "madrasah"
+    ]
+   ],
+   "kalimat": [
+    [
+     "أَيْنَ أَقْرَبُ مَسْجِدٍ؟",
+     "Di mana masjid terdekat?"
+    ],
+    [
+     "أَنَا ذَاهِبٌ إِلَى السُّوقِ",
+     "Saya pergi ke pasar."
+    ],
+    [
+     "الْمُسْتَشْفَى بَعِيدٌ مِنْ هُنَا",
+     "Rumah sakit jauh dari sini."
+    ]
+   ]
+  },
+  {
+   "id": "kerja",
+   "judul": "Kata kerja",
+   "kata": [
+    [
+     "عَمِلَ",
+     "dia bekerja",
+     "'amila"
+    ],
+    [
+     "ذَهَبَ",
+     "dia pergi",
+     "dzahaba"
+    ],
+    [
+     "جَاءَ",
+     "dia datang",
+     "ja'a"
+    ],
+    [
+     "أَكَلَ",
+     "dia makan",
+     "akala"
+    ],
+    [
+     "شَرِبَ",
+     "dia minum",
+     "syariba"
+    ],
+    [
+     "نَامَ",
+     "dia tidur",
+     "nama"
+    ],
+    [
+     "كَتَبَ",
+     "dia menulis",
+     "kataba"
+    ],
+    [
+     "قَرَأَ",
+     "dia membaca",
+     "qara'a"
+    ],
+    [
+     "فَتَحَ",
+     "dia membuka",
+     "fataha"
+    ],
+    [
+     "أَغْلَقَ",
+     "dia menutup",
+     "aghlaqa"
+    ]
+   ],
+   "kalimat": [
+    [
+     "ذَهَبَ أَحْمَدُ إِلَى الْعَمَلِ",
+     "Ahmad pergi ke tempat kerja."
+    ],
+    [
+     "أَنَا أَعْمَلُ كُلَّ يَوْمٍ",
+     "Saya bekerja setiap hari."
+    ],
+    [
+     "هِيَ تَشْرَبُ الْقَهْوَةَ",
+     "Dia (perempuan) minum kopi."
+    ]
+   ]
+  },
+  {
+   "id": "waktu",
+   "judul": "Waktu",
+   "kata": [
+    [
+     "يَوْمٌ",
+     "hari",
+     "yaum"
+    ],
+    [
+     "لَيْلَةٌ",
+     "malam",
+     "lailah"
+    ],
+    [
+     "صَبَاحٌ",
+     "pagi",
+     "shabah"
+    ],
+    [
+     "مَسَاءٌ",
+     "sore, petang",
+     "masa'"
+    ],
+    [
+     "سَاعَةٌ",
+     "jam",
+     "sa'ah"
+    ],
+    [
+     "أُسْبُوعٌ",
+     "minggu",
+     "usbu'"
+    ],
+    [
+     "شَهْرٌ",
+     "bulan",
+     "syahr"
+    ],
+    [
+     "سَنَةٌ",
+     "tahun",
+     "sanah"
+    ],
+    [
+     "الْيَوْمَ",
+     "hari ini",
+     "al-yaum"
+    ],
+    [
+     "غَدًا",
+     "besok",
+     "ghadan"
+    ]
+   ],
+   "kalimat": [
+    [
+     "أَنَا أَعْمَلُ مِنَ الصَّبَاحِ إِلَى الْمَسَاءِ",
+     "Saya bekerja dari pagi sampai sore."
+    ],
+    [
+     "كَمِ السَّاعَةُ الْآنَ؟",
+     "Jam berapa sekarang?"
+    ],
+    [
+     "أَنَا مَشْغُولٌ الْيَوْمَ",
+     "Saya sibuk hari ini."
+    ]
+   ]
+  },
+  {
+   "id": "rumahtangga",
+   "judul": "Pekerjaan rumah tangga",
+   "kata": [
+    [
+     "تَنْظِيفٌ",
+     "membersihkan",
+     "tanzhif"
+    ],
+    [
+     "طَبْخٌ",
+     "memasak",
+     "thabkh"
+    ],
+    [
+     "غَسْلٌ",
+     "mencuci",
+     "ghasl"
+    ],
+    [
+     "كَيٌّ",
+     "menyetrika",
+     "kayy"
+    ],
+    [
+     "طِفْلٌ",
+     "anak kecil",
+     "thifl"
+    ],
+    [
+     "مِكْنَسَةٌ",
+     "sapu",
+     "miknasah"
+    ],
+    [
+     "صَحْنٌ",
+     "piring",
+     "shahn"
+    ],
+    [
+     "مَلَابِسُ",
+     "pakaian",
+     "malabis"
+    ],
+    [
+     "غَسَّالَةٌ",
+     "mesin cuci",
+     "ghassalah"
+    ],
+    [
+     "مِلْعَقَةٌ",
+     "sendok",
+     "mil'aqah"
+    ]
+   ],
+   "kalimat": [
+    [
+     "أَنَا أُنَظِّفُ الْبَيْتَ",
+     "Saya membersihkan rumah."
+    ],
+    [
+     "هِيَ تَطْبُخُ الْأَرُزَّ",
+     "Dia (perempuan) memasak nasi."
+    ],
+    [
+     "أَغْسِلُ الْمَلَابِسَ الْآنَ",
+     "Saya mencuci pakaian sekarang."
+    ]
+   ]
+  },
+  {
+   "id": "tempatkerja",
+   "judul": "Tempat kerja",
+   "kata": [
+    [
+     "كَفِيلٌ",
+     "majikan, penjamin (kafil)",
+     "kafil"
+    ],
+    [
+     "رَاتِبٌ",
+     "gaji",
+     "ratib"
+    ],
+    [
+     "إِجَازَةٌ",
+     "libur, cuti",
+     "ijazah"
+    ],
+    [
+     "عَقْدٌ",
+     "kontrak",
+     "'aqd"
+    ],
+    [
+     "جَوَازُ السَّفَرِ",
+     "paspor",
+     "jawazus safar"
+    ],
+    [
+     "عَمَلٌ",
+     "pekerjaan",
+     "'amal"
+    ],
+    [
+     "عَامِلٌ",
+     "pekerja",
+     "'amil"
+    ],
+    [
+     "مُدِيرٌ",
+     "manajer",
+     "mudir"
+    ],
+    [
+     "إِقَامَةٌ",
+     "izin tinggal",
+     "iqamah"
+    ],
+    [
+     "تَأْشِيرَةٌ",
+     "visa",
+     "ta'syirah"
+    ]
+   ],
+   "kalimat": [
+    [
+     "مَتَى أَسْتَلِمُ الرَّاتِبَ؟",
+     "Kapan saya menerima gaji?"
+    ],
+    [
+     "أُرِيدُ إِجَازَةً يَوْمَ الْجُمُعَةِ",
+     "Saya ingin libur hari Jumat."
+    ],
+    [
+     "أَيْنَ جَوَازُ سَفَرِي؟",
+     "Di mana paspor saya?"
+    ]
+   ]
+  },
+  {
+   "id": "harian",
+   "judul": "Ungkapan sehari-hari",
+   "kata": [
+    [
+     "أَيْنَ",
+     "di mana",
+     "aina"
+    ],
+    [
+     "كَمْ",
+     "berapa",
+     "kam"
+    ],
+    [
+     "مَاذَا",
+     "apa",
+     "madza"
+    ],
+    [
+     "مَتَى",
+     "kapan",
+     "mata"
+    ],
+    [
+     "لِمَاذَا",
+     "mengapa",
+     "limadza"
+    ],
+    [
+     "هُنَا",
+     "di sini",
+     "huna"
+    ],
+    [
+     "هُنَاكَ",
+     "di sana",
+     "hunaka"
+    ],
+    [
+     "مُسَاعَدَةٌ",
+     "bantuan",
+     "musa'adah"
+    ],
+    [
+     "آسِفٌ",
+     "maaf (saya menyesal)",
+     "asif"
+    ],
+    [
+     "حَسَنًا",
+     "baik, oke",
+     "hasanan"
+    ]
+   ],
+   "kalimat": [
+    [
+     "لَا أَفْهَمُ الْعَرَبِيَّةَ جَيِّدًا",
+     "Saya kurang paham bahasa Arab."
+    ],
+    [
+     "تَكَلَّمْ بِبُطْءٍ مِنْ فَضْلِكَ",
+     "Tolong bicara pelan-pelan."
+    ],
+    [
+     "أَحْتَاجُ إِلَى مُسَاعَدَةٍ",
+     "Saya butuh bantuan."
+    ]
+   ]
+  }
+ ]
+}

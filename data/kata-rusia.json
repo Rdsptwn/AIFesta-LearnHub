@@ -1,0 +1,902 @@
+{
+ "lang": "ru-RU",
+ "tema": [
+  {
+   "id": "r1",
+   "judul": "Cyrillic: Huruf 1 (а-з)",
+   "kana": true,
+   "kata": [
+    [
+     "а",
+     "a",
+     ""
+    ],
+    [
+     "б",
+     "be",
+     ""
+    ],
+    [
+     "в",
+     "ve",
+     ""
+    ],
+    [
+     "г",
+     "ge",
+     ""
+    ],
+    [
+     "д",
+     "de",
+     ""
+    ],
+    [
+     "е",
+     "ye",
+     ""
+    ],
+    [
+     "ё",
+     "yo",
+     ""
+    ],
+    [
+     "ж",
+     "zhe",
+     ""
+    ],
+    [
+     "з",
+     "ze",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "r2",
+   "judul": "Cyrillic: Huruf 2 (и-п)",
+   "kana": true,
+   "kata": [
+    [
+     "и",
+     "i",
+     ""
+    ],
+    [
+     "й",
+     "i singkat",
+     ""
+    ],
+    [
+     "к",
+     "ka",
+     ""
+    ],
+    [
+     "л",
+     "el",
+     ""
+    ],
+    [
+     "м",
+     "em",
+     ""
+    ],
+    [
+     "н",
+     "en",
+     ""
+    ],
+    [
+     "о",
+     "o",
+     ""
+    ],
+    [
+     "п",
+     "pe",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "r3",
+   "judul": "Cyrillic: Huruf 3 (р-ч)",
+   "kana": true,
+   "kata": [
+    [
+     "р",
+     "er",
+     ""
+    ],
+    [
+     "с",
+     "es",
+     ""
+    ],
+    [
+     "т",
+     "te",
+     ""
+    ],
+    [
+     "у",
+     "u",
+     ""
+    ],
+    [
+     "ф",
+     "ef",
+     ""
+    ],
+    [
+     "х",
+     "kha",
+     ""
+    ],
+    [
+     "ц",
+     "tse",
+     ""
+    ],
+    [
+     "ч",
+     "che",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "r4",
+   "judul": "Cyrillic: Huruf 4 (ш-я)",
+   "kana": true,
+   "kata": [
+    [
+     "ш",
+     "sha",
+     ""
+    ],
+    [
+     "щ",
+     "shcha",
+     ""
+    ],
+    [
+     "ъ",
+     "tanda keras",
+     ""
+    ],
+    [
+     "ы",
+     "y",
+     ""
+    ],
+    [
+     "ь",
+     "tanda lunak",
+     ""
+    ],
+    [
+     "э",
+     "e",
+     ""
+    ],
+    [
+     "ю",
+     "yu",
+     ""
+    ],
+    [
+     "я",
+     "ya",
+     ""
+    ]
+   ],
+   "kalimat": []
+  },
+  {
+   "id": "salam",
+   "judul": "Salam dan perkenalan",
+   "kata": [
+    [
+     "привет",
+     "halo",
+     "privet"
+    ],
+    [
+     "здравствуйте",
+     "halo (sopan)",
+     "zdravstvuyte"
+    ],
+    [
+     "пока",
+     "dah, sampai nanti",
+     "poka"
+    ],
+    [
+     "спасибо",
+     "terima kasih",
+     "spasibo"
+    ],
+    [
+     "пожалуйста",
+     "silakan, tolong",
+     "pozhaluysta"
+    ],
+    [
+     "извините",
+     "maaf",
+     "izvinite"
+    ],
+    [
+     "да",
+     "ya",
+     "da"
+    ],
+    [
+     "нет",
+     "tidak",
+     "nyet"
+    ],
+    [
+     "до свидания",
+     "sampai jumpa",
+     "do svidaniya"
+    ],
+    [
+     "доброе утро",
+     "selamat pagi",
+     "dobroye utro"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Меня зовут Сари.",
+     "Nama saya Sari."
+    ],
+    [
+     "Как у вас дела?",
+     "Apa kabar Anda?"
+    ],
+    [
+     "Я не понимаю.",
+     "Saya tidak mengerti."
+    ]
+   ]
+  },
+  {
+   "id": "angka",
+   "judul": "Angka",
+   "kata": [
+    [
+     "один",
+     "satu",
+     "adin"
+    ],
+    [
+     "два",
+     "dua",
+     "dva"
+    ],
+    [
+     "три",
+     "tiga",
+     "tri"
+    ],
+    [
+     "четыре",
+     "empat",
+     "chetyre"
+    ],
+    [
+     "пять",
+     "lima",
+     "pyat"
+    ],
+    [
+     "шесть",
+     "enam",
+     "shest"
+    ],
+    [
+     "семь",
+     "tujuh",
+     "syem"
+    ],
+    [
+     "восемь",
+     "delapan",
+     "vosyem"
+    ],
+    [
+     "девять",
+     "sembilan",
+     "devyat"
+    ],
+    [
+     "десять",
+     "sepuluh",
+     "desyat"
+    ]
+   ],
+   "kalimat": [
+    [
+     "У меня два брата.",
+     "Saya punya dua saudara laki-laki."
+    ],
+    [
+     "Сколько это стоит?",
+     "Berapa harganya?"
+    ],
+    [
+     "Это стоит десять рублей.",
+     "Ini harganya sepuluh rubel."
+    ]
+   ]
+  },
+  {
+   "id": "keluarga",
+   "judul": "Keluarga",
+   "kata": [
+    [
+     "мама",
+     "ibu",
+     "mama"
+    ],
+    [
+     "папа",
+     "ayah",
+     "papa"
+    ],
+    [
+     "брат",
+     "saudara laki-laki",
+     "brat"
+    ],
+    [
+     "сестра",
+     "saudara perempuan",
+     "sestra"
+    ],
+    [
+     "сын",
+     "anak laki-laki",
+     "syn"
+    ],
+    [
+     "дочь",
+     "anak perempuan",
+     "doch"
+    ],
+    [
+     "бабушка",
+     "nenek",
+     "babushka"
+    ],
+    [
+     "дедушка",
+     "kakek",
+     "dedushka"
+    ],
+    [
+     "муж",
+     "suami",
+     "muzh"
+    ],
+    [
+     "жена",
+     "istri",
+     "zhena"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Это моя мама.",
+     "Ini ibu saya."
+    ],
+    [
+     "У меня есть брат.",
+     "Saya punya saudara laki-laki."
+    ],
+    [
+     "Где твой папа?",
+     "Di mana ayahmu?"
+    ]
+   ]
+  },
+  {
+   "id": "makanan",
+   "judul": "Makanan dan minuman",
+   "kata": [
+    [
+     "хлеб",
+     "roti",
+     "khleb"
+    ],
+    [
+     "вода",
+     "air",
+     "voda"
+    ],
+    [
+     "молоко",
+     "susu",
+     "moloko"
+    ],
+    [
+     "мясо",
+     "daging",
+     "myaso"
+    ],
+    [
+     "рыба",
+     "ikan",
+     "ryba"
+    ],
+    [
+     "рис",
+     "nasi, beras",
+     "ris"
+    ],
+    [
+     "яблоко",
+     "apel",
+     "yabloko"
+    ],
+    [
+     "чай",
+     "teh",
+     "chay"
+    ],
+    [
+     "суп",
+     "sup",
+     "sup"
+    ],
+    [
+     "яйцо",
+     "telur",
+     "yaytso"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Я хочу воды.",
+     "Saya mau air."
+    ],
+    [
+     "Я люблю чай.",
+     "Saya suka teh."
+    ],
+    [
+     "Дайте хлеб, пожалуйста.",
+     "Tolong beri saya roti."
+    ]
+   ]
+  },
+  {
+   "id": "rumah",
+   "judul": "Rumah",
+   "kata": [
+    [
+     "дом",
+     "rumah",
+     "dom"
+    ],
+    [
+     "комната",
+     "kamar, ruangan",
+     "komnata"
+    ],
+    [
+     "дверь",
+     "pintu",
+     "dver"
+    ],
+    [
+     "окно",
+     "jendela",
+     "okno"
+    ],
+    [
+     "стол",
+     "meja",
+     "stol"
+    ],
+    [
+     "стул",
+     "kursi",
+     "stul"
+    ],
+    [
+     "кровать",
+     "tempat tidur",
+     "krovat"
+    ],
+    [
+     "кухня",
+     "dapur",
+     "kukhnya"
+    ],
+    [
+     "ванная",
+     "kamar mandi",
+     "vannaya"
+    ],
+    [
+     "ключ",
+     "kunci",
+     "klyuch"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Это мой дом.",
+     "Ini rumah saya."
+    ],
+    [
+     "Где ванная?",
+     "Di mana kamar mandi?"
+    ],
+    [
+     "Ключ на столе.",
+     "Kuncinya ada di meja."
+    ]
+   ]
+  },
+  {
+   "id": "tubuh",
+   "judul": "Tubuh dan kesehatan",
+   "kata": [
+    [
+     "голова",
+     "kepala",
+     "golova"
+    ],
+    [
+     "рука",
+     "tangan",
+     "ruka"
+    ],
+    [
+     "нога",
+     "kaki",
+     "noga"
+    ],
+    [
+     "глаз",
+     "mata",
+     "glaz"
+    ],
+    [
+     "ухо",
+     "telinga",
+     "ukho"
+    ],
+    [
+     "нос",
+     "hidung",
+     "nos"
+    ],
+    [
+     "рот",
+     "mulut",
+     "rot"
+    ],
+    [
+     "зуб",
+     "gigi",
+     "zub"
+    ],
+    [
+     "спина",
+     "punggung",
+     "spina"
+    ],
+    [
+     "живот",
+     "perut",
+     "zhivot"
+    ]
+   ],
+   "kalimat": [
+    [
+     "У меня болит голова.",
+     "Kepala saya sakit."
+    ],
+    [
+     "У меня болит живот.",
+     "Perut saya sakit."
+    ],
+    [
+     "Это моя рука.",
+     "Ini tangan saya."
+    ]
+   ]
+  },
+  {
+   "id": "kota",
+   "judul": "Kota dan tempat",
+   "kata": [
+    [
+     "город",
+     "kota",
+     "gorod"
+    ],
+    [
+     "улица",
+     "jalan",
+     "ulitsa"
+    ],
+    [
+     "магазин",
+     "toko",
+     "magazin"
+    ],
+    [
+     "больница",
+     "rumah sakit",
+     "bolnitsa"
+    ],
+    [
+     "школа",
+     "sekolah",
+     "shkola"
+    ],
+    [
+     "банк",
+     "bank",
+     "bank"
+    ],
+    [
+     "рынок",
+     "pasar",
+     "rynok"
+    ],
+    [
+     "вокзал",
+     "stasiun",
+     "vokzal"
+    ],
+    [
+     "метро",
+     "metro",
+     "metro"
+    ],
+    [
+     "автобус",
+     "bus",
+     "avtobus"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Где находится вокзал?",
+     "Di mana stasiunnya?"
+    ],
+    [
+     "Я иду в магазин.",
+     "Saya pergi ke toko."
+    ],
+    [
+     "Где здесь больница?",
+     "Di mana rumah sakit di sini?"
+    ]
+   ]
+  },
+  {
+   "id": "kerja",
+   "judul": "Kata kerja dan pekerjaan",
+   "kata": [
+    [
+     "работать",
+     "bekerja",
+     "rabotat"
+    ],
+    [
+     "учиться",
+     "belajar",
+     "uchitsya"
+    ],
+    [
+     "жить",
+     "tinggal, hidup",
+     "zhit"
+    ],
+    [
+     "говорить",
+     "berbicara",
+     "govorit"
+    ],
+    [
+     "понимать",
+     "mengerti",
+     "ponimat"
+    ],
+    [
+     "читать",
+     "membaca",
+     "chitat"
+    ],
+    [
+     "писать",
+     "menulis",
+     "pisat"
+    ],
+    [
+     "идти",
+     "pergi, berjalan",
+     "idti"
+    ],
+    [
+     "покупать",
+     "membeli",
+     "pokupat"
+    ],
+    [
+     "помогать",
+     "membantu",
+     "pomogat"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Я работаю в банке.",
+     "Saya bekerja di bank."
+    ],
+    [
+     "Я хочу учиться.",
+     "Saya ingin belajar."
+    ],
+    [
+     "Вы можете помочь?",
+     "Bisakah Anda membantu?"
+    ]
+   ]
+  },
+  {
+   "id": "waktu",
+   "judul": "Waktu",
+   "kata": [
+    [
+     "сегодня",
+     "hari ini",
+     "sevodnya"
+    ],
+    [
+     "завтра",
+     "besok",
+     "zavtra"
+    ],
+    [
+     "вчера",
+     "kemarin",
+     "vchera"
+    ],
+    [
+     "утро",
+     "pagi",
+     "utro"
+    ],
+    [
+     "день",
+     "hari, siang",
+     "den"
+    ],
+    [
+     "вечер",
+     "sore, malam",
+     "vecher"
+    ],
+    [
+     "ночь",
+     "malam (larut)",
+     "noch"
+    ],
+    [
+     "час",
+     "jam",
+     "chas"
+    ],
+    [
+     "неделя",
+     "minggu",
+     "nedelya"
+    ],
+    [
+     "год",
+     "tahun",
+     "god"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Сегодня я работаю.",
+     "Hari ini saya bekerja."
+    ],
+    [
+     "Увидимся завтра вечером.",
+     "Sampai jumpa besok malam."
+    ],
+    [
+     "Сколько сейчас времени?",
+     "Jam berapa sekarang?"
+    ]
+   ]
+  },
+  {
+   "id": "harian",
+   "judul": "Kata sehari-hari",
+   "kata": [
+    [
+     "я",
+     "saya",
+     "ya"
+    ],
+    [
+     "ты",
+     "kamu",
+     "ty"
+    ],
+    [
+     "хорошо",
+     "baik, bagus",
+     "khorosho"
+    ],
+    [
+     "плохо",
+     "buruk",
+     "plokho"
+    ],
+    [
+     "где",
+     "di mana",
+     "gde"
+    ],
+    [
+     "что",
+     "apa",
+     "chto"
+    ],
+    [
+     "кто",
+     "siapa",
+     "kto"
+    ],
+    [
+     "можно",
+     "boleh",
+     "mozhno"
+    ],
+    [
+     "деньги",
+     "uang",
+     "dengi"
+    ],
+    [
+     "очень",
+     "sangat",
+     "ochen"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Где здесь туалет?",
+     "Di mana toilet di sini?"
+    ],
+    [
+     "Я не знаю.",
+     "Saya tidak tahu."
+    ],
+    [
+     "Можно мне воды?",
+     "Boleh minta air?"
+    ]
+   ]
+  }
+ ]
+}

@@ -40,7 +40,7 @@ export const SUARA = {
 };
 // Audio rekaman (folder suara/, dibuat dengan tools/suara). Kalau berkasnya ada dipakai, kalau tidak jatuh ke suara perangkat.
 export const kunciAudio = (lang, t) => {
-  const l = lang.slice(0, 2).toLowerCase(), n = l === 'ja' ? String(t).replace(/\s+/g, '') : String(t).trim();
+  const l = lang.slice(0, 2).toLowerCase(), n = (l === 'ja' || l === 'zh') ? String(t).replace(/\s+/g, '') : String(t).trim();
   let h = 0x811c9dc5; for (const b of new TextEncoder().encode(`${l}|${n}`)) h = Math.imul(h ^ b, 0x01000193) >>> 0;
   return h.toString(16).padStart(8, '0');
 };
@@ -74,7 +74,7 @@ export function ucapEn(text, selesai, lang = 'en-US') {
 }
 
 // pemilih suara; dipasang di halaman jalur
-const CONTOH = { 'ja-JP': 'こんにちは', 'en-US': 'How are you today?', 'ko-KR': '안녕하세요', 'de-DE': 'Guten Tag', 'nl-NL': 'Goedemiddag' };
+const CONTOH = { 'ja-JP': 'こんにちは', 'en-US': 'How are you today?', 'ko-KR': '안녕하세요', 'de-DE': 'Guten Tag', 'nl-NL': 'Goedemiddag', 'ms-MY': 'Selamat pagi', 'zh-TW': '你好', 'ar-SA': 'مرحبا', 'ru-RU': 'Здравствуйте' };
 export function pilihSuaraHtml(lang = 'en-US') {
   if (!bisaSuara()) return '';
   const cur = suaraDipilih();
@@ -115,12 +115,12 @@ const SR = () => globalThis.SpeechRecognition || globalThis.webkitSpeechRecognit
 export const bisaKenali = () => !!SR();
 const lev = (a, b) => { const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]); for (let j = 1; j <= b.length; j++) d[0][j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; };
 export function skorUcapan(target, dengar, lang) {
-  const ja = lang.toLowerCase().startsWith('ja'), bersih = t => ja ? t.replace(/[\s、。！？!?,.]/g, '') : t.toLowerCase().replace(/[^\p{L}\p{N} ]/gu, '').replace(/\s+/g, ' ').trim();
+  const ja = /^(ja|zh)/.test(lang.toLowerCase()), bersih = t => ja ? t.replace(/[\s、。！？!?,.]/g, '') : t.toLowerCase().replace(/[^\p{L}\p{N} ]/gu, '').replace(/\s+/g, ' ').trim();
   const A = bersih(target), B = bersih(dengar), kata = !ja && A.includes(' ');
   const x = kata ? A.split(' ') : [...A], y = kata ? B.split(' ') : [...B];
   return x.length ? Math.max(0, 1 - lev(x, y) / Math.max(x.length, y.length)) : 0;
 }
-export const LULUS = lang => lang.toLowerCase().startsWith('ja') ? 0.6 : 0.75;
+export const LULUS = lang => /^(ja|zh)/.test(lang.toLowerCase()) ? 0.6 : 0.75;
 let pengenal;
 export function kenali(lang, target) {
   return new Promise(res => {

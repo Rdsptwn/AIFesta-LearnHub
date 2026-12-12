@@ -1,5 +1,5 @@
 // Penilaian jawaban. Dipakai app.js dan tools/check.mjs.
-const clean = s => String(s).trim().toLowerCase().replace(/\s+/g, '').replace(/:/g, '.');
+const clean = s => String(s).trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f]/g, '').replace(/\s+/g, '').replace(/:/g, '.');
 
 export function isAnswered(q, v) {
   if (Array.isArray(q.a)) return Array.isArray(v) && v.length === q.a.length;

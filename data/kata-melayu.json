@@ -1,0 +1,845 @@
+{
+ "lang": "ms-MY",
+ "tema": [
+  {
+   "id": "salam",
+   "judul": "Salam dan perkenalan",
+   "kata": [
+    [
+     "selamat pagi",
+     "selamat pagi"
+    ],
+    [
+     "selamat tengah hari",
+     "selamat siang"
+    ],
+    [
+     "selamat petang",
+     "selamat sore"
+    ],
+    [
+     "selamat malam",
+     "selamat malam"
+    ],
+    [
+     "terima kasih",
+     "terima kasih"
+    ],
+    [
+     "sila",
+     "silakan"
+    ],
+    [
+     "maaf",
+     "maaf"
+    ],
+    [
+     "jumpa lagi",
+     "sampai jumpa"
+    ],
+    [
+     "apa khabar",
+     "apa kabar"
+    ],
+    [
+     "tidak",
+     "tidak"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Nama saya Sari.",
+     "Nama saya Sari."
+    ],
+    [
+     "Apa khabar?",
+     "Apa kabar?"
+    ],
+    [
+     "Khabar baik.",
+     "Kabar baik."
+    ]
+   ]
+  },
+  {
+   "id": "angka",
+   "judul": "Angka",
+   "kata": [
+    [
+     "satu",
+     "satu"
+    ],
+    [
+     "dua",
+     "dua"
+    ],
+    [
+     "tiga",
+     "tiga"
+    ],
+    [
+     "empat",
+     "empat"
+    ],
+    [
+     "lima",
+     "lima"
+    ],
+    [
+     "enam",
+     "enam"
+    ],
+    [
+     "tujuh",
+     "tujuh"
+    ],
+    [
+     "lapan",
+     "delapan"
+    ],
+    [
+     "sembilan",
+     "sembilan"
+    ],
+    [
+     "sepuluh",
+     "sepuluh"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Saya ada dua abang.",
+     "Saya punya dua kakak laki-laki."
+    ],
+    [
+     "Ini lima ringgit.",
+     "Ini lima ringgit."
+    ],
+    [
+     "Sekarang pukul lapan.",
+     "Sekarang pukul delapan."
+    ]
+   ]
+  },
+  {
+   "id": "keluarga",
+   "judul": "Keluarga",
+   "kata": [
+    [
+     "emak",
+     "ibu"
+    ],
+    [
+     "bapa",
+     "ayah"
+    ],
+    [
+     "abang",
+     "kakak laki-laki"
+    ],
+    [
+     "datuk",
+     "kakek"
+    ],
+    [
+     "isteri",
+     "istri"
+    ],
+    [
+     "bapa saudara",
+     "paman"
+    ],
+    [
+     "emak saudara",
+     "bibi"
+    ],
+    [
+     "adik-beradik",
+     "saudara kandung"
+    ],
+    [
+     "anak lelaki",
+     "anak laki-laki"
+    ],
+    [
+     "anak perempuan",
+     "anak perempuan"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Ini keluarga saya.",
+     "Ini keluarga saya."
+    ],
+    [
+     "Bapa saya kerja di kilang.",
+     "Ayah saya bekerja di pabrik."
+    ],
+    [
+     "Abang saya ada di rumah.",
+     "Kakak laki-laki saya ada di rumah."
+    ]
+   ]
+  },
+  {
+   "id": "makanan",
+   "judul": "Makanan dan minuman",
+   "kata": [
+    [
+     "nasi lemak",
+     "nasi lemak"
+    ],
+    [
+     "roti canai",
+     "roti canai"
+    ],
+    [
+     "teh tarik",
+     "teh tarik"
+    ],
+    [
+     "ikan bilis",
+     "ikan teri"
+    ],
+    [
+     "mi goreng",
+     "mi goreng"
+    ],
+    [
+     "epal",
+     "apel"
+    ],
+    [
+     "limau",
+     "jeruk"
+    ],
+    [
+     "timun",
+     "mentimun"
+    ],
+    [
+     "daging lembu",
+     "daging sapi"
+    ],
+    [
+     "air kosong",
+     "air putih"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Saya mahu makan nasi lemak.",
+     "Saya mau makan nasi lemak."
+    ],
+    [
+     "Saya rasa lapar.",
+     "Saya merasa lapar."
+    ],
+    [
+     "Saya mahu minum teh tarik.",
+     "Saya mau minum teh tarik."
+    ]
+   ]
+  },
+  {
+   "id": "rumah",
+   "judul": "Rumah dan perabot",
+   "kata": [
+    [
+     "bilik",
+     "kamar"
+    ],
+    [
+     "bilik air",
+     "kamar mandi"
+    ],
+    [
+     "katil",
+     "tempat tidur"
+    ],
+    [
+     "tilam",
+     "kasur"
+    ],
+    [
+     "almari",
+     "lemari"
+    ],
+    [
+     "peti sejuk",
+     "kulkas"
+    ],
+    [
+     "periuk",
+     "panci"
+    ],
+    [
+     "pinggan",
+     "piring"
+    ],
+    [
+     "sudu",
+     "sendok"
+    ],
+    [
+     "pili",
+     "keran"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Bilik saya kecil.",
+     "Kamar saya kecil."
+    ],
+    [
+     "Tolong tutup pili.",
+     "Tolong tutup keran."
+    ],
+    [
+     "Pinggan ada di dapur.",
+     "Piring ada di dapur."
+    ]
+   ]
+  },
+  {
+   "id": "tubuh",
+   "judul": "Tubuh dan kesihatan",
+   "kata": [
+    [
+     "kepala",
+     "kepala"
+    ],
+    [
+     "belakang",
+     "punggung"
+    ],
+    [
+     "peha",
+     "paha"
+    ],
+    [
+     "tekak",
+     "tenggorokan"
+    ],
+    [
+     "tapak tangan",
+     "telapak tangan"
+    ],
+    [
+     "tapak kaki",
+     "telapak kaki"
+    ],
+    [
+     "ubat",
+     "obat"
+    ],
+    [
+     "doktor",
+     "dokter"
+    ],
+    [
+     "sakit kepala",
+     "sakit kepala"
+    ],
+    [
+     "sakit perut",
+     "sakit perut"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Kepala saya sakit.",
+     "Kepala saya sakit."
+    ],
+    [
+     "Saya perlu jumpa doktor.",
+     "Saya perlu bertemu dokter."
+    ],
+    [
+     "Perut saya sakit.",
+     "Perut saya sakit."
+    ]
+   ]
+  },
+  {
+   "id": "kota",
+   "judul": "Kota dan transportasi",
+   "kata": [
+    [
+     "bandar",
+     "kota"
+    ],
+    [
+     "kenderaan",
+     "kendaraan"
+    ],
+    [
+     "bas",
+     "bus"
+    ],
+    [
+     "teksi",
+     "taksi"
+    ],
+    [
+     "motosikal",
+     "sepeda motor"
+    ],
+    [
+     "kereta api",
+     "kereta api"
+    ],
+    [
+     "lapangan terbang",
+     "bandara"
+    ],
+    [
+     "stesen bas",
+     "terminal bus"
+    ],
+    [
+     "lampu isyarat",
+     "lampu lalu lintas"
+    ],
+    [
+     "pasar raya",
+     "supermarket"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Saya naik bas ke kilang.",
+     "Saya naik bus ke pabrik."
+    ],
+    [
+     "Di mana stesen bas?",
+     "Di mana terminal bus?"
+    ],
+    [
+     "Teksi itu mahal.",
+     "Taksi itu mahal."
+    ]
+   ]
+  },
+  {
+   "id": "pakaian",
+   "judul": "Pakaian dan warna",
+   "kata": [
+    [
+     "baju",
+     "baju"
+    ],
+    [
+     "seluar",
+     "celana"
+    ],
+    [
+     "kasut",
+     "sepatu"
+    ],
+    [
+     "stokin",
+     "kaus kaki"
+    ],
+    [
+     "topi keledar",
+     "helm"
+    ],
+    [
+     "baju sejuk",
+     "jaket"
+    ],
+    [
+     "kelabu",
+     "abu-abu"
+    ],
+    [
+     "merah jambu",
+     "merah muda"
+    ],
+    [
+     "oren",
+     "oranye"
+    ],
+    [
+     "hitam",
+     "hitam"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Saya pakai kasut baru.",
+     "Saya memakai sepatu baru."
+    ],
+    [
+     "Seluar ini terlalu besar.",
+     "Celana ini terlalu besar."
+    ],
+    [
+     "Baju saya warna kelabu.",
+     "Baju saya berwarna abu-abu."
+    ]
+   ]
+  },
+  {
+   "id": "kerja",
+   "judul": "Kata kerja",
+   "kata": [
+    [
+     "kerja",
+     "bekerja"
+    ],
+    [
+     "buat",
+     "membuat"
+    ],
+    [
+     "guna",
+     "menggunakan"
+    ],
+    [
+     "letak",
+     "meletakkan"
+    ],
+    [
+     "basuh",
+     "mencuci"
+    ],
+    [
+     "pandu",
+     "mengemudi"
+    ],
+    [
+     "jahit",
+     "menjahit"
+    ],
+    [
+     "hantar",
+     "mengirim, mengantar"
+    ],
+    [
+     "tolak",
+     "mendorong"
+    ],
+    [
+     "siap",
+     "selesai"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Saya basuh pinggan.",
+     "Saya mencuci piring."
+    ],
+    [
+     "Tolong hantar barang ini.",
+     "Tolong kirim barang ini."
+    ],
+    [
+     "Dia pandu lori.",
+     "Dia mengemudikan truk."
+    ]
+   ]
+  },
+  {
+   "id": "waktu",
+   "judul": "Waktu",
+   "kata": [
+    [
+     "esok",
+     "besok"
+    ],
+    [
+     "semalam",
+     "kemarin"
+    ],
+    [
+     "petang",
+     "sore"
+    ],
+    [
+     "tengah hari",
+     "siang"
+    ],
+    [
+     "minggu depan",
+     "minggu depan"
+    ],
+    [
+     "bulan lepas",
+     "bulan lalu"
+    ],
+    [
+     "tahun depan",
+     "tahun depan"
+    ],
+    [
+     "sekejap",
+     "sebentar"
+    ],
+    [
+     "setiap hari",
+     "setiap hari"
+    ],
+    [
+     "hujung minggu",
+     "akhir pekan"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Esok saya cuti.",
+     "Besok saya libur."
+    ],
+    [
+     "Saya datang semalam.",
+     "Saya datang kemarin."
+    ],
+    [
+     "Sila tunggu sekejap.",
+     "Silakan tunggu sebentar."
+    ]
+   ]
+  },
+  {
+   "id": "tempatkerja",
+   "judul": "Di tempat kerja",
+   "kata": [
+    [
+     "majikan",
+     "majikan"
+    ],
+    [
+     "gaji",
+     "gaji"
+    ],
+    [
+     "cuti",
+     "cuti, libur"
+    ],
+    [
+     "kerja lebih masa",
+     "lembur"
+    ],
+    [
+     "kontrak",
+     "kontrak"
+    ],
+    [
+     "permit kerja",
+     "izin kerja"
+    ],
+    [
+     "penyelia",
+     "penyelia, supervisor"
+    ],
+    [
+     "kilang",
+     "pabrik"
+    ],
+    [
+     "syif",
+     "shift"
+    ],
+    [
+     "slip gaji",
+     "slip gaji"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Bila hari gaji?",
+     "Kapan hari gajian?"
+    ],
+    [
+     "Saya mahu mohon cuti.",
+     "Saya mau mengajukan cuti."
+    ],
+    [
+     "Ada kerja lebih masa hari ini?",
+     "Ada lembur hari ini?"
+    ]
+   ]
+  },
+  {
+   "id": "harian",
+   "judul": "Ungkapan sehari-hari",
+   "kata": [
+    [
+     "tolong",
+     "tolong"
+    ],
+    [
+     "boleh",
+     "boleh, bisa"
+    ],
+    [
+     "tak apa",
+     "tidak apa-apa"
+    ],
+    [
+     "tak faham",
+     "tidak mengerti"
+    ],
+    [
+     "tak tahu",
+     "tidak tahu"
+    ],
+    [
+     "berapa",
+     "berapa"
+    ],
+    [
+     "di mana",
+     "di mana"
+    ],
+    [
+     "mahal",
+     "mahal"
+    ],
+    [
+     "murah",
+     "murah"
+    ],
+    [
+     "jom",
+     "ayo"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Saya tak faham.",
+     "Saya tidak mengerti."
+    ],
+    [
+     "Berapa harga ini?",
+     "Berapa harga ini?"
+    ],
+    [
+     "Boleh cakap perlahan sikit?",
+     "Bisa bicara pelan sedikit?"
+    ]
+   ]
+  },
+  {
+   "id": "beda1",
+   "judul": "Beda dari bahasa Indonesia (1)",
+   "kata": [
+    [
+     "kereta",
+     "mobil"
+    ],
+    [
+     "percuma",
+     "gratis"
+    ],
+    [
+     "tandas",
+     "toilet"
+    ],
+    [
+     "budak",
+     "anak, anak kecil"
+    ],
+    [
+     "seronok",
+     "senang, asyik"
+    ],
+    [
+     "senang",
+     "mudah"
+    ],
+    [
+     "pejabat",
+     "kantor"
+    ],
+    [
+     "semak",
+     "periksa"
+    ],
+    [
+     "ramai",
+     "banyak (orang)"
+    ],
+    [
+     "pelik",
+     "aneh"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Kereta saya di sini.",
+     "Mobil saya di sini."
+    ],
+    [
+     "Tandas ada di mana?",
+     "Toilet ada di mana?"
+    ],
+    [
+     "Barang ini percuma.",
+     "Barang ini gratis."
+    ]
+   ]
+  },
+  {
+   "id": "beda2",
+   "judul": "Beda dari bahasa Indonesia (2)",
+   "kata": [
+    [
+     "basikal",
+     "sepeda"
+    ],
+    [
+     "telefon bimbit",
+     "ponsel"
+    ],
+    [
+     "lawa",
+     "cantik"
+    ],
+    [
+     "kerusi",
+     "kursi"
+    ],
+    [
+     "lori",
+     "truk"
+    ],
+    [
+     "lebuh raya",
+     "jalan tol"
+    ],
+    [
+     "kena",
+     "harus, terkena"
+    ],
+    [
+     "sihat",
+     "sehat"
+    ],
+    [
+     "wang",
+     "uang"
+    ],
+    [
+     "jimat",
+     "hemat"
+    ]
+   ],
+   "kalimat": [
+    [
+     "Saya naik basikal.",
+     "Saya naik sepeda."
+    ],
+    [
+     "Wang saya tidak cukup.",
+     "Uang saya tidak cukup."
+    ],
+    [
+     "Anda kena datang esok.",
+     "Kamu harus datang besok."
+    ]
+   ]
+  }
+ ]
+}
