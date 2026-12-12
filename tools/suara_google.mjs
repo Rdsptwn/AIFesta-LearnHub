@@ -40,7 +40,7 @@ function kumpulkan() {
 
 const items = kumpulkan();
 const idx = baca(`${OUT}/index.json`, {}), suara = baca(`${OUT}/suara.json`, {});
-const ada = (l, v, k) => fs.existsSync(`${OUT}/${l}/${v}/${k}.mp3`);
+const ada = (l, v, k) => { try { return fs.statSync(`${OUT}/${l}/${v}/${k}.mp3`).size > 200; } catch { return false; } }; // berkas kosong dianggap belum ada
 const kurang = [];
 for (const it of items) for (const v of ['w', 'p']) { const k = kunci(it.l, it.t); if (!ada(it.l, v, k)) kurang.push({ ...it, v, k }); }
 const huruf = kurang.reduce((a, x) => a + x.t.length, 0);
@@ -82,7 +82,9 @@ await Promise.all(Array.from({ length: 4 }, async () => {
       const f = `${OUT}/${x.l}/${x.v}/${x.k}.mp3`; fs.mkdirSync(path.dirname(f), { recursive: true });
       if (ENGINE === 'edge') {
         const nama = EDGE[x.l][x.v === 'w' ? 0 : 1]; suara[x.l] = { kode: 'edge', w: EDGE[x.l][0], p: EDGE[x.l][1] };
-        await promisify(execFile)('edge-tts', ['--voice', nama, '--rate=-10%', `--text=${x.t}`, '--write-media', f]);
+        for (let i = 0; ; i++) { // edge-tts kadang gagal sesaat; coba lagi dengan jeda
+          try { await promisify(execFile)('edge-tts', ['--voice', nama, '--rate=-10%', `--text=${x.t}`, '--write-media', f]); break; } catch (e) { if (i >= 3) { fs.rmSync(f, { force: true }); throw e; } await new Promise(r => setTimeout(r, 2000 * (i + 1))); }
+        }
         if (!fs.existsSync(f) || !fs.statSync(f).size) throw new Error('berkas kosong');
       } else { const s = await pilihSuara(x.l); fs.writeFileSync(f, Buffer.from(await sintesis(s, x.v, x.t), 'base64')); }
       ((idx[x.l] ??= {})[x.v] ??= []).push(x.k); jadi++;
