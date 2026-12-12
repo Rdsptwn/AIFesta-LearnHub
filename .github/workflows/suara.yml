@@ -1,0 +1,27 @@
+name: Buat suara otomatis
+on:
+  push:
+    branches: [main]
+    paths: ['data/kata-*.json', 'data/*.json', 'tools/suara_google.mjs']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: suara
+jobs:
+  suara:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      # hanya teks yang belum punya berkas yang dikirim ke Google; tanpa GOOGLE_TTS_KEY langkah ini dilewati
+      - run: node tools/suara_google.mjs
+        env:
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+      - name: Commit kalau ada suara baru
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add suara/g
+          git diff --cached --quiet || (git commit -m "Tambah suara otomatis" && git pull --rebase -q && git push)
