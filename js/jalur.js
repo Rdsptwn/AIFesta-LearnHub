@@ -5,6 +5,7 @@ import { isCorrect } from './score.js';
 import { sayHtml, stopSuara, ucapEn, bisaSuara, pilihSuaraHtml, pasangSuara, bisaKenali, kenali, LULUS, pesanGalat } from './toefl.js';
 import { mascot } from './mascot.js';
 import { confetti } from './anak.js';
+const SAY = new Map();
 
 export const JALUR = {
   inggris: {
@@ -157,12 +158,13 @@ function bunyi(ok) {
 
 // Latihan satu tema kata: cocokkan, dengar lalu pilih, terjemahkan, ketik yang didengar, dan susun kalimat.
 function latihanKosa(t, kata) {
+  kata.tema.forEach(x => x.kana && x.kata.forEach(w => w[2] && SAY.set(w[0], w[2]))); // huruf lepas dibaca dengan harakat supaya vokalnya jelas
   const lang = kata.lang, W = t.kana ? [...t.kata] : acak(t.kata), pool = kata.tema.filter(x => !t.kana || (x.kana && x.id[0] === t.id[0])).flatMap(x => x.kata), g = i => W[i % W.length];
   const opsi = (benar, i) => { // pilihan jawaban: kata benar + 3 pengecoh (dari tema sama dulu)
     const lain = acak([...t.kata, ...pool].filter(x => x[i] !== benar[i] && x[1] !== benar[1]).filter((x, n, a) => a.findIndex(y => y[i] === x[i]) === n)).slice(0, 3).map(x => x[i]);
     const o = acak([benar[i], ...lain]); return { o, a: o.indexOf(benar[i]) };
   };
-  const ket = (w, i) => `${w[0]}${w[2] ? ` (${w[2]})` : ''} = ${w[1]}`;
+  const ket = (w, i) => `${w[0]}${w[2] && !t.kana ? ` (${w[2]})` : ''} = ${w[1]}`;
   const dengar = w => ({ k: 'mcq', ucap: w[0], lang, auto: true, q: { q: t.kana ? 'Huruf apa yang kamu dengar? Pilih bunyinya' : 'Apa arti kata yang kamu dengar?', ...opsi(w, 1), e: ket(w) } });
   const terjemah = w => ({ k: 'mcq', lang, q: { q: t.kana ? `Pilih huruf untuk bunyi "${w[1]}"` : `Pilih kata untuk "${w[1]}"`, ...opsi(w, 0), e: ket(w) }, ucapJawab: true });
   const jwbKetik = w => t.kana ? w[1] : (w[2] || w[0]);
@@ -245,7 +247,7 @@ function pelajaran(main, banks, kode, pel, semua, kata) {
   mulai();
   const sec = document.createElement('section');
   sec.className = 'wrap narrow jalur lesson'; main.replaceChildren(sec);
-  const ucap = (t, lang, fn) => { if (!ucapEn(t, fn, lang)) { /* tanpa suara */ } };
+  const ucap = (t, lang, fn) => { if (!ucapEn(SAY.get(t) || t, fn, lang)) { /* tanpa suara */ } };
   const tombolSuara = (e) => bisaSuara() && e.ucap ? `<button type="button" class="btn speak" data-ucap="${esc(e.ucap)}" data-lang="${e.lang || 'en-US'}" aria-label="Dengar">Dengar</button>` : '';
 
   const gambar = () => {
@@ -300,7 +302,7 @@ function pelajaran(main, banks, kode, pel, semua, kata) {
       if (t.id === 'lewati') { dilewati++; antre.shift(); return gambar(); }
       if (t.id === 'mic') {
         const st = sec.querySelector('#stmic'); t.disabled = true; st.textContent = 'Mendengarkan... bicara sekarang.';
-        kenali(x.lang, x.teks).then(h => {
+        kenali(x.lang, [x.teks, x.rom].filter(Boolean)).then(h => {
           if (h.galat) { t.disabled = false; st.textContent = pesanGalat(h.galat); return; }
           x.hasil = h; ok = h.skor >= LULUS(x.lang); tertutup = true; bunyi(ok); combo = ok ? combo + 1 : 0;
           if (ok) awalBenar++; else salah.add(antre[0]);

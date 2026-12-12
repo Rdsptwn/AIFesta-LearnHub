@@ -29,7 +29,7 @@ function kumpulkan() {
     const d = baca(`data/${f}`);
     if (f.startsWith('kata-') && d?.tema) {
       const l = d.lang.slice(0, 2).toLowerCase();
-      for (const t of d.tema) { t.kata.forEach(w => tambah(l, w[0])); t.kalimat.forEach(k => tambah(l, k[0])); }
+      for (const t of d.tema) { t.kata.forEach(w => tambah(l, t.kana && w[2] ? w[2] : w[0])); t.kalimat.forEach(k => tambah(l, k[0])); }
     } else if (Array.isArray(d?.questions)) {
       // soal dengar berbahasa Inggris; dialog "W:/M:" sudah punya rekaman sendiri
       for (const q of d.questions) if (q.say && !/^[WM]:/m.test(q.say) && q.say.length <= 600) tambah('en', q.say);

@@ -117,7 +117,7 @@ const SR = () => globalThis.SpeechRecognition || globalThis.webkitSpeechRecognit
 export const bisaKenali = () => !!SR();
 const lev = (a, b) => { const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]); for (let j = 1; j <= b.length; j++) d[0][j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; };
 export function skorUcapan(target, dengar, lang) {
-  const ja = /^(ja|zh)/.test(lang.toLowerCase()), bersih = t => ja ? t.replace(/[\s、。！？!?,.]/g, '') : t.toLowerCase().replace(/[^\p{L}\p{N} ]/gu, '').replace(/\s+/g, ' ').trim();
+  const ja = /^(ja|zh)/.test(lang.toLowerCase()), bersih = t => ja ? t.replace(/[\s、。！？!?,.]/g, '') : t.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f\u0670]/g, '').toLowerCase().replace(/[^\p{L}\p{N} ]/gu, '').replace(/\s+/g, ' ').trim();
   const A = bersih(target), B = bersih(dengar), kata = !ja && A.includes(' ');
   const x = kata ? A.split(' ') : [...A], y = kata ? B.split(' ') : [...B];
   return x.length ? Math.max(0, 1 - lev(x, y) / Math.max(x.length, y.length)) : 0;
@@ -129,8 +129,8 @@ export function kenali(lang, target) {
     let selesai = false; const fin = v => { if (!selesai) { selesai = true; res(v); } };
     try {
       stopSuara(); pengenal?.abort?.();
-      const r = pengenal = new (SR())(); r.lang = lang; r.maxAlternatives = 3; r.interimResults = false; r.continuous = false;
-      r.onresult = e => { let best = { teks: '', skor: -1 }; for (const a of e.results[0]) { const sk = skorUcapan(target, a.transcript, lang); if (sk > best.skor) best = { teks: a.transcript, skor: sk }; } fin(best); };
+      const r = pengenal = new (SR())(); r.lang = lang; r.maxAlternatives = 5; r.interimResults = false; r.continuous = false;
+      r.onresult = e => { let best = { teks: '', skor: -1 }; for (const a of e.results[0]) { const sk = Math.max(...[].concat(target).map(g => skorUcapan(g, a.transcript, lang))); if (sk > best.skor) best = { teks: a.transcript, skor: sk }; } fin(best); };
       r.onerror = e => fin({ galat: e.error });
       r.onend = () => fin({ galat: 'no-speech' });
       r.start();
