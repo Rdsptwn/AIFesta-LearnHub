@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T16:00:48.226Z",
+ "diperbarui": "2026-12-12T02:32:50.558Z",
  "sumber": [
   {
    "nama": "Situs perusahaan",
@@ -23,6 +23,24 @@
   }
  ],
  "jobs": [
+  {
+   "judul": "PT TPI Manufacturing Indonesia",
+   "perusahaan": "",
+   "lokasi": "Cikarang, Jawa Barat, Operator Produksi",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-12T02:06:19.000Z",
+   "url": "https://bukajobs.com/pt-tpi-manufacturing-indonesia/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Rudy Soetady",
+   "perusahaan": "",
+   "lokasi": "Bekasi, Jawa Barat, Operator Produksi",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-12T00:19:06.000Z",
+   "url": "https://bukajobs.com/pt-rudy-soetady/",
+   "sumber": "Bukajobs"
+  },
   {
    "judul": "Sales Officer Balikpapan",
    "perusahaan": "",
@@ -822,24 +840,6 @@
    "tipe": "SMK",
    "tanggal": "2026-12-11T12:23:00.000Z",
    "url": "https://bukajobs.com/pt-musashi-auto-parts-indonesia/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Fuji Seat Indonesia",
-   "perusahaan": "",
-   "lokasi": "Jawa Barat, Karawang, Operator Sewing",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-11T12:13:03.000Z",
-   "url": "https://bukajobs.com/pt-fuji-seat-indonesia/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Nittera Mobility Indonesia",
-   "perusahaan": "",
-   "lokasi": "Jakarta, Operator Warehouse",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-11T12:08:20.000Z",
-   "url": "https://bukajobs.com/pt-nittera-mobility-indonesia/",
    "sumber": "Bukajobs"
   },
   {
