@@ -48,7 +48,7 @@ let adaAudio = {}, adaG = {}, pemutar;
 fetch(new URL('../suara/g/index.json', import.meta.url)).then(r => r.ok ? r.json() : {}).then(j => adaG = j).catch(() => { }); // suara Google (tools/suara_google.mjs)
 fetch(new URL('../suara/index.json', import.meta.url)).then(r => r.ok ? r.json() : {}).then(j => adaAudio = j).catch(() => { });
 const fileAudio = (text, lang) => {
-  const l = lang.slice(0, 2).toLowerCase(), v = suaraDipilih(), k = kunciAudio(l, text), g = v === 'guru_p' ? 'p' : 'w';
+  const l = lang.slice(0, 2).toLowerCase(), v = suaraDipilih(), k = kunciAudio(l, text), g = { guru_p: 'p', remaja: 'r' }[v] || 'w';
   if (adaG[l]?.[g]?.includes(k)) return new URL(`../suara/g/${l}/${g}/${k}.mp3`, import.meta.url).href;
   return adaAudio[l]?.[v]?.includes(k) ? new URL(`../suara/${l}/${v}/${k}.mp3`, import.meta.url).href : null;
 };

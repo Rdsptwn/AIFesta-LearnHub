@@ -39,10 +39,13 @@ function kumpulkan() {
 }
 
 const items = kumpulkan();
+// kalimat contoh pada pemilih suara (CONTOH di js/toefl.js) juga harus punya rekaman
+const contoh = /const CONTOH = (\{[^}]*\});/.exec(fs.readFileSync('js/toefl.js', 'utf8'));
+if (contoh) for (const [lg, t] of Object.entries(Function(`return ${contoh[1]}`)())) { const l = lg.slice(0, 2).toLowerCase(); if (KODE[l] && !items.some(i => i.l === l && i.t === norm(l, t))) items.push({ l, t: norm(l, t) }); }
 const idx = baca(`${OUT}/index.json`, {}), suara = baca(`${OUT}/suara.json`, {});
 const ada = (l, v, k) => { try { return fs.statSync(`${OUT}/${l}/${v}/${k}.mp3`).size > 200; } catch { return false; } }; // berkas kosong dianggap belum ada
 const kurang = [];
-for (const it of items) for (const v of ['w', 'p']) { const k = kunci(it.l, it.t); if (!ada(it.l, v, k)) kurang.push({ ...it, v, k }); }
+for (const it of items) for (const v of ['w', 'p', 'r']) { const k = kunci(it.l, it.t); if (!ada(it.l, v, k)) kurang.push({ ...it, v, k }); }
 const huruf = kurang.reduce((a, x) => a + x.t.length, 0);
 console.log(`Teks unik: ${items.length}. Berkas belum ada: ${kurang.length} (${huruf} karakter).`);
 if (HITUNG || !kurang.length) process.exit(0);
@@ -67,8 +70,9 @@ async function pilihSuara(l) {
   return suara[l] = { kode: KODE[l], w, p };
 }
 const sintesis = async (s, v, t) => {
-  const body = rate => ({ input: { text: t }, voice: { languageCode: s.kode, name: s[v] }, audioConfig: { audioEncoding: 'MP3', ...(rate && { speakingRate: 0.9 }) } });
-  try { return (await api('/text:synthesize', body(true))).audioContent; } catch (e) { if (e.status !== 400) throw e; return (await api('/text:synthesize', body(false))).audioContent; }
+  const body = ext => ({ input: { text: t }, voice: { languageCode: s.kode, name: s[v === 'p' ? 'p' : 'w'] }, audioConfig: { audioEncoding: 'MP3', ...ext } });
+  const ext = v === 'r' ? { speakingRate: 1.05, pitch: 3 } : { speakingRate: 0.9 }; // r = remaja: suara perempuan lebih tinggi dan cepat
+  try { return (await api('/text:synthesize', body(ext))).audioContent; } catch (e) { if (e.status !== 400) throw e; return (await api('/text:synthesize', body({}))).audioContent; }
 };
 
 let dipakai = 0, jadi = 0, gagal = 0;
@@ -81,9 +85,9 @@ await Promise.all(Array.from({ length: 4 }, async () => {
     try {
       const f = `${OUT}/${x.l}/${x.v}/${x.k}.mp3`; fs.mkdirSync(path.dirname(f), { recursive: true });
       if (ENGINE === 'edge') {
-        const nama = EDGE[x.l][x.v === 'w' ? 0 : 1]; suara[x.l] = { kode: 'edge', w: EDGE[x.l][0], p: EDGE[x.l][1] };
+        const nama = EDGE[x.l][x.v === 'p' ? 1 : 0]; suara[x.l] = { kode: 'edge', w: EDGE[x.l][0], p: EDGE[x.l][1] };
         for (let i = 0; ; i++) { // edge-tts kadang gagal sesaat; coba lagi dengan jeda
-          try { await promisify(execFile)('edge-tts', ['--voice', nama, '--rate=-10%', `--text=${x.t}`, '--write-media', f]); break; } catch (e) { if (i >= 3) { fs.rmSync(f, { force: true }); throw e; } await new Promise(r => setTimeout(r, 2000 * (i + 1))); }
+          try { await promisify(execFile)('edge-tts', ['--voice', nama, ...(x.v === 'r' ? ['--rate=+5%', '--pitch=+30Hz'] : ['--rate=-10%']), `--text=${x.t}`, '--write-media', f]); break; } catch (e) { if (i >= 3) { fs.rmSync(f, { force: true }); throw e; } await new Promise(r => setTimeout(r, 2000 * (i + 1))); }
         }
         if (!fs.existsSync(f) || !fs.statSync(f).size) throw new Error('berkas kosong');
       } else { const s = await pilihSuara(x.l); fs.writeFileSync(f, Buffer.from(await sintesis(s, x.v, x.t), 'base64')); }
