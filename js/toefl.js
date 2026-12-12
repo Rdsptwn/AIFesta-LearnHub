@@ -49,7 +49,7 @@ fetch(new URL('../suara/g/index.json', import.meta.url)).then(r => r.ok ? r.json
 fetch(new URL('../suara/index.json', import.meta.url)).then(r => r.ok ? r.json() : {}).then(j => adaAudio = j).catch(() => { });
 const fileAudio = (text, lang) => {
   const l = lang.slice(0, 2).toLowerCase(), v = suaraDipilih(), k = kunciAudio(l, text), g = { guru_p: 'p', remaja: 'r' }[v] || 'w';
-  if (adaG[l]?.[g]?.includes(k)) return new URL(`../suara/g/${l}/${g}/${k}.mp3`, import.meta.url).href;
+  for (const x of [g, 'w']) if (adaG[l]?.[x]?.includes(k)) return new URL(`../suara/g/${l}/${x}/${k}.mp3`, import.meta.url).href; // suara remaja yang gagal dibuat diganti suara perempuan
   return adaAudio[l]?.[v]?.includes(k) ? new URL(`../suara/${l}/${v}/${k}.mp3`, import.meta.url).href : null;
 };
 export const suaraDipilih = () => { const k = store.get('ah-suara', 'guru_w'); return SUARA[k] ? k : 'guru_w'; };
