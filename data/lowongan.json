@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-12T15:16:41.505Z",
+ "diperbarui": "2026-12-13T07:59:27.898Z",
  "sumber": [
   {
    "nama": "Situs perusahaan",
@@ -23,6 +23,24 @@
   }
  ],
  "jobs": [
+  {
+   "judul": "PT Kreasi Hexa Indonesia",
+   "perusahaan": "",
+   "lokasi": "Banten, Operator Produksi",
+   "tipe": "SMK",
+   "tanggal": "2026-12-13T03:16:50.000Z",
+   "url": "https://bukajobs.com/pt-kreasi-hexa-indonesia/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Oneject Indonesia",
+   "perusahaan": "",
+   "lokasi": "Bekasi, Cikarang, Jawa Barat, Operator Produksi",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-13T00:31:15.000Z",
+   "url": "https://bukajobs.com/pt-oneject-indonesia/",
+   "sumber": "Bukajobs"
+  },
   {
    "judul": "Host Dance Live TikTok",
    "perusahaan": "",
@@ -796,24 +814,6 @@
    "tanggal": "2026-12-12T05:35:58+00:00",
    "url": "https://jobicy.com/jobs/168571-senior-product-manager-b2b-product",
    "sumber": "Jobicy"
-  },
-  {
-   "judul": "PT Freeport Indonesia",
-   "perusahaan": "",
-   "lokasi": "",
-   "tipe": "D3/D4/S1",
-   "tanggal": "2026-12-12T05:20:58.000Z",
-   "url": "https://bukajobs.com/pt-freeport-indonesia/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Powertek Indo Asia",
-   "perusahaan": "",
-   "lokasi": "Cikarang, Jawa Barat, Operator Produksi",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-12T05:05:14.000Z",
-   "url": "https://bukajobs.com/pt-powertek-indo-asia/",
-   "sumber": "Bukajobs"
   },
   {
    "judul": "Business Development Manager - Philippines (Southeast Asia)",
