@@ -86,6 +86,23 @@ export const parseBukajobs = xml => [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g
   const tgl = new Date(x(f('pubDate')));
   return { judul: x(f('title')), perusahaan: '', lokasi: kat.filter(c => !pend.includes(c)).slice(0, 4).join(', '), tipe: pend.join('/'), tanggal: isNaN(tgl) ? '' : tgl.toISOString(), url: x(f('link')) };
 });
+// Telegram: channel publik punya pratinjau web di t.me/s/<channel> (tanpa login). Ambil judul (baris pertama) dan tautan; isi lengkap tetap di sumbernya.
+// shortcut: parser ditulis dari struktur halaman yang umum (tgme_widget_message), belum diuji ke halaman hidup; kalau berubah hasilnya kosong dan data lama dipakai.
+const IKLAN = /(chatgpt|claude|sewa|jasa|jual|promo|diskon|pinjol|judi|slot|top.?up)/i, LOKER = /(hiring|loker|lowongan|rekrutmen|vacanc|dicari|open recruitment|\bjob\b|karir|karier)/i;
+export const parseTelegram = (html, kanal, ambilTautanLuar) => html.split('tgme_widget_message_wrap').slice(1).map(b => {
+  const id = (b.match(/data-post="([^"/]+\/\d+)"/) || [])[1], teks = (b.match(/tgme_widget_message_text[^>]*>([\s\S]*?)<\/div>/) || [])[1] || '';
+  const luar = (teks.match(/href="(https:\/\/(?!t\.me)[^"]+)"/) || [])[1];
+  const baris = bersih(teks.replace(/<br\s*\/?>/gi, '\n')).split(/\n+/).map(x => x.trim()).filter(x => x && !/^(forwarded from|#)/i.test(x));
+  const tgl = (b.match(/<time[^>]*datetime="([^"]+)"/) || [])[1];
+  return { judul: (baris[0] || '').slice(0, 140), perusahaan: '', lokasi: [...teks.matchAll(/#(jakarta|bandung|surabaya|yogyakarta|semarang|medan|bali|bekasi|tangerang|depok|bogor|remote|wfh|wfo)/gi)].map(m => m[1]).join(', '), tipe: '', tanggal: tgl ? new Date(tgl).toISOString() : '', url: ambilTautanLuar && luar ? luar : `https://t.me/${id}` };
+}).filter(j => j.judul && j.url && !j.url.endsWith('/undefined') && LOKER.test(j.judul + ' ' + j.url) && !IKLAN.test(j.judul));
+const telegram = kanal => async () => {
+  const u = `https://t.me/s/${kanal}`;
+  if (!(await bolehAmbil(u))) throw new Error('robots.txt melarang');
+  const r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
+  if (!r.ok) throw new Error(`telegram ${kanal} ${r.status}`);
+  return parseTelegram(await r.text(), kanal, kanal === 'lokerbumncom');
+};
 const sumber = {
   'Situs perusahaan': situsPerusahaan,
   Bukajobs: async () => {
@@ -98,6 +115,8 @@ const sumber = {
     if (!r.ok) throw new Error(`karirhub ${r.status}`);
     return parseKarirhub(await r.text());
   },
+  'Telegram Lokerbumn': telegram('lokerbumncom'),
+  'Telegram LokerDeveloper': telegram('LokerDeveloper'),
   Jobicy: async () => (await ambil('https://jobicy.com/api/v2/remote-jobs?count=50&geo=apac')).jobs.map(j => ({
     judul: bersih(j.jobTitle), perusahaan: bersih(j.companyName), lokasi: bersih(lokasi(j.jobGeo)), tipe: bersih(lokasi(j.jobType)), tanggal: j.pubDate, url: j.url,
   })),
@@ -105,7 +124,7 @@ const sumber = {
     judul: bersih(j.title), perusahaan: bersih(j.company_name), lokasi: bersih(j.candidate_required_location), tipe: bersih(j.job_type), tanggal: j.publication_date, url: j.url,
   })),
 };
-const URLS = { 'Situs perusahaan': 'https://rdsptwn.github.io/AIFesta-LearnHub/#/info/direktori', Bukajobs: 'https://bukajobs.com', 'Karirhub Kemnaker': 'https://karirhub.kemnaker.go.id', Jobicy: 'https://jobicy.com', Remotive: 'https://remotive.com' };
+const URLS = { 'Situs perusahaan': 'https://rdsptwn.github.io/AIFesta-LearnHub/#/info/direktori', Bukajobs: 'https://bukajobs.com', 'Karirhub Kemnaker': 'https://karirhub.kemnaker.go.id', 'Telegram Lokerbumn': 'https://t.me/lokerbumncom', 'Telegram LokerDeveloper': 'https://t.me/LokerDeveloper', Jobicy: 'https://jobicy.com', Remotive: 'https://remotive.com' };
 
 if (process.argv[1] && import.meta.url !== new URL(process.argv[1], 'file://').href && !process.argv[1].endsWith('tarik_lowongan.mjs')) { /* diimpor untuk tes */ } else await main();
 async function main() {
