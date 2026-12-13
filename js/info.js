@@ -90,10 +90,21 @@ async function lowongan(main) {
   sec.querySelector('.muted').remove();
   let saya = { saluran: [] }; try { saya = await (await fetch(new URL('../data/loker-saya.json', import.meta.url), { cache: 'no-cache' })).json(); } catch { /* tanpa saluran */ }
   const REPO = 'https://github.com/Rdsptwn/AIFesta-LearnHub';
+  const tk = () => { try { return localStorage.getItem('ah-gh') || ''; } catch { return ''; } };
   sec.querySelector('.filter').insertAdjacentHTML('beforebegin', `${saya.saluran?.length ? `<h2>Saluran loker</h2><div class="links">${saya.saluran.map(x => `<a class="job" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(x.nama)}</b><small>${esc(x.catatan || 'Gabung untuk lowongan terbaru')}</small></a>`).join('')}</div>` : ''}
-    <details class="tambah"><summary>Tambah lowongan sendiri</summary><form id="tf"><p class="muted"><small>Khusus pemilik situs. Tombol di bawah membuka halaman issue GitHub yang sudah terisi; tekan Submit di sana dan lowongan masuk otomatis dalam beberapa menit.</small></p>
-    <label>Posisi<input name="judul" required></label><label>Perusahaan<input name="perusahaan"></label><label>Lokasi<input name="lokasi"></label><label>Tipe (Full-time, Kontrak, dst)<input name="tipe"></label><label>Link lamaran atau link WhatsApp (https)<input name="url" type="url" required placeholder="https://"></label><button class="btn" type="submit">Buka di GitHub</button></form></details>`);
-  sec.querySelector('#tf').onsubmit = e => { e.preventDefault(); const f = Object.fromEntries(new FormData(e.target)); window.open(`${REPO}/issues/new?title=${encodeURIComponent('Loker: ' + f.judul)}&body=${encodeURIComponent('```json\n' + JSON.stringify(f, null, 1) + '\n```')}`, '_blank', 'noopener'); };
+    <details class="tambah"><summary>Tambah lowongan sendiri</summary><form id="tf"><p class="muted"><small>Khusus pemilik situs. Tekan Kirim, lowongan masuk otomatis dalam 2-3 menit. Pertama kali perlu token GitHub (<a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">buat di sini</a>: pilih hanya repo AIFesta-LearnHub, izin Issues = Read and write). Token disimpan di browser ini saja.</small></p>
+    <label>Posisi<input name="judul" required></label><label>Perusahaan<input name="perusahaan"></label><label>Lokasi<input name="lokasi"></label><label>Tipe (Full-time, Kontrak, dst)<input name="tipe"></label><label>Link lamaran atau link WhatsApp (https)<input name="url" type="url" required placeholder="https://"></label>${tk() ? '' : '<label>Token GitHub (sekali saja)<input name="token" type="password" autocomplete="off"></label>'}<button class="btn" type="submit">Kirim</button><p id="tfs" role="status"></p></form></details>`);
+  sec.querySelector('#tf').onsubmit = async e => {
+    e.preventDefault(); const f = Object.fromEntries(new FormData(e.target)), t = f.token || tk(), st = sec.querySelector('#tfs'); delete f.token;
+    if (!t) { st.textContent = 'Isi token GitHub dulu (cukup sekali, tersimpan di browser ini).'; return; }
+    st.textContent = 'Mengirim...';
+    try {
+      const r = await fetch('https://api.github.com/repos/Rdsptwn/AIFesta-LearnHub/issues', { method: 'POST', headers: { Authorization: `Bearer ${t}`, Accept: 'application/vnd.github+json' }, body: JSON.stringify({ title: 'Loker: ' + f.judul, body: '```json\n' + JSON.stringify(f, null, 1) + '\n```' }) });
+      if (!r.ok) throw new Error(r.status === 401 || r.status === 403 || r.status === 404 ? 'Token ditolak atau tidak punya izin Issues (write) untuk repo ini.' : `GitHub membalas ${r.status}.`);
+      try { localStorage.setItem('ah-gh', t); } catch { /* tidak tersimpan */ }
+      e.target.reset(); st.textContent = 'Terkirim. Lowongan muncul di daftar dalam sekitar 2-3 menit.';
+    } catch (x) { st.textContent = x.message.startsWith('Failed') ? 'Gagal terhubung ke GitHub. Cek internet.' : x.message; }
+  };
   const draw = () => {
     const q = st.q.toLowerCase();
     const hit = d.jobs.filter(j => (!q || [j.judul, j.perusahaan, j.lokasi, j.tipe].join(' ').toLowerCase().includes(q)) && (!st.wil || WIL(j) === st.wil) && (!st.tipe || TIPE(j.tipe) === st.tipe) && (!st.sum || j.sumber === st.sum) && (!st.tersimpan || simpan.includes(j.url)))
