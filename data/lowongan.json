@@ -1,6 +1,10 @@
 {
- "diperbarui": "2026-12-13T11:54:13.999Z",
+ "diperbarui": "2026-12-13T12:00:44.662Z",
  "sumber": [
+  {
+   "nama": "AIFesta",
+   "url": "https://rdsptwn.github.io/AIFesta-LearnHub/#/info/lowongan"
+  },
   {
    "nama": "Situs perusahaan",
    "url": "https://rdsptwn.github.io/AIFesta-LearnHub/#/info/direktori"
@@ -31,6 +35,15 @@
   }
  ],
  "jobs": [
+  {
+   "judul": "Tes sistem (hapus)",
+   "perusahaan": "Tes",
+   "lokasi": "",
+   "tipe": "",
+   "tanggal": "2026-12-13T12:00:44.369Z",
+   "url": "https://example.com/tes",
+   "sumber": "AIFesta"
+  },
   {
    "judul": "Sales Lapangan MyRepublic - Solo",
    "perusahaan": "",
