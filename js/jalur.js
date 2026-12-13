@@ -175,7 +175,7 @@ function latihanKosa(t, kata) {
     return { k: 'mcq', lang, ucapJawab: true, gbr: o.map(x => GBR[x[1]]), q: { q: `Mana gambar untuk "${w[1]}"?`, o: o.map(x => x[0]), a: o.indexOf(w), e: ket(w) } };
   };
   const ketik = w => ({ k: 'ketik', ucap: w[0], lang, auto: true, q: { q: /^(en|de|nl|ms)/.test(lang) ? (bisaSuara() ? 'Ketik kata yang kamu dengar' : `Ketik dalam bahasa asing: "${w[1]}"`) : (bisaSuara() ? 'Ketik yang kamu dengar dengan huruf latin' : `Ketik dengan huruf latin: ${w[0]}`), a: jwbKetik(w), e: ket(w) } });
-  const cocok = ws => ({ k: 'match', lang, ws, m: { sel: null, done: [], bad: null, salah: false }, kanan: acak(ws.map((_, i) => i)) });
+  const cocok = ws => ({ k: 'match', lang, kana: t.kana, ws, m: { sel: null, done: [], bad: null, salah: false }, kanan: acak(ws.map((_, i) => i)) });
   const susunK = (k, i) => {
     const en = k[0].replace(/[.?!]$/, ''), kata = en.split(' '), ekstra = acak(t.kalimat.filter((_, n) => n !== i).flatMap(x => x[0].replace(/[.?!]$/, '').split(' ')).filter(x => !kata.includes(x))).slice(0, 2);
     return { k: 'susun', lang, ucap: k[0], target: en, chips: acak([...kata, ...ekstra]), pilih: [], id: k[1] };
@@ -257,7 +257,7 @@ function pelajaran(main, banks, kode, pel, semua, kata) {
     let isi = '', kontrol = '<small>Pilih satu jawaban.</small>';
     if (e.k === 'match') {
       const m = e.m, kls = (side, i) => `${m.done.includes(i) ? 'ok' : ''} ${m.sel && m.sel[0] === side && m.sel[1] === i ? 'sel' : ''} ${m.bad && m.bad.some(([sd, ii]) => sd === side && ii === i) ? 'bad' : ''}`;
-      isi = `<p class="qtext">Cocokkan pasangan yang artinya sama</p><div class="match"><div>${e.ws.map((w, i) => `<button type="button" class="opt ${kls('l', i)}" data-side="l" data-i="${i}" ${m.done.includes(i) ? 'disabled' : ''}><span>${esc(w[0])}${w[2] ? `<small class="rom">${esc(w[2])}</small>` : ''}</span></button>`).join('')}</div><div>${e.kanan.map(i => `<button type="button" class="opt ${kls('r', i)}" data-side="r" data-i="${i}" ${m.done.includes(i) ? 'disabled' : ''}><span>${esc(e.ws[i][1])}</span></button>`).join('')}</div></div>`;
+      isi = `<p class="qtext">Cocokkan pasangan yang artinya sama</p><div class="match"><div>${e.ws.map((w, i) => `<button type="button" class="opt ${kls('l', i)}" data-side="l" data-i="${i}" ${m.done.includes(i) ? 'disabled' : ''}><span>${esc(w[0])}${w[2] && !e.kana ? `<small class="rom">${esc(w[2])}</small>` : ''}</span></button>`).join('')}</div><div>${e.kanan.map(i => `<button type="button" class="opt ${kls('r', i)}" data-side="r" data-i="${i}" ${m.done.includes(i) ? 'disabled' : ''}><span>${esc(e.ws[i][1])}</span></button>`).join('')}</div></div>`;
       kontrol = '<small>Ketuk satu kata, lalu pasangannya.</small>';
     } else if (e.k === 'bicara') {
       isi = `<p class="qtext">Ucapkan ini dengan keras</p><p class="prompt" lang="${e.lang.slice(0, 2)}">${esc(e.teks)}</p>${e.rom ? `<p class="rom2">${esc(e.rom)}</p>` : ''}<p class="meta">${esc(e.arti || '')}</p>${tombolSuara(e)}
