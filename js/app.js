@@ -65,7 +65,6 @@ function home() {
     <h1>Mau belajar apa hari ini?</h1>
     <p class="lead">${total.toLocaleString('id-ID')} soal latihan dari TK sampai tes kerja. Gratis, tanpa akun. Pilih pintunya, sisanya kami tunjukkan.</p>
   </section>
-  <section class="wrap loker-depan" aria-label="Lowongan terbaru" id="lokerDepan"></section>
   ${s ? `<section class="wrap resume card"><p>Kamu belum selesai di <b>${esc(s.title)}</b> (${s.v.filter(x => x !== null).length}/${s.items.length} terjawab).</p><a class="btn primary" href="#/kerjakan">Lanjutkan</a></section>` : ''}
   <section class="wrap doors" aria-label="Pilih tujuan">
     ${door('anak', '#/bermain', 'Anak TK dan SD', 'Belajar sambil bermain: hitung, huruf, hijaiyah, doa, dan lembar kerja bergambar.', [['#/bermain', 'Taman bermain'], ['#/latihan/sekolah/TK', 'Soal TK'], ['#/latihan/sekolah/SD', 'Soal SD 1–6']], mascot('hai', 'door-mascot'))}
@@ -74,6 +73,7 @@ function home() {
     ${door('karier', '#/karier', 'Karier dan CV', 'Pembuat CV ATS, psikotes, simulator Kraepelin, dan tutorial wawancara.', [['#/cv', 'Buat CV ATS'], ['#/latihan/psikotes', 'Psikotes'], ['#/kraepelin', 'Kraepelin'], ['#/info', 'Info karier'], ['#/tutorial', 'Tutorial']])}
     <a class="jbanner" href="#/jalur"><b>Baru: Jalur belajar bahasa</b><span>Bahasa Inggris dan TOEFL ala Duolingo. Dengar, cocokkan pasangan, susun kalimat, kumpulkan XP dan streak.</span></a>
   </section>
+  <section class="wrap loker-depan" aria-label="Lowongan terbaru" id="lokerDepan"></section>
   <section class="wrap hero try-row">
     <div><h2>Coba satu soal dulu</h2><p class="lead">Belum yakin mulai dari mana? Jawab satu soal acak, lihat pembahasannya, lalu pilih pintu di atas.</p></div>
     <div class="try card" id="try" aria-live="polite"></div>
