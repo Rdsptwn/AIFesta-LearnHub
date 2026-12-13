@@ -1,13 +1,1 @@
-{
- "saluran": [],
- "jobs": [
-  {
-   "judul": "Tes sistem (hapus)",
-   "perusahaan": "Tes",
-   "lokasi": "",
-   "tipe": "",
-   "tanggal": "2026-12-13T12:00:44.369Z",
-   "url": "https://example.com/tes"
-  }
- ]
-}
+{ "saluran": [], "jobs": [] }
