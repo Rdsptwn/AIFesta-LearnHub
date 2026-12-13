@@ -8,7 +8,7 @@ const HAL = {
   kursus: ['Kursus dan pelatihan gratis', 'Platform dan program pemerintah yang bisa dipakai tanpa bayar, dalam negeri dan luar negeri.'],
   direktori: ['Direktori karir perusahaan dan instansi', 'Tautan langsung ke halaman rekrutmen puluhan perusahaan dan kementerian/lembaga (CPNS dan PPPK).'],
   portal: ['Situs karier dan portal lowongan', 'Portal pihak ketiga dan situs karier perusahaan, lengkap dengan cara melamarnya.'],
-  lowongan: ['Lowongan terbaru', 'Daftar lowongan remote dan internasional yang diperbarui otomatis tiap hari.'],
+  lowongan: ['Lowongan terbaru', 'Lowongan Indonesia dan remote/luar negeri, diperbarui otomatis. Filter berdasarkan wilayah, tipe, dan sumber, lalu simpan yang menarik.'],
 };
 const FEED = 'https://raw.githubusercontent.com/Rdsptwn/AIFesta-LearnHub/main/data/lowongan.json';
 const cache = {};
@@ -74,18 +74,35 @@ async function lowongan(main) {
     try { const r = await fetch(u, { cache: 'no-cache' }); if (r.ok) { d = await r.json(); break; } } catch { /* coba sumber berikutnya */ }
   }
   if (!d?.jobs?.length) { sec.querySelector('.muted').textContent = 'Belum ada data lowongan. Feed ini diisi otomatis oleh GitHub Action setelah dijalankan pertama kali.'; return; }
-  const st = { q: '' };
   const tgl = s => s ? new Date(s).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
-  sec.insertAdjacentHTML('beforeend', `<div class="filter"><input type="search" placeholder="Cari posisi, perusahaan, atau lokasi" aria-label="Cari"></div><p class="muted" id="n"></p><div id="list"></div>
-    <p class="note">Sumber: ${(d.sumber || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.nama)}</a>`).join(', ')}. Diperbarui ${esc(tgl(d.diperbarui))}. Untuk lowongan dari situs perusahaan, tanggal berarti terakhir terlihat, bukan tanggal tayang, dan judul diambil otomatis sehingga bisa kurang rapi. Lowongan bisa sudah ditutup, jadi cek di halaman asalnya. Tidak ada biaya resmi untuk melamar; waspadai yang meminta uang.</p>`);
+  const TIPE = t => /full/i.test(t) ? 'Full-time' : /contract|kontrak/i.test(t) ? 'Kontrak' : /free/i.test(t) ? 'Freelance' : /part/i.test(t) ? 'Part-time' : /SMA|SMK/i.test(t) ? 'SMA/SMK' : 'Lainnya';
+  const WIL = j => /^(Jobicy|Remotive)$/.test(j.sumber) ? 'Remote / luar negeri' : 'Indonesia';
+  const baru = j => j.tanggal && Date.now() - new Date(j.tanggal) < 3 * 864e5;
+  let simpan = []; try { simpan = JSON.parse(localStorage.getItem('ah-loker') || '[]'); } catch { /* tanpa penyimpanan */ }
+  const st = { q: '', wil: '', tipe: '', sum: '', urut: 'baru', tersimpan: false };
+  const hitungOpsi = (f, kunci) => { const m = {}; d.jobs.forEach(j => { const v = f(j); m[v] = (m[v] || 0) + 1; }); return Object.entries(m).sort((x, y) => y[1] - x[1]); };
+  const chip = (nama, f, kunci) => `<div class="chips" role="group" aria-label="${nama}"><span class="muted">${nama}</span><button type="button" class="chip" data-k="${kunci}" data-v="" aria-pressed="true">Semua</button>${hitungOpsi(f).map(([v, n]) => `<button type="button" class="chip" data-k="${kunci}" data-v="${esc(v)}" aria-pressed="false">${esc(v)} (${n})</button>`).join('')}</div>`;
+  sec.insertAdjacentHTML('beforeend', `<div class="filter"><input type="search" placeholder="Cari posisi, perusahaan, atau lokasi" aria-label="Cari"></div>
+    ${chip('Wilayah', WIL, 'wil')}${chip('Tipe', j => TIPE(j.tipe), 'tipe')}${chip('Sumber', j => j.sumber, 'sum')}
+    <div class="chips"><label>Urutkan <select id="urut"><option value="baru">Terbaru</option><option value="az">Judul A-Z</option></select></label><label><input type="checkbox" id="ts"> Hanya yang disimpan (<span id="ns">${simpan.length}</span>)</label></div>
+    <p class="muted" id="n" role="status"></p><div id="list"></div>
+    <p class="note">Sumber: ${(d.sumber || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.nama)}</a>`).join(', ')}. Diperbarui ${esc(tgl(d.diperbarui))}. Untuk lowongan dari situs perusahaan, tanggal berarti terakhir terlihat, bukan tanggal tayang, dan judul diambil otomatis sehingga bisa keliru. Selalu cek ulang di situs aslinya sebelum melamar.</p>`);
   sec.querySelector('.muted').remove();
   const draw = () => {
     const q = st.q.toLowerCase();
-    const hit = d.jobs.filter(j => !q || [j.judul, j.perusahaan, j.lokasi, j.tipe].join(' ').toLowerCase().includes(q));
-    sec.querySelector('#n').textContent = `${hit.length} lowongan`;
-    sec.querySelector('#list').innerHTML = hit.slice(0, 300).map(j => `<a class="job" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(j.judul)}</b><span>${esc([j.perusahaan, j.lokasi].filter(Boolean).join(' · '))}</span><small>${j.tipe ? esc(j.tipe) + ' · ' : ''}${esc(tgl(j.tanggal))} · via ${esc(j.sumber)}</small></a>`).join('');
+    const hit = d.jobs.filter(j => (!q || [j.judul, j.perusahaan, j.lokasi, j.tipe].join(' ').toLowerCase().includes(q)) && (!st.wil || WIL(j) === st.wil) && (!st.tipe || TIPE(j.tipe) === st.tipe) && (!st.sum || j.sumber === st.sum) && (!st.tersimpan || simpan.includes(j.url)))
+      .sort((a, b) => st.urut === 'az' ? a.judul.localeCompare(b.judul) : String(b.tanggal || '').localeCompare(String(a.tanggal || '')));
+    sec.querySelector('#n').textContent = `${hit.length} dari ${d.jobs.length} lowongan`;
+    sec.querySelector('#list').innerHTML = hit.slice(0, 300).map(j => `<div class="job-row"><a class="job" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(j.judul)}${baru(j) ? ' <span class="baru">Baru</span>' : ''}</b><span>${esc([j.perusahaan, j.lokasi].filter(Boolean).join(' · '))}</span><small>${esc(TIPE(j.tipe))} · ${esc(tgl(j.tanggal))} · via ${esc(j.sumber)}</small></a><button type="button" class="simpan" data-u="${esc(j.url)}" aria-pressed="${simpan.includes(j.url)}" aria-label="Simpan lowongan ${esc(j.judul)}">${simpan.includes(j.url) ? 'Tersimpan' : 'Simpan'}</button></div>`).join('') || '<p class="muted">Tidak ada yang cocok. Longgarkan filternya.</p>';
   };
+  sec.addEventListener('click', e => {
+    const c = e.target.closest('.chip'), s = e.target.closest('.simpan');
+    if (c) { st[c.dataset.k] = c.dataset.v; sec.querySelectorAll(`.chip[data-k="${c.dataset.k}"]`).forEach(x => x.setAttribute('aria-pressed', x === c)); draw(); }
+    if (s) { const u = s.dataset.u; simpan = simpan.includes(u) ? simpan.filter(x => x !== u) : [...simpan, u]; try { localStorage.setItem('ah-loker', JSON.stringify(simpan)); } catch { /* tidak tersimpan permanen */ } sec.querySelector('#ns').textContent = simpan.length; draw(); }
+  });
   sec.querySelector('input').oninput = e => { st.q = e.target.value; draw(); };
+  sec.querySelector('#urut').onchange = e => { st.urut = e.target.value; draw(); };
+  sec.querySelector('#ts').onchange = e => { st.tersimpan = e.target.checked; draw(); };
   draw();
 }
 

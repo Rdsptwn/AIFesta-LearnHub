@@ -749,3 +749,13 @@ details.umum .dua { display: grid; gap: 12px; grid-template-columns: repeat(auto
 @keyframes melayang{50%{transform:translateY(-5px)}}
 @keyframes goyang{25%{transform:rotate(-10deg) scale(1.1)}75%{transform:rotate(10deg) scale(1.1)}}
 @keyframes lompat{40%{transform:translateY(-14px) scale(1.2)}}
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0; }
+.chip { min-height: 44px; padding: 0 14px; border: 1px solid var(--line, #cfd6dd); border-radius: 999px; background: var(--card, #fff); color: inherit; font: inherit; cursor: pointer; }
+.chip[aria-pressed=true] { background: var(--zone, #0b7a7c); border-color: var(--zone, #0b7a7c); color: #fff; }
+.chips select { min-height: 44px; font: inherit; }
+.job-row { display: flex; gap: 8px; align-items: stretch; }
+.job-row .job { flex: 1; min-width: 0; }
+.simpan { min-width: 44px; min-height: 44px; margin: 8px 0; padding: 0 12px; border: 1px solid var(--line, #cfd6dd); border-radius: var(--r, 10px); background: var(--card, #fff); color: inherit; font: inherit; cursor: pointer; }
+.simpan[aria-pressed=true] { border-color: var(--zone, #0b7a7c); font-weight: 700; }
+.baru { font-size: .75em; padding: 1px 8px; border-radius: 999px; background: #e0f3f3; color: #075a5c; }
