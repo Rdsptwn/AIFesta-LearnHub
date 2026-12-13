@@ -764,3 +764,8 @@ details.umum .dua { display: grid; gap: 12px; grid-template-columns: repeat(auto
 .tambah summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 700; }
 .tambah label { display: grid; gap: 4px; margin: 8px 0; }
 .tambah input { min-height: 44px; padding: 0 10px; font: inherit; border: 1px solid var(--line, #cfd6dd); border-radius: 8px; }
+
+.loker-depan:empty { display: none; }
+.lk-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.lk-head h2 { margin: 0; }
+.lk-head a { min-height: 44px; display: inline-flex; align-items: center; }

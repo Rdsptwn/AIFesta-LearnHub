@@ -65,6 +65,7 @@ function home() {
     <h1>Mau belajar apa hari ini?</h1>
     <p class="lead">${total.toLocaleString('id-ID')} soal latihan dari TK sampai tes kerja. Gratis, tanpa akun. Pilih pintunya, sisanya kami tunjukkan.</p>
   </section>
+  <section class="wrap loker-depan" aria-label="Lowongan terbaru" id="lokerDepan"></section>
   ${s ? `<section class="wrap resume card"><p>Kamu belum selesai di <b>${esc(s.title)}</b> (${s.v.filter(x => x !== null).length}/${s.items.length} terjawab).</p><a class="btn primary" href="#/kerjakan">Lanjutkan</a></section>` : ''}
   <section class="wrap doors" aria-label="Pilih tujuan">
     ${door('anak', '#/bermain', 'Anak TK dan SD', 'Belajar sambil bermain: hitung, huruf, hijaiyah, doa, dan lembar kerja bergambar.', [['#/bermain', 'Taman bermain'], ['#/latihan/sekolah/TK', 'Soal TK'], ['#/latihan/sekolah/SD', 'Soal SD 1–6']], mascot('hai', 'door-mascot'))}
@@ -77,7 +78,17 @@ function home() {
     <div><h2>Coba satu soal dulu</h2><p class="lead">Belum yakin mulai dari mana? Jawab satu soal acak, lihat pembahasannya, lalu pilih pintu di atas.</p></div>
     <div class="try card" id="try" aria-live="polite"></div>
   </section>`);
-  tryBox();
+  tryBox(); lokerDepan();
+}
+
+async function lokerDepan() {
+  const box = document.getElementById('lokerDepan'); if (!box) return;
+  try {
+    const d = await (await fetch(new URL('data/lowongan.json', document.baseURI), { cache: 'no-cache' })).json();
+    const j = d.jobs.filter(x => x.tanggal).sort((x, y) => y.tanggal.localeCompare(x.tanggal)).slice(0, 3);
+    if (!j.length || !document.body.contains(box)) return;
+    box.innerHTML = `<div class="lk-head"><h2>Lowongan terbaru</h2><a href="#/info/lowongan">Lihat semua (${d.jobs.length})</a></div>${j.map(x => `<a class="job" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(x.judul)}</b><span>${esc([x.perusahaan, x.lokasi].filter(Boolean).join(' · '))}</span><small>via ${esc(x.sumber)}</small></a>`).join('')}`;
+  } catch { /* tanpa lowongan di beranda */ }
 }
 
 function ujianHub() {
