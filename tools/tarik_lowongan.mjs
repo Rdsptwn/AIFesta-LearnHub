@@ -104,6 +104,7 @@ const telegram = kanal => async () => {
   return parseTelegram(await r.text(), kanal, kanal === 'lokerbumncom');
 };
 const sumber = {
+  AIFesta: async () => JSON.parse(readFileSync(new URL('../data/loker-saya.json', import.meta.url), 'utf8')).jobs, // lowongan yang ditambah sendiri (lihat .github/workflows/tambah-loker.yml)
   'Situs perusahaan': situsPerusahaan,
   Bukajobs: async () => {
     const r = await fetch('https://bukajobs.com/feed/', { headers: { 'User-Agent': 'AIFesta-LearnHub-feed (info edukasi, 1x/jam)' } });
@@ -124,14 +125,14 @@ const sumber = {
     judul: bersih(j.title), perusahaan: bersih(j.company_name), lokasi: bersih(j.candidate_required_location), tipe: bersih(j.job_type), tanggal: j.publication_date, url: j.url,
   })),
 };
-const URLS = { 'Situs perusahaan': 'https://rdsptwn.github.io/AIFesta-LearnHub/#/info/direktori', Bukajobs: 'https://bukajobs.com', 'Karirhub Kemnaker': 'https://karirhub.kemnaker.go.id', 'Telegram Lokerbumn': 'https://t.me/lokerbumncom', 'Telegram LokerDeveloper': 'https://t.me/LokerDeveloper', Jobicy: 'https://jobicy.com', Remotive: 'https://remotive.com' };
+const URLS = { AIFesta: 'https://rdsptwn.github.io/AIFesta-LearnHub/#/info/lowongan', 'Situs perusahaan': 'https://rdsptwn.github.io/AIFesta-LearnHub/#/info/direktori', Bukajobs: 'https://bukajobs.com', 'Karirhub Kemnaker': 'https://karirhub.kemnaker.go.id', 'Telegram Lokerbumn': 'https://t.me/lokerbumncom', 'Telegram LokerDeveloper': 'https://t.me/LokerDeveloper', Jobicy: 'https://jobicy.com', Remotive: 'https://remotive.com' };
 
 if (process.argv[1] && import.meta.url !== new URL(process.argv[1], 'file://').href && !process.argv[1].endsWith('tarik_lowongan.mjs')) { /* diimpor untuk tes */ } else await main();
 async function main() {
 const jobs = [], ok = [];
 const cepat = process.argv.includes('--cepat'); // tiap jam: hanya Bukajobs; sumber lain dipakai dari berkas lama (Remotive maks ~4x sehari)
 for (const [nama, fn] of Object.entries(sumber)) {
-  if (cepat && nama !== 'Bukajobs') { jobs.push(...(lama.jobs || []).filter(j => j.sumber === nama)); continue; }
+  if (cepat && nama !== 'Bukajobs' && nama !== 'AIFesta') { jobs.push(...(lama.jobs || []).filter(j => j.sumber === nama)); continue; }
   try {
     const hasil = (await fn()).filter(j => j.judul && /^https:\/\//.test(j.url)).map(j => ({ ...j, sumber: nama }));
     jobs.push(...hasil); ok.push(nama);

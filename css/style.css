@@ -759,3 +759,8 @@ details.umum .dua { display: grid; gap: 12px; grid-template-columns: repeat(auto
 .simpan { min-width: 44px; min-height: 44px; margin: 8px 0; padding: 0 12px; border: 1px solid var(--line, #cfd6dd); border-radius: var(--r, 10px); background: var(--card, #fff); color: inherit; font: inherit; cursor: pointer; }
 .simpan[aria-pressed=true] { border-color: var(--zone, #0b7a7c); font-weight: 700; }
 .baru { font-size: .75em; padding: 1px 8px; border-radius: 999px; background: #e0f3f3; color: #075a5c; }
+
+.tambah { margin: 12px 0; padding: 10px 14px; border: 1px solid var(--line, #cfd6dd); border-radius: var(--r, 10px); background: var(--card, #fff); }
+.tambah summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 700; }
+.tambah label { display: grid; gap: 4px; margin: 8px 0; }
+.tambah input { min-height: 44px; padding: 0 10px; font: inherit; border: 1px solid var(--line, #cfd6dd); border-radius: 8px; }

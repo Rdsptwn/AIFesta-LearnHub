@@ -88,6 +88,12 @@ async function lowongan(main) {
     <p class="muted" id="n" role="status"></p><div id="list"></div>
     <p class="note">Sumber: ${(d.sumber || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.nama)}</a>`).join(', ')}. Diperbarui ${esc(tgl(d.diperbarui))}. Untuk lowongan dari situs perusahaan, tanggal berarti terakhir terlihat, bukan tanggal tayang, dan judul diambil otomatis sehingga bisa keliru. Selalu cek ulang di situs aslinya sebelum melamar.</p>`);
   sec.querySelector('.muted').remove();
+  let saya = { saluran: [] }; try { saya = await (await fetch(new URL('../data/loker-saya.json', import.meta.url), { cache: 'no-cache' })).json(); } catch { /* tanpa saluran */ }
+  const REPO = 'https://github.com/Rdsptwn/AIFesta-LearnHub';
+  sec.querySelector('.filter').insertAdjacentHTML('beforebegin', `${saya.saluran?.length ? `<h2>Saluran loker</h2><div class="links">${saya.saluran.map(x => `<a class="job" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(x.nama)}</b><small>${esc(x.catatan || 'Gabung untuk lowongan terbaru')}</small></a>`).join('')}</div>` : ''}
+    <details class="tambah"><summary>Tambah lowongan sendiri</summary><form id="tf"><p class="muted"><small>Khusus pemilik situs. Tombol di bawah membuka halaman issue GitHub yang sudah terisi; tekan Submit di sana dan lowongan masuk otomatis dalam beberapa menit.</small></p>
+    <label>Posisi<input name="judul" required></label><label>Perusahaan<input name="perusahaan"></label><label>Lokasi<input name="lokasi"></label><label>Tipe (Full-time, Kontrak, dst)<input name="tipe"></label><label>Link lamaran atau link WhatsApp (https)<input name="url" type="url" required placeholder="https://"></label><button class="btn" type="submit">Buka di GitHub</button></form></details>`);
+  sec.querySelector('#tf').onsubmit = e => { e.preventDefault(); const f = Object.fromEntries(new FormData(e.target)); window.open(`${REPO}/issues/new?title=${encodeURIComponent('Loker: ' + f.judul)}&body=${encodeURIComponent('```json\n' + JSON.stringify(f, null, 1) + '\n```')}`, '_blank', 'noopener'); };
   const draw = () => {
     const q = st.q.toLowerCase();
     const hit = d.jobs.filter(j => (!q || [j.judul, j.perusahaan, j.lokasi, j.tipe].join(' ').toLowerCase().includes(q)) && (!st.wil || WIL(j) === st.wil) && (!st.tipe || TIPE(j.tipe) === st.tipe) && (!st.sum || j.sumber === st.sum) && (!st.tersimpan || simpan.includes(j.url)))
