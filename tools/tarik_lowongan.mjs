@@ -131,7 +131,7 @@ const sumber = {
     const r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
     if (!r.ok) throw new Error(`bkkbisa ${r.status}`);
     const html = await r.text(), hasil = parseBkkbisa(html);
-    if (!hasil.length) { const i = html.indexOf('/jobs/'); console.log(`BKKBISA debug: panjang=${html.length}, indeks /jobs/=${i}, cuplikan=`, JSON.stringify(html.slice(Math.max(0, i - 300), i + 700))); }
+    if (!hasil.length) { const c = html.split('class="job-card').slice(1, 3); console.log('BKKBISA debug kartu:', c.length, JSON.stringify(c.map(x => x.replace(/\s+/g, ' ').slice(0, 2200)))); }
     console.log(`BKKBISA: ${hasil.length} kartu`, JSON.stringify(hasil[0] || null));
     return hasil;
   },
