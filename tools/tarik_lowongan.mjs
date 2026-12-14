@@ -106,19 +106,15 @@ const telegram = kanal => async () => {
 // BKKBISA: halaman depan memuat kartu lowongan (judul, perusahaan, kota, pendidikan, "N hari yang lalu"). robots.txt mengizinkan; satu permintaan per hari, hanya judul dan tautan yang diambil.
 // shortcut: parser membaca teks di dalam tautan /jobs/...; kalau tata letak situs berubah, hasilnya kosong dan data lama dipakai.
 export const parseBkkbisa = html => {
-  const peta = new Map();
-  for (const m of html.matchAll(/<a\b[^>]*href="((?:https:\/\/www\.bkkbisa\.com)?\/jobs\/[^"#?]+)"[^>]*>([\s\S]*?)<\/a>/gi)) {
-    const url = new URL(m[1], 'https://www.bkkbisa.com').href;
-    const t = m[2].replace(/<(?:script|style)[\s\S]*?<\/(?:script|style)>/gi, '').split(/<[^>]*>/).map(x => bersih(x).replace(/\s+/g, ' ')).filter(x => x && !/^(populer|pilihan|baru|lamar sekarang)$/i.test(x));
-    if (t.length < 2) continue;
-    const slug = url.split('/jobs/')[1].toLowerCase().replace(/-[a-z0-9]{6}$/i, '').replace(/-/g, ' ');
-    const iJudul = Math.max(0, t.findIndex(x => slug.startsWith(x.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim())));
-    const judul = t[iJudul], rest = t.filter((_, i) => i !== iJudul);
-    const lalu = rest.find(x => /yang lalu|hari ini|kemarin/i.test(x)) || '';
-    const n = /(\d+)\s*(menit|jam|hari|minggu|bulan)/i.exec(lalu), satuan = { menit: 6e4, jam: 36e5, hari: 864e5, minggu: 6048e5, bulan: 2592e6 };
-    const tgl = n ? new Date(Date.now() - n[1] * satuan[n[2].toLowerCase()]) : /kemarin/i.test(lalu) ? new Date(Date.now() - 864e5) : new Date();
-    const j = { judul, perusahaan: rest[0] || '', lokasi: rest.find(x => /,/.test(x) && !/\//.test(x)) || '', pendidikan: rest.find(x => /(SMP|SMA|SMK|SLTA|D3|D4|S1|Diploma|Sarjana)/i.test(x) && x.length < 40) || '', tipe: '', tanggal: tgl.toISOString(), url };
-    if (judul && !peta.has(url)) peta.set(url, j);
+  const peta = new Map(), ambil = (b, kls) => bersih(((new RegExp(`class="${kls}"[^>]*>([\\s\\S]*?)</div>`)).exec(b) || [])[1] || '').replace(/\s+/g, ' ');
+  for (const b of html.split('class="job-card').slice(1)) {
+    const u = /href="((?:https:\/\/www\.bkkbisa\.com)?\/jobs\/[^"#?]+)"/.exec(b); if (!u) continue;
+    const url = new URL(u[1], 'https://www.bkkbisa.com').href, judul = ambil(b, 'job-title');
+    const meta = [...(/class="job-meta"[^>]*>([\s\S]*?)<\/div>/.exec(b) || [, ''])[1].matchAll(/<span[^>]*>([\s\S]*?)<\/span>/g)].map(m => bersih(m[1]).replace(/\s+/g, ' '));
+    const lalu = (/(\d+)\s*(menit|jam|hari|minggu|bulan)\s+yang lalu/i.exec(b.replace(/<[^>]*>/g, ' ')) || []);
+    const satuan = { menit: 6e4, jam: 36e5, hari: 864e5, minggu: 6048e5, bulan: 2592e6 };
+    const tgl = lalu[1] ? new Date(Date.now() - lalu[1] * satuan[lalu[2].toLowerCase()]) : new Date();
+    if (judul && !peta.has(url)) peta.set(url, { judul, perusahaan: ambil(b, 'job-company'), lokasi: meta.find(x => /,/.test(x)) || meta[0] || '', pendidikan: meta.find(x => /(SMP|SMA|SMK|SLTA|D3|D4|S1|Diploma|Sarjana)/i.test(x)) || '', tipe: '', tanggal: tgl.toISOString(), url });
   }
   return [...peta.values()];
 };
