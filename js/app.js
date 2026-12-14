@@ -15,7 +15,7 @@ import { arab } from './arab.js';
 import { lembarPage, lembarTiles } from './lembar.js';
 
 const CATS = {
-  sekolah: 'Sekolah & kuliah', psikotes: 'Psikotes', bumn: 'BUMN', cpns: 'CPNS', pppk: 'PPPK', utbk: 'UTBK SNBT', toefl: 'TOEFL', luar: 'Luar negeri'
+  sekolah: 'Sekolah & kuliah', psikotes: 'Psikotes', bumn: 'BUMN', cpns: 'CPNS', pppk: 'PPPK', utbk: 'UTBK SNBT', toefl: 'TOEFL', luar: 'Luar negeri', k3: 'K3'
 };
 const KELAS = { SD: [1, 2, 3, 4, 5, 6], SMP: [7, 8, 9], SMA: [10, 11, 12], SMK: [10, 11, 12] };
 const GRUP = { SMA: ['SMA', 'SMA/SMK'], SMK: ['SMK', 'SMA/SMK'] }; // paket "SMA/SMK" (umum) tampil di keduanya
@@ -94,7 +94,7 @@ async function lokerDepan() {
 
 function ujianHub() {
   view(`<section class="wrap hub" data-zone="ujian"><h1>Ujian dan seleksi</h1><p class="lead">Pilih tes yang mau kamu tuju. Paket lengkap berwaktu dan berbobot seperti aslinya, ada juga latihan per bagian.</p>
-  <ul class="tracks">${['cpns', 'pppk', 'bumn', 'utbk', 'toefl', 'luar', 'psikotes'].map(k => {
+  <ul class="tracks">${['cpns', 'pppk', 'bumn', 'utbk', 'toefl', 'luar', 'psikotes', 'k3'].map(k => {
     const bs = list().filter(b => b.category === k);
     return `<li><a href="#/latihan/${k}" data-cat="${k}"><b>${CATS[k]}</b><span>${bs.map(b => esc(b.title.replace(/^[^:]+: /, ''))).slice(0, 4).join(' · ')}</span><i>${jml(k)} soal</i></a></li>`;
   }).join('')}</ul></section>`, 'Ujian dan seleksi');
