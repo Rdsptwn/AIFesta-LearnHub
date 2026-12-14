@@ -112,7 +112,11 @@ async function lowongan(main) {
   sec.querySelector('.filter').insertAdjacentHTML('beforebegin', `${saya.saluran?.length ? `<h2>Saluran loker</h2><div class="links">${saya.saluran.map(x => `<a class="job" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(x.nama)}</b><small>${esc(x.catatan || 'Gabung untuk lowongan terbaru')}</small></a>`).join('')}</div>` : ''}
     <details class="tambah"><summary>Tambah lowongan sendiri</summary><form id="tf"><p class="muted"><small>Khusus pemilik situs. Tekan Kirim, lowongan masuk otomatis dalam 2-3 menit. Pertama kali perlu token GitHub (<a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">buat di sini</a>: pilih hanya repo AIFesta-LearnHub, izin Issues = Read and write). Token disimpan di browser ini saja.</small></p>
     <label>Posisi<input name="judul" required></label><label>Perusahaan<input name="perusahaan"></label><label>Lokasi<input name="lokasi"></label><label>Tipe (Full-time, Kontrak, dst)<input name="tipe"></label><label>Tujuan lamaran: email HR, link WhatsApp, Google Form, atau situs perusahaan<input name="url" required placeholder="hr@perusahaan.com atau https://..."></label>${tk() ? '' : '<label>Token GitHub (sekali saja)<input name="token" type="password" autocomplete="off"></label>'}<button class="btn" type="submit">Kirim</button><p id="tfs" role="status"></p></form></details>`);
-  sec.querySelector('#tf').onsubmit = async e => {
+  // Form khusus pemilik: tampil hanya di browser yang pernah memasukkan token, atau lewat tautan dengan kata "admin" (mis. /?admin#/info/lowongan).
+  try { if (/admin/.test(location.search)) localStorage.setItem('ah-admin', '1'); } catch { /* abaikan */ }
+  let pemilik = false; try { pemilik = !!(localStorage.getItem('ah-admin') || localStorage.getItem('ah-gh')); } catch { /* abaikan */ }
+  if (!pemilik) sec.querySelector('.tambah')?.remove();
+  const tf = sec.querySelector('#tf'); if (tf) tf.onsubmit = async e => {
     e.preventDefault(); const f = Object.fromEntries(new FormData(e.target)), t = f.token || tk(), st = sec.querySelector('#tfs'); delete f.token; f.url = f.url.trim(); if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.url)) f.url = 'mailto:' + f.url;
     if (!t) { st.textContent = 'Isi token GitHub dulu (cukup sekali, tersimpan di browser ini).'; return; }
     st.textContent = 'Mengirim...';
