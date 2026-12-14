@@ -85,7 +85,8 @@ async function lokerDepan() {
   const box = document.getElementById('lokerDepan'); if (!box) return;
   try {
     const d = await (await fetch(new URL('data/lowongan.json', document.baseURI), { cache: 'no-cache' })).json();
-    const j = d.jobs.filter(x => x.tanggal).sort((x, y) => y.tanggal.localeCompare(x.tanggal)).slice(0, 3);
+    const per = {}; d.jobs.filter(x => x.tanggal).sort((x, y) => y.tanggal.localeCompare(x.tanggal)).forEach(x => (per[x.sumber] ||= []).push(x));
+    const j = []; for (let i = 0; j.length < 4 && i < 10; i++) Object.values(per).forEach(l => l[i] && j.length < 4 && j.push(l[i])); // bergantian antar sumber supaya satu sumber tidak mendominasi
     if (!j.length || !document.body.contains(box)) return;
     box.innerHTML = `<div class="lk-head"><h2>Lowongan terbaru</h2><a href="#/info/lowongan">Lihat semua (${d.jobs.length})</a></div>${j.map(x => `<a class="job" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(x.judul)}</b><span>${esc([x.perusahaan, x.lokasi].filter(Boolean).join(' · '))}</span><small>via ${esc(x.sumber)}</small></a>`).join('')}`;
   } catch { /* tanpa lowongan di beranda */ }
