@@ -130,6 +130,7 @@ const sumber = {
       if (!r.ok) { if (peta.size) break; throw new Error(`bkkbisa ${r.status}`); }
       const html = await r.text(), h = parseBkkbisa(html), baru = h.filter(j => !peta.has(j.url));
       console.log(`BKKBISA ${u}: ${h.length} kartu, ${baru.length} baru`);
+      if (!h.length) { const i = html.indexOf('/jobs/'); console.log('BKKBISA debug halaman:', html.length, i, JSON.stringify(html.slice(Math.max(0, i - 900), i + 900).replace(/\s+/g, ' '))); }
       h.forEach(j => { const a = peta.get(j.url); peta.set(j.url, a ? { ...a, label: a.label || j.label } : j); });
       if (!baru.length && u !== 'https://www.bkkbisa.com/') break;
       await new Promise(res => setTimeout(res, 1500));
