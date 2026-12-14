@@ -181,7 +181,7 @@ for (const [nama, fn] of Object.entries(sumber)) {
   }
 }
 if (!ok.length) { console.error('Semua sumber gagal, berkas lama dipertahankan.'); process.exit(0); }
-const unik = [...new Map(jobs.map(j => [j.url, j])).values()].sort((a, b) => String(b.tanggal).localeCompare(String(a.tanggal))).slice(0, 400);
+const unik = [...new Map(jobs.map(j => [j.url, j])).values()].sort((a, b) => String(b.tanggal).localeCompare(String(a.tanggal))).slice(0, 800);
 if (JSON.stringify(unik) === JSON.stringify(lama.jobs)) { console.log('Tidak ada perubahan.'); process.exit(0); } // supaya tidak commit kosong tiap jam
 const baru = { diperbarui: new Date().toISOString(), sumber: Object.keys(sumber).map(nama => ({ nama, url: URLS[nama] })), jobs: unik };
 writeFileSync(OUT, JSON.stringify(baru, null, 1) + '\n');
