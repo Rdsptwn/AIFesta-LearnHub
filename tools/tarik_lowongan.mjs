@@ -130,7 +130,9 @@ const sumber = {
     if (!(await bolehAmbil(u))) throw new Error('robots.txt melarang');
     const r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
     if (!r.ok) throw new Error(`bkkbisa ${r.status}`);
-    const hasil = parseBkkbisa(await r.text()); console.log(`BKKBISA: ${hasil.length} kartu`, JSON.stringify(hasil[0] || null));
+    const html = await r.text(), hasil = parseBkkbisa(html);
+    if (!hasil.length) { const i = html.indexOf('/jobs/'); console.log(`BKKBISA debug: panjang=${html.length}, indeks /jobs/=${i}, cuplikan=`, JSON.stringify(html.slice(Math.max(0, i - 300), i + 700))); }
+    console.log(`BKKBISA: ${hasil.length} kartu`, JSON.stringify(hasil[0] || null));
     return hasil;
   },
   Bukajobs: async () => {
@@ -159,7 +161,8 @@ async function main() {
 const jobs = [], ok = [];
 const cepat = process.argv.includes('--cepat'); // tiap jam: hanya Bukajobs; sumber lain dipakai dari berkas lama (Remotive maks ~4x sehari)
 for (const [nama, fn] of Object.entries(sumber)) {
-  if (cepat && nama !== 'Bukajobs' && nama !== 'AIFesta') { jobs.push(...(lama.jobs || []).filter(j => j.sumber === nama)); continue; }
+  const hanya = (process.argv.find(a => a.startsWith('--hanya=')) || '').slice(8);
+  if (hanya ? nama !== hanya : cepat && nama !== 'Bukajobs' && nama !== 'AIFesta') { jobs.push(...(lama.jobs || []).filter(j => j.sumber === nama)); continue; }
   try {
     const hasil = (await fn()).filter(j => j.judul && /^https:\/\//.test(j.url)).map(j => ({ ...j, sumber: nama }));
     jobs.push(...hasil); ok.push(nama);
