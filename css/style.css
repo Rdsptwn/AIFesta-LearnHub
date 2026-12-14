@@ -769,3 +769,5 @@ details.umum .dua { display: grid; gap: 12px; grid-template-columns: repeat(auto
 .lk-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
 .lk-head h2 { margin: 0; }
 .lk-head a { min-height: 44px; display: inline-flex; align-items: center; }
+
+.baru.pop { background: #fff1d6; color: #7a4a00; }

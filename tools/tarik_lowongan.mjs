@@ -114,7 +114,7 @@ export const parseBkkbisa = html => {
     const lalu = (/(\d+)\s*(menit|jam|hari|minggu|bulan)\s+yang lalu/i.exec(b.replace(/<[^>]*>/g, ' ')) || []);
     const satuan = { menit: 6e4, jam: 36e5, hari: 864e5, minggu: 6048e5, bulan: 2592e6 };
     const tgl = lalu[1] ? new Date(Date.now() - lalu[1] * satuan[lalu[2].toLowerCase()]) : new Date();
-    if (judul && !peta.has(url)) peta.set(url, { judul, perusahaan: ambil(b, 'job-company'), lokasi: meta.find(x => /,/.test(x)) || meta[0] || '', pendidikan: meta.find(x => /(SMP|SMA|SMK|SLTA|D3|D4|S1|Diploma|Sarjana)/i.test(x)) || '', tipe: '', tanggal: tgl.toISOString(), url });
+    if (judul && !peta.has(url)) peta.set(url, { judul, perusahaan: ambil(b, 'job-company'), lokasi: meta.find(x => /,/.test(x)) || meta[0] || '', pendidikan: meta.find(x => /(SMP|SMA|SMK|SLTA|D3|D4|S1|Diploma|Sarjana)/i.test(x)) || '', tipe: '', tanggal: tgl.toISOString(), url, label: ((/class="badge-(populer|pilihan|baru)"/i.exec(b) || [])[1] || '').toLowerCase() });
   }
   return [...peta.values()];
 };
@@ -122,13 +122,20 @@ const sumber = {
   AIFesta: async () => JSON.parse(readFileSync(new URL('../data/loker-saya.json', import.meta.url), 'utf8')).jobs, // lowongan yang ditambah sendiri (lihat .github/workflows/tambah-loker.yml)
   'Situs perusahaan': situsPerusahaan,
   BKKBISA: async () => {
-    const u = 'https://www.bkkbisa.com/';
-    if (!(await bolehAmbil(u))) throw new Error('robots.txt melarang');
-    const r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
-    if (!r.ok) throw new Error(`bkkbisa ${r.status}`);
-    const html = await r.text(), hasil = parseBkkbisa(html);
-    if (!hasil.length) { const c = html.split('class="job-card').slice(1, 3); console.log('BKKBISA debug kartu:', c.length, JSON.stringify(c.map(x => x.replace(/\s+/g, ' ').slice(0, 2200)))); }
-    console.log(`BKKBISA: ${hasil.length} kartu`, JSON.stringify(hasil[0] || null));
+    // halaman depan lalu daftar /lowongan berhalaman; berhenti kalau halaman kosong atau tidak ada yang baru. Jeda 1,5 detik, maksimal 12 halaman.
+    const peta = new Map();
+    for (const u of ['https://www.bkkbisa.com/', ...Array.from({ length: 12 }, (_, i) => `https://www.bkkbisa.com/lowongan?page=${i + 1}`)]) {
+      if (!(await bolehAmbil(u))) throw new Error('robots.txt melarang');
+      const r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
+      if (!r.ok) { if (peta.size) break; throw new Error(`bkkbisa ${r.status}`); }
+      const html = await r.text(), h = parseBkkbisa(html), baru = h.filter(j => !peta.has(j.url));
+      console.log(`BKKBISA ${u}: ${h.length} kartu, ${baru.length} baru`);
+      h.forEach(j => { const a = peta.get(j.url); peta.set(j.url, a ? { ...a, label: a.label || j.label } : j); });
+      if (!baru.length && u !== 'https://www.bkkbisa.com/') break;
+      await new Promise(res => setTimeout(res, 1500));
+    }
+    const hasil = [...peta.values()];
+    console.log(`BKKBISA: ${hasil.length} lowongan`, JSON.stringify(hasil[0] || null));
     return hasil;
   },
   Bukajobs: async () => {
