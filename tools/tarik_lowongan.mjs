@@ -94,7 +94,8 @@ export const parseTelegram = (html, kanal, ambilTautanLuar) => html.split('tgme_
   const luar = (teks.match(/href="(https:\/\/(?!t\.me)[^"]+)"/) || [])[1];
   const baris = bersih(teks.replace(/<br\s*\/?>/gi, '\n')).split(/\n+/).map(x => x.trim()).filter(x => x && !/^(forwarded from|#)/i.test(x));
   const tgl = (b.match(/<time[^>]*datetime="([^"]+)"/) || [])[1];
-  return { judul: (baris[0] || '').slice(0, 140), perusahaan: '', lokasi: [...teks.matchAll(/#(jakarta|bandung|surabaya|yogyakarta|semarang|medan|bali|bekasi|tangerang|depok|bogor|remote|wfh|wfo)/gi)].map(m => m[1]).join(', '), tipe: '', tanggal: tgl ? new Date(tgl).toISOString() : '', url: ambilTautanLuar && luar ? luar : `https://t.me/${id}` };
+  const em = (teks.match(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/) || [])[0], wa = (teks.match(/https:\/\/(?:wa\.me|api\.whatsapp\.com)\/[^"'\s<]+/) || [])[0], fm = (teks.match(/https:\/\/(?:forms\.gle|docs\.google\.com\/forms)\/[^"'\s<]+/) || [])[0];
+  return { lamar: fm || wa || (em ? `mailto:${em}` : ''), judul: (baris[0] || '').slice(0, 140), perusahaan: '', lokasi: [...teks.matchAll(/#(jakarta|bandung|surabaya|yogyakarta|semarang|medan|bali|bekasi|tangerang|depok|bogor|remote|wfh|wfo)/gi)].map(m => m[1]).join(', '), tipe: '', tanggal: tgl ? new Date(tgl).toISOString() : '', url: ambilTautanLuar && luar ? luar : `https://t.me/${id}` };
 }).filter(j => j.judul && j.url && !j.url.endsWith('/undefined') && LOKER.test(j.judul + ' ' + j.url) && !IKLAN.test(j.judul));
 const telegram = kanal => async () => {
   const u = `https://t.me/s/${kanal}`;
