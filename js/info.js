@@ -8,6 +8,7 @@ const HAL = {
   kursus: ['Kursus dan pelatihan gratis', 'Platform dan program pemerintah yang bisa dipakai tanpa bayar, dalam negeri dan luar negeri.'],
   direktori: ['Direktori karir perusahaan dan instansi', 'Tautan langsung ke halaman rekrutmen puluhan perusahaan dan kementerian/lembaga (CPNS dan PPPK).'],
   portal: ['Situs karier dan portal lowongan', 'Portal pihak ketiga dan situs karier perusahaan, lengkap dengan cara melamarnya.'],
+  bkk: ['BKK sekolah dan penyalur resmi', 'Bursa Kerja Khusus SMK/SMA dan lembaga penyalur resmi, dengan alamat, biaya, dan mitra yang tertulis di situs mereka.'],
   lowongan: ['Lowongan terbaru', 'Lowongan Indonesia dan remote/luar negeri, diperbarui otomatis. Filter berdasarkan wilayah, tipe, dan sumber, lalu simpan yang menarik.'],
 };
 const FEED = 'https://raw.githubusercontent.com/Rdsptwn/AIFesta-LearnHub/main/data/lowongan.json';
@@ -61,6 +62,20 @@ function direktori(main, d) {
   const draw = q => sec.querySelector('#list').innerHTML = d.grup.map(g => {
     const it = g.item.filter(i => !q || (i.nama + ' ' + i.catatan).toLowerCase().includes(q));
     return it.length ? `<h2>${esc(g.nama)} (${it.length})</h2><div class="links">${it.map(i => `<a class="job" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(i.nama)}</b>${i.catatan ? `<small>${esc(i.catatan)}</small>` : ''}${i.sejarah ? `<small class="sejarah">${esc(i.sejarah)}</small>` : ''}</a>`).join('')}</div>` : '';
+  }).join('') || '<p class="muted">Tidak ada yang cocok.</p>';
+  sec.querySelector('input').oninput = e => draw(e.target.value.toLowerCase());
+  draw('');
+}
+
+function bkk(main, d) {
+  const sec = document.createElement('section'); sec.className = 'wrap info-page'; main.replaceChildren(sec);
+  sec.innerHTML = `${nav}<h1>${HAL.bkk[0]}</h1><p class="lead">${HAL.bkk[1]} Yang tidak tertulis di situsnya dikosongkan, bukan ditebak.</p>
+    <p class="note"><b>Waspada:</b> ${esc(d.peringatan)}</p>
+    <div class="filter"><input type="search" placeholder="Cari sekolah, kota, atau perusahaan mitra" aria-label="Cari"></div><div id="list"></div><p class="muted"><small>Diperiksa: ${esc(d.diperiksa)}. Data dari situs masing-masing lembaga; cek ulang sebelum mendaftar atau membayar.</small></p>`;
+  const baris = (k, v) => v ? `<li><b>${k}:</b> ${esc(Array.isArray(v) ? v.join(', ') : v)}</li>` : '';
+  const draw = q => sec.querySelector('#list').innerHTML = d.grup.map(g => {
+    const it = g.item.filter(i => !q || JSON.stringify(i).toLowerCase().includes(q));
+    return it.length ? `<h2>${esc(g.nama)} (${it.length})</h2><div class="links">${it.map(i => `<article class="card"><h3><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.nama)}</a></h3>${i.catatan ? `<p>${esc(i.catatan)}</p>` : ''}<ul>${baris('Kota', i.kota)}${baris('Alamat', i.alamat)}${baris('Biaya', i.biaya || 'Tidak disebut di situsnya')}${baris('Mitra', i.mitra)}</ul><small><a href="${esc(i.sumber || i.url)}" target="_blank" rel="noopener noreferrer">Sumber data</a></small></article>`).join('')}</div>` : '';
   }).join('') || '<p class="muted">Tidak ada yang cocok.</p>';
   sec.querySelector('input').oninput = e => draw(e.target.value.toLowerCase());
   draw('');
@@ -129,5 +144,5 @@ export function infoPage(main, k) {
   document.title = `${HAL[k][0]} · AIFesta LearnHub`;
   if (k === 'lowongan') { lowongan(main); return; }
   main.innerHTML = '<section class="wrap narrow"><p>Memuat...</p></section>';
-  muat(k).then(d => k === 'direktori' ? direktori(main, d) : daftar(main, k, d)).catch(() => { main.innerHTML = '<section class="wrap narrow"><p>Data gagal dimuat. Coba muat ulang halaman.</p></section>'; });
+  muat(k).then(d => k === 'direktori' ? direktori(main, d) : k === 'bkk' ? bkk(main, d) : daftar(main, k, d)).catch(() => { main.innerHTML = '<section class="wrap narrow"><p>Data gagal dimuat. Coba muat ulang halaman.</p></section>'; });
 }

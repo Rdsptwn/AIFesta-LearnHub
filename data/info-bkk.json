@@ -1,0 +1,302 @@
+{
+  "diperiksa": "2026-12-13",
+  "peringatan": "Penyalur resmi tidak meminta biaya di luar ketentuan. Sebelum membayar apa pun, cek legalitas lembaga di situs KP2MI (SISKOP2MI) atau Kemnaker dan pastikan rincian biaya tertulis resmi.",
+  "grup": [
+    {
+      "nama": "BKK SMK/SMA",
+      "item": [
+        {
+          "nama": "BKK SMK Negeri 1 Karawang",
+          "kota": "Karawang, Jawa Barat",
+          "alamat": "Jalan Pangkal Perjuangan RT. 05 / RW. 04, Tanjungpura, Karawang Barat",
+          "biaya": null,
+          "mitra": [
+            "PT Hana Kreasi Sejahtera",
+            "PT PNM",
+            "PT Sugity Creatives",
+            "PT Posco IJPC",
+            "PT Atsumitec",
+            "PT Astra Otoparts",
+            "PT Nippon Steel",
+            "PT Kawamura Indah"
+          ],
+          "url": "https://www.bkk-smkn1karawang.com/",
+          "feed": null,
+          "catatan": "Portal BKK dengan info lowongan dan artikel aturan pendaftaran.",
+          "sumber": "https://www.bkk-smkn1karawang.com/"
+        },
+        {
+          "nama": "BKK SMK Negeri 1 Semarang",
+          "kota": "Kota Semarang, Jawa Tengah",
+          "alamat": "Jl. Dr. Cipto No.93, Sarirejo, Kec. Semarang Timur, Kota Semarang, Jawa Tengah",
+          "biaya": null,
+          "mitra": null,
+          "url": "https://smkn1semarang.sch.id/bkk",
+          "feed": "https://smkn1semarang.sch.id/feed/",
+          "catatan": "Halaman BKK sekolah; disebutkan bekerja sama dengan Dinas Tenaga Kerja dan Transmigrasi. Feed RSS adalah feed seluruh situs sekolah.",
+          "sumber": "https://smkn1semarang.sch.id/bkk"
+        },
+        {
+          "nama": "BKK SMK Antartika 1 Sidoarjo",
+          "kota": "Kabupaten Sidoarjo, Jawa Timur",
+          "alamat": "Jl. Siwalanpanji No. 1, Desa Siwalanpanji, Kec. Buduran, Kab. Sidoarjo, Jawa Timur 61252",
+          "biaya": null,
+          "mitra": [
+            "Maspion IT",
+            "PT Amigroup",
+            "PT Bisa AI",
+            "Hummatech",
+            "IT Brain Indonesia",
+            "Jagoan Hosting",
+            "Oracle Academy",
+            "UBIG"
+          ],
+          "url": "https://smkantartika1sda.sch.id",
+          "feed": null,
+          "catatan": "BKK tercatat di Disnaker; layanan meliputi campus recruitment, magang industri 6 bulan, dan penyaluran kerja.",
+          "sumber": "https://smkantartika1sda.sch.id"
+        },
+        {
+          "nama": "BKK SMK Negeri 1 Sukawati",
+          "kota": "Kabupaten Gianyar, Bali",
+          "alamat": "Jalan SMKI, Br. Pegambanga, Batubulan, Sukawati, Kab. Gianyar, Bali 80582",
+          "biaya": null,
+          "mitra": [
+            "PT Animasi Bangsa",
+            "Ubud Digital Studio",
+            "Bali Creative Design"
+          ],
+          "url": "https://smkn1sukawati.sch.id/humas/bursa-kerja",
+          "feed": null,
+          "catatan": "Halaman bursa kerja memuat lowongan dari perusahaan di bidang kreatif dan digital (tiga pemberi lowongan tertulis di halaman).",
+          "sumber": "https://smkn1sukawati.sch.id/humas/bursa-kerja"
+        },
+        {
+          "nama": "BKK SMK Muhammadiyah 2 Malang",
+          "kota": "Kota Malang, Jawa Timur",
+          "alamat": "Jl. Baiduri Sepah 27 Tlogomas, Lowokwaru, Kota Malang 65144",
+          "biaya": null,
+          "mitra": null,
+          "url": "https://smkm2malang.sch.id/bkk",
+          "feed": null,
+          "catatan": "Halaman Bursa Kerja Khusus sekolah.",
+          "sumber": "https://smkm2malang.sch.id/bkk"
+        },
+        {
+          "nama": "BKK SMK Negeri 1 Ampelgading",
+          "kota": "Kabupaten Pemalang, Jawa Tengah",
+          "alamat": "Jl. Raya Ujunggede (Pantura), Ampelgading, Pemalang, Jawa Tengah (nomor km di situs tidak konsisten)",
+          "biaya": null,
+          "mitra": null,
+          "url": "https://www.smkn1amga.sch.id/berita/detail",
+          "feed": null,
+          "catatan": "Unit penyaluran kerja: info lowongan DUDI, pelatihan pra-kerja, dan pelacakan lulusan (tracer study).",
+          "sumber": "https://www.smkn1amga.sch.id/berita/detail"
+        },
+        {
+          "nama": "BKK SMK Negeri 1 Tanah Jambo Aye",
+          "kota": "Kabupaten Aceh Utara, Aceh",
+          "alamat": "Jalan Tgk Chik Ditunong, Samakurok, Aceh Utara 24395",
+          "biaya": null,
+          "mitra": null,
+          "url": "https://www.smkn1tja.sch.id/bkk",
+          "feed": null,
+          "catatan": "Halaman BKK sekolah yang menyebut kerja sama dengan dunia usaha dan industri.",
+          "sumber": "https://www.smkn1tja.sch.id/bkk"
+        },
+        {
+          "nama": "BKK SMK Negeri 2 Kandangan",
+          "kota": "Kabupaten Hulu Sungai Selatan, Kalimantan Selatan",
+          "alamat": "Jl. Gambah Dalam Walangku No. 77, Kecamatan Kandangan",
+          "biaya": null,
+          "mitra": null,
+          "url": "https://smkn2kandangan.sch.id/bkk/",
+          "feed": null,
+          "catatan": "Halaman BKK sekolah; menyebut kerja sama dengan DU/DI dan Depnakertrans.",
+          "sumber": "https://smkn2kandangan.sch.id/bkk/"
+        },
+        {
+          "nama": "BKK SMK Negeri 1 Sumenep",
+          "kota": "Sumenep, Jawa Timur",
+          "alamat": "Jl. Trunojoyo 298 Patean, Sumenep 69451",
+          "biaya": null,
+          "mitra": null,
+          "url": "https://smk1sumenep.sch.id/bursa-kerja-khusus-bkk/",
+          "feed": null,
+          "catatan": "Halaman BKK sekolah dengan informasi kerja sama DU/DI.",
+          "sumber": "https://smk1sumenep.sch.id/bursa-kerja-khusus-bkk/"
+        },
+        {
+          "nama": "BKK SMK Negeri 4 Padang",
+          "kota": "Kota Padang, Sumatera Barat",
+          "alamat": null,
+          "biaya": null,
+          "mitra": null,
+          "url": "https://www.smk4-padang.sch.id/mod.php?mod=informasi&op=viewinfo&intypeid=10&infoid=22",
+          "feed": null,
+          "catatan": "Halaman informasi BKK yang merujuk Disnaker Kota Padang, Karirhub Kemnaker, dan Kartu Prakerja.",
+          "sumber": "https://www.smk4-padang.sch.id/mod.php?mod=informasi&op=viewinfo&intypeid=10&infoid=22"
+        },
+        {
+          "nama": "BKK SMK Negeri 1 Cikarang Utara",
+          "kota": "Kabupaten Bekasi, Jawa Barat",
+          "alamat": "Perum Grand Cikarang City blok E18, Ds. Karang Raharja, Kec. Cikarang Utara, Kab. Bekasi 17530",
+          "biaya": null,
+          "mitra": null,
+          "url": "https://www.smkn1cikarangutara.sch.id/bkk",
+          "feed": null,
+          "catatan": "Halaman BKK sekolah; memuat juga pengumuman waspada penipuan yang mengatasnamakan BKK.",
+          "sumber": "https://www.smkn1cikarangutara.sch.id/bkk"
+        },
+        {
+          "nama": "BKK SMK Dinamika Pembangunan 1 Jakarta",
+          "kota": "Jakarta",
+          "alamat": null,
+          "biaya": null,
+          "mitra": [
+            "PT Pharos Indonesia",
+            "PT Indomarco Prismatama",
+            "PT Indotruck Utama",
+            "PT Yamaha Music Manufacturing Asia"
+          ],
+          "url": "https://bkk.smkdp1jkt.sch.id/",
+          "feed": null,
+          "catatan": "Situs BKK dengan postingan lowongan dari perusahaan mitra.",
+          "sumber": "https://bkk.smkdp1jkt.sch.id/"
+        },
+        {
+          "nama": "BKK SMK PGRI Sukodadi",
+          "kota": "Sukodadi",
+          "alamat": "Jl. PUD Menongo No. 1 Sukodadi",
+          "biaya": null,
+          "mitra": null,
+          "url": "https://www.smkpgrisukodadi.sch.id/bursa-kerja-khusus",
+          "feed": null,
+          "catatan": "Halaman Bursa Kerja Khusus sekolah.",
+          "sumber": "https://www.smkpgrisukodadi.sch.id/bursa-kerja-khusus"
+        }
+      ]
+    },
+    {
+      "nama": "Penyalur resmi dan lembaga pelatihan (LPK/P3MI)",
+      "item": [
+        {
+          "nama": "SISKOP2MI (portal resmi KP2MI)",
+          "kota": "Jakarta Selatan",
+          "alamat": "Jl. MT Haryono Kav.52, Jakarta Selatan",
+          "biaya": null,
+          "mitra": null,
+          "url": "https://siskop2mi.bp2mi.go.id",
+          "feed": null,
+          "catatan": "Portal resmi untuk lowongan kerja luar negeri, pendaftaran calon PMI, cek status, dan daftar penyelenggara layanan (P3MI terdaftar: 529 pada halaman saat diperiksa).",
+          "sumber": "https://siskop2mi.bp2mi.go.id",
+          "tujuan": "Lowongan luar negeri; mekanisme G to G, G to P, P to P, UKPS, perseorangan"
+        },
+        {
+          "nama": "SMK Go Global (KP2MI)",
+          "kota": null,
+          "alamat": null,
+          "biaya": null,
+          "mitra": null,
+          "url": "https://siskop2mi.bp2mi.go.id/publik/Smkgoglobal",
+          "feed": null,
+          "catatan": "Program KP2MI; lembaga pelatihan diarahkan ke portal vokasi.kp2mi.go.id/smk-go-global, layanan pencari kerja disebut masih disiapkan.",
+          "sumber": "https://siskop2mi.bp2mi.go.id/publik/Smkgoglobal",
+          "tujuan": "Peluang kerja global untuk lulusan SMK"
+        },
+        {
+          "nama": "Karirhub Kemnaker",
+          "kota": null,
+          "alamat": null,
+          "biaya": "Publikasi lowongan oleh perusahaan gratis; biaya untuk pencari kerja tidak disebut di halaman",
+          "mitra": [
+            "Atase Ketenagakerjaan",
+            "Dukcapil",
+            "Disnaker setempat",
+            "BP2MI"
+          ],
+          "url": "https://karirhub.kemnaker.go.id",
+          "feed": null,
+          "catatan": "Layanan Kemnaker untuk lowongan terverifikasi, job fair, dan aplikasi SIAPkerja.",
+          "sumber": "https://karirhub.kemnaker.go.id",
+          "tujuan": "Lowongan dalam dan luar negeri"
+        },
+        {
+          "nama": "Magang Jepang Pemprov Jateng x Kemnaker x IM Japan (periode 2025)",
+          "kota": "Jawa Tengah",
+          "alamat": null,
+          "biaya": "Pendaftaran gratis; biaya pribadi (akomodasi, makan, transport, medical check-up, paspor, visa, uang saku awal) ditanggung peserta",
+          "mitra": [
+            "Kementerian Ketenagakerjaan",
+            "IM Japan (International Manpower Development Organization, Japan)"
+          ],
+          "url": "https://jatengprov.go.id/publik/perhatian-pendaftaran-magang-di-jepang-program-pemprov-jateng-segera-ditutup",
+          "feed": null,
+          "catatan": "Seleksi awal di Disnakertrans Jateng untuk usia 18-26 tahun; periode pendaftaran 2025 sudah lewat, pantau info terbaru.",
+          "sumber": "https://jatengprov.go.id/publik/perhatian-pendaftaran-magang-di-jepang-program-pemprov-jateng-segera-ditutup",
+          "tujuan": "Jepang (magang)"
+        },
+        {
+          "nama": "P3MI Agesa Asa Jaya",
+          "kota": null,
+          "alamat": null,
+          "biaya": null,
+          "mitra": null,
+          "url": "https://siskop2mi.bp2mi.go.id/profil/lembaga/list_lembaga/p3mi",
+          "feed": null,
+          "catatan": "Tercantum berstatus Aktif di daftar P3MI SISKOP2MI; alamat dan biaya tidak tampil di daftar, cek legalitas dan rincian di sumber resmi.",
+          "sumber": "https://siskop2mi.bp2mi.go.id/profil/lembaga/list_lembaga/p3mi",
+          "tujuan": null
+        },
+        {
+          "nama": "P3MI Aji Ayahbunda Sejati",
+          "kota": null,
+          "alamat": null,
+          "biaya": null,
+          "mitra": null,
+          "url": "https://siskop2mi.bp2mi.go.id/profil/lembaga/list_lembaga/p3mi",
+          "feed": null,
+          "catatan": "Tercantum berstatus Aktif di daftar P3MI SISKOP2MI; alamat dan biaya tidak tampil di daftar, cek legalitas dan rincian di sumber resmi.",
+          "sumber": "https://siskop2mi.bp2mi.go.id/profil/lembaga/list_lembaga/p3mi",
+          "tujuan": null
+        },
+        {
+          "nama": "P3MI Antar Bangsa Citra Dharmaindo",
+          "kota": null,
+          "alamat": null,
+          "biaya": null,
+          "mitra": null,
+          "url": "https://siskop2mi.bp2mi.go.id/profil/lembaga/list_lembaga/p3mi",
+          "feed": null,
+          "catatan": "Tercantum berstatus Aktif di daftar P3MI SISKOP2MI; alamat dan biaya tidak tampil di daftar, cek legalitas dan rincian di sumber resmi.",
+          "sumber": "https://siskop2mi.bp2mi.go.id/profil/lembaga/list_lembaga/p3mi",
+          "tujuan": null
+        },
+        {
+          "nama": "P3MI Amalindo Langgeng",
+          "kota": null,
+          "alamat": null,
+          "biaya": null,
+          "mitra": null,
+          "url": "https://siskop2mi.bp2mi.go.id/profil/lembaga/list_lembaga/p3mi",
+          "feed": null,
+          "catatan": "Tercantum berstatus Aktif di daftar P3MI SISKOP2MI; alamat dan biaya tidak tampil di daftar, cek legalitas dan rincian di sumber resmi.",
+          "sumber": "https://siskop2mi.bp2mi.go.id/profil/lembaga/list_lembaga/p3mi",
+          "tujuan": null
+        },
+        {
+          "nama": "P3MI Amanah Putra Pratama",
+          "kota": null,
+          "alamat": null,
+          "biaya": null,
+          "mitra": null,
+          "url": "https://siskop2mi.bp2mi.go.id/profil/lembaga/list_lembaga/p3mi",
+          "feed": null,
+          "catatan": "Tercantum berstatus Aktif di daftar P3MI SISKOP2MI; alamat dan biaya tidak tampil di daftar, cek legalitas dan rincian di sumber resmi.",
+          "sumber": "https://siskop2mi.bp2mi.go.id/profil/lembaga/list_lembaga/p3mi",
+          "tujuan": null
+        }
+      ]
+    }
+  ]
+}
