@@ -103,9 +103,36 @@ const telegram = kanal => async () => {
   if (!r.ok) throw new Error(`telegram ${kanal} ${r.status}`);
   return parseTelegram(await r.text(), kanal, kanal === 'lokerbumncom');
 };
+// BKKBISA: halaman depan memuat kartu lowongan (judul, perusahaan, kota, pendidikan, "N hari yang lalu"). robots.txt mengizinkan; satu permintaan per hari, hanya judul dan tautan yang diambil.
+// shortcut: parser membaca teks di dalam tautan /jobs/...; kalau tata letak situs berubah, hasilnya kosong dan data lama dipakai.
+export const parseBkkbisa = html => {
+  const peta = new Map();
+  for (const m of html.matchAll(/<a\b[^>]*href="((?:https:\/\/www\.bkkbisa\.com)?\/jobs\/[^"#?]+)"[^>]*>([\s\S]*?)<\/a>/gi)) {
+    const url = new URL(m[1], 'https://www.bkkbisa.com').href;
+    const t = m[2].replace(/<(?:script|style)[\s\S]*?<\/(?:script|style)>/gi, '').split(/<[^>]*>/).map(x => bersih(x).replace(/\s+/g, ' ')).filter(x => x && !/^(populer|pilihan|baru|lamar sekarang)$/i.test(x));
+    if (t.length < 2) continue;
+    const slug = url.split('/jobs/')[1].toLowerCase().replace(/-[a-z0-9]{6}$/i, '').replace(/-/g, ' ');
+    const iJudul = Math.max(0, t.findIndex(x => slug.startsWith(x.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim())));
+    const judul = t[iJudul], rest = t.filter((_, i) => i !== iJudul);
+    const lalu = rest.find(x => /yang lalu|hari ini|kemarin/i.test(x)) || '';
+    const n = /(\d+)\s*(menit|jam|hari|minggu|bulan)/i.exec(lalu), satuan = { menit: 6e4, jam: 36e5, hari: 864e5, minggu: 6048e5, bulan: 2592e6 };
+    const tgl = n ? new Date(Date.now() - n[1] * satuan[n[2].toLowerCase()]) : /kemarin/i.test(lalu) ? new Date(Date.now() - 864e5) : new Date();
+    const j = { judul, perusahaan: rest[0] || '', lokasi: rest.find(x => /,/.test(x) && !/\//.test(x)) || '', pendidikan: rest.find(x => /(SMP|SMA|SMK|SLTA|D3|D4|S1|Diploma|Sarjana)/i.test(x) && x.length < 40) || '', tipe: '', tanggal: tgl.toISOString(), url };
+    if (judul && !peta.has(url)) peta.set(url, j);
+  }
+  return [...peta.values()];
+};
 const sumber = {
   AIFesta: async () => JSON.parse(readFileSync(new URL('../data/loker-saya.json', import.meta.url), 'utf8')).jobs, // lowongan yang ditambah sendiri (lihat .github/workflows/tambah-loker.yml)
   'Situs perusahaan': situsPerusahaan,
+  BKKBISA: async () => {
+    const u = 'https://www.bkkbisa.com/';
+    if (!(await bolehAmbil(u))) throw new Error('robots.txt melarang');
+    const r = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
+    if (!r.ok) throw new Error(`bkkbisa ${r.status}`);
+    const hasil = parseBkkbisa(await r.text()); console.log(`BKKBISA: ${hasil.length} kartu`, JSON.stringify(hasil[0] || null));
+    return hasil;
+  },
   Bukajobs: async () => {
     const r = await fetch('https://bukajobs.com/feed/', { headers: { 'User-Agent': 'AIFesta-LearnHub-feed (info edukasi, 1x/jam)' } });
     if (!r.ok) throw new Error(`bukajobs ${r.status}`);
@@ -125,7 +152,7 @@ const sumber = {
     judul: bersih(j.title), perusahaan: bersih(j.company_name), lokasi: bersih(j.candidate_required_location), tipe: bersih(j.job_type), tanggal: j.publication_date, url: j.url,
   })),
 };
-const URLS = { AIFesta: 'https://rdsptwn.github.io/AIFesta-LearnHub/#/info/lowongan', 'Situs perusahaan': 'https://rdsptwn.github.io/AIFesta-LearnHub/#/info/direktori', Bukajobs: 'https://bukajobs.com', 'Karirhub Kemnaker': 'https://karirhub.kemnaker.go.id', 'Telegram Lokerbumn': 'https://t.me/lokerbumncom', 'Telegram LokerDeveloper': 'https://t.me/LokerDeveloper', Jobicy: 'https://jobicy.com', Remotive: 'https://remotive.com' };
+const URLS = { BKKBISA: 'https://www.bkkbisa.com', AIFesta: 'https://rdsptwn.github.io/AIFesta-LearnHub/#/info/lowongan', 'Situs perusahaan': 'https://rdsptwn.github.io/AIFesta-LearnHub/#/info/direktori', Bukajobs: 'https://bukajobs.com', 'Karirhub Kemnaker': 'https://karirhub.kemnaker.go.id', 'Telegram Lokerbumn': 'https://t.me/lokerbumncom', 'Telegram LokerDeveloper': 'https://t.me/LokerDeveloper', Jobicy: 'https://jobicy.com', Remotive: 'https://remotive.com' };
 
 if (process.argv[1] && import.meta.url !== new URL(process.argv[1], 'file://').href && !process.argv[1].endsWith('tarik_lowongan.mjs')) { /* diimpor untuk tes */ } else await main();
 async function main() {

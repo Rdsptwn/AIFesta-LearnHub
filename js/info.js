@@ -91,14 +91,15 @@ async function lowongan(main) {
   if (!d?.jobs?.length) { sec.querySelector('.muted').textContent = 'Belum ada data lowongan. Feed ini diisi otomatis oleh GitHub Action setelah dijalankan pertama kali.'; return; }
   const tgl = s => s ? new Date(s).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
   const TIPE = t => /full/i.test(t) ? 'Full-time' : /contract|kontrak/i.test(t) ? 'Kontrak' : /free/i.test(t) ? 'Freelance' : /part/i.test(t) ? 'Part-time' : /SMA|SMK/i.test(t) ? 'SMA/SMK' : 'Lainnya';
+  const PEND = j => !j.pendidikan ? 'Tidak disebut' : /S1|Sarjana|D4/i.test(j.pendidikan) ? 'D4/S1' : /D3|Diploma/i.test(j.pendidikan) ? 'D3' : /SMK|SMA|SLTA/i.test(j.pendidikan) ? 'SMA/SMK' : /SMP/i.test(j.pendidikan) ? 'SMP' : 'Lainnya';
   const WIL = j => /^(Jobicy|Remotive)$/.test(j.sumber) ? 'Remote / luar negeri' : 'Indonesia';
   const baru = j => j.tanggal && Date.now() - new Date(j.tanggal) < 3 * 864e5;
   let simpan = []; try { simpan = JSON.parse(localStorage.getItem('ah-loker') || '[]'); } catch { /* tanpa penyimpanan */ }
-  const st = { q: '', wil: '', tipe: '', sum: '', urut: 'baru', tersimpan: false };
+  const st = { q: '', wil: '', tipe: '', pend: '', sum: '', urut: 'baru', tersimpan: false };
   const hitungOpsi = (f, kunci) => { const m = {}; d.jobs.forEach(j => { const v = f(j); m[v] = (m[v] || 0) + 1; }); return Object.entries(m).sort((x, y) => y[1] - x[1]); };
   const chip = (nama, f, kunci) => `<div class="chips" role="group" aria-label="${nama}"><span class="muted">${nama}</span><button type="button" class="chip" data-k="${kunci}" data-v="" aria-pressed="true">Semua</button>${hitungOpsi(f).map(([v, n]) => `<button type="button" class="chip" data-k="${kunci}" data-v="${esc(v)}" aria-pressed="false">${esc(v)} (${n})</button>`).join('')}</div>`;
   sec.insertAdjacentHTML('beforeend', `<div class="filter"><input type="search" placeholder="Cari posisi, perusahaan, atau lokasi" aria-label="Cari"></div>
-    ${chip('Wilayah', WIL, 'wil')}${chip('Tipe', j => TIPE(j.tipe), 'tipe')}${chip('Sumber', j => j.sumber, 'sum')}
+    ${chip('Wilayah', WIL, 'wil')}${chip('Tipe', j => TIPE(j.tipe), 'tipe')}${chip('Pendidikan', PEND, 'pend')}${chip('Sumber', j => j.sumber, 'sum')}
     <div class="chips"><label>Urutkan <select id="urut"><option value="baru">Terbaru</option><option value="az">Judul A-Z</option></select></label><label><input type="checkbox" id="ts"> Hanya yang disimpan (<span id="ns">${simpan.length}</span>)</label></div>
     <p class="muted" id="n" role="status"></p><div id="list"></div>
     <p class="note">Sumber: ${(d.sumber || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.nama)}</a>`).join(', ')}. Diperbarui ${esc(tgl(d.diperbarui))}. Untuk lowongan dari situs perusahaan, tanggal berarti terakhir terlihat, bukan tanggal tayang, dan judul diambil otomatis sehingga bisa keliru. Selalu cek ulang di situs aslinya sebelum melamar.</p>`);
@@ -122,10 +123,10 @@ async function lowongan(main) {
   };
   const draw = () => {
     const q = st.q.toLowerCase();
-    const hit = d.jobs.filter(j => (!q || [j.judul, j.perusahaan, j.lokasi, j.tipe].join(' ').toLowerCase().includes(q)) && (!st.wil || WIL(j) === st.wil) && (!st.tipe || TIPE(j.tipe) === st.tipe) && (!st.sum || j.sumber === st.sum) && (!st.tersimpan || simpan.includes(j.url)))
+    const hit = d.jobs.filter(j => (!q || [j.judul, j.perusahaan, j.lokasi, j.tipe].join(' ').toLowerCase().includes(q)) && (!st.wil || WIL(j) === st.wil) && (!st.tipe || TIPE(j.tipe) === st.tipe) && (!st.pend || PEND(j) === st.pend) && (!st.sum || j.sumber === st.sum) && (!st.tersimpan || simpan.includes(j.url)))
       .sort((a, b) => st.urut === 'az' ? a.judul.localeCompare(b.judul) : String(b.tanggal || '').localeCompare(String(a.tanggal || '')));
     sec.querySelector('#n').textContent = `${hit.length} dari ${d.jobs.length} lowongan`;
-    sec.querySelector('#list').innerHTML = hit.slice(0, 300).map(j => `<div class="job-row"><a class="job" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(j.judul)}${baru(j) ? ' <span class="baru">Baru</span>' : ''}</b><span>${esc([j.perusahaan, j.lokasi].filter(Boolean).join(' · '))}</span><small>${esc(TIPE(j.tipe))} · ${esc(tgl(j.tanggal))} · via ${esc(j.sumber)}</small></a><button type="button" class="simpan" data-u="${esc(j.url)}" aria-pressed="${simpan.includes(j.url)}" aria-label="Simpan lowongan ${esc(j.judul)}">${simpan.includes(j.url) ? 'Tersimpan' : 'Simpan'}</button></div>`).join('') || '<p class="muted">Tidak ada yang cocok. Longgarkan filternya.</p>';
+    sec.querySelector('#list').innerHTML = hit.slice(0, 300).map(j => `<div class="job-row"><a class="job" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(j.judul)}${baru(j) ? ' <span class="baru">Baru</span>' : ''}</b><span>${esc([j.perusahaan, j.lokasi].filter(Boolean).join(' · '))}</span><small>${esc([j.pendidikan, TIPE(j.tipe) !== 'Lainnya' && TIPE(j.tipe)].filter(Boolean).join(' · ') || 'Pendidikan tidak disebut')} · ${esc(tgl(j.tanggal))} · via ${esc(j.sumber)}</small></a><button type="button" class="simpan" data-u="${esc(j.url)}" aria-pressed="${simpan.includes(j.url)}" aria-label="Simpan lowongan ${esc(j.judul)}">${simpan.includes(j.url) ? 'Tersimpan' : 'Simpan'}</button></div>`).join('') || '<p class="muted">Tidak ada yang cocok. Longgarkan filternya.</p>';
   };
   sec.addEventListener('click', e => {
     const c = e.target.closest('.chip'), s = e.target.closest('.simpan');
