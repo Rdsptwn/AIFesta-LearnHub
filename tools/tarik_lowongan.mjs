@@ -53,7 +53,7 @@ async function bolehAmbil(u) {
     else if (berlaku && /^disallow$/i.test(k.trim()) && nilai) tolak.push(nilai);
   }
   const p = new URL(u).pathname + new URL(u).search;
-  return !tolak.some(t => p.startsWith(t.replace(/\*.*$/, '')));
+  return !tolak.some(t => new RegExp('^' + t.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\\$$/, '$')).test(p)); // wildcard * dan akhiran $ sesuai aturan robots
 }
 const UA = 'AIFesta-LearnHub-feed (info edukasi, 1x/hari)';
 async function situsPerusahaan() {
