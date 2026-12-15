@@ -38,6 +38,18 @@
    30
   ]
  ],
+ "materi": [
+  {"t": "Keanekaragaman hayati", "arti": "Keanekaragaman hayati ada tiga tingkat: gen (variasi dalam satu jenis, mis. warna bunga mawar), jenis/spesies (aneka makhluk hidup di suatu tempat), dan ekosistem (aneka habitat seperti hutan, sungai, terumbu karang)."},
+  {"t": "Takson dan tata nama", "arti": "Urutan takson dari tinggi ke rendah: domain/kingdom, filum, kelas, ordo, famili, genus, spesies. Nama ilmiah memakai binomial nomenklatur (Carolus Linnaeus): genus diawali huruf besar, spesies huruf kecil, dicetak miring, mis. Oryza sativa."},
+  {"t": "Kunci determinasi dan kingdom", "arti": "Kunci determinasi dipakai untuk mengidentifikasi makhluk hidup lewat pilihan ciri berpasangan. Sistem lima kingdom (Whittaker): Monera, Protista, Fungi, Plantae, Animalia."},
+  {"t": "Virus", "arti": "Virus bukan sel karena tidak punya sitoplasma dan organel, dan hanya bisa memperbanyak diri di dalam sel inang. Tahap replikasi: adsorpsi, injeksi, sintesis, perakitan, lisis (daur litik). Pada daur lisogenik DNA virus menyatu dengan DNA inang. Contoh penyakit: flu, campak, HIV/AIDS."},
+  {"t": "Bakteri", "arti": "Bakteri bersifat prokariotik, yaitu tidak punya membran inti. Peran menguntungkan: Rhizobium mengikat nitrogen pada bintil akar kacang-kacangan, Lactobacillus untuk yoghurt. Ada pula bakteri penyebab penyakit, mis. tifus dan kolera."},
+  {"t": "Protista", "arti": "Protista adalah eukariotik bersel satu (sebagian bersel banyak) yang tidak termasuk tumbuhan, hewan, atau jamur. Protista mirip tumbuhan memiliki klorofil, mis. Euglena dan alga. Protozoa mirip hewan, mis. Plasmodium yang menyebabkan malaria."},
+  {"t": "Jamur (Fungi)", "arti": "Fungi bersifat heterotrof, dinding selnya mengandung kitin, dan tubuhnya tersusun dari hifa. Contoh peran: Rhizopus untuk tempe, Saccharomyces untuk roti dan tape. Lichen (lumut kerak) adalah simbiosis mutualisme jamur dan alga."},
+  {"t": "Tumbuhan dan hewan", "arti": "Tumbuhan paku berkembang biak dengan spora. Dikotil berakar tunggang, daun bertulang menyirip/menjari, biji berkeping dua. Hewan invertebrata tidak bertulang belakang, mis. Arthropoda dengan rangka luar dari kitin. Mamalia bercirikan kelenjar susu dan berambut."},
+  {"t": "Ekosistem dan aliran energi", "arti": "Komponen ekosistem: biotik (produsen, konsumen, pengurai) dan abiotik (air, suhu, cahaya, tanah). Energi mengalir lewat rantai makanan, dan hanya sekitar 10 persen yang diteruskan ke tingkat trofik berikutnya. Hubungan antarorganisme: mutualisme, komensalisme, parasitisme."},
+  {"t": "Daur materi dan perubahan lingkungan", "arti": "Daur nitrogen melibatkan bakteri nitrifikasi yang mengubah amonia menjadi nitrat. Peningkatan gas rumah kaca (mis. CO2) memicu pemanasan global. Eutrofikasi: kelebihan nutrien membuat alga meledak dan oksigen air habis. Pelestarian ex situ dilakukan di luar habitat asli, mis. kebun binatang."}
+ ],
  "questions": [
   {"q": "Keanekaragaman hayati tingkat gen dapat dilihat dari...", "o": ["Perbedaan jenis ikan di laut dan di sungai", "Variasi warna dan bentuk bunga pada satu spesies mawar", "Perbedaan antara hutan hujan dan padang rumput", "Perbedaan antara kucing dan anjing"], "a": 1, "e": "Variasi dalam satu spesies disebabkan perbedaan gen."},
   {"q": "Keanekaragaman hayati tingkat ekosistem ditunjukkan oleh...", "o": ["Perbedaan bentuk paruh burung satu spesies", "Beragam jenis mangga di kebun", "Adanya hutan bakau, terumbu karang, dan padang lamun", "Beragam warna kulit buah jeruk"], "a": 2, "e": "Tingkat ekosistem mencakup keragaman habitat dan komunitas."},

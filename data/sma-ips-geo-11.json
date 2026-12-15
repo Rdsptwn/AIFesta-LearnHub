@@ -34,6 +34,18 @@
    26
   ]
  ],
+ "materi": [
+  {"t": "Jenis bencana alam", "arti": "Bencana alam antara lain gempa bumi, tsunami, letusan gunung api, banjir, dan tanah longsor. Indonesia rawan karena berada di pertemuan lempeng tektonik."},
+  {"t": "Mitigasi bencana", "arti": "Mitigasi adalah upaya mengurangi risiko bencana, baik struktural (bangunan tahan gempa) maupun nonstruktural (pendidikan, peta rawan bencana)."},
+  {"t": "Tahap penanggulangan bencana", "arti": "Tiga tahap: prabencana (kesiapsiagaan), saat bencana (tanggap darurat), dan pascabencana (rehabilitasi dan rekonstruksi)."},
+  {"t": "Desa dan kota", "arti": "Desa umumnya bermata pencaharian pertanian dan hubungan sosialnya erat. Kota berpenduduk padat dengan kegiatan perdagangan, jasa, dan industri."},
+  {"t": "Pola keruangan", "arti": "Pola desa dapat memusat, memanjang, atau tersebar. Teori lokasi kota antara lain konsentris, sektoral, dan inti ganda."},
+  {"t": "Sumber daya alam", "arti": "SDA dapat diperbarui (hutan, air) dan tidak dapat diperbarui (minyak bumi, batu bara). Pemanfaatannya harus bijak agar tidak habis."},
+  {"t": "Pertanian", "arti": "Pertanian meliputi sawah, ladang, perkebunan, peternakan, dan perikanan. Intensifikasi meningkatkan hasil di lahan yang sama, ekstensifikasi memperluas lahan."},
+  {"t": "Industri", "arti": "Industri mengolah bahan mentah menjadi barang jadi. Penentuan lokasinya dipengaruhi bahan baku, tenaga kerja, pasar, dan transportasi."},
+  {"t": "Pembangunan berkelanjutan", "arti": "Pembangunan yang memenuhi kebutuhan sekarang tanpa mengurangi kemampuan generasi mendatang. Menyeimbangkan aspek ekonomi, sosial, dan lingkungan."},
+  {"t": "Pencemaran lingkungan", "arti": "Pencemaran dapat terjadi pada air, udara, dan tanah akibat limbah. Upayanya: mengolah limbah, reboisasi, dan menerapkan AMDAL untuk proyek besar."}
+ ],
  "questions": [
   {"q": "Alat yang digunakan untuk mencatat getaran gempa adalah...", "o": ["seismograf", "anemometer", "higrometer", "barometer"], "a": 0, "e": "Seismograf merekam getaran gempa."},
   {"q": "Ukuran energi yang dilepaskan gempa di pusat gempa dinyatakan dengan...", "o": ["intensitas Mercalli", "kedalaman", "durasi", "magnitudo"], "a": 3, "e": "Magnitudo menyatakan besar energi gempa, sedangkan Mercalli mengukur dampak."},

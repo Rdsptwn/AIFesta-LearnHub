@@ -36,6 +36,17 @@
    27
   ]
  ],
+ "materi": [
+  {"t": "Pengertian demokrasi", "arti": "Demokrasi berarti pemerintahan dari rakyat, oleh rakyat, dan untuk rakyat. Prinsipnya antara lain kedaulatan rakyat, kebebasan, persamaan, dan musyawarah."},
+  {"t": "Pemilu", "arti": "Pemilu di Indonesia berasas langsung, umum, bebas, rahasia (luber), serta jujur dan adil (jurdil). Pemilu adalah sarana rakyat menyalurkan kedaulatan."},
+  {"t": "Lembaga legislatif", "arti": "MPR, DPR, dan DPD termasuk lembaga legislatif. DPR memiliki fungsi legislasi, anggaran, dan pengawasan."},
+  {"t": "Lembaga eksekutif dan yudikatif", "arti": "Presiden memegang kekuasaan pemerintahan. Kekuasaan kehakiman dijalankan Mahkamah Agung dan Mahkamah Konstitusi."},
+  {"t": "Sistem pemerintahan", "arti": "Indonesia menganut sistem presidensial: presiden adalah kepala negara sekaligus kepala pemerintahan dan dipilih langsung. Trias politika membagi kekuasaan menjadi legislatif, eksekutif, yudikatif."},
+  {"t": "Hukum dan peradilan", "arti": "Hukum adalah aturan yang mengikat dan punya sanksi. Pengadilan umum, agama, militer, dan tata usaha negara bernaung di bawah Mahkamah Agung."},
+  {"t": "Asas hukum", "arti": "Asas praduga tak bersalah berarti seseorang dianggap tidak bersalah sampai ada putusan pengadilan yang berkekuatan tetap. Semua warga sama kedudukannya di depan hukum."},
+  {"t": "Integrasi nasional", "arti": "Integrasi nasional adalah penyatuan berbagai perbedaan menjadi satu bangsa. Faktor pendukungnya antara lain bahasa persatuan, Pancasila, dan sejarah bersama."},
+  {"t": "Wawasan nusantara", "arti": "Wawasan nusantara adalah cara pandang bangsa terhadap negaranya sebagai kesatuan politik, ekonomi, sosial budaya, dan pertahanan keamanan. Dasarnya Deklarasi Djuanda yang menyatakan laut sebagai pemersatu pulau."}
+ ],
  "questions": [
   {"q": "Menurut Abraham Lincoln, demokrasi adalah pemerintahan...", "o": ["dari raja untuk rakyat", "dari rakyat, oleh rakyat, dan untuk rakyat", "dari penguasa, oleh penguasa, dan untuk penguasa", "oleh militer untuk negara"], "a": 1, "e": "Rumusan ini menekankan rakyat sebagai pemegang kekuasaan tertinggi."},
   {"q": "Asas pemilihan umum di Indonesia adalah...", "o": ["langsung, umum, bebas, rahasia, jujur, dan adil", "langsung, terbatas, terbuka, dan jujur", "wajib, umum, bebas, dan terbuka", "tidak langsung, umum, rahasia, dan adil"], "a": 0, "e": "Asas Pemilu dikenal sebagai Luber dan Jurdil."},

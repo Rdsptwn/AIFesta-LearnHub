@@ -6,6 +6,16 @@
  "minutes": 15,
  "source": "AIFesta LearnHub",
  "level": "SMK", "jur": ["Bisnis dan Manajemen"], "kelas": [10, 11, 12],
+ "materi": [
+  {"t": "Persamaan akuntansi", "arti": "Aset = Liabilitas + Ekuitas. Jika ekuitas 40 juta dan liabilitas 25 juta, aset 65 juta. Pemilik menyetor modal tunai: debit kas, kredit modal."},
+  {"t": "Saldo normal akun", "arti": "Debit: aset (kas, peralatan, gedung) dan beban. Kredit: liabilitas (utang usaha), ekuitas (modal), dan pendapatan. Prive mengurangi ekuitas."},
+  {"t": "Mencatat jurnal", "arti": "Setiap transaksi dicatat dengan debit sama dengan kredit. Beli perlengkapan tunai: debit perlengkapan, kredit kas. Jual jasa kredit: debit piutang, kredit pendapatan jasa."},
+  {"t": "Laba bersih dan modal akhir", "arti": "Laba bersih = pendapatan - beban (12 juta - 7,5 juta = 4,5 juta). Modal akhir = modal awal + laba - prive."},
+  {"t": "Penyusutan", "arti": "Garis lurus = (harga perolehan - residu) / umur. Contoh: (10 juta - 1 juta) / 3 = 3 juta per tahun. Jurnal: debit beban penyusutan, kredit akumulasi penyusutan."},
+  {"t": "Siklus akuntansi", "arti": "Urutan: bukti transaksi, jurnal, buku besar, neraca saldo, penyesuaian, laporan keuangan, penutupan. Neraca saldo dibuat untuk memeriksa keseimbangan debit dan kredit."},
+  {"t": "Dagang dan diskon", "arti": "Diskon 10% dari 2 juta berarti bayar 1,8 juta. HPP = persediaan awal + pembelian - persediaan akhir. Laba kotor = penjualan bersih - HPP."},
+  {"t": "Kas kecil dan rekonsiliasi bank", "arti": "Pengisian kas kecil sebesar pengeluaran (dana 1 juta, keluar 650 ribu, isi 650 ribu). Rekonsiliasi bank mencocokkan catatan perusahaan dengan rekening koran."}
+ ],
  "questions": [
   {"q": "Persamaan dasar akuntansi adalah...", "o": ["Ekuitas = Aset + Liabilitas", "Aset = Pendapatan - Beban", "Aset = Liabilitas + Ekuitas", "Liabilitas = Aset + Ekuitas"], "a": 2, "e": "Harta dibiayai utang dan modal."},
   {"q": "Saldo normal akun kas adalah...", "o": ["Bergantung bulan", "Debit", "Nol", "Kredit"], "a": 1, "e": "Aset bertambah di debit."},

@@ -44,6 +44,16 @@
    36
   ]
  ],
+ "materi": [
+  {"t": "Prinsip desain", "arti": "Prinsip: keseimbangan, kesatuan, irama, penekanan (emphasis), proporsi, dan kontras. Prinsip ini membantu desain terlihat teratur dan mudah dipahami."},
+  {"t": "Elemen desain", "arti": "Elemen dasar: titik, garis, bidang, bentuk, ruang, warna, tekstur, dan tipografi. Elemen disusun menjadi komposisi."},
+  {"t": "Teori warna", "arti": "Warna primer pigmen: merah, kuning, biru. Sekunder: oranye, hijau, ungu. Mode RGB untuk layar (cahaya), CMYK untuk cetak (tinta). Komplementer berseberangan pada roda warna."},
+  {"t": "Tipografi", "arti": "Jenis huruf: serif (berkait), sans-serif (tanpa kait), script, dan dekoratif. Perhatikan keterbacaan: leading (jarak baris), kerning (jarak antar huruf), dan hierarki ukuran."},
+  {"t": "Layout dan komposisi", "arti": "Gunakan grid, margin, dan white space agar rapi. Aturan sepertiga menempatkan objek utama di garis bagi sepertiga. Arahkan mata pembaca lewat hierarki visual."},
+  {"t": "Photoshop dan Illustrator", "arti": "Photoshop mengolah gambar raster berbasis piksel. Illustrator membuat grafis vektor yang tidak pecah saat diperbesar. Layer memisahkan elemen agar mudah disunting."},
+  {"t": "Fotografi", "arti": "Segitiga eksposur: bukaan (aperture), kecepatan rana (shutter speed), dan ISO. Bukaan besar menghasilkan latar blur, kecepatan rana tinggi membekukan gerak."},
+  {"t": "Branding dan cetak", "arti": "Branding mencakup logo, warna, huruf, dan gaya khas merek. Siapkan berkas cetak dalam CMYK dengan resolusi sekitar 300 dpi dan beri bleed agar tepi tidak putih."}
+ ],
  "questions": [
   {"q": "Elemen dasar desain yang berupa rangkaian titik yang memiliki panjang dan arah disebut...", "o": ["tekstur", "bidang", "garis", "ruang"], "a": 2, "e": "Garis adalah goresan atau deretan titik yang memiliki panjang dan arah."},
   {"q": "Pembagian bobot visual yang seimbang antara sisi kiri dan kanan dengan unsur yang serupa disebut keseimbangan...", "o": ["simetris", "radial", "dinamis", "asimetris"], "a": 0, "e": "Keseimbangan simetris menyajikan bobot visual yang sama di kedua sisi sumbu."},

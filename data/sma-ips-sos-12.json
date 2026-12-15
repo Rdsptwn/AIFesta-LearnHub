@@ -34,6 +34,18 @@
    26
   ]
  ],
+ "materi": [
+  {"t": "Globalisasi", "arti": "Globalisasi adalah proses meluasnya hubungan antarbangsa sehingga dunia terasa semakin menyatu. Didorong kemajuan teknologi komunikasi dan transportasi."},
+  {"t": "Dampak globalisasi", "arti": "Dampak positif: akses informasi, peluang ekonomi, dan kemajuan teknologi. Dampak negatif: gaya hidup konsumtif dan terkikisnya budaya lokal."},
+  {"t": "Masyarakat multikultural", "arti": "Masyarakat multikultural terdiri atas banyak budaya, suku, agama, dan golongan. Indonesia contohnya, dengan semboyan Bhinneka Tunggal Ika."},
+  {"t": "Sikap dalam keberagaman", "arti": "Perlu toleransi, saling menghargai, dan dialog. Hindari prasangka, stereotip, dan diskriminasi."},
+  {"t": "Kearifan lokal", "arti": "Kearifan lokal adalah pengetahuan dan nilai luhur suatu daerah yang diwariskan turun-temurun. Contohnya gotong royong dan sistem subak di Bali."},
+  {"t": "Pelestarian kearifan lokal", "arti": "Dapat dilakukan lewat pendidikan, dokumentasi, dan penggunaannya dalam kehidupan sehari-hari. Kearifan lokal membantu menjaga lingkungan dan persatuan."},
+  {"t": "Metode penelitian sosial", "arti": "Penelitian kuantitatif memakai angka dan statistik, penelitian kualitatif memakai deskripsi mendalam. Langkahnya: merumuskan masalah, mengumpulkan data, menganalisis, dan menyimpulkan."},
+  {"t": "Teknik pengumpulan data", "arti": "Teknik utamanya observasi, wawancara, kuesioner (angket), dan studi dokumen. Pemilihan teknik disesuaikan dengan tujuan penelitian."},
+  {"t": "Pemberdayaan komunitas", "arti": "Pemberdayaan komunitas adalah upaya meningkatkan kemampuan masyarakat agar mandiri. Warga ikut merencanakan dan menjalankan program."},
+  {"t": "Gerakan sosial", "arti": "Gerakan sosial adalah upaya kolektif untuk mendorong atau menolak perubahan. Contohnya gerakan lingkungan dan gerakan perempuan."}
+ ],
  "questions": [
   {"q": "Marshall McLuhan memperkenalkan istilah global village yang menggambarkan...", "o": ["dunia yang terbagi dua blok", "desa yang menolak teknologi", "dunia menjadi seperti desa kecil akibat teknologi komunikasi", "desa yang mengglobal secara ekonomi"], "a": 2, "e": "Media elektronik memperkecil jarak antarmasyarakat."},
   {"q": "Roland Robertson menggunakan istilah glokalisasi untuk menggambarkan...", "o": ["dominasi satu budaya dunia", "perpaduan unsur global dengan budaya lokal", "penolakan terhadap globalisasi", "hilangnya seluruh budaya lokal"], "a": 1, "e": "Glokalisasi adalah adaptasi unsur global sesuai konteks lokal."},

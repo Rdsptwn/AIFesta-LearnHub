@@ -44,6 +44,15 @@
    38
   ]
  ],
+ "materi": [
+  {"t": "K3 dan alat bengkel", "arti": "Pakai pelindung diri dan jaga bengkel tetap rapi. Alat dasar: kunci pas, kunci busi, obeng, tang, dan dongkrak standar. Gunakan alat sesuai fungsi."},
+  {"t": "Motor 4 langkah dan 2 langkah", "arti": "Motor 4 langkah: isap, kompresi, usaha, buang (dua putaran poros engkol per siklus). Motor 2 langkah menyelesaikan siklus dalam satu putaran dan memakai oli samping atau campur."},
+  {"t": "Bahan bakar", "arti": "Karburator mencampur udara dan bensin secara mekanis. Sistem injeksi (EFI) menyemprotkan bensin lewat injektor dengan kendali ECU dan sensor, sehingga lebih irit dan bersih."},
+  {"t": "Kelistrikan dan pengapian", "arti": "Komponen: aki, kunci kontak, koil, CDI, busi, dan spul. Pengapian CDI memakai pengisian kapasitor lalu pelepasan ke koil. Spul pengisian menghasilkan listrik saat mesin hidup."},
+  {"t": "Pemindah tenaga", "arti": "Kopling menghubungkan dan memutus tenaga, transmisi mengatur perbandingan gigi. Matic memakai CVT dengan sabuk dan puli. Motor lain memakai rantai dan gir untuk memutar roda belakang."},
+  {"t": "Chasis", "arti": "Rem tromol atau cakram menghentikan roda. Suspensi depan teleskopik dan belakang peredam kejut. Periksa tekanan dan kondisi ban secara rutin."},
+  {"t": "Perawatan berkala", "arti": "Ganti oli sesuai jadwal, periksa busi, filter udara, rantai, rem, dan aki. Diagnosa: mesin sulit hidup, periksa aki, busi, dan bahan bakar secara berurutan."}
+ ],
  "questions": [
   {"q": "Sebelum membongkar sistem kelistrikan sepeda motor, langkah keselamatan yang tepat adalah...", "o": ["membiarkan aki terpasang", "melepas terminal negatif aki terlebih dahulu", "menyalakan mesin", "melepas terminal positif saja dengan tangan basah"], "a": 1, "e": "Memutus kutub negatif mencegah hubung singkat saat bekerja."},
   {"q": "Sepeda motor yang sedang diservis di bengkel sebaiknya ditopang dengan...", "o": ["standar tengah atau dongkrak khusus motor yang stabil", "dibiarkan miring", "disandarkan pada dinding", "bata yang ditumpuk"], "a": 0, "e": "Penopang yang stabil mencegah motor jatuh dan melukai mekanik."},

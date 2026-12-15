@@ -34,6 +34,18 @@
    28
   ]
  ],
+ "materi": [
+  {"t": "Termokimia dasar", "arti": "Reaksi eksoterm melepas kalor (delta H negatif, suhu sekitar naik); endoterm menyerap kalor (delta H positif). Kalor larutan: q = m x c x delta T."},
+  {"t": "Hukum Hess dan entalpi", "arti": "Hukum Hess: delta H total tidak bergantung jalannya reaksi, sehingga persamaan bisa dijumlahkan. Delta H reaksi = jumlah delta Hf produk - jumlah delta Hf pereaksi. Dengan energi ikatan: delta H = energi ikatan putus - energi ikatan terbentuk."},
+  {"t": "Laju reaksi", "arti": "Laju dipengaruhi konsentrasi, luas permukaan (serbuk lebih cepat), suhu, dan katalis. Persamaan laju: v = k [A]^m [B]^n, orde ditentukan dari percobaan. Katalis menurunkan energi aktivasi tanpa habis bereaksi."},
+  {"t": "Teori tumbukan dan suhu", "arti": "Reaksi terjadi bila tumbukan efektif: energi cukup dan arah tepat. Aturan umum: tiap naik 10 derajat C laju menjadi 2 kali, sehingga naik 30 derajat C menjadi 2^3 = 8 kali."},
+  {"t": "Kesetimbangan kimia", "arti": "Pada kesetimbangan laju maju sama dengan laju balik. Untuk N2 + 3H2 <=> 2NH3: Kc = [NH3]^2 / ([N2][H2]^3). Zat padat dan cair murni tidak ditulis. Katalis tidak menggeser kesetimbangan, hanya mempercepat tercapainya."},
+  {"t": "Pergeseran kesetimbangan", "arti": "Asas Le Chatelier: sistem melawan gangguan. Tekanan naik (volume kecil) menggeser ke sisi koefisien gas lebih sedikit. Suhu naik menggeser ke arah endoterm. Menambah pereaksi menggeser ke produk."},
+  {"t": "Konsep asam basa dan pH", "arti": "Bronsted-Lowry: asam memberi H+, basa menerima H+. Asam kuat: [H+] = M x valensi, pH = -log [H+]. Basa kuat: pOH = -log [OH-], pH = 14 - pOH. Asam lemah: [H+] = akar(Ka x M); basa lemah: [OH-] = akar(Kb x M)."},
+  {"t": "Titrasi dan penyangga", "arti": "Titik netralisasi: Ma x Va x valensi asam = Mb x Vb x valensi basa. Penyangga asam: [H+] = Ka x mol asam lemah / mol basa konjugasi. Penyangga basa: [OH-] = Kb x mol basa lemah / mol asam konjugasi. pH relatif tetap saat ditambah sedikit asam/basa."},
+  {"t": "Hidrolisis garam dan kelarutan", "arti": "Garam asam kuat + basa kuat netral; asam lemah + basa kuat basa (mis. CH3COONa, [OH-] = akar(Kw/Ka x M)); asam kuat + basa lemah asam. Untuk AgCl dengan kelarutan s, Ksp = s^2; Ag2CrO4: Ksp = 4s^3. Ion senama memperkecil kelarutan; endapan terbentuk jika Qc > Ksp."},
+  {"t": "Hidrokarbon", "arti": "Alkana CnH2n+2, alkena CnH2n, alkuna CnH2n-2. C5H12 punya 3 isomer struktur. Penamaan: rantai induk terpanjang, cabang diberi nomor terkecil. Pembakaran sempurna menghasilkan CO2 dan H2O; alkena mengalami adisi dengan Br2."}
+ ],
  "questions": [
   {"q": "Pada reaksi eksoterm...", "o": ["kalor dilepas ke lingkungan dan ΔH bernilai negatif", "kalor diserap dari lingkungan dan ΔH bernilai negatif", "tidak ada perpindahan kalor", "kalor dilepas ke lingkungan dan ΔH bernilai positif"], "a": 0, "e": "Eksoterm melepaskan kalor sehingga entalpi sistem turun (ΔH negatif)."},
   {"q": "Sebanyak 100 g air dipanaskan sehingga suhunya naik 5°C (kalor jenis air 4,2 J/g°C). Kalor yang diserap air adalah...", "o": ["21.000 J", "420 J", "2100 J", "210 J"], "a": 2, "e": "Q = m c ΔT = 100 x 4,2 x 5 = 2100 J."},

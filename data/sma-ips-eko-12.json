@@ -30,6 +30,18 @@
    22
   ]
  ],
+ "materi": [
+  {"t": "Persamaan dasar akuntansi", "arti": "Aset = Kewajiban + Modal. Setiap transaksi harus menjaga kedua sisi persamaan tetap seimbang."},
+  {"t": "Debit dan kredit", "arti": "Aset dan beban bertambah di sisi debit, berkurang di sisi kredit. Kewajiban, modal, dan pendapatan bertambah di sisi kredit, berkurang di sisi debit."},
+  {"t": "Jurnal dan buku besar", "arti": "Jurnal mencatat transaksi secara berurutan waktu dengan akun debit dan kredit. Hasilnya dipindahkan (diposting) ke buku besar per akun."},
+  {"t": "Neraca saldo dan ayat jurnal penyesuaian", "arti": "Neraca saldo mendaftar saldo semua akun untuk memeriksa total debit sama dengan kredit. Jurnal penyesuaian dibuat di akhir periode agar pendapatan dan beban tercatat pada periode yang benar."},
+  {"t": "Laporan keuangan", "arti": "Laporan laba rugi menunjukkan pendapatan dikurangi beban. Laporan perubahan modal dan neraca (posisi keuangan) menunjukkan modal, aset, dan kewajiban."},
+  {"t": "Perusahaan dagang", "arti": "Laba kotor = penjualan bersih - harga pokok penjualan. Laba bersih = laba kotor - beban operasional."},
+  {"t": "Perdagangan internasional", "arti": "Terjadi karena perbedaan sumber daya, biaya produksi, dan kebutuhan antarnegara. Manfaatnya: memperoleh barang yang tidak ada di dalam negeri dan memperluas pasar."},
+  {"t": "Keunggulan komparatif dan kebijakan dagang", "arti": "Negara sebaiknya memproduksi barang yang biaya peluangnya paling rendah. Pemerintah dapat membatasi impor dengan tarif atau kuota untuk melindungi produksi dalam negeri."},
+  {"t": "Pembangunan ekonomi", "arti": "Pertumbuhan ekonomi adalah kenaikan produksi barang dan jasa. Pembangunan ekonomi lebih luas karena juga mencakup perbaikan struktur ekonomi dan kesejahteraan masyarakat."},
+  {"t": "Ketenagakerjaan", "arti": "Angkatan kerja adalah penduduk usia kerja yang bekerja atau mencari kerja. Pengangguran dapat berupa friksional, struktural, musiman, atau siklikal."}
+ ],
  "questions": [
   {"q": "Persamaan dasar akuntansi adalah...", "o": ["Aset = Liabilitas + Ekuitas", "Ekuitas = Aset + Liabilitas", "Liabilitas = Aset + Ekuitas", "Aset = Liabilitas - Ekuitas"], "a": 0, "e": "Harta perusahaan dibiayai oleh utang dan modal pemilik."},
   {"q": "Aset perusahaan Rp50.000.000 dan liabilitas Rp20.000.000. Ekuitasnya adalah...", "o": ["Rp50.000.000", "Rp70.000.000", "Rp20.000.000", "Rp30.000.000"], "a": 3, "e": "Ekuitas = 50 - 20 = 30 juta."},

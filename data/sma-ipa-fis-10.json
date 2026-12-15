@@ -34,6 +34,18 @@
    27
   ]
  ],
+ "materi": [
+  {"t": "Besaran pokok dan satuan SI", "arti": "Tujuh besaran pokok: panjang (m), massa (kg), waktu (s), kuat arus (A), suhu (K), jumlah zat (mol), intensitas cahaya (cd). Besaran turunan dibentuk dari besaran pokok, mis. kecepatan (m/s), gaya (kg m/s^2 = N)."},
+  {"t": "Pengukuran dan angka penting", "arti": "Alat ukur punya skala terkecil (nst). Ketidakpastian jangka sorong = 1/2 nst, mikrometer sekrup juga 1/2 nst. Hasil ukur ditulis dengan angka penting sesuai ketelitian alat."},
+  {"t": "Vektor dan skalar", "arti": "Skalar hanya punya nilai (massa, waktu, jarak, laju). Vektor punya nilai dan arah (perpindahan, kecepatan, gaya, percepatan)."},
+  {"t": "Menjumlahkan vektor", "arti": "Vektor sejajar searah dijumlah, berlawanan arah dikurangi. Untuk dua vektor yang membentuk sudut a: R = akar(A^2 + B^2 + 2AB cos a). Jika saling tegak lurus: R = akar(A^2 + B^2)."},
+  {"t": "Menguraikan vektor", "arti": "Vektor F dengan sudut a terhadap sumbu x punya komponen Fx = F cos a dan Fy = F sin a. Besar resultan dihitung dari komponen: F = akar(Fx^2 + Fy^2)."},
+  {"t": "Gerak lurus (GLB dan GLBB)", "arti": "GLB: kecepatan tetap, s = v t. GLBB: percepatan tetap, v = v0 + a t, s = v0 t + 1/2 a t^2, v^2 = v0^2 + 2 a s. Jatuh bebas adalah GLBB dengan v0 = 0 dan a = g."},
+  {"t": "Gerak melingkar beraturan", "arti": "Periode T = waktu satu putaran, frekuensi f = 1/T. Kecepatan sudut w = 2 pi f, kecepatan linear v = w R. Percepatan sentripetal as = v^2 / R = w^2 R, arahnya ke pusat lingkaran."},
+  {"t": "Hukum Newton", "arti": "I: benda diam/GLB bila resultan gaya nol. II: F = m a. III: gaya aksi sama besar dan berlawanan arah dengan reaksi, bekerja pada dua benda berbeda. Berat w = m g."},
+  {"t": "Gaya gesek dan bidang miring", "arti": "Gesek statis maksimum fs = mu_s N, gesek kinetis fk = mu_k N. Pada bidang miring sudut a, komponen gaya sejajar bidang = m g sin a dan tegak lurus bidang (gaya normal) = m g cos a."},
+  {"t": "Usaha dan energi", "arti": "Usaha W = F s cos a. Energi kinetik Ek = 1/2 m v^2, energi potensial Ep = m g h. Teorema usaha-energi: W = perubahan Ek. Bila hanya gaya konservatif bekerja, Em = Ek + Ep tetap; daya P = W / t."}
+ ],
  "questions": [
   {"q": "Satuan SI untuk besaran massa adalah...", "o": ["newton", "ton", "kilogram", "gram"], "a": 2, "e": "Dalam sistem SI satuan massa adalah kilogram (kg)."},
   {"q": "Berikut ini yang termasuk besaran pokok adalah...", "o": ["Panjang", "Luas", "Gaya", "Kecepatan"], "a": 0, "e": "Panjang adalah besaran pokok; kecepatan, gaya, dan luas adalah besaran turunan."},

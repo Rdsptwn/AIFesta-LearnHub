@@ -30,6 +30,17 @@
    12
   ]
  ],
+ "materi": [
+  {"t": "Barisan aritmetika", "arti": "Selisih tiap suku tetap (beda b). Un = a + (n-1) b. Jumlah n suku: Sn = n/2 (2a + (n-1) b) = n/2 (a + Un)."},
+  {"t": "Barisan geometri", "arti": "Rasio tiap suku tetap (r). Un = a r^(n-1). Jumlah n suku: Sn = a (r^n - 1) / (r - 1) untuk r > 1, atau a (1 - r^n) / (1 - r) untuk r < 1."},
+  {"t": "Deret geometri tak hingga", "arti": "Jika |r| < 1 maka deret konvergen dengan jumlah S = a / (1 - r). Contoh: 8 + 4 + 2 + ... = 8 / (1 - 1/2) = 16."},
+  {"t": "Matriks dan operasinya", "arti": "Penjumlahan dilakukan antarelemen seletak (ordo harus sama). Perkalian A (m x n) dengan B (n x p) menghasilkan matriks m x p; baris dikalikan kolom, dan umumnya AB tidak sama dengan BA."},
+  {"t": "Determinan dan invers matriks 2x2", "arti": "Untuk A = [[a,b],[c,d]]: det A = ad - bc. Invers A^-1 = (1/det) [[d,-b],[-c,a]], ada hanya jika det tidak nol."},
+  {"t": "Konsep limit", "arti": "Limit fungsi di x = c adalah nilai yang didekati f(x) saat x mendekati c. Jika substitusi menghasilkan 0/0, faktorkan atau kalikan sekawan. Limit tak hingga: bagi dengan pangkat tertinggi."},
+  {"t": "Turunan dan aturan dasar", "arti": "Jika f(x) = a x^n maka f'(x) = a n x^(n-1). Turunan konstanta = 0. Aturan: (u + v)' = u' + v'; (uv)' = u'v + uv'; (u/v)' = (u'v - uv') / v^2."},
+  {"t": "Transformasi geometri", "arti": "Translasi (a,b): (x,y) menjadi (x+a, y+b). Refleksi terhadap sumbu x: (x,y) menjadi (x,-y); terhadap sumbu y: (-x,y). Rotasi 90 derajat berlawanan arah jarum jam terhadap O: (x,y) menjadi (-y,x). Dilatasi faktor k: (kx, ky)."},
+  {"t": "Program linear", "arti": "Langkah: (1) ubah soal cerita menjadi pertidaksamaan, (2) gambar daerah penyelesaian, (3) cari titik pojok, (4) masukkan titik pojok ke fungsi tujuan Z = ax + by dan bandingkan nilainya untuk maksimum atau minimum."}
+ ],
  "questions": [
   {"q": "Suku ke-10 barisan aritmetika 3, 7, 11, ... adalah...", "o": ["39", "40", "36", "43"], "a": 0, "e": "3 + 9×4."},
   {"q": "Jumlah 10 suku pertama barisan 2, 4, 6, ... adalah...", "o": ["100", "120", "110", "90"], "a": 2, "e": "S = n(n+1)."},

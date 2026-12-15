@@ -30,6 +30,17 @@
    22
   ]
  ],
+ "materi": [
+  {"t": "Revolusi kemerdekaan", "arti": "Setelah proklamasi, Belanda mencoba berkuasa kembali. Rakyat mempertahankan kemerdekaan lewat perjuangan bersenjata dan diplomasi."},
+  {"t": "Pertempuran dan agresi", "arti": "Contoh: Pertempuran Surabaya 10 November 1945. Belanda melancarkan Agresi Militer I (1947) dan II (1948)."},
+  {"t": "Perundingan", "arti": "Perundingan antara lain Linggarjati, Renville, Roem-Royen, dan Konferensi Meja Bundar. KMB menghasilkan pengakuan kedaulatan oleh Belanda pada akhir 1949."},
+  {"t": "Demokrasi liberal", "arti": "Pada masa ini sistem pemerintahan parlementer, kabinet sering jatuh bangun. Pemilu pertama dilaksanakan tahun 1955."},
+  {"t": "Demokrasi terpimpin", "arti": "Dimulai dengan Dekrit Presiden 5 Juli 1959 yang kembali ke UUD 1945. Kekuasaan terpusat pada presiden."},
+  {"t": "Orde Baru", "arti": "Orde Baru lahir setelah peristiwa 1965 dan Supersemar. Pemerintah menekankan stabilitas politik dan pembangunan ekonomi."},
+  {"t": "Reformasi", "arti": "Reformasi 1998 dipicu krisis ekonomi dan tuntutan demokrasi, mengakibatkan Presiden Soeharto mundur. Hasilnya antara lain kebebasan pers dan otonomi daerah."},
+  {"t": "Perang Dingin", "arti": "Setelah Perang Dunia II dunia terbagi dua blok: Blok Barat dipimpin Amerika Serikat dan Blok Timur dipimpin Uni Soviet."},
+  {"t": "Konferensi Asia Afrika", "arti": "KAA diadakan di Bandung tahun 1955. Hasilnya Dasasila Bandung yang menjadi dasar solidaritas negara-negara Asia dan Afrika dan melahirkan Gerakan Non-Blok."}
+ ],
  "questions": [
   {"q": "Pertempuran 10 November 1945 terjadi di...", "o": ["Bandung", "Surabaya", "Semarang", "Medan"], "a": 1, "e": "Tanggal itu diperingati sebagai Hari Pahlawan."},
   {"q": "Perundingan Linggarjati menghasilkan pengakuan de facto Belanda atas Jawa, Sumatra, dan...", "o": ["Madura", "Kalimantan", "Sulawesi", "Maluku"], "a": 0, "e": "Belanda mengakui tiga wilayah tersebut."},

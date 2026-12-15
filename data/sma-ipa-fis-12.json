@@ -38,6 +38,18 @@
    28
   ]
  ],
+ "materi": [
+  {"t": "Gelombang: besaran dasar", "arti": "Cepat rambat v = lambda f = lambda / T. Gelombang transversal (tali, cahaya) arah getar tegak lurus rambatan; longitudinal (bunyi) searah. Persamaan simpangan y = A sin(w t - k x)."},
+  {"t": "Interferensi dan gelombang stasioner", "arti": "Interferensi konstruktif jika beda lintasan = n lambda, destruktif jika (n + 1/2) lambda. Gelombang stasioner pada tali terjadi dari superposisi gelombang datang dan pantul; jarak antar simpul berurutan = lambda / 2."},
+  {"t": "Bunyi: intensitas dan taraf intensitas", "arti": "Intensitas I = P / (4 pi r^2), melemah dengan kuadrat jarak. Taraf intensitas TI = 10 log (I / I0) dB dengan I0 = 10^-12 W/m^2. Sumber bertambah n kali lipat menambah TI sebesar 10 log n."},
+  {"t": "Efek Doppler dan resonansi", "arti": "Doppler: fp = fs (v +/- vp) / (v +/- vs). Pendengar mendekat atau sumber mendekat membuat frekuensi naik. Pipa organa terbuka: f = n v / (2L); tertutup: f = (2n - 1) v / (4L)."},
+  {"t": "Cahaya: pemantulan dan pembiasan", "arti": "Pemantulan: sudut datang = sudut pantul. Pembiasan (Snell): n1 sin i = n2 sin r. Cermin dan lensa: 1/f = 1/s + 1/s', perbesaran M = |s'/s|, dengan f = R/2 untuk cermin."},
+  {"t": "Alat optik dan difraksi", "arti": "Lensa cembung bersifat konvergen, cekung divergen; kekuatan lensa P = 1/f (dioptri, f dalam meter). Difraksi celah tunggal gelap: d sin t = n lambda; kisi: d sin t = n lambda untuk terang."},
+  {"t": "Listrik statis", "arti": "Hukum Coulomb F = k q1 q2 / r^2. Kuat medan E = F / q = k Q / r^2. Potensial V = k Q / r, energi potensial W = q dV. Kapasitor: C = Q / V, energi = 1/2 C V^2."},
+  {"t": "Listrik dinamis dan rangkaian", "arti": "Hukum Ohm V = I R. Seri: R total = R1 + R2, arus sama. Paralel: 1/R = 1/R1 + 1/R2, tegangan sama. Daya P = V I = I^2 R, energi W = P t. Kirchhoff: jumlah arus masuk = keluar pada titik cabang."},
+  {"t": "Medan magnet dan gaya Lorentz", "arti": "Kawat lurus panjang: B = mu0 I / (2 pi a). Gaya pada kawat F = B I L sin t; gaya pada muatan bergerak F = q v B sin t. Arah gaya ditentukan kaidah tangan kanan."},
+  {"t": "Induksi elektromagnetik dan AC", "arti": "GGL induksi (Faraday) e = -N dFluks/dt, fluks = B A cos t. Transformator ideal: Vs/Vp = Ns/Np. Arus bolak-balik: V efektif = V maks / akar(2); impedansi RLC seri Z = akar(R^2 + (XL - XC)^2); resonansi saat XL = XC."}
+ ],
  "questions": [
   {"q": "Sebuah gelombang memiliki frekuensi 50 Hz dan panjang gelombang 4 m. Cepat rambat gelombang adalah...", "o": ["54 m/s", "200 m/s", "46 m/s", "12,5 m/s"], "a": 1, "e": "v = λ f = 4 x 50 = 200 m/s."},
   {"q": "Gelombang berjalan memenuhi persamaan y = 0,1 sin (10πt - 2πx) dengan x dan y dalam meter dan t dalam sekon. Cepat rambat gelombang adalah...", "o": ["20π m/s", "2 m/s", "10 m/s", "5 m/s"], "a": 3, "e": "ω = 10π berarti f = 5 Hz; k = 2π berarti λ = 1 m; v = λ f = 5 m/s."},

@@ -34,6 +34,17 @@
    26
   ]
  ],
+ "materi": [
+  {"t": "Wilayah dan pemetaan", "arti": "Wilayah adalah ruang dengan ciri tertentu yang membedakannya dari ruang lain. Pemetaan wilayah menyajikan kondisi suatu wilayah ke dalam peta tematik."},
+  {"t": "Metode analisis data peta", "arti": "Data peta dapat dianalisis dengan cara overlay (tumpang susun) dan skoring (pemberian nilai). Hasilnya untuk menentukan kesesuaian lahan atau tingkat kerawanan."},
+  {"t": "Transportasi", "arti": "Transportasi menghubungkan tempat asal dan tujuan. Jenisnya darat, laut, dan udara, dan perannya memperlancar arus barang, orang, dan informasi."},
+  {"t": "Pusat pertumbuhan", "arti": "Pusat pertumbuhan adalah wilayah yang berkembang cepat dan mendorong daerah sekitarnya. Daerah penyangga (hinterland) menyuplai bahan dan tenaga ke pusat."},
+  {"t": "Teori tempat sentral", "arti": "Menurut Christaller, kota sebagai tempat sentral menyediakan barang dan jasa bagi wilayah sekitarnya. Kota besar melayani wilayah lebih luas."},
+  {"t": "Wilayah Indonesia", "arti": "Indonesia adalah negara kepulauan di antara dua benua (Asia dan Australia) dan dua samudra (Hindia dan Pasifik). Letak ini memengaruhi iklim, ekonomi, dan budaya."},
+  {"t": "ASEAN", "arti": "ASEAN adalah organisasi kerja sama negara-negara Asia Tenggara, dibentuk di Bangkok tahun 1967. Bidangnya meliputi politik, ekonomi, dan sosial budaya."},
+  {"t": "Negara maju dan berkembang", "arti": "Negara maju memiliki pendapatan per kapita tinggi, industri dan teknologi maju. Negara berkembang umumnya bergantung pada pertanian dan bahan mentah serta masih menghadapi kemiskinan."},
+  {"t": "Interaksi antarnegara", "arti": "Interaksi antarnegara berupa kerja sama dan perdagangan. Contoh organisasinya: PBB, ASEAN, dan APEC."}
+ ],
  "questions": [
   {"q": "Pada peta berskala 1 : 200.000, ukuran suatu wilayah 5 cm x 4 cm. Luas sebenarnya adalah... km².", "o": ["800", "8", "20", "80"], "a": 3, "e": "5 cm = 10 km dan 4 cm = 8 km, sehingga 10 x 8 = 80 km²."},
   {"q": "Peta yang menyajikan data dengan warna berjenjang menurut besar nilai kepadatan penduduk per wilayah disebut peta...", "o": ["titik (dot)", "aliran", "koroplet", "isoline"], "a": 2, "e": "Peta koroplet memakai gradasi warna per area."},

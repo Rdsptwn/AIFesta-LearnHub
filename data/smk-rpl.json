@@ -44,6 +44,17 @@
    37
   ]
  ],
+ "materi": [
+  {"t": "Algoritma dan flowchart", "arti": "Algoritma adalah langkah-langkah berurutan untuk menyelesaikan masalah. Flowchart menggambarkannya dengan simbol: oval untuk mulai/selesai, jajar genjang untuk input/output, persegi untuk proses, belah ketupat untuk keputusan."},
+  {"t": "Struktur kontrol", "arti": "Ada tiga struktur dasar: urutan (sequence), percabangan (if-else) dan perulangan (for, while). Percabangan memilih tindakan berdasarkan kondisi, perulangan mengulang blok kode selama kondisi terpenuhi."},
+  {"t": "Variabel dan tipe data (Python)", "arti": "Variabel menyimpan nilai, misalnya nama = \"Budi\". Tipe dasar: int (bilangan bulat), float (desimal), str (teks), bool (True/False). Operator % menghasilkan sisa bagi, mis. 7 % 3 = 1."},
+  {"t": "Fungsi dan array/list", "arti": "Fungsi adalah blok kode bernama yang bisa dipanggil berulang, dibuat dengan def. List menyimpan banyak nilai dan indeks elemen pertama adalah 0, jadi list[0] adalah elemen pertama."},
+  {"t": "Konsep OOP", "arti": "OOP membangun program dari objek. Class adalah cetak biru, object adalah hasil cetaknya. Empat pilar: enkapsulasi, pewarisan (inheritance), polimorfisme, dan abstraksi."},
+  {"t": "Basis data dan SQL", "arti": "Basis data menyimpan data dalam tabel berisi baris dan kolom. Primary key mengidentifikasi tiap baris secara unik. Perintah dasar: SELECT (ambil), INSERT (tambah), UPDATE (ubah), DELETE (hapus), dengan WHERE untuk menyaring baris."},
+  {"t": "Pemrograman web", "arti": "HTML menyusun struktur halaman, CSS mengatur tampilan (warna, tata letak), JavaScript memberi interaksi. PHP berjalan di sisi server dan sering dipakai bersama basis data MySQL."},
+  {"t": "UML dan SDLC", "arti": "UML adalah bahasa pemodelan visual, contohnya use case diagram, class diagram, dan activity diagram. SDLC (siklus pengembangan perangkat lunak) meliputi analisis, desain, implementasi, pengujian, dan pemeliharaan."},
+  {"t": "Git dan pengujian", "arti": "Git adalah sistem kontrol versi: commit menyimpan perubahan, branch membuat jalur kerja terpisah, merge menggabungkannya. Pengujian black box menguji fungsi tanpa melihat kode, white box menguji dengan melihat struktur kode."}
+ ],
  "questions": [
   {"q": "Pada diagram alir (flowchart), simbol belah ketupat dipakai untuk...", "o": ["proses perhitungan", "input atau output data", "awal dan akhir program", "percabangan atau keputusan"], "a": 3, "e": "Belah ketupat menandakan kondisi dengan dua cabang ya atau tidak."},
   {"q": "Perhatikan pseudocode: jumlah = 0; untuk i dari 1 sampai 5: jumlah = jumlah + i. Nilai akhir jumlah adalah...", "o": ["21", "15", "5", "10"], "a": 1, "e": "1 + 2 + 3 + 4 + 5 = 15."},

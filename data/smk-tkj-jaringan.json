@@ -38,6 +38,17 @@
    44
   ]
  ],
+ "materi": [
+  {"t": "Dasar jaringan", "arti": "Jaringan menghubungkan komputer untuk berbagi data dan sumber daya. Menurut cakupan: LAN (lokal), MAN (kota), WAN (luas). Topologi umum: bus, star, ring, mesh."},
+  {"t": "Model OSI dan TCP/IP", "arti": "OSI punya 7 lapisan, TCP/IP 4 lapisan. Lapisan transport mengurus pengiriman antar proses (TCP andal, UDP cepat), lapisan network mengurus pengalamatan dan routing."},
+  {"t": "IP dan subnetting", "arti": "Jumlah host per subnet = 2^n - 2 (n bit host). Contoh /26: bit host 6, jadi 62 host, mask 255.255.255.192. Alamat pertama adalah network ID, alamat terakhir adalah broadcast."},
+  {"t": "Perangkat jaringan", "arti": "Hub meneruskan ke semua port, switch memakai tabel MAC, router menghubungkan jaringan berbeda, access point menyediakan Wi-Fi. Modem mengubah sinyal untuk jalur ISP."},
+  {"t": "Media transmisi", "arti": "Kabel UTP memakai konektor RJ-45. Straight untuk perangkat beda jenis, crossover untuk perangkat sejenis. Fiber optik mengirim cahaya, jaraknya jauh dan kebal gangguan listrik."},
+  {"t": "Layanan jaringan", "arti": "DHCP membagi IP otomatis, DNS menerjemahkan nama ke IP, web server (HTTP/HTTPS), FTP untuk transfer berkas, SMTP/POP3/IMAP untuk email. Port: HTTP 80, HTTPS 443, SSH 22, FTP 21."},
+  {"t": "Server Linux", "arti": "Perintah dasar: ls (daftar berkas), cd (pindah folder), cp (salin), mv (pindah), rm (hapus), chmod (ubah izin), sudo (jalankan sebagai admin). Izin berkas dibagi untuk pemilik, grup, dan lainnya (r, w, x)."},
+  {"t": "Administrasi server", "arti": "Layanan dikelola dengan systemctl (start, stop, status). Berkas konfigurasi umumnya di /etc dan log di /var/log. SSH dipakai untuk akses jarak jauh yang terenkripsi."},
+  {"t": "Keamanan jaringan", "arti": "Firewall menyaring lalu lintas masuk dan keluar. Gunakan kata sandi kuat, perbarui sistem, dan enkripsi (HTTPS, SSH). Ancaman umum: phishing, malware, DoS, dan sniffing."}
+ ],
  "questions": [
   {"q": "Model referensi OSI memiliki jumlah lapisan sebanyak...", "o": ["8", "4", "6", "7", "5"], "a": 3, "e": "OSI memiliki 7 lapisan: fisik, data link, jaringan, transport, sesi, presentasi, aplikasi."},
   {"q": "Lapisan OSI yang bertanggung jawab atas pengalamatan logis (alamat IP) adalah lapisan...", "o": ["Session", "Physical", "Data link", "Transport", "Network"], "a": 4, "e": "Lapisan network (3) menangani pengalamatan IP dan routing."},

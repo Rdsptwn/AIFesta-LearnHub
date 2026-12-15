@@ -44,6 +44,16 @@
    36
   ]
  ],
+ "materi": [
+  {"t": "Bisnis digital dan e-commerce", "arti": "E-commerce adalah jual beli barang dan jasa lewat internet. Model umum: B2C (bisnis ke konsumen), B2B (antar bisnis), C2C (antar konsumen)."},
+  {"t": "Pemasaran digital", "arti": "Cara utama: SEO (agar muncul di mesin pencari), iklan berbayar, media sosial, surel, dan influencer. Konten yang relevan menarik dan mempertahankan pelanggan."},
+  {"t": "Marketplace dan toko online", "arti": "Marketplace menyediakan lapak untuk banyak penjual, sedangkan toko online mandiri dikelola sendiri. Foto bagus, deskripsi jelas, dan harga bersaing meningkatkan penjualan."},
+  {"t": "Pembayaran digital", "arti": "Metode: transfer bank, dompet digital, QRIS, kartu, dan COD. Jaga keamanan: jangan bagikan OTP, PIN, atau kata sandi, dan waspada tautan palsu (phishing)."},
+  {"t": "Media sosial dan konten", "arti": "Konten dirancang sesuai audiens dan platform. Unsur penting: visual menarik, pesan singkat, ajakan bertindak (call to action), dan jadwal unggah teratur."},
+  {"t": "Analitik dan hitungan", "arti": "Conversion rate = pembeli / pengunjung x 100%. CTR = klik / tayangan x 100%. Laba = pendapatan - biaya. ROI = laba / modal x 100%."},
+  {"t": "Logistik e-commerce", "arti": "Alur: pesanan, pengemasan, pengiriman, lalu penerimaan. Pilih ekspedisi sesuai tarif dan estimasi, serta cantumkan nomor resi agar pelanggan bisa melacak."},
+  {"t": "Layanan pelanggan dan etika", "arti": "Balas pertanyaan dengan cepat, sopan, dan jujur. Etika digital: jangan menipu, hormati hak cipta, dan lindungi data pribadi pelanggan."}
+ ],
  "questions": [
   {"q": "Perdagangan yang transaksinya dilakukan melalui internet disebut...", "o": ["waralaba", "e-commerce", "konsinyasi", "barter"], "a": 1, "e": "E-commerce adalah jual beli barang dan jasa melalui jaringan internet."},
   {"q": "Transaksi antara perusahaan penjual dengan konsumen akhir di toko online disebut model bisnis...", "o": ["B2C", "C2C", "G2B", "B2B"], "a": 0, "e": "Business to Consumer menghubungkan bisnis langsung dengan konsumen akhir."},

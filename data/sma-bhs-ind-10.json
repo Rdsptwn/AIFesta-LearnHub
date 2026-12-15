@@ -34,6 +34,17 @@
    28
   ]
  ],
+ "materi": [
+  {"t": "Huruf kapital", "arti": "Huruf kapital dipakai di awal kalimat, nama orang, nama geografi, nama bulan dan hari, serta petikan langsung. Contoh: Budi pergi ke Bandung hari Senin."},
+  {"t": "Tanda baca penting", "arti": "Koma dipakai untuk memisahkan unsur dalam perincian dan anak kalimat yang mendahului induk kalimat. Titik dua dipakai sebelum perincian yang didahului pernyataan lengkap."},
+  {"t": "Kata baku dan penulisan kata", "arti": "Pakai bentuk baku: apotek, analisis, risiko, objek, ubah, nasihat. Awalan di- ditulis serangkai dengan kata kerja (dibaca), tetapi dipisah dari tempat (di rumah)."},
+  {"t": "Kalimat efektif", "arti": "Kalimat efektif jelas, hemat, dan sejajar (paralel). Hindari pemborosan seperti 'para siswa-siswa' atau 'naik ke atas'; cukup 'para siswa' dan 'naik'."},
+  {"t": "Diksi", "arti": "Diksi adalah pilihan kata yang tepat, sesuai konteks, dan lazim. Bedakan makna kata bersinonim, misalnya 'melihat' dan 'menatap'."},
+  {"t": "Teks eksposisi dan laporan", "arti": "Eksposisi menjelaskan gagasan dengan struktur tesis, argumentasi, dan penegasan ulang. Laporan hasil observasi berisi klasifikasi umum lalu deskripsi bagian objek yang diamati secara objektif."},
+  {"t": "Teks prosedur", "arti": "Teks prosedur menjelaskan langkah mengerjakan sesuatu: tujuan, bahan atau alat, lalu langkah berurutan. Biasanya memakai kalimat perintah dan kata penanda urutan seperti pertama, kemudian."},
+  {"t": "Unsur intrinsik cerpen", "arti": "Unsur intrinsik adalah tema, tokoh, alur, latar, sudut pandang, amanat, dan gaya bahasa. Alur terdiri atas pengenalan, konflik, klimaks, dan penyelesaian."},
+  {"t": "Majas", "arti": "Majas adalah gaya bahasa kiasan. Contoh: personifikasi (angin berbisik), hiperbola (tangisnya membanjiri rumah), metafora (dia bintang kelas), simile memakai kata seperti atau bagai."}
+ ],
  "questions": [
   {"q": "Penulisan kata yang benar sesuai PUEBI adalah...", "o": ["Anallisis", "Analises", "Analisis", "Analisa"], "a": 2, "e": "Bentuk baku serapan adalah analisis."},
   {"q": "Kalimat yang menggunakan huruf kapital dengan tepat adalah...", "o": ["Adik membeli Buku di pasar minggu.", "adik membeli buku di Pasar Minggu.", "Adik Membeli buku di pasar Minggu.", "Adik membeli buku di Pasar Minggu."], "a": 3, "e": "Huruf kapital dipakai di awal kalimat dan nama geografi."},

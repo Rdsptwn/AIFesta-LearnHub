@@ -36,6 +36,18 @@
    28
   ]
  ],
+ "materi": [
+  {"t": "Kecerdasan artifisial", "arti": "AI adalah kemampuan mesin meniru kecerdasan manusia, seperti mengenali gambar atau memahami bahasa. Contoh: asisten suara dan rekomendasi video."},
+  {"t": "Pembelajaran mesin", "arti": "Machine learning membuat komputer belajar dari data. Supervised learning memakai data berlabel, unsupervised mencari pola pada data tanpa label."},
+  {"t": "Bias dan etika AI", "arti": "Model AI bisa bias jika data latihnya tidak seimbang. Manusia tetap harus memeriksa hasil dan bertanggung jawab atas penggunaannya."},
+  {"t": "Keamanan digital", "arti": "Ancaman umum: phishing (penipuan lewat tautan atau pesan palsu), malware, dan peretasan akun. Pencegahan: kata sandi kuat, verifikasi dua langkah, dan memperbarui perangkat lunak."},
+  {"t": "Enkripsi dan etika", "arti": "Enkripsi mengubah data menjadi kode agar tidak terbaca pihak lain. Etika digital mencakup menghormati hak cipta, privasi, dan tidak menyebarkan hoaks."},
+  {"t": "Rekursi", "arti": "Rekursi adalah fungsi yang memanggil dirinya sendiri. Harus punya kasus dasar agar berhenti. Contoh: faktorial n! = n x (n-1)!, dengan 0! = 1."},
+  {"t": "Pengurutan", "arti": "Bubble sort menukar elemen bersebelahan yang salah urutan, selection sort memilih nilai terkecil lalu menempatkannya di depan. Keduanya sederhana tetapi lambat untuk data besar."},
+  {"t": "Basis data", "arti": "Basis data menyimpan data terstruktur dalam tabel berisi baris (record) dan kolom (field). Primary key adalah kolom yang nilainya unik untuk tiap baris."},
+  {"t": "SQL dan big data", "arti": "SQL contoh: SELECT nama FROM siswa WHERE kelas = 12. Big data bercirikan volume besar, kecepatan tinggi, dan variasi data."},
+  {"t": "Dampak sosial teknologi", "arti": "Teknologi baru membuka peluang kerja baru namun menggeser pekerjaan lama. Literasi digital dan belajar sepanjang hayat penting untuk beradaptasi."}
+ ],
  "questions": [
   {"q": "Kecerdasan artifisial (AI) secara sederhana adalah...", "o": ["komputer yang bekerja tanpa program sama sekali", "perangkat keras khusus untuk menyimpan data", "kemampuan sistem komputer meniru kecerdasan manusia seperti mengenali pola dan mengambil keputusan", "jaringan kabel berkecepatan tinggi"], "a": 2, "e": "AI memungkinkan mesin melakukan tugas yang biasanya memerlukan kecerdasan manusia."},
   {"q": "Pembelajaran mesin (machine learning) bekerja dengan cara...", "o": ["menyalin program lain", "menjalankan instruksi tetap tanpa data", "menghapus data lama secara berkala", "belajar pola dari data untuk membuat prediksi atau keputusan"], "a": 3, "e": "Model dilatih dengan data sehingga dapat menggeneralisasi pola."},

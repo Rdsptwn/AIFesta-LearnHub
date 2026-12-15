@@ -30,6 +30,17 @@
    21
   ]
  ],
+ "materi": [
+  {"t": "Reported speech: perubahan tense", "arti": "Pada kalimat tidak langsung dengan reporting verb lampau, tense bergeser mundur: present menjadi past, will menjadi would, can menjadi could. Contoh: She said, \"I am tired\" menjadi She said that she was tired."},
+  {"t": "Reported speech: keterangan", "arti": "Kata keterangan berubah: today menjadi that day, tomorrow menjadi the next day, here menjadi there. Kata ganti juga disesuaikan dengan pembicara."},
+  {"t": "Reported question dan command", "arti": "Pertanyaan dilaporkan dengan urutan kata kalimat berita: He asked where I lived. Perintah memakai to-infinitive: She told me to sit down."},
+  {"t": "Analytical exposition", "arti": "Analytical exposition meyakinkan pembaca bahwa suatu hal memang demikian. Strukturnya thesis, arguments, dan reiteration."},
+  {"t": "Hortatory exposition", "arti": "Hortatory exposition mengajak pembaca melakukan sesuatu. Strukturnya thesis, arguments, dan recommendation yang memakai kata seperti should dan must."},
+  {"t": "News item", "arti": "News item melaporkan peristiwa penting. Strukturnya newsworthy event, background events, dan sources, memakai simple past."},
+  {"t": "Text lain: letter, announcement, dan caption", "arti": "Kenali tujuan, pembaca sasaran, dan informasi pokok sebelum menjawab. Announcement biasanya memuat apa, kapan, di mana, dan kontak."},
+  {"t": "Advanced grammar", "arti": "Gunakan connectors: however (pertentangan), therefore (akibat), moreover (tambahan). Wish untuk keadaan sekarang memakai past: I wish I had more time."},
+  {"t": "Expressions lanjutan", "arti": "Ungkapan seperti 'I'd rather...' menyatakan preferensi dan 'It's no use...' menyatakan kesia-siaan. Pelajari juga idiom dari konteks kalimat, bukan arti per kata."}
+ ],
  "questions": [
   {"q": "Tom said, 'I am hungry.' The reported speech is...", "o": ["Tom said that he is hungry.", "Tom said that he was hungry.", "Tom said that he were hungry.", "Tom said that I was hungry."], "a": 1, "e": "Backshift present menjadi past."},
   {"q": "She said, 'I will call you tomorrow.' becomes...", "o": ["She said that she would call me the next day.", "She said that she would call you tomorrow.", "She said that she will call me tomorrow.", "She said that she called me next day."], "a": 0, "e": "Will menjadi would, tomorrow menjadi the next day."},

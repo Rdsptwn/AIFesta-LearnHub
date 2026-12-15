@@ -30,6 +30,17 @@
    24
   ]
  ],
+ "materi": [
+  {"t": "Simple present", "arti": "Dipakai untuk kebiasaan dan fakta umum. Pola: S + V1 (+s/es untuk he/she/it). Contoh: She plays tennis every Sunday."},
+  {"t": "Simple past dan present perfect", "arti": "Simple past untuk kejadian selesai pada waktu lampau: I visited Bali last year. Present perfect: S + have/has + V3, untuk kejadian yang waktunya tidak disebut atau masih berkaitan dengan sekarang."},
+  {"t": "Present continuous dan future", "arti": "Present continuous: am/is/are + V-ing untuk kegiatan yang sedang berlangsung. Future dengan will + V1 untuk keputusan spontan atau prediksi."},
+  {"t": "Modals", "arti": "Modal diikuti V1: can (kemampuan), must (keharusan), should (saran), may (izin atau kemungkinan). Contoh: You should study harder."},
+  {"t": "Expressions", "arti": "Meminta tolong: Could you help me? Menawarkan bantuan: Would you like some tea? Menyatakan setuju: I agree. Mengucapkan terima kasih dijawab dengan You're welcome."},
+  {"t": "Descriptive text", "arti": "Descriptive text menggambarkan orang, tempat, atau benda. Strukturnya identification lalu description, memakai simple present dan banyak adjective."},
+  {"t": "Recount text", "arti": "Recount menceritakan ulang pengalaman lampau. Strukturnya orientation, events, dan reorientation, memakai simple past dan penanda waktu seperti then dan after that."},
+  {"t": "Articles dan plural", "arti": "Gunakan a sebelum bunyi konsonan dan an sebelum bunyi vokal: a book, an apple. Jamak tak beraturan: child menjadi children, man menjadi men."},
+  {"t": "Preposition dan vocabulary", "arti": "Preposisi waktu: at (jam), on (hari), in (bulan atau tahun). Contoh: at 7 o'clock, on Monday, in July."}
+ ],
  "questions": [
   {"q": "My sister ... to school by bus every day.", "o": ["is go", "go", "going", "goes"], "a": 3, "e": "Simple present dengan subjek orang ketiga tunggal memakai verb + s."},
   {"q": "They ... football when it started to rain.", "o": ["play", "were playing", "are playing", "have played"], "a": 1, "e": "Past continuous untuk kegiatan yang sedang berlangsung ketika terjadi interupsi."},

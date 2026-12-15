@@ -34,6 +34,18 @@
    26
   ]
  ],
+ "materi": [
+  {"t": "Materi dan perubahannya", "arti": "Perubahan kimia menghasilkan zat baru (mis. kayu terbakar, besi berkarat); perubahan fisik tidak (mis. es mencair). Campuran homogen seragam (larutan gula), heterogen tidak seragam. Campuran cair dengan titik didih berbeda dipisahkan dengan distilasi."},
+  {"t": "Struktur atom", "arti": "Nomor atom = jumlah proton = jumlah elektron (atom netral). Nomor massa = proton + neutron. Contoh: Na nomor atom 11, nomor massa 23, jadi neutron = 23 - 11 = 12. Ion positif berarti kehilangan elektron."},
+  {"t": "Konfigurasi elektron", "arti": "Elektron mengisi kulit dari dalam: K maksimal 2, L 8, M 18. Elektron di kulit terluar disebut elektron valensi, mis. Cl (17) = 2 8 7 punya 7 elektron valensi. Golongan dan periode ditentukan dari valensi dan jumlah kulit."},
+  {"t": "Sifat periodik", "arti": "Dalam satu periode ke kanan: jari-jari atom mengecil, energi ionisasi dan keelektronegatifan cenderung naik. Dalam satu golongan ke bawah: jari-jari membesar, energi ionisasi dan keelektronegatifan turun. Keelektronegatifan terbesar dimiliki fluor."},
+  {"t": "Ikatan kimia", "arti": "Ikatan ion: serah terima elektron antara logam dan nonlogam, mis. NaCl. Ikatan kovalen: pemakaian bersama pasangan elektron, mis. H2O, CO2 (O=C=O punya dua ikatan rangkap dua). Kovalen koordinasi: pasangan elektron berasal dari satu atom, mis. NH4+."},
+  {"t": "Gaya antarmolekul", "arti": "Molekul polar punya kutub positif dan negatif karena bentuk tak simetris dan beda keelektronegatifan, mis. H2O. Ikatan hidrogen (pada H dengan F, O, N) membuat titik didih air jauh lebih tinggi daripada H2S."},
+  {"t": "Tata nama senyawa", "arti": "Senyawa ion: nama kation + anion, mis. NaCl natrium klorida; logam bervalensi banyak memakai angka Romawi, Fe2O3 besi(III) oksida. Senyawa kovalen biner memakai awalan angka: N2O5 dinitrogen pentaoksida. H2SO4 asam sulfat."},
+  {"t": "Konsep mol", "arti": "n = massa / Mr. Volume gas STP = n x 22,4 L. Jumlah partikel = n x 6,02 x 10^23. Contoh: 5,85 g NaCl (Mr 58,5) = 0,1 mol; 8,8 g CO2 (Mr 44) = 0,2 mol = 4,48 L pada STP."},
+  {"t": "Rumus empiris dan perhitungan reaksi", "arti": "Rumus empiris: bagi persen massa tiap unsur dengan Ar, lalu bandingkan sebagai bilangan bulat. Persentase unsur = (jumlah Ar x atom / Mr) x 100%. Pada reaksi, perbandingan mol sama dengan koefisien; pereaksi pembatas menentukan hasil."},
+  {"t": "Redoks dan elektrolit", "arti": "Oksidasi: bilangan oksidasi naik/melepas elektron; reduksi: turun/menerima elektron. Reduktor mengalami oksidasi. Biloks Mn dalam KMnO4 = +7. Elektrolit kuat terionisasi sempurna (lampu terang), elektrolit lemah sedikit gelembung dan lampu redup, nonelektrolit tidak menghantarkan."}
+ ],
  "questions": [
   {"q": "Peristiwa berikut yang termasuk perubahan kimia adalah...", "o": ["air menguap", "kayu terbakar menjadi arang dan abu", "gula larut dalam air", "es mencair"], "a": 1, "e": "Pembakaran kayu menghasilkan zat baru sehingga merupakan perubahan kimia."},
   {"q": "Dua cairan bercampur homogen dengan titik didih berbeda dapat dipisahkan dengan cara...", "o": ["distilasi", "dekantasi", "sublimasi", "filtrasi"], "a": 0, "e": "Distilasi memisahkan zat berdasarkan perbedaan titik didih."},

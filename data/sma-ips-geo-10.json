@@ -38,6 +38,18 @@
    28
   ]
  ],
+ "materi": [
+  {"t": "Konsep esensial geografi", "arti": "Pola, struktur, proses, interaksi, keterkaitan ruang, nilai kegunaan, dan keterjangkauan membantu menjelaskan gejala di muka bumi. Pendekatan geografi: keruangan, kelingkungan, dan kewilayahan."},
+  {"t": "Prinsip geografi", "arti": "Empat prinsip: penyebaran, interelasi, deskripsi, dan korologi. Penyebaran melihat sebaran gejala, interelasi melihat hubungan antargejala."},
+  {"t": "Peta dan unsur peta", "arti": "Peta adalah gambaran permukaan bumi pada bidang datar dengan skala. Unsur pentingnya: judul, legenda, skala, arah mata angin, dan simbol. Skala menunjukkan perbandingan jarak di peta dengan jarak sebenarnya."},
+  {"t": "SIG dan penginderaan jauh", "arti": "Penginderaan jauh memperoleh data permukaan bumi tanpa kontak langsung, misalnya dari citra satelit. Sistem Informasi Geografi (SIG) mengolah dan menyajikan data keruangan dalam bentuk layer."},
+  {"t": "Litosfer", "arti": "Litosfer adalah lapisan kulit bumi yang padat. Batuan dibagi tiga: beku, sedimen, dan metamorf. Gunung api dan gempa banyak terjadi di batas lempeng tektonik."},
+  {"t": "Tenaga endogen dan eksogen", "arti": "Tenaga endogen dari dalam bumi (tektonisme, vulkanisme, gempa). Tenaga eksogen dari luar bumi (pelapukan, erosi, sedimentasi)."},
+  {"t": "Atmosfer dan iklim", "arti": "Atmosfer terdiri atas lapisan troposfer, stratosfer, mesosfer, termosfer, dan eksosfer. Cuaca adalah keadaan udara sesaat, iklim adalah rata-rata cuaca jangka panjang."},
+  {"t": "Hidrosfer dan siklus air", "arti": "Siklus air: penguapan, pembentukan awan, hujan, lalu aliran ke sungai dan laut. Air tanah tersimpan dalam lapisan akuifer."},
+  {"t": "Biosfer", "arti": "Biosfer adalah ruang kehidupan makhluk hidup. Persebaran flora dan fauna dipengaruhi iklim, tanah, dan letak geografis."},
+  {"t": "Dinamika penduduk", "arti": "Pertumbuhan penduduk dipengaruhi kelahiran, kematian, dan migrasi. Piramida penduduk menggambarkan komposisi menurut umur dan jenis kelamin."}
+ ],
  "questions": [
   {"q": "Kajian geografi yang menitikberatkan pada persebaran, pola, dan keterkaitan gejala di permukaan bumi disebut pendekatan...", "o": ["kelingkungan", "keruangan", "historis", "kewilayahan saja"], "a": 1, "e": "Pendekatan keruangan menganalisis sebaran dan pola gejala dalam ruang."},
   {"q": "Hujan lebat di daerah hulu menyebabkan banjir di daerah hilir. Peristiwa ini menggambarkan prinsip geografi...", "o": ["korologi", "distribusi", "interelasi", "deskripsi"], "a": 2, "e": "Prinsip interelasi menjelaskan keterkaitan antara gejala yang satu dengan gejala lain."},

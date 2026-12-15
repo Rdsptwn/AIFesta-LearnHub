@@ -6,6 +6,17 @@
  "minutes": 20,
  "source": "AIFesta LearnHub",
  "level": "SMK", "jur": ["Teknologi Informasi"], "kelas": [10, 11, 12],
+ "materi": [
+  {"t": "Model OSI dan TCP/IP", "arti": "Model OSI punya 7 lapisan dari atas: aplikasi, presentasi, sesi, transport (4), network (3), data link, fisik. Router bekerja di lapisan network, switch di data link."},
+  {"t": "Alamat IP dan subnet mask", "arti": "IPv4 panjangnya 32 bit, ditulis empat angka desimal. Prefiks /24 berarti subnet mask 255.255.255.0. Host yang bisa dipakai = 2^n - 2, dengan n jumlah bit host; /24 punya 254 host."},
+  {"t": "Alamat broadcast dan IP privat", "arti": "Pada 192.168.1.0/24, alamat broadcast adalah 192.168.1.255. Rentang IP privat: 10.x.x.x, 172.16-31.x.x, dan 192.168.x.x."},
+  {"t": "Protokol dan port", "arti": "DHCP membagikan IP otomatis, DNS menerjemahkan nama domain ke IP. Port bawaan: HTTP 80, HTTPS 443, SSH 22. SMTP mengirim email. UDP tanpa koneksi, TCP berorientasi koneksi."},
+  {"t": "Perangkat dan kabel", "arti": "Router meneruskan paket antar jaringan, switch menghubungkan perangkat dalam satu jaringan, firewall menyaring lalu lintas. Kabel straight UTP menghubungkan perangkat berbeda jenis (mis. PC ke switch). Topologi star terpusat pada switch/hub."},
+  {"t": "Sistem bilangan", "arti": "Biner basis 2, heksadesimal basis 16. 1010 biner = 10 desimal, 12 desimal = 1100 biner, FF heksa = 255 desimal. Alamat MAC panjangnya 48 bit."},
+  {"t": "Perintah jaringan", "arti": "ping menguji konektivitas ke host. ipconfig menampilkan konfigurasi IP di Windows. IP 10.0.0.5 termasuk kelas A."},
+  {"t": "Dasar pemrograman", "arti": "Tipe string untuk teks seperti \"Budi\". if untuk memilih berdasarkan kondisi, for untuk mengulang. 7 % 3 = 1. Indeks array dimulai dari 0, dan stack bersifat LIFO (terakhir masuk, pertama keluar)."},
+  {"t": "HTML, CSS, dan SQL", "arti": "HTML menyusun halaman, CSS mengatur tampilan. SQL: SELECT mengambil data, WHERE menyaring baris. Primary key mengidentifikasi baris secara unik."}
+ ],
  "questions": [
   {"q": "Jumlah host yang bisa dipakai pada subnet /24 adalah...", "o": ["128", "254", "255", "256"], "a": 1, "e": "256 alamat dikurangi alamat jaringan dan broadcast."},
   {"q": "Protokol yang membagikan alamat IP secara otomatis adalah...", "o": ["DHCP", "DNS", "SMTP", "FTP"], "a": 0, "e": "Dynamic Host Configuration Protocol."},

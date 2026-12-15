@@ -38,6 +38,18 @@
    27
   ]
  ],
+ "materi": [
+  {"t": "Kenaikan titik didih dan penurunan titik beku", "arti": "delta Tb = Kb x m x i; delta Tf = Kf x m x i. Molalitas m = mol zat / kg pelarut. Faktor van't Hoff i = 1 + (n - 1) x alfa; nonelektrolit i = 1, NaCl terion sempurna i = 2."},
+  {"t": "Tekanan uap dan osmotik", "arti": "Hukum Raoult: P = Xpelarut x P0. Tekanan osmotik: pi = M x R x T x i. Pada konsentrasi molar sama, larutan dengan jumlah partikel terbanyak (mis. elektrolit kuat bervalensi banyak) punya titik didih tertinggi."},
+  {"t": "Sel Volta", "arti": "Di anoda terjadi oksidasi, di katoda reduksi. E sel = E katoda - E anoda (nilai E reduksi standar). Contoh Zn|Zn2+||Cu2+|Cu: 0,34 - (-0,76) = 1,10 V. Elektron mengalir dari anoda ke katoda."},
+  {"t": "Elektrolisis", "arti": "Hukum Faraday: massa = (Ar/valensi) x i x t / 96500. Di katoda terjadi reduksi, di anoda oksidasi. Larutan Na2SO4 dengan elektrode inert menghasilkan H2 di katoda dan O2 di anoda; lelehan NaCl menghasilkan Cl2 di anoda."},
+  {"t": "Korosi", "arti": "Korosi besi membutuhkan oksigen dan air. Perlindungan katodik: besi dihubungkan ke logam yang lebih mudah teroksidasi (mis. Mg, Zn) sehingga logam itu berkorban dan besi terlindungi."},
+  {"t": "Kimia unsur", "arti": "Gas mulia sukar bereaksi karena kulit terluarnya penuh. Kereaktifan logam alkali bertambah dari Li ke Cs. Proses Haber-Bosch membuat amonia (NH3); proses kontak membuat asam sulfat dengan katalis V2O5. Warna nyala natrium kuning."},
+  {"t": "Polimer", "arti": "Polimerisasi adisi dari monomer berikatan rangkap, mis. polietena dari etena, PVC dari vinil klorida. Polimerisasi kondensasi melepas molekul kecil (air), mis. nilon. Karet alam tersusun dari monomer isoprena."},
+  {"t": "Karbohidrat dan lemak", "arti": "Hidrolisis sukrosa menghasilkan glukosa dan fruktosa. Uji Benedict positif terhadap gula pereduksi, ditandai endapan merah bata. Amilum + iodin memberi warna biru kehitaman. Lemak dan minyak adalah ester gliserol dengan asam lemak."},
+  {"t": "Protein dan benzena", "arti": "Asam amino berikatan lewat ikatan peptida; uji biuret positif berwarna ungu. Benzena C6H6 stabil karena resonansi. Nitrasi memakai HNO3 + H2SO4 pekat menghasilkan nitrobenzena; benzena bergugus metil adalah toluena; xilena punya 3 isomer posisi."},
+  {"t": "Fenol dan turunan benzena", "arti": "Fenol (C6H5OH) bersifat asam lebih kuat daripada alkohol alifatik karena cincin benzena menstabilkan ion fenoksida. Gugus pada cincin benzena dapat menentukan posisi substitusi berikutnya (orto, meta, para)."}
+ ],
  "questions": [
   {"q": "Sebanyak 18 g glukosa (Mr = 180) dilarutkan dalam 100 g air (Kb air = 0,52 °C/m). Titik didih larutan adalah...", "o": ["100,52°C", "100,05°C", "99,48°C", "101,04°C"], "a": 0, "e": "m = 0,1 mol / 0,1 kg = 1 molal; ΔTb = 0,52 sehingga Tb = 100,52°C."},
   {"q": "Sebanyak 11,7 g NaCl (Mr = 58,5) dilarutkan dalam 200 g air (Kf air = 1,86 °C/m; NaCl terionisasi sempurna). Titik beku larutan adalah...", "o": ["-7,44°C", "-0,93°C", "-3,72°C", "-1,86°C"], "a": 2, "e": "m = 0,2 mol / 0,2 kg = 1; ΔTf = 1 x 1,86 x 2 = 3,72 sehingga Tf = -3,72°C."},

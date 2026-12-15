@@ -34,6 +34,17 @@
    25
   ]
  ],
+ "materi": [
+  {"t": "Barisan dan deret aritmetika", "arti": "Beda tetap b. Un = a + (n-1) b, Sn = n/2 (2a + (n-1) b). Contoh: 3, 7, 11, ... punya a = 3, b = 4, U10 = 3 + 9 x 4 = 39."},
+  {"t": "Barisan dan deret geometri", "arti": "Rasio tetap r. Un = a r^(n-1), Sn = a (r^n - 1) / (r - 1). Jika |r| < 1, deret tak hingga berjumlah a / (1 - r)."},
+  {"t": "Program linear: model dan daerah", "arti": "Ubah kendala soal cerita menjadi pertidaksamaan (mis. 2x + y <= 10, x >= 0, y >= 0). Gambar garis batas, uji titik (0,0) untuk menentukan sisi daerah yang memenuhi."},
+  {"t": "Program linear: nilai optimum", "arti": "Titik pojok daerah penyelesaian dicari dari perpotongan garis. Hitung fungsi tujuan Z = ax + by di tiap titik pojok; yang terbesar adalah maksimum, yang terkecil minimum."},
+  {"t": "Matriks dan operasinya", "arti": "Dua matriks dijumlah jika ordonya sama. Perkalian skalar mengalikan semua elemen. Perkalian AB mensyaratkan kolom A = baris B, dan AB umumnya tidak sama dengan BA."},
+  {"t": "Determinan dan invers matriks", "arti": "Det [[a,b],[c,d]] = ad - bc. Invers = (1/det) [[d,-b],[-c,a]]. Matriks dengan determinan nol tidak punya invers."},
+  {"t": "Statistika: ukuran pemusatan", "arti": "Mean = jumlah data / banyak data. Median = nilai tengah data terurut. Modus = nilai paling sering muncul. Pada data berkelompok, mean memakai titik tengah kelas dikali frekuensi."},
+  {"t": "Statistika: penyajian data", "arti": "Tabel frekuensi, histogram, poligon, dan ogive (frekuensi kumulatif) dipakai untuk meringkas data. Diagram lingkaran: sudut = (frekuensi / total) x 360 derajat."},
+  {"t": "Peluang", "arti": "P(A) = n(A) / n(S), nilainya antara 0 dan 1. Frekuensi harapan = P(A) x banyak percobaan. Banyak cara: aturan perkalian; permutasi nPr = n!/(n-r)!, kombinasi nCr = n!/(r!(n-r)!)."}
+ ],
  "questions": [
   {"q": "Suku ke-20 barisan aritmetika 5, 8, 11, ... adalah...", "o": ["60", "65", "59", "62"], "a": 3, "e": "U20 = 5 + 19 × 3 = 62."},
   {"q": "Jumlah 12 suku pertama deret 4 + 7 + 10 + ... adalah...", "o": ["252", "246", "123", "240"], "a": 1, "e": "S12 = 12/2 × (2×4 + 11×3) = 6 × 41 = 246."},

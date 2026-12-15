@@ -38,6 +38,15 @@
    44
   ]
  ],
+ "materi": [
+  {"t": "Algoritma dan logika", "arti": "Algoritma adalah urutan langkah menyelesaikan masalah, dapat ditulis sebagai pseudocode atau flowchart. Logika memakai operator AND, OR, NOT: AND benar jika keduanya benar, OR benar jika salah satu benar."},
+  {"t": "Dasar pemrograman", "arti": "Program memakai variabel, tipe data, operator, percabangan, dan perulangan. Contoh: for i dari 1 sampai 4 menjumlahkan i menghasilkan 1+2+3+4 = 10. Indeks array biasanya dimulai dari 0."},
+  {"t": "Pemrograman web", "arti": "HTML untuk struktur, CSS untuk tampilan, JavaScript untuk perilaku di browser. Tag penting: h1 untuk judul, p untuk paragraf, a untuk tautan, img untuk gambar."},
+  {"t": "Basis data: konsep", "arti": "Data disimpan dalam tabel. Primary key adalah kolom unik penanda tiap baris, foreign key menghubungkan satu tabel ke tabel lain. Relasi umum: satu-ke-banyak dan banyak-ke-banyak."},
+  {"t": "SQL dasar", "arti": "SELECT kolom FROM tabel WHERE kondisi untuk mengambil data. INSERT INTO menambah baris, UPDATE mengubah, DELETE menghapus. ORDER BY mengurutkan, COUNT dan SUM adalah fungsi agregat."},
+  {"t": "OOP", "arti": "Class adalah cetak biru, object adalah instansnya. Atribut menyimpan data, method berisi perilaku. Pewarisan membuat class turunan memakai ulang class induk."},
+  {"t": "Rekayasa perangkat lunak", "arti": "Tahapan SDLC: analisis kebutuhan, desain, penulisan kode, pengujian, dan pemeliharaan. Model waterfall berjalan berurutan, model agile bekerja dalam siklus pendek dan bertahap."}
+ ],
  "questions": [
   {"q": "Urutan langkah logis untuk menyelesaikan suatu masalah disebut...", "o": ["Algoritma", "Kompilasi", "Variabel", "Protokol", "Basis data"], "a": 0, "e": "Algoritma adalah langkah terurut untuk menyelesaikan masalah."},
   {"q": "Simbol flowchart berbentuk belah ketupat menunjukkan...", "o": ["Input atau output", "Penghubung", "Percabangan atau keputusan", "Proses", "Mulai atau selesai"], "a": 2, "e": "Belah ketupat mewakili kondisi ya atau tidak."},

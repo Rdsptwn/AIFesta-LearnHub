@@ -30,6 +30,16 @@
    23
   ]
  ],
+ "materi": [
+  {"t": "Pengertian sosiologi", "arti": "Sosiologi adalah ilmu yang mempelajari masyarakat, hubungan antarindividu, dan perubahan sosial. Istilahnya diperkenalkan oleh Auguste Comte."},
+  {"t": "Tokoh sosiologi", "arti": "Auguste Comte (bapak sosiologi), Emile Durkheim (fakta sosial), Max Weber (tindakan sosial), dan Karl Marx (konflik kelas). Di Indonesia ada Selo Soemardjan."},
+  {"t": "Individu dan masyarakat", "arti": "Manusia adalah makhluk sosial yang hidup bersama dan saling membutuhkan. Masyarakat adalah sekelompok orang yang hidup bersama dan memiliki kebudayaan."},
+  {"t": "Sosialisasi", "arti": "Sosialisasi adalah proses belajar nilai dan norma agar seseorang diterima masyarakat. Pelakunya (agen) antara lain keluarga, sekolah, teman sebaya, dan media massa."},
+  {"t": "Interaksi sosial", "arti": "Interaksi sosial memerlukan kontak dan komunikasi. Bentuknya asosiatif (kerja sama, akomodasi, asimilasi) dan disosiatif (persaingan, kontravensi, pertentangan)."},
+  {"t": "Nilai dan norma", "arti": "Nilai adalah ukuran baik buruk, norma adalah aturan perilaku. Macam norma: kebiasaan, tata kelakuan, adat, dan hukum."},
+  {"t": "Lembaga sosial", "arti": "Lembaga sosial adalah sistem norma untuk memenuhi kebutuhan pokok masyarakat. Contoh: keluarga, pendidikan, agama, ekonomi, dan politik."},
+  {"t": "Kelompok sosial", "arti": "Kelompok primer berhubungan erat dan pribadi (keluarga), kelompok sekunder lebih formal. Gemeinschaft (paguyuban) bersifat kekeluargaan, gesellschaft (patembayan) bersifat rasional."}
+ ],
  "questions": [
   {"q": "Tokoh yang pertama kali memperkenalkan istilah sosiologi dan dijuluki Bapak Sosiologi adalah...", "o": ["Auguste Comte", "Emile Durkheim", "Max Weber", "Herbert Spencer"], "a": 0, "e": "Comte memperkenalkan istilah sosiologi pada abad ke-19 dalam karyanya tentang filsafat positif."},
   {"q": "Emile Durkheim menekankan bahwa objek kajian sosiologi adalah...", "o": ["dinamika kepribadian", "fakta sosial", "tindakan sosial", "perjuangan kelas"], "a": 1, "e": "Durkheim menulis tentang fakta sosial sebagai objek studi sosiologi."},

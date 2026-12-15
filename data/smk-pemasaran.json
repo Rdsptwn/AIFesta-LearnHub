@@ -34,6 +34,16 @@
    36
   ]
  ],
+ "materi": [
+  {"t": "Konsep pemasaran", "arti": "Pemasaran adalah kegiatan menciptakan, mengomunikasikan, dan menyampaikan nilai kepada pelanggan. Fokusnya memenuhi kebutuhan dan keinginan konsumen secara menguntungkan."},
+  {"t": "Bauran pemasaran 4P", "arti": "Product (produk), Price (harga), Place (tempat/distribusi), Promotion (promosi). Untuk jasa ditambah People, Process, dan Physical evidence menjadi 7P."},
+  {"t": "Segmentasi, targeting, positioning", "arti": "Segmentasi membagi pasar menjadi kelompok (geografi, demografi, psikografi, perilaku). Targeting memilih segmen sasaran. Positioning menetapkan citra produk di benak konsumen."},
+  {"t": "Perilaku konsumen", "arti": "Proses keputusan beli: mengenali kebutuhan, mencari informasi, menilai alternatif, membeli, lalu evaluasi setelah beli. Dipengaruhi budaya, sosial, pribadi, dan psikologis."},
+  {"t": "Penjualan dan layanan", "arti": "Langkah menjual: salam, menggali kebutuhan, presentasi produk, menangani keberatan, menutup penjualan, lalu tindak lanjut. Layanan baik membangun kepuasan dan loyalitas."},
+  {"t": "Promosi", "arti": "Bauran promosi: iklan, promosi penjualan, penjualan pribadi, hubungan masyarakat, dan pemasaran langsung. Cocokkan media dengan sasaran."},
+  {"t": "Pemasaran digital", "arti": "Memakai media sosial, marketplace, surel, dan situs web. Keunggulan: jangkauan luas, biaya relatif murah, dan hasil mudah diukur."},
+  {"t": "Harga dan perhitungan", "arti": "Harga jual = harga pokok + laba. Laba = harga jual - harga pokok. Persentase laba = laba / harga pokok x 100%. Diskon = harga x persen diskon."}
+ ],
  "questions": [
   {"q": "Empat unsur bauran pemasaran (4P) adalah product, price, place, dan...", "o": ["People", "Promotion", "Process", "Planning", "Profit"], "a": 1, "e": "4P: product, price, place, promotion."},
   {"q": "Unsur 'place' pada bauran pemasaran berkaitan dengan...", "o": ["Harga produk", "Merek", "Distribusi dan lokasi penjualan", "Kemasan", "Iklan"], "a": 2, "e": "Place mengatur saluran distribusi."},

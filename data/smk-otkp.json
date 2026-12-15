@@ -44,6 +44,16 @@
    39
   ]
  ],
+ "materi": [
+  {"t": "Administrasi dan ketatalaksanaan", "arti": "Administrasi kantor mencakup kegiatan mencatat, mengolah, menyimpan, dan menyampaikan informasi. Fungsi kantor: menerima, mencatat, mengolah, menggandakan, menyimpan, dan mengirim."},
+  {"t": "Surat dinas", "arti": "Bagian surat dinas: kop surat, nomor, lampiran, hal, tanggal, alamat tujuan, salam pembuka, isi, salam penutup, tanda tangan, dan tembusan. Bahasanya baku, singkat, dan jelas."},
+  {"t": "Bentuk surat", "arti": "Bentuk surat umum: lurus penuh, setengah lurus, lurus, dan bergantung. Pada bentuk lurus penuh semua bagian rata kiri."},
+  {"t": "Kearsipan", "arti": "Arsip adalah catatan atau dokumen yang disimpan karena nilai gunanya. Sistem penyimpanan: abjad, nomor, wilayah, subjek, dan tanggal. Arsip digital dipindai dan disimpan dengan nama berkas yang konsisten."},
+  {"t": "Kehumasan", "arti": "Humas (hubungan masyarakat) menjaga citra dan hubungan baik organisasi dengan publik internal dan eksternal. Kegiatannya antara lain konferensi pers, siaran pers, dan menangani keluhan."},
+  {"t": "Keprotokoleran", "arti": "Protokol mengatur tata tempat, tata upacara, dan tata penghormatan pada acara resmi. Urutan tempat duduk disusun berdasarkan kedudukan tamu."},
+  {"t": "Teknologi perkantoran", "arti": "Perangkat umum: komputer, printer, pemindai, mesin fotokopi. Aplikasi: pengolah kata, lembar kerja, dan presentasi. Gunakan surel dan penyimpanan awan untuk berbagi berkas."},
+  {"t": "Pelayanan dan komunikasi", "arti": "Pelayanan prima: ramah, cepat, tepat, dan sopan. Etika telepon: sebut salam dan identitas, bicara jelas, catat pesan, dan akhiri dengan ucapan terima kasih."}
+ ],
  "questions": [
   {"q": "Fungsi manajemen yang berkaitan dengan menentukan tujuan dan merumuskan langkah untuk mencapainya adalah...", "o": ["pengawasan (controlling)", "pelaksanaan (actuating)", "perencanaan (planning)", "pengorganisasian (organizing)"], "a": 2, "e": "Perencanaan adalah fungsi awal yang menetapkan tujuan dan cara mencapainya."},
   {"q": "Standar Operasional Prosedur (SOP) disusun terutama untuk...", "o": ["menentukan gaji pegawai", "menyeragamkan langkah kerja agar hasil konsisten dan efisien", "menambah jumlah pegawai", "menggantikan struktur organisasi"], "a": 1, "e": "SOP memberi urutan kerja baku sehingga pekerjaan dilakukan sama oleh siapa pun."},

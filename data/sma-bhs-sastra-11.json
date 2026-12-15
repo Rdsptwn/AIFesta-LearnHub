@@ -34,6 +34,17 @@
    26
   ]
  ],
+ "materi": [
+  {"t": "Drama dan unsurnya", "arti": "Drama dibangun oleh tema, tokoh, dialog, alur, latar, dan amanat. Teks drama berisi dialog dan petunjuk lakuan; konflik menjadi inti ceritanya."},
+  {"t": "Jenis drama", "arti": "Berdasarkan sifatnya ada tragedi (berakhir duka), komedi (menghibur), dan tragikomedi. Drama dapat berupa naskah yang dibaca atau dipentaskan."},
+  {"t": "Sejarah sastra: awal sampai Pujangga Baru", "arti": "Angkatan Balai Pustaka ditandai roman bertema adat, misalnya Siti Nurbaya karya Marah Rusli. Pujangga Baru dipelopori Sutan Takdir Alisjahbana dan mengangkat semangat kebangsaan."},
+  {"t": "Sejarah sastra: Angkatan 45 dan sesudahnya", "arti": "Angkatan 45 dipelopori Chairil Anwar dengan puisi bebas dan ekspresif. Periode sesudahnya mencakup angkatan 66, serta sastra kontemporer pasca-reformasi."},
+  {"t": "Teks argumentasi", "arti": "Argumentasi memuat tesis, alasan, dan bukti yang saling mendukung. Alasan yang kuat bersandar pada data atau fakta, bukan hanya perasaan."},
+  {"t": "Esai", "arti": "Esai adalah tulisan pendek yang mengulas suatu masalah dari sudut pandang penulisnya. Strukturnya pendahuluan, isi, dan penutup."},
+  {"t": "Unsur ekstrinsik", "arti": "Unsur ekstrinsik berasal dari luar karya: biografi pengarang, kondisi sosial dan budaya, serta nilai-nilai yang dianut. Contoh nilai: moral, agama, politik."},
+  {"t": "Prosa lama", "arti": "Prosa lama meliputi hikayat, tambo, dan dongeng. Ciri umumnya: anonim, memakai bahasa klasik, dan sering memuat unsur kerajaan atau keajaiban."},
+  {"t": "Menganalisis novel", "arti": "Analisis novel dimulai dari tema, tokoh, alur, dan latar, lalu menghubungkannya dengan nilai yang ada. Cari bukti kutipan untuk tiap pernyataan analisis."}
+ ],
  "questions": [
   {"q": "Teks dalam naskah drama yang berisi percakapan antartokoh disebut...", "o": ["epilog", "monolog", "prolog", "dialog"], "a": 3, "e": "Dialog adalah percakapan antartokoh dalam drama."},
   {"q": "Petunjuk pengarang tentang gerak, ekspresi, dan suasana yang ditulis dalam tanda kurung pada naskah disebut...", "o": ["babak", "kramagung (petunjuk lakuan)", "prolog", "latar"], "a": 1, "e": "Kramagung membantu pemain memahami tindakan dan intonasi."},

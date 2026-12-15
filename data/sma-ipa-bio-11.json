@@ -34,6 +34,18 @@
    27
   ]
  ],
+ "materi": [
+  {"t": "Organel sel", "arti": "Mitokondria menghasilkan ATP, ribosom tempat sintesis protein, lisosom berisi enzim pencerna, badan Golgi mengemas dan mengirim zat. Sel tumbuhan punya dinding sel, kloroplas, dan vakuola besar yang tidak dimiliki sel hewan."},
+  {"t": "Membran sel dan transpor", "arti": "Membran sel menurut model mosaik cair tersusun dari lapisan fosfolipid ganda dan protein. Difusi dan osmosis tanpa energi, dari konsentrasi tinggi ke rendah. Transpor aktif (mis. pompa natrium-kalium) memakai ATP. Sel darah merah di larutan hipertonik akan mengerut karena kehilangan air."},
+  {"t": "Jaringan tumbuhan", "arti": "Meristem adalah jaringan yang terus membelah untuk pertumbuhan. Xilem mengangkut air dan mineral dari akar ke daun, floem mengangkut hasil fotosintesis ke seluruh tubuh."},
+  {"t": "Jaringan hewan", "arti": "Empat jenis jaringan: epitel (pelapis, mis. epitel pipih di alveolus), ikat (tendon menghubungkan otot ke tulang), otot (polos, lurik, jantung), dan saraf. Otot jantung bercorak lurik tetapi bekerja tidak sadar."},
+  {"t": "Sistem pencernaan", "arti": "Amilase dalam air liur memecah amilum menjadi gula sederhana. Protein mulai dicerna di lambung oleh pepsin. Empedu dari hati membantu emulsi lemak. Penyerapan sari makanan terutama di usus halus lewat vili."},
+  {"t": "Sistem pernapasan", "arti": "Pertukaran O2 dan CO2 terjadi di alveolus. Saat inspirasi, otot antartulang rusuk dan diafragma berkontraksi sehingga rongga dada membesar. Udara sisa yang tetap ada di paru-paru setelah ekspirasi maksimal disebut volume residu."},
+  {"t": "Sistem peredaran darah", "arti": "Darah miskin oksigen dari tubuh masuk ke serambi kanan lewat vena kava; aorta membawa darah kaya oksigen ke seluruh tubuh. Trombosit berperan dalam pembekuan darah. Golongan darah AB dapat menerima dari semua golongan (A, B, AB, O)."},
+  {"t": "Sistem ekskresi", "arti": "Unit fungsional ginjal adalah nefron. Penyaringan darah di glomerulus menghasilkan filtrat glomerulus (urin primer). Kekurangan hormon ADH menyebabkan diabetes insipidus, yaitu urin sangat banyak dan encer."},
+  {"t": "Sistem saraf dan hormon", "arti": "Neuron terdiri atas badan sel, dendrit, dan akson. Lengkung refleks: reseptor, saraf sensorik, sumsum tulang belakang, saraf motorik, efektor. Otak kecil mengatur keseimbangan. Insulin dihasilkan pankreas; tiroksin dari tiroid mengatur metabolisme."},
+  {"t": "Imunitas", "arti": "Vaksin memberi kekebalan aktif buatan karena tubuh dirangsang membuat antibodi sendiri. Antibodi dihasilkan oleh limfosit B (sel plasma), sedangkan fagosit menelan patogen."}
+ ],
  "questions": [
   {"q": "Organel yang berfungsi sebagai pusat pembentukan energi (ATP) pada sel adalah...", "o": ["Badan Golgi", "Lisosom", "Ribosom", "Mitokondria"], "a": 3, "e": "Respirasi sel menghasilkan ATP di mitokondria."},
   {"q": "Organel tempat sintesis protein adalah...", "o": ["Ribosom", "Vakuola", "Lisosom", "Sentriol"], "a": 0, "e": "Ribosom menerjemahkan mRNA menjadi protein."},

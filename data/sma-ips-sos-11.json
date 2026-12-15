@@ -34,6 +34,17 @@
    26
   ]
  ],
+ "materi": [
+  {"t": "Diferensiasi sosial", "arti": "Diferensiasi sosial adalah pembedaan masyarakat secara horizontal tanpa tingkatan, misalnya menurut suku, agama, ras, dan profesi."},
+  {"t": "Stratifikasi sosial", "arti": "Stratifikasi sosial adalah pelapisan masyarakat secara vertikal bertingkat. Dasarnya kekayaan, kekuasaan, pendidikan, atau kehormatan."},
+  {"t": "Sistem stratifikasi", "arti": "Sistem terbuka memungkinkan perpindahan lapisan, sistem tertutup tidak. Contoh sistem tertutup: kasta."},
+  {"t": "Mobilitas sosial", "arti": "Mobilitas sosial adalah perpindahan posisi seseorang dalam struktur sosial. Bisa vertikal (naik atau turun) dan horizontal. Salurannya antara lain pendidikan dan pekerjaan."},
+  {"t": "Konflik sosial", "arti": "Konflik adalah pertentangan antarindividu atau kelompok. Penyebabnya perbedaan kepentingan, budaya, dan ketimpangan sosial."},
+  {"t": "Integrasi sosial", "arti": "Integrasi sosial adalah penyatuan unsur masyarakat menjadi kesatuan. Bisa dilakukan lewat akomodasi seperti mediasi, arbitrasi, dan kompromi."},
+  {"t": "Perubahan sosial", "arti": "Perubahan sosial adalah perubahan struktur dan pola hubungan masyarakat. Faktor pendorong: penemuan baru, pendidikan, dan kontak dengan budaya lain."},
+  {"t": "Penyimpangan sosial", "arti": "Penyimpangan (deviasi) adalah perilaku yang melanggar norma. Penyebabnya antara lain sosialisasi yang kurang baik dan pengaruh lingkungan."},
+  {"t": "Pengendalian sosial", "arti": "Pengendalian sosial adalah upaya agar warga mematuhi norma. Bisa preventif (mencegah) dan represif (menindak), melalui hukum, tokoh masyarakat, dan lembaga."}
+ ],
  "questions": [
   {"q": "Pengelompokan masyarakat secara horizontal berdasar ciri tanpa tingkatan, seperti suku atau agama, disebut...", "o": ["disorganisasi sosial", "mobilitas sosial", "diferensiasi sosial", "stratifikasi sosial"], "a": 2, "e": "Diferensiasi bersifat sejajar tanpa peringkat."},
   {"q": "Pengelompokan masyarakat secara vertikal berdasar kedudukan tinggi dan rendah disebut...", "o": ["stratifikasi sosial", "diferensiasi sosial", "akulturasi", "integrasi sosial"], "a": 0, "e": "Stratifikasi menyusun masyarakat secara berlapis."},

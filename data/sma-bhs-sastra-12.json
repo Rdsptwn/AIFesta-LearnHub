@@ -34,6 +34,17 @@
    27
   ]
  ],
+ "materi": [
+  {"t": "Kritik sastra", "arti": "Kritik sastra adalah kegiatan menilai karya sastra secara beralasan. Tahapnya deskripsi, analisis, interpretasi, dan evaluasi."},
+  {"t": "Esai sastra", "arti": "Esai sastra membahas karya, pengarang, atau gejala sastra dengan bahasa yang jernih. Tesis penulis harus didukung kutipan karya."},
+  {"t": "Pendekatan kritik", "arti": "Pendekatan mimetik menilai karya sebagai tiruan realitas, ekspresif berfokus pada pengarang, pragmatik pada pembaca, dan objektif pada teks itu sendiri."},
+  {"t": "Analisis puisi", "arti": "Analisis puisi mencakup diksi, imaji, majas, rima, dan tema. Membandingkan dua puisi dilakukan dengan menimbang tema, gaya, dan sudut pandang yang sama atau berbeda."},
+  {"t": "Sastra periode lanjut", "arti": "Setelah Angkatan 45 muncul angkatan 66 dengan penyair seperti Taufiq Ismail. Karya masa ini sering mengangkat protes sosial dan kemanusiaan."},
+  {"t": "Sastra kontemporer", "arti": "Sastra kontemporer beragam bentuk: puisi, novel, cerpen, hingga sastra digital. Tema yang sering muncul adalah identitas, kritik sosial, dan kehidupan modern."},
+  {"t": "Kalimat dan kebahasaan lanjut", "arti": "Kalimat majemuk setara memakai dan, atau, tetapi; majemuk bertingkat memakai karena, jika, meskipun. Periksa keparalelan bentuk dalam perincian."},
+  {"t": "Teks naratif lanjutan", "arti": "Teks naratif memiliki orientasi, komplikasi, evaluasi, resolusi, dan koda. Gaya bahasa dan sudut pandang membentuk kesan cerita."},
+  {"t": "Penulisan kreatif", "arti": "Menulis cerpen dimulai dari ide, kerangka alur, penentuan tokoh dan latar, lalu pengembangan. Sunting hasilnya dari segi ejaan, diksi, dan kepaduan."}
+ ],
  "questions": [
   {"q": "Kritik sastra adalah kegiatan...", "o": ["menulis ulang karya orang lain", "menyalin karya sastra", "menganalisis, menafsirkan, dan menilai karya sastra berdasarkan alasan yang jelas", "menerjemahkan karya sastra"], "a": 2, "e": "Kritik meliputi analisis, interpretasi, dan evaluasi."},
   {"q": "Urutan langkah menulis kritik sastra yang benar adalah...", "o": ["evaluasi, deskripsi, penyalinan, penutup", "deskripsi, analisis, interpretasi, evaluasi", "pembukaan, salam, isi, penutup", "orientasi, komplikasi, koda"], "a": 1, "e": "Kritik dimulai dengan memaparkan karya, lalu menganalisis, menafsirkan, dan menilai."},

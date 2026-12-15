@@ -30,6 +30,17 @@
    15
   ]
  ],
+ "materi": [
+  {"t": "Sifat pangkat (eksponen)", "arti": "a^m x a^n = a^(m+n); a^m / a^n = a^(m-n); (a^m)^n = a^(mn); (ab)^n = a^n b^n. Juga a^0 = 1 (a bukan 0), a^(-n) = 1 / a^n, dan a^(m/n) = akar pangkat n dari a^m."},
+  {"t": "Persamaan eksponen sederhana", "arti": "Samakan bilangan pokoknya lalu samakan pangkatnya: jika a^f(x) = a^g(x) maka f(x) = g(x). Contoh: 2^x = 32 = 2^5 maka x = 5."},
+  {"t": "Definisi logaritma", "arti": "a^x = b setara dengan alog b = x, dengan a > 0, a bukan 1, dan b > 0. Contoh: 2^3 = 8 maka 2log 8 = 3. Basis 10 biasa ditulis log."},
+  {"t": "Sifat logaritma", "arti": "alog(bc) = alog b + alog c; alog(b/c) = alog b - alog c; alog(b^n) = n alog b; alog a = 1; alog 1 = 0. Perubahan basis: alog b = plog b / plog a."},
+  {"t": "Persamaan kuadrat dan akarnya", "arti": "Bentuk a x^2 + b x + c = 0. Akar dengan pemfaktoran atau rumus x = (-b +/- akar(D)) / (2a), dengan D = b^2 - 4ac."},
+  {"t": "Diskriminan", "arti": "D > 0: dua akar real berbeda; D = 0: dua akar kembar; D < 0: tidak ada akar real. Jumlah akar = -b/a, hasil kali akar = c/a."},
+  {"t": "Fungsi kuadrat dan grafiknya", "arti": "y = a x^2 + b x + c. Sumbu simetri x = -b / (2a), nilai ekstrem y = -D / (4a) di titik puncak. Parabola terbuka ke atas jika a > 0 (punya minimum), ke bawah jika a < 0 (punya maksimum)."},
+  {"t": "Perbandingan trigonometri", "arti": "Pada segitiga siku-siku: sin = depan/miring, cos = samping/miring, tan = depan/samping. Contoh segitiga 3-4-5: sin = 3/5, cos = 4/5, tan = 3/4."},
+  {"t": "Sudut istimewa", "arti": "sin 30 = 1/2, sin 45 = akar2 / 2, sin 60 = akar3 / 2. cos kebalikannya: cos 30 = akar3 / 2, cos 60 = 1/2. tan 30 = akar3 / 3, tan 45 = 1, tan 60 = akar3. Identitas: sin^2 a + cos^2 a = 1."}
+ ],
  "questions": [
   {"q": "Bentuk sederhana dari 2⁵ × 2³ adalah...", "o": ["2¹⁵", "2⁸", "4⁸", "2²"], "a": 1, "e": "Pangkat dijumlah: 5 + 3."},
   {"q": "Nilai dari (3²)³ adalah...", "o": ["243", "27", "81", "729"], "a": 3, "e": "3⁶ = 729."},

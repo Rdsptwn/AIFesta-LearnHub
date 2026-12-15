@@ -44,6 +44,16 @@
    37
   ]
  ],
+ "materi": [
+  {"t": "Persamaan akuntansi", "arti": "Aset = Liabilitas + Ekuitas. Contoh: aset 80 juta, liabilitas 30 juta, maka ekuitas 50 juta. Setiap transaksi harus menjaga persamaan ini tetap seimbang."},
+  {"t": "Jurnal dan saldo normal", "arti": "Jurnal mencatat transaksi dengan debit dan kredit yang sama besar. Saldo normal debit: aset dan beban. Saldo normal kredit: liabilitas, ekuitas, dan pendapatan."},
+  {"t": "Buku besar dan neraca saldo", "arti": "Jurnal dipindahkan (diposting) ke buku besar per akun. Neraca saldo mendaftar saldo semua akun untuk memeriksa total debit sama dengan total kredit."},
+  {"t": "Penyesuaian dan penutupan", "arti": "Jurnal penyesuaian mencatat penyusutan, beban dibayar dimuka, dan pendapatan diterima dimuka. Penyusutan garis lurus = (harga perolehan - nilai residu) / umur. Jurnal penutup menutup akun pendapatan dan beban ke ikhtisar laba rugi."},
+  {"t": "Laporan keuangan", "arti": "Laba rugi: pendapatan - beban = laba bersih. Perubahan modal: modal awal + laba - prive = modal akhir. Neraca: aset sama dengan liabilitas ditambah ekuitas."},
+  {"t": "Perusahaan dagang", "arti": "HPP = persediaan awal + pembelian bersih - persediaan akhir. Laba kotor = penjualan bersih - HPP. FOB shipping point berarti kepemilikan berpindah saat barang dikirim dari penjual."},
+  {"t": "Kas kecil dan rekonsiliasi bank", "arti": "Dana kas kecil memakai sistem dana tetap, pengisian kembali = total pengeluaran. Rekonsiliasi bank mencocokkan saldo buku kas dengan rekening koran dan mencari selisihnya."},
+  {"t": "Pajak dasar dan aplikasi", "arti": "PPN dikenakan atas penjualan barang dan jasa kena pajak, PPh atas penghasilan. Aplikasi akuntansi (mis. Accurate, Zahir, atau spreadsheet) mempercepat pencatatan dan pembuatan laporan."}
+ ],
  "questions": [
   {"q": "Sebuah usaha memiliki aset Rp80.000.000 dan kewajiban Rp30.000.000. Berdasarkan persamaan akuntansi, modal pemilik adalah...", "o": ["Rp50.000.000", "Rp30.000.000", "Rp110.000.000", "Rp80.000.000"], "a": 0, "e": "Aset = Kewajiban + Modal, sehingga Modal = 80.000.000 - 30.000.000 = 50.000.000."},
   {"q": "Perusahaan membeli peralatan secara tunai Rp5.000.000. Jurnal yang benar adalah...", "o": ["Debit Kas, kredit Peralatan", "Debit Beban Peralatan, kredit Modal", "Debit Peralatan, kredit Utang Usaha", "Debit Peralatan, kredit Kas"], "a": 3, "e": "Peralatan (aset) bertambah di debit dan Kas (aset) berkurang di kredit."},

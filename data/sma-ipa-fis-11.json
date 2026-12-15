@@ -38,6 +38,18 @@
    29
   ]
  ],
+ "materi": [
+  {"t": "Gerak parabola", "arti": "Komponen awal: vx = v0 cos a, vy = v0 sin a. Arah x GLB, arah y GLBB dengan percepatan g ke bawah. Waktu di puncak t = v0 sin a / g, tinggi maksimum H = v0^2 sin^2 a / (2g), jarak jauh R = v0^2 sin 2a / g."},
+  {"t": "Hukum gravitasi Newton", "arti": "Gaya gravitasi F = G m1 m2 / r^2. Kuat medan gravitasi g = G M / r^2, berkurang dengan kuadrat jarak dari pusat bumi. Kecepatan orbit satelit v = akar(G M / r)."},
+  {"t": "Impuls dan momentum", "arti": "Momentum p = m v (vektor). Impuls I = F t = perubahan momentum (m v2 - m v1). Gaya rata-rata tumbukan makin kecil bila waktu kontak makin lama."},
+  {"t": "Kekekalan momentum dan tumbukan", "arti": "Jika tidak ada gaya luar, momentum total sebelum = sesudah. Lenting sempurna: momentum dan energi kinetik kekal, e = 1. Tidak lenting sama sekali: kedua benda menyatu, v' = (m1 v1 + m2 v2)/(m1 + m2)."},
+  {"t": "Elastisitas dan hukum Hooke", "arti": "Hukum Hooke: F = k x dengan k konstanta pegas dan x pertambahan panjang. Energi potensial pegas Ep = 1/2 k x^2. Pegas seri: 1/ks = 1/k1 + 1/k2; paralel: kp = k1 + k2."},
+  {"t": "Tegangan, regangan, modulus Young", "arti": "Tegangan = F / A, regangan = dL / L0, modulus Young E = tegangan / regangan = F L0 / (A dL). Modulus Young adalah sifat bahan, tidak bergantung pada ukuran."},
+  {"t": "Tekanan hidrostatis dan Pascal", "arti": "Tekanan hidrostatis P = rho g h. Hukum Pascal: tekanan pada fluida tertutup diteruskan sama besar, sehingga pada dongkrak hidrolik F1/A1 = F2/A2."},
+  {"t": "Hukum Archimedes dan fluida mengalir", "arti": "Gaya apung Fa = rho_fluida g V_tercelup. Benda mengapung jika rho benda < rho fluida. Fluida ideal: persamaan kontinuitas A1 v1 = A2 v2 dan Bernoulli P + 1/2 rho v^2 + rho g h = tetap."},
+  {"t": "Suhu dan kalor", "arti": "Kalor Q = m c dT; kalor laten Q = m L saat berubah wujud. Asas Black: kalor yang dilepas = kalor yang diterima. Hubungan skala: K = C + 273, F = 9/5 C + 32."},
+  {"t": "Termodinamika", "arti": "Hukum I: dU = Q - W. Gas ideal: P V = n R T. Isotermik: T tetap (P V tetap); isobarik: P tetap, W = P dV; isokhorik: V tetap, W = 0. Efisiensi mesin Carnot = 1 - Tr/Tt (suhu dalam Kelvin)."}
+ ],
  "questions": [
   {"q": "Peluru ditembakkan dengan kecepatan 20 m/s dan sudut elevasi 45° (g = 10 m/s²). Jarak jangkauan mendatar maksimumnya adalah...", "o": ["80 m", "20 m", "40 m", "10 m"], "a": 2, "e": "R = v0² sin 2θ / g = 400 x 1 / 10 = 40 m."},
   {"q": "Bola ditendang dengan kecepatan 20 m/s dan sudut elevasi 30° (g = 10 m/s²). Tinggi maksimum bola adalah...", "o": ["5 m", "2,5 m", "20 m", "10 m"], "a": 0, "e": "h = (v0 sin θ)² / 2g = (10)² / 20 = 5 m."},

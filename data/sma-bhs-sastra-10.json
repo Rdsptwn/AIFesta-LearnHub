@@ -34,6 +34,17 @@
    25
   ]
  ],
+ "materi": [
+  {"t": "Unsur pembangun puisi", "arti": "Unsur batin puisi: tema, rasa, nada, dan amanat. Unsur fisik: diksi, imaji, kata konkret, majas, rima, dan tipografi."},
+  {"t": "Menafsirkan puisi", "arti": "Baca puisi berulang, tentukan makna kata kiasan, lalu simpulkan tema. Hubungkan judul dengan isi untuk membantu menemukan makna."},
+  {"t": "Prosa fiksi dan unsur intrinsik", "arti": "Prosa fiksi (cerpen dan novel) memiliki tema, tokoh, penokohan, alur, latar, sudut pandang, dan amanat. Penokohan adalah cara pengarang menggambarkan watak tokoh."},
+  {"t": "Sudut pandang", "arti": "Sudut pandang orang pertama memakai 'aku', sedangkan orang ketiga memakai 'dia' atau nama tokoh. Orang ketiga serba tahu dapat menceritakan isi pikiran semua tokoh."},
+  {"t": "Majas", "arti": "Majas perbandingan: personifikasi, metafora, simile, alegori. Majas pertentangan: hiperbola, litotes, ironi. Contoh litotes: 'Silakan mampir ke gubuk saya'."},
+  {"t": "Teks naratif dan cerpen", "arti": "Cerpen pendek dan berfokus pada satu konflik utama. Struktur teks naratif: orientasi, komplikasi, evaluasi, resolusi, dan koda."},
+  {"t": "Alur", "arti": "Alur maju bergerak dari awal ke akhir, alur mundur dimulai dari kejadian lampau, dan alur campuran menggabungkan keduanya. Klimaks adalah puncak konflik."},
+  {"t": "Ejaan dan tanda baca", "arti": "Awalan ditulis serangkai dengan kata dasar (menulis), sedangkan kata depan dipisah (di sekolah). Kata baku misalnya objek, praktik, dan teknik."},
+  {"t": "Kaidah kebahasaan", "arti": "Kalimat yang baik punya subjek dan predikat yang jelas, tanpa kata mubazir. Gunakan konjungsi yang tepat dan hindari penggunaan dua kata bermakna sama sekaligus."}
+ ],
  "questions": [
   {"q": "Pilihan kata yang dipilih penyair secara cermat untuk mengungkapkan gagasan dan perasaan disebut...", "o": ["tipografi", "diksi", "enjambemen", "rima"], "a": 1, "e": "Diksi adalah pemilihan kata yang tepat dan indah dalam puisi."},
   {"q": "Persamaan bunyi pada akhir larik puisi disebut...", "o": ["ritme", "tipografi", "rima", "amanat"], "a": 2, "e": "Rima atau sajak adalah pengulangan bunyi yang sama."},

@@ -32,6 +32,16 @@
    17
   ]
  ],
+ "materi": [
+  {"t": "Ketahanan nasional", "arti": "Ketahanan nasional adalah kondisi dinamis suatu bangsa untuk menghadapi ancaman, tantangan, hambatan, dan gangguan. Tujuannya menjaga identitas dan kelangsungan hidup bangsa."},
+  {"t": "Astagatra", "arti": "Astagatra terdiri atas Trigatra (geografi, demografi, sumber kekayaan alam) dan Pancagatra (ideologi, politik, ekonomi, sosial budaya, pertahanan keamanan)."},
+  {"t": "Ancaman terhadap negara", "arti": "Ancaman bisa militer, nonmiliter, dan hibrida. Contohnya serangan siber, radikalisme, dan penyebaran hoaks."},
+  {"t": "Politik luar negeri bebas aktif", "arti": "Bebas berarti tidak memihak blok mana pun. Aktif berarti ikut berperan menciptakan perdamaian dunia."},
+  {"t": "Hubungan internasional", "arti": "Indonesia ikut organisasi seperti PBB dan ASEAN. Perwakilan diplomatik dipimpin duta besar, sedangkan konsulat mengurus warga dan kepentingan ekonomi di wilayah tertentu."},
+  {"t": "Pancasila sebagai ideologi", "arti": "Ideologi adalah gagasan dasar yang menjadi pedoman hidup bernegara. Pancasila bersifat terbuka: dasarnya tetap, tetapi penerapannya dapat menyesuaikan zaman."},
+  {"t": "Kewarganegaraan", "arti": "Ius soli menentukan kewarganegaraan menurut tempat lahir, ius sanguinis menurut keturunan. Apatride artinya tanpa kewarganegaraan, bipatride berarti berkewarganegaraan ganda."},
+  {"t": "Penegakan hukum", "arti": "Penegakan hukum melibatkan polisi, jaksa, hakim, dan advokat. Masyarakat berperan melapor dan mematuhi hukum."}
+ ],
  "questions": [
   {"q": "Ketahanan nasional adalah kondisi dinamis suatu bangsa yang berisi keuletan dan ketangguhan dalam menghadapi...", "o": ["perubahan musim", "perdagangan bebas saja", "ancaman, tantangan, hambatan, dan gangguan", "pemilu dan pilkada"], "a": 2, "e": "Ketahanan nasional meliputi kemampuan menghadapi ATHG."},
   {"q": "Lembaga di Indonesia yang berperan dalam pengkajian ketahanan nasional adalah...", "o": ["Lembaga Ketahanan Nasional", "Badan Pemeriksa Keuangan", "Komisi Nasional HAM", "Badan Pusat Statistik"], "a": 0, "e": "Lemhannas mengkaji dan mengembangkan ketahanan nasional."},

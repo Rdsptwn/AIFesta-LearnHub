@@ -34,6 +34,18 @@
    26
   ]
  ],
+ "materi": [
+  {"t": "Pengertian limit", "arti": "Limit f(x) saat x mendekati c adalah nilai yang didekati f(x), bukan harus f(c). Jika fungsi kontinu di c, cukup substitusi x = c."},
+  {"t": "Menghitung limit bentuk 0/0", "arti": "Jika substitusi menghasilkan 0/0, faktorkan pembilang dan penyebut lalu coret faktor sama, atau kalikan dengan sekawan jika ada akar. Contoh: (x^2 - 4)/(x - 2) = x + 2, limitnya di x = 2 adalah 4."},
+  {"t": "Limit di tak hingga", "arti": "Untuk pecahan polinom, bagi dengan pangkat tertinggi x. Pangkat pembilang lebih kecil dari penyebut: limit 0; sama: hasil bagi koefisien terdepan; lebih besar: tak hingga."},
+  {"t": "Aturan turunan", "arti": "(a x^n)' = a n x^(n-1), (konstanta)' = 0. (u + v)' = u' + v', (uv)' = u'v + uv', (u/v)' = (u'v - uv') / v^2. Aturan rantai: turunan fungsi dalam fungsi."},
+  {"t": "Gradien dan garis singgung", "arti": "Gradien garis singgung di x = a sama dengan f'(a). Persamaan garis singgung: y - f(a) = f'(a)(x - a). Dua garis sejajar punya gradien sama."},
+  {"t": "Fungsi naik dan turun", "arti": "f naik pada selang saat f'(x) > 0 dan turun saat f'(x) < 0. Batas selang dicari dari titik stasioner f'(x) = 0."},
+  {"t": "Nilai maksimum dan minimum", "arti": "Titik stasioner di f'(x) = 0, nilainya dibandingkan di sekitarnya atau dengan f''. Pada soal cerita, bentuk fungsi satu variabel (mis. laba), turunkan, samakan nol."},
+  {"t": "Ukuran penyebaran data", "arti": "Jangkauan = data terbesar - terkecil. Kuartil membagi data terurut menjadi empat bagian; jangkauan antarkuartil = Q3 - Q1. Ragam = rata-rata kuadrat selisih data terhadap mean, simpangan baku = akar ragam."},
+  {"t": "Peluang kejadian majemuk", "arti": "Gabungan: P(A atau B) = P(A) + P(B) - P(A dan B). Saling lepas: irisan kosong sehingga tinggal dijumlah. Saling bebas: P(A dan B) = P(A) P(B). Komplemen: P(A') = 1 - P(A)."},
+  {"t": "Peluang bersyarat", "arti": "P(A | B) = P(A dan B) / P(B). Jika pengambilan tanpa pengembalian, peluang kedua dihitung dengan sisa objek yang berubah."}
+ ],
  "questions": [
   {"q": "Nilai lim x→5 (x² - 25)/(x - 5) adalah...", "o": ["5", "10", "25", "0"], "a": 1, "e": "Faktorkan (x - 5)(x + 5) sehingga hasilnya x + 5 = 10."},
   {"q": "Nilai lim x→∞ (4x² + 3x)/(2x² - 1) adalah...", "o": ["0", "tidak terdefinisi", "4", "2"], "a": 3, "e": "Bagi pembilang dan penyebut dengan x²: hasil 4/2 = 2."},

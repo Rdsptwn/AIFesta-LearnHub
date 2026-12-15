@@ -30,6 +30,17 @@
    21
   ]
  ],
+ "materi": [
+  {"t": "Teks ulasan", "arti": "Teks ulasan menilai suatu karya, misalnya buku atau film. Strukturnya identitas karya, sinopsis atau ringkasan, lalu penilaian berupa kelebihan dan kekurangan."},
+  {"t": "Unsur novel", "arti": "Novel memiliki unsur intrinsik (tema, tokoh, alur, latar, sudut pandang, amanat) dan ekstrinsik (latar belakang pengarang, nilai sosial, budaya). Novel lebih panjang dan kompleks daripada cerpen."},
+  {"t": "Nilai dalam novel", "arti": "Nilai yang sering dianalisis meliputi nilai moral, sosial, budaya, agama, dan pendidikan. Sertakan kutipan cerita sebagai bukti ketika menyebut suatu nilai."},
+  {"t": "Menyunting teks", "arti": "Menyunting berarti memperbaiki ejaan, tanda baca, pilihan kata, dan susunan kalimat. Periksa juga kepaduan antarkalimat dan antarparagraf."},
+  {"t": "Kalimat efektif", "arti": "Ciri kalimat efektif: kesepadanan struktur, kesejajaran, kehematan, kelogisan, dan kecermatan. Contoh tidak efektif: 'Para hadirin dimohon berdiri semuanya'."},
+  {"t": "Kutipan dan daftar pustaka", "arti": "Kutipan langsung ditulis persis dengan tanda petik, sedangkan kutipan tidak langsung diparafrasekan. Daftar pustaka disusun alfabetis menurut nama belakang penulis."},
+  {"t": "Teks lain: cerita ulang, pidato, dan surat", "arti": "Setiap jenis teks punya struktur dan ciri bahasa sendiri. Pidato memuat salam pembuka, isi, dan penutup dengan bahasa persuasif yang lugas."},
+  {"t": "Analisis kebahasaan", "arti": "Perhatikan jenis kalimat (tunggal, majemuk setara, majemuk bertingkat), konjungsi, dan kata ganti. Konjungsi menghubungkan kalimat, misalnya 'karena' menyatakan sebab dan 'meskipun' menyatakan pertentangan."},
+  {"t": "Analisis sastra", "arti": "Analisis karya dengan unsur intrinsik dan ekstrinsik, lalu hubungkan keduanya dengan kutipan. Kesimpulan harus ditopang bukti dari teks."}
+ ],
  "questions": [
   {"q": "Teks ulasan berisi...", "o": ["Surat resmi", "Berita peristiwa", "Langkah kerja", "Penilaian terhadap karya"], "a": 3, "e": "Ulasan menilai kelebihan dan kekurangan."},
   {"q": "Dalam ulasan buku, kalimat yang menyatakan kekurangan buku adalah...", "o": ["Buku ini diterbitkan tahun 2015.", "Buku ini setebal 300 halaman.", "Alurnya terlalu cepat sehingga pembaca kurang memahami konfliknya.", "Pengarangnya lahir di Padang."], "a": 2, "e": "Menyatakan penilaian negatif."},

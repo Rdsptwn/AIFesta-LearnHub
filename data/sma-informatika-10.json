@@ -36,6 +36,17 @@
    24
   ]
  ],
+ "materi": [
+  {"t": "Berpikir komputasional", "arti": "Empat pilar: dekomposisi (memecah masalah), pengenalan pola, abstraksi (mengambil hal penting), dan algoritma (langkah penyelesaian)."},
+  {"t": "Algoritma", "arti": "Algoritma adalah langkah-langkah terurut untuk menyelesaikan masalah. Dapat ditulis dalam bentuk kalimat, pseudocode, atau diagram alir."},
+  {"t": "Sistem komputer", "arti": "Sistem komputer terdiri atas perangkat keras (hardware), perangkat lunak (software), dan pengguna (brainware). CPU memproses data, memori menyimpan sementara, dan penyimpanan menyimpan permanen."},
+  {"t": "Input, proses, output", "arti": "Perangkat input memasukkan data (keyboard, mouse), proses diolah CPU, output menampilkan hasil (monitor, printer). Sistem operasi mengelola sumber daya komputer."},
+  {"t": "Jaringan komputer", "arti": "Jaringan menghubungkan perangkat untuk berbagi data dan sumber daya. Berdasarkan cakupan ada LAN (lokal), MAN, dan WAN."},
+  {"t": "Internet", "arti": "Internet adalah jaringan global yang memakai protokol TCP/IP. Alamat IP mengidentifikasi perangkat, sedangkan DNS menerjemahkan nama domain ke alamat IP."},
+  {"t": "Teknologi informasi dan masyarakat", "arti": "TI mempercepat komunikasi dan pekerjaan tetapi juga membawa risiko seperti kecanduan gawai dan penyebaran hoaks. Etika digital menuntut sopan santun dan tanggung jawab."},
+  {"t": "Data dan informasi", "arti": "Data adalah fakta mentah, informasi adalah data yang sudah diolah dan bermakna. Contoh: nilai-nilai ujian adalah data, rata-ratanya adalah informasi."},
+  {"t": "Analisis data dasar", "arti": "Langkahnya mengumpulkan data, membersihkan, mengolah, lalu menyajikan dalam tabel atau grafik. Ukuran dasar: rata-rata = jumlah data / banyak data."}
+ ],
  "questions": [
   {"q": "Empat pilar berpikir komputasional adalah...", "o": ["analisis, desain, implementasi, dan evaluasi", "variabel, perulangan, percabangan, dan fungsi", "dekomposisi, pengenalan pola, abstraksi, dan algoritma", "input, proses, output, dan penyimpanan"], "a": 2, "e": "Keempat pilar itu adalah dekomposisi, pengenalan pola, abstraksi, dan perancangan algoritma."},
   {"q": "Panitia menyelenggarakan pentas seni sekolah dan membagi pekerjaan menjadi seksi acara, konsumsi, dekorasi, dan keamanan. Langkah ini mencerminkan...", "o": ["dekomposisi", "abstraksi", "pengenalan pola", "debugging"], "a": 0, "e": "Dekomposisi adalah memecah masalah besar menjadi bagian-bagian yang lebih kecil dan mudah dikelola."},

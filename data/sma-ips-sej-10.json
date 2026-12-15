@@ -30,6 +30,17 @@
    27
   ]
  ],
+ "materi": [
+  {"t": "Konsep dasar sejarah", "arti": "Sejarah adalah peristiwa masa lalu manusia yang dikaji secara ilmiah. Sejarah memiliki sifat peristiwa yang terjadi sekali, tidak dapat terulang persis sama."},
+  {"t": "Berpikir kronologis", "arti": "Kronologi adalah urutan peristiwa menurut waktu. Penggolongan waktu: diakronis (memanjang menurut waktu), sinkronis (meluas pada satu waktu), dan periodisasi."},
+  {"t": "Sumber sejarah", "arti": "Sumber primer berasal dari pelaku atau saksi sezaman, sumber sekunder dibuat setelahnya. Ada sumber tertulis, lisan, benda, dan rekaman."},
+  {"t": "Prasejarah", "arti": "Masa sebelum ada tulisan. Pembagiannya: paleolitikum, mesolitikum, neolitikum, dan megalitikum. Pada neolitikum manusia mulai bercocok tanam dan menetap."},
+  {"t": "Manusia purba di Indonesia", "arti": "Contohnya Meganthropus, Pithecanthropus, dan Homo sapiens. Fosilnya banyak ditemukan di Sangiran dan Trinil."},
+  {"t": "Kerajaan Hindu-Buddha", "arti": "Kutai di Kalimantan Timur adalah kerajaan Hindu tertua dengan bukti prasasti Yupa. Tarumanegara di Jawa Barat dengan raja Purnawarman."},
+  {"t": "Sriwijaya dan Majapahit", "arti": "Sriwijaya adalah kerajaan maritim di Sumatra dan pusat agama Buddha. Majapahit di Jawa Timur mencapai puncak pada masa Hayam Wuruk dan Gajah Mada."},
+  {"t": "Masuknya Islam ke Nusantara", "arti": "Islam masuk melalui perdagangan, perkawinan, dakwah, dan seni. Pedagang dari Gujarat, Arab, dan Persia berperan menyebarkannya."},
+  {"t": "Kerajaan Islam", "arti": "Contoh kerajaan Islam: Samudera Pasai, Aceh, Demak, Mataram Islam, dan Ternate-Tidore. Demak adalah kerajaan Islam pertama di Jawa."}
+ ],
  "questions": [
   {"q": "Sumber sejarah yang dibuat oleh saksi mata pada saat peristiwa terjadi disebut sumber...", "o": ["sekunder", "lisan saja", "tersier", "primer"], "a": 3, "e": "Sumber primer berasal dari pelaku atau saksi sezaman."},
   {"q": "Prasasti, candi, dan fosil termasuk sumber sejarah berdasarkan bentuknya, yaitu sumber...", "o": ["elektronik", "lisan", "benda", "tertulis"], "a": 2, "e": "Benda peninggalan fisik adalah sumber benda."},

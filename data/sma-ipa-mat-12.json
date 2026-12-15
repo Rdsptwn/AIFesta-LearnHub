@@ -30,6 +30,18 @@
    14
   ]
  ],
+ "materi": [
+  {"t": "Turunan fungsi dan aturan rantai", "arti": "Dasar: (x^n)' = n x^(n-1). Aturan rantai: y = f(g(x)) maka y' = f'(g(x)) g'(x). Turunan trigonometri: (sin x)' = cos x, (cos x)' = -sin x."},
+  {"t": "Gradien garis singgung", "arti": "Gradien garis singgung kurva di x = a adalah f'(a). Persamaan garis singgung di titik (a, f(a)): y - f(a) = f'(a)(x - a)."},
+  {"t": "Fungsi naik/turun dan nilai stasioner", "arti": "f naik jika f'(x) > 0 dan turun jika f'(x) < 0. Titik stasioner di f'(x) = 0. Uji turunan kedua: f'' > 0 minimum, f'' < 0 maksimum."},
+  {"t": "Soal optimasi", "arti": "Susun fungsi satu variabel dari kuantitas yang dioptimalkan, turunkan, samakan dengan nol, lalu periksa jenis ekstremnya. Contoh: luas persegi panjang dengan keliling tetap maksimum saat berbentuk persegi."},
+  {"t": "Integral tak tentu", "arti": "Integral x^n dx = x^(n+1) / (n+1) + C, untuk n bukan -1. Integral sin x = -cos x + C, integral cos x = sin x + C. Konstanta C wajib ditulis pada integral tak tentu."},
+  {"t": "Integral tentu dan luas daerah", "arti": "Integral dari a ke b f(x) dx = F(b) - F(a), dengan F antiturunan f. Luas daerah di antara kurva atas dan bawah = integral (f atas - f bawah) dx. Substitusi: misalkan u = bagian dalam lalu ubah batas bila perlu."},
+  {"t": "Kaidah pencacahan", "arti": "Permutasi (urutan penting): nPr = n! / (n-r)!. Kombinasi (urutan tidak penting): nCr = n! / (r! (n-r)!). Permutasi unsur sama: n! / (k1! k2! ...)."},
+  {"t": "Peluang dan statistika", "arti": "Peluang P(A) = n(A) / n(S). Kejadian saling lepas: P(A atau B) = P(A) + P(B). Saling bebas: P(A dan B) = P(A) P(B). Rata-rata = jumlah data / banyak data; median = nilai tengah data terurut."},
+  {"t": "Dimensi tiga", "arti": "Jarak titik ke garis atau bidang diukur lewat garis tegak lurus. Diagonal sisi kubus rusuk s = s akar2, diagonal ruang = s akar3. Sudut garis-bidang dicari dari proyeksi garis pada bidang."},
+  {"t": "Lingkaran", "arti": "Pusat (a,b) jari-jari r: (x-a)^2 + (y-b)^2 = r^2. Bentuk umum x^2 + y^2 + Ax + By + C = 0 berpusat di (-A/2, -B/2). Garis singgung di titik (x1,y1) pada lingkaran berpusat O: x1 x + y1 y = r^2."}
+ ],
  "questions": [
   {"q": "Turunan f(x) = (2x + 1)² adalah...", "o": ["4(2x + 1)", "8x", "(2x+1)", "2(2x + 1)"], "a": 0, "e": "Aturan rantai."},
   {"q": "Fungsi f(x) = x² - 6x + 5 mencapai minimum di x =...", "o": ["-3", "3", "6", "5"], "a": 1, "e": "f′(x) = 2x - 6."},

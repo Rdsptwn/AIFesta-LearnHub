@@ -30,6 +30,18 @@
    22
   ]
  ],
+ "materi": [
+  {"t": "Hormon tumbuhan", "arti": "Auksin memacu pemanjangan batang, giberelin memacu pertumbuhan batang dan perkecambahan, sitokinin memacu pembelahan sel, etilen mempercepat pematangan buah. Fototropisme positif pada batang terjadi karena auksin menumpuk di sisi yang gelap."},
+  {"t": "Pertumbuhan dan perkembangan", "arti": "Pertumbuhan primer berasal dari aktivitas meristem apikal (memanjang). Pada perkecambahan hipogeal, kotiledon tetap di dalam tanah; pada epigeal, kotiledon terangkat ke atas. Perkembangan embrio hewan dimulai dari zigot, morula, blastula, lalu gastrula."},
+  {"t": "Enzim", "arti": "Enzim adalah biokatalis protein yang menurunkan energi aktivasi dan bekerja spesifik pada substratnya (model kunci-gembok). Suhu terlalu tinggi merusak (denaturasi) enzim. Inhibitor kompetitif bersaing dengan substrat menempati sisi aktif."},
+  {"t": "Fotosintesis", "arti": "Reaksi terang di tilakoid menghasilkan ATP, NADPH, dan O2 dari pemecahan air. Reaksi gelap (siklus Calvin) di stroma memakai ATP dan NADPH untuk mengubah CO2 menjadi glukosa."},
+  {"t": "Respirasi seluler", "arti": "Glikolisis (di sitoplasma) menghasilkan bersih 2 ATP per glukosa. Siklus Krebs terjadi di matriks mitokondria. Fermentasi alkohol menghasilkan etanol dan CO2, fermentasi laktat menghasilkan asam laktat."},
+  {"t": "Pewarisan sifat Mendel", "arti": "Monohibrid Tt x Tt menghasilkan fenotipe dominan : resesif = 3 : 1. Dihibrid AaBb x AaBb menghasilkan fenotipe 9 : 3 : 3 : 1. Persilangan induk homozigot dominan dan resesif menghasilkan F1 seragam heterozigot. Sifat terpaut kromosom X resesif (mis. buta warna) lebih sering tampak pada laki-laki karena hanya punya satu X."},
+  {"t": "DNA, RNA, dan sintesis protein", "arti": "Transkripsi: DNA dicetak menjadi mRNA (A berpasangan dengan U, T dengan A, C dengan G), mis. DNA TAC menjadi kodon AUG. Translasi: ribosom membaca kodon dan merangkai asam amino menjadi protein."},
+  {"t": "Mutasi", "arti": "Mutasi gen adalah perubahan urutan basa DNA. Mutasi kromosom mengubah jumlah atau struktur kromosom; sindrom Down terjadi karena kelebihan satu kromosom nomor 21 (trisomi 21)."},
+  {"t": "Evolusi", "arti": "Seleksi alam dikemukakan Charles Darwin. Organ homolog berasal dari asal yang sama tetapi fungsinya bisa berbeda; organ analog fungsinya sama tetapi asalnya berbeda (sayap burung dan serangga). Hardy-Weinberg: p + q = 1 dan p2 + 2pq + q2 = 1, jika q = 0,2 maka q2 = 0,04."},
+  {"t": "Bioteknologi", "arti": "PCR memperbanyak DNA secara in vitro. Kultur jaringan memanfaatkan sifat totipotensi sel tumbuhan. Bakteri yang disisipi gen manusia untuk memproduksi insulin adalah contoh rekayasa genetika."}
+ ],
  "questions": [
   {"q": "Hormon pada tumbuhan yang memacu pemanjangan batang adalah...", "o": ["Asam absisat", "Etilen", "Sitokinin", "Giberelin"], "a": 3, "e": "Giberelin merangsang pertumbuhan batang."},
   {"q": "Hormon yang mempercepat pematangan buah adalah...", "o": ["Etilen", "Auksin", "Giberelin", "Sitokinin"], "a": 0, "e": "Etilen berwujud gas."},

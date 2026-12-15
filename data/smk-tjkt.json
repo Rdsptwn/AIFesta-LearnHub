@@ -44,6 +44,16 @@
    36
   ]
  ],
+ "materi": [
+  {"t": "Model OSI dan TCP/IP", "arti": "OSI: fisik, data link, network, transport, sesi, presentasi, aplikasi. TCP/IP menyederhanakannya jadi 4 lapisan. Router bekerja di lapisan 3, switch di lapisan 2."},
+  {"t": "Subnetting", "arti": "Host valid = 2^n - 2. Contoh /27: 5 bit host, 30 host, mask 255.255.255.224, blok 32. Langkah: tentukan prefiks, hitung blok subnet, lalu tentukan network ID, rentang host, dan broadcast."},
+  {"t": "Routing dan switching", "arti": "Routing statis diatur manual, dinamis memakai protokol seperti RIP dan OSPF. Switch meneruskan frame berdasarkan alamat MAC. VLAN memisahkan jaringan logis dalam satu switch."},
+  {"t": "Mikrotik RouterOS", "arti": "Mikrotik diatur lewat Winbox atau terminal. Alur dasar: beri IP pada interface (/ip address), atur gateway (/ip route), NAT masquerade untuk akses internet, DHCP server untuk klien."},
+  {"t": "Server Linux", "arti": "Distribusi umum: Debian dan Ubuntu. Layanan: DNS (BIND), web (Apache/Nginx), DHCP, FTP. Perintah dasar: ls, cd, cp, mv, rm, chmod, dan systemctl."},
+  {"t": "Layanan jaringan", "arti": "DNS menerjemahkan nama ke IP, DHCP membagi IP otomatis. Port: HTTP 80, HTTPS 443, SSH 22, FTP 21, SMTP 25."},
+  {"t": "Keamanan jaringan", "arti": "Firewall memfilter paket berdasarkan aturan. VPN membuat terowongan terenkripsi. Terapkan kata sandi kuat, pembaruan rutin, dan pembatasan akses."},
+  {"t": "Fiber optik", "arti": "Fiber mengirim data lewat cahaya, terdiri dari inti (core), cladding, dan pelindung. Jenis: singlemode untuk jarak jauh, multimode untuk jarak pendek. Keunggulan: bandwidth besar dan tahan interferensi elektromagnetik."}
+ ],
  "questions": [
   {"q": "Pada model OSI, perangkat router bekerja terutama pada lapisan...", "o": ["data link (lapisan 2)", "physical (lapisan 1)", "transport (lapisan 4)", "network (lapisan 3)"], "a": 3, "e": "Router meneruskan paket berdasarkan alamat IP yang berada di lapisan network."},
   {"q": "Alamat MAC dan perangkat switch layer 2 berkaitan dengan lapisan OSI...", "o": ["data link", "network", "session", "application"], "a": 0, "e": "Switch layer 2 meneruskan frame berdasarkan alamat MAC pada lapisan data link."},

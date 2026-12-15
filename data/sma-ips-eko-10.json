@@ -34,6 +34,18 @@
    26
   ]
  ],
+ "materi": [
+  {"t": "Kelangkaan", "arti": "Kelangkaan terjadi karena kebutuhan manusia tidak terbatas, sedangkan alat pemuas kebutuhan jumlahnya terbatas. Karena itu orang harus memilih."},
+  {"t": "Skala prioritas dan biaya peluang", "arti": "Skala prioritas adalah urutan kebutuhan dari yang paling penting. Biaya peluang (opportunity cost) adalah nilai pilihan terbaik yang dikorbankan saat kita memilih sesuatu."},
+  {"t": "Tiga masalah pokok ekonomi", "arti": "Apa dan berapa yang diproduksi, bagaimana cara memproduksinya, dan untuk siapa barang itu diproduksi. Ketiganya harus dijawab setiap sistem ekonomi."},
+  {"t": "Hukum permintaan", "arti": "Jika harga naik, jumlah barang yang diminta turun, dan sebaliknya, dengan syarat faktor lain tetap (ceteris paribus). Kurvanya miring ke kanan bawah."},
+  {"t": "Hukum penawaran", "arti": "Jika harga naik, jumlah barang yang ditawarkan naik, dan sebaliknya. Kurva penawaran miring ke kanan atas."},
+  {"t": "Elastisitas", "arti": "Elastisitas mengukur seberapa peka jumlah barang terhadap perubahan harga. Ed = persentase perubahan jumlah diminta / persentase perubahan harga. Jika Ed > 1 disebut elastis, jika Ed < 1 disebut inelastis."},
+  {"t": "Harga keseimbangan", "arti": "Harga keseimbangan terjadi di titik temu kurva permintaan dan penawaran, yaitu saat jumlah diminta sama dengan jumlah ditawarkan. Jika harga di atasnya terjadi kelebihan penawaran, jika di bawahnya terjadi kelebihan permintaan."},
+  {"t": "Pasar persaingan sempurna dan monopoli", "arti": "Persaingan sempurna: penjual dan pembeli banyak, barang homogen, harga ditentukan pasar. Monopoli: hanya satu penjual sehingga ia berpengaruh besar pada harga."},
+  {"t": "Pelaku ekonomi", "arti": "Empat pelaku ekonomi: rumah tangga (konsumsi dan penyedia faktor produksi), perusahaan (produksi), pemerintah (pengatur dan pelayan publik), dan masyarakat luar negeri."},
+  {"t": "Koperasi dan UMKM", "arti": "Koperasi berasaskan kekeluargaan, anggotanya pemilik sekaligus pengguna layanan, dan SHU dibagi sesuai jasa anggota. UMKM adalah usaha mikro, kecil, dan menengah yang berperan besar menyerap tenaga kerja."}
+ ],
  "questions": [
   {"q": "Masalah ekonomi pokok muncul karena...", "o": ["harga barang selalu naik", "kebutuhan manusia tidak terbatas sedangkan alat pemuas kebutuhan terbatas", "jumlah penduduk selalu menurun", "uang beredar terlalu sedikit"], "a": 1, "e": "Kelangkaan terjadi akibat kebutuhan yang tidak terbatas berhadapan dengan sumber daya yang terbatas."},
   {"q": "Tiga pertanyaan dasar dalam masalah ekonomi pokok adalah...", "o": ["apa, bagaimana, dan untuk siapa barang diproduksi", "siapa, kapan, dan di mana barang dijual", "berapa harga, berapa pajak, dan berapa laba", "kapan, mengapa, dan oleh siapa barang diimpor"], "a": 0, "e": "Setiap masyarakat harus menentukan what, how, dan for whom dalam produksi."},

@@ -34,6 +34,18 @@
    25
   ]
  ],
+ "materi": [
+  {"t": "Pendapatan nasional", "arti": "Pendapatan nasional adalah jumlah nilai barang dan jasa yang dihasilkan suatu negara dalam satu periode, biasanya setahun. Contoh ukurannya: PDB dan PNB."},
+  {"t": "PDB dan PNB", "arti": "PDB menghitung produksi di dalam wilayah negara, siapa pun pelakunya. PNB menghitung produksi warga negara itu sendiri, di dalam maupun luar negeri."},
+  {"t": "Tiga pendekatan penghitungan", "arti": "Pendekatan produksi (menjumlah nilai tambah), pendapatan (menjumlah gaji, sewa, bunga, laba), dan pengeluaran. Rumus pengeluaran: Y = C + I + G + (X - M)."},
+  {"t": "Inflasi", "arti": "Inflasi adalah kenaikan harga barang secara umum dan terus-menerus. Penyebabnya antara lain permintaan berlebih (demand pull) dan kenaikan biaya produksi (cost push)."},
+  {"t": "Dampak dan cara mengatasi inflasi", "arti": "Inflasi merugikan penabung dan pemegang pendapatan tetap, tetapi dapat menguntungkan debitur. Cara mengatasinya lewat kebijakan fiskal dan moneter."},
+  {"t": "Kebijakan fiskal", "arti": "Kebijakan pemerintah mengatur penerimaan dan pengeluaran negara, misalnya mengubah pajak dan belanja. Saat ekonomi terlalu panas, pajak dinaikkan dan belanja dikurangi."},
+  {"t": "Kebijakan moneter", "arti": "Kebijakan bank sentral mengatur jumlah uang beredar, misalnya lewat suku bunga dan operasi pasar terbuka. Untuk menekan inflasi, uang beredar dikurangi."},
+  {"t": "APBN dan APBD", "arti": "APBN adalah rencana keuangan tahunan pemerintah pusat, APBD milik pemerintah daerah. Isinya penerimaan (pajak, bukan pajak, hibah) dan belanja."},
+  {"t": "Perpajakan", "arti": "Pajak adalah iuran wajib rakyat kepada negara berdasarkan undang-undang tanpa imbalan langsung. Pajak langsung ditanggung wajib pajak sendiri, pajak tidak langsung dapat dialihkan ke pihak lain."},
+  {"t": "Bank dan pasar modal", "arti": "Bank menghimpun dana dan menyalurkannya sebagai kredit; bank sentral mengatur moneter. Pasar modal adalah tempat jual beli instrumen jangka panjang seperti saham dan obligasi."}
+ ],
  "questions": [
   {"q": "Pendapatan nasional dengan metode pengeluaran dihitung dengan rumus...", "o": ["Y = W + R + i + P", "Y = C - I - G", "Y = C + I + G + (X - M)", "Y = C + S + T"], "a": 2, "e": "PDB pengeluaran = konsumsi + investasi + belanja pemerintah + ekspor neto."},
   {"q": "Diketahui C = 500, I = 200, G = 150, X = 100, M = 80 (triliun rupiah). PDB menurut pendekatan pengeluaran adalah...", "o": ["930", "870", "850", "770"], "a": 1, "e": "500 + 200 + 150 + (100 - 80) = 870."},

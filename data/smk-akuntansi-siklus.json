@@ -42,6 +42,16 @@
    46
   ]
  ],
+ "materi": [
+  {"t": "Persamaan akuntansi", "arti": "Aset = Liabilitas + Ekuitas. Ekuitas bertambah oleh setoran modal dan laba, berkurang oleh prive dan rugi."},
+  {"t": "Jurnal dan saldo normal", "arti": "Debit di kiri, kredit di kanan, totalnya harus sama. Saldo normal debit: aset dan beban. Saldo normal kredit: liabilitas, modal, pendapatan."},
+  {"t": "Buku besar", "arti": "Jurnal diposting ke akun buku besar. Tiap akun dihitung saldo akhirnya, lalu saldo dikumpulkan ke neraca saldo."},
+  {"t": "Penyesuaian", "arti": "Dibuat di akhir periode agar laporan sesuai kondisi sebenarnya: penyusutan, perlengkapan terpakai, beban dibayar dimuka, pendapatan diterima dimuka, dan beban yang masih harus dibayar."},
+  {"t": "Laporan keuangan", "arti": "Urutan penyusunan: laba rugi, perubahan modal, lalu neraca. Laba bersih = pendapatan - beban. Modal akhir = modal awal + laba - prive."},
+  {"t": "Perusahaan dagang", "arti": "Penjualan bersih = penjualan - retur - potongan. HPP = persediaan awal + pembelian bersih - persediaan akhir. Laba kotor = penjualan bersih - HPP."},
+  {"t": "Kas, bank, dan pajak", "arti": "Kas kecil memakai dana tetap, diisi kembali sebesar pengeluaran. Rekonsiliasi bank mencocokkan buku dan rekening koran. PPN dikenakan atas transaksi barang atau jasa kena pajak."},
+  {"t": "Penutupan", "arti": "Jurnal penutup menutup akun sementara (pendapatan dan beban) ke ikhtisar laba rugi, lalu ke modal. Akun riil (aset, liabilitas, modal) tidak ditutup, saldonya dibawa ke periode berikutnya."}
+ ],
  "questions": [
   {"q": "Hubungan antara aset, kewajiban, dan modal dinyatakan dengan persamaan...", "o": ["Aset + Modal = Kewajiban", "Aset = Kewajiban + Modal", "Modal = Aset + Kewajiban", "Kewajiban = Aset + Modal", "Aset = Modal − Kewajiban"], "a": 1, "e": "Aset dibiayai oleh kewajiban dan modal."},
   {"q": "Perusahaan memiliki aset Rp80.000.000 dan kewajiban Rp30.000.000. Modalnya adalah...", "o": ["Rp80.000.000", "Rp110.000.000", "Rp20.000.000", "Rp50.000.000", "Rp30.000.000"], "a": 3, "e": "Modal = aset − kewajiban = 80 − 30 = 50 juta."},

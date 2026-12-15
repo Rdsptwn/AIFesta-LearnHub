@@ -36,6 +36,17 @@
    29
   ]
  ],
+ "materi": [
+  {"t": "Algoritma dan pemrograman", "arti": "Program adalah algoritma yang ditulis dalam bahasa pemrograman. Struktur dasarnya urutan (sekuensial), percabangan (if), dan perulangan (for, while)."},
+  {"t": "Variabel dan tipe data", "arti": "Variabel menyimpan nilai dengan nama tertentu. Tipe data umum: integer (bilangan bulat), float (desimal), string (teks), boolean (benar atau salah)."},
+  {"t": "Percabangan dan perulangan", "arti": "Percabangan memilih jalur berdasarkan kondisi: if x > 0 maka ... selain itu .... Perulangan mengulang perintah sampai syarat berhenti terpenuhi."},
+  {"t": "Array dan struktur data", "arti": "Array menyimpan banyak nilai dalam satu variabel dengan indeks, biasanya dimulai dari 0. Struktur data lain: stack (terakhir masuk, pertama keluar) dan queue (pertama masuk, pertama keluar)."},
+  {"t": "Pencarian", "arti": "Pencarian linear memeriksa elemen satu per satu. Pencarian biner membagi dua daerah pencarian dan hanya bisa dipakai pada data yang sudah terurut."},
+  {"t": "Sistem bilangan", "arti": "Biner memakai angka 0 dan 1, oktal basis 8, heksadesimal basis 16. Contoh: 1010 (biner) = 8 + 2 = 10 (desimal)."},
+  {"t": "Konversi bilangan", "arti": "Desimal ke biner: bagi dua berulang, baca sisa dari bawah ke atas. Contoh: 13 menjadi 1101. Satu digit heksadesimal setara empat digit biner."},
+  {"t": "Jaringan dan internet lanjutan", "arti": "Protokol seperti HTTP dan HTTPS dipakai web, HTTPS terenkripsi. Topologi jaringan: bus, bintang, cincin, dan mesh."},
+  {"t": "Analisis data dengan perangkat lunak", "arti": "Spreadsheet memiliki rumus seperti SUM (jumlah), AVERAGE (rata-rata), dan COUNT. Rumus diawali tanda sama dengan, mis. =SUM(A1:A5)."}
+ ],
  "questions": [
   {"q": "Variabel dalam pemrograman berfungsi untuk...", "o": ["menghapus kesalahan sintaks", "menyimpan nilai data di memori yang dapat berubah selama program berjalan", "menghubungkan program dengan internet", "menggantikan kompiler"], "a": 1, "e": "Variabel adalah tempat bernama untuk menyimpan data."},
   {"q": "Tipe data yang paling tepat untuk menyimpan nilai 3,14 adalah...", "o": ["karakter tunggal", "bilangan bulat (integer)", "boolean", "bilangan pecahan (float)"], "a": 3, "e": "Nilai desimal disimpan dengan tipe bilangan real atau float."},

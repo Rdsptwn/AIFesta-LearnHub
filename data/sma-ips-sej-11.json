@@ -34,6 +34,17 @@
    31
   ]
  ],
+ "materi": [
+  {"t": "Kedatangan bangsa Eropa dan VOC", "arti": "Bangsa Eropa datang mencari rempah-rempah. VOC didirikan tahun 1602 sebagai kongsi dagang Belanda dengan hak monopoli."},
+  {"t": "Hindia Belanda", "arti": "Setelah VOC bubar, wilayah Nusantara dikuasai pemerintah Hindia Belanda. Sistem tanam paksa (cultuurstelsel) diterapkan oleh Van den Bosch dan sangat membebani rakyat."},
+  {"t": "Perlawanan daerah", "arti": "Contoh perlawanan: Pattimura di Maluku, Perang Padri di Sumatra Barat, Perang Diponegoro di Jawa, dan Perang Aceh. Perlawanan masih bersifat kedaerahan."},
+  {"t": "Politik Etis", "arti": "Politik Etis berisi irigasi, edukasi, dan emigrasi. Pendidikan yang meluas melahirkan kaum terpelajar pendorong pergerakan nasional."},
+  {"t": "Awal pergerakan nasional", "arti": "Budi Utomo berdiri tahun 1908 dan dianggap tonggak kebangkitan nasional. Organisasi lain: Sarekat Islam, Indische Partij, dan Muhammadiyah."},
+  {"t": "Sumpah Pemuda", "arti": "Sumpah Pemuda diikrarkan pada 28 Oktober 1928. Isinya satu tanah air, satu bangsa, dan satu bahasa persatuan, yaitu Indonesia."},
+  {"t": "Pendudukan Jepang", "arti": "Jepang datang tahun 1942 dan menguasai Indonesia hingga 1945. Rakyat mengalami kerja paksa (romusha) dan organisasi dibentuk seperti PETA dan Heiho."},
+  {"t": "Persiapan kemerdekaan", "arti": "BPUPKI dibentuk untuk menyiapkan kemerdekaan, lalu digantikan PPKI. Pancasila dirumuskan dalam sidang BPUPKI."},
+  {"t": "Proklamasi kemerdekaan", "arti": "Proklamasi dibacakan Soekarno dan Hatta pada 17 Agustus 1945 di Jakarta. Peristiwa Rengasdengklok mendahuluinya ketika pemuda mendesak segera memproklamasikan kemerdekaan."}
+ ],
  "questions": [
   {"q": "Kongsi dagang Belanda VOC didirikan pada tahun...", "o": ["1799", "1596", "1830", "1602"], "a": 3, "e": "VOC berdiri 20 Maret 1602."},
   {"q": "Hak istimewa VOC untuk berperang dan membuat perjanjian disebut hak...", "o": ["preangerstelsel", "ekstirpasi", "octrooi", "monopoli"], "a": 2, "e": "Octrooi memberi wewenang luas kepada VOC."},

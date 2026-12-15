@@ -38,6 +38,16 @@
    42
   ]
  ],
+ "materi": [
+  {"t": "Korespondensi", "arti": "Korespondensi adalah surat-menyurat. Surat dinas memakai bahasa baku dan format tetap: kop, nomor, lampiran, hal, tujuan, isi, penutup, tanda tangan."},
+  {"t": "Kearsipan", "arti": "Arsip dikelola dengan siklus: penciptaan, penggunaan, pemeliharaan, penyusutan. Sistem filing: abjad, nomor, wilayah, subjek, kronologis."},
+  {"t": "Alur surat", "arti": "Surat masuk: diterima, dicatat, diberi disposisi, lalu didistribusikan. Surat keluar: dibuat, ditandatangani, dicatat, lalu dikirim. Lembar disposisi berisi instruksi pimpinan."},
+  {"t": "Etika kantor", "arti": "Etika kantor: disiplin waktu, berpakaian rapi, menjaga kerahasiaan, sopan, dan bekerja sama. Menjaga kebersihan dan ketertiban area kerja juga bagian dari budaya kerja."},
+  {"t": "Rapat", "arti": "Dokumen rapat: undangan, daftar hadir, dan notulen. Notulen mencatat hasil keputusan rapat. Agenda disusun sebelum rapat."},
+  {"t": "Perjalanan dinas", "arti": "Perjalanan dinas diawali surat tugas dan diakhiri laporan serta pertanggungjawaban biaya. Biaya meliputi transportasi, akomodasi, dan uang harian."},
+  {"t": "Layanan prima", "arti": "Layanan prima berarti melayani melebihi harapan pelanggan. Prinsip: ramah, cepat, tepat, dan solutif. Pada telepon, sebut salam dan identitas, dengarkan, catat pesan."},
+  {"t": "Aplikasi perkantoran", "arti": "Pengolah kata untuk dokumen, lembar kerja untuk hitungan (fungsi SUM menjumlahkan, AVERAGE merata-rata), dan presentasi untuk slide. Simpan berkas berkala agar data aman."}
+ ],
  "questions": [
   {"q": "Bagian surat yang berisi nama dan alamat instansi pengirim serta logo disebut...", "o": ["Tembusan", "Kop surat", "Isi surat", "Nomor surat", "Salam pembuka"], "a": 1, "e": "Kop surat berisi identitas instansi pengirim."},
   {"q": "Bagian surat yang menyebutkan pihak lain yang menerima salinan surat disebut...", "o": ["Alamat tujuan", "Perihal", "Lampiran", "Kop", "Tembusan"], "a": 4, "e": "Tembusan ditulis di akhir surat."},

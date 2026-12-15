@@ -30,6 +30,16 @@
    22
   ]
  ],
+ "materi": [
+  {"t": "Narrative text", "arti": "Narrative menceritakan peristiwa dengan masalah dan penyelesaian. Strukturnya orientation, complication, resolution, dan sering memakai simple past."},
+  {"t": "Procedure text", "arti": "Procedure text menjelaskan cara membuat atau melakukan sesuatu: goal, materials, steps. Memakai imperative dan penanda urutan seperti first, next, finally."},
+  {"t": "Conditional type 1", "arti": "If + simple present, will + V1. Untuk kemungkinan nyata di masa depan. Contoh: If it rains, we will stay home."},
+  {"t": "Conditional type 2 dan 3", "arti": "Type 2: If + simple past, would + V1 (andai-andai sekarang). Type 3: If + past perfect, would have + V3 (penyesalan lampau)."},
+  {"t": "Passive voice", "arti": "Pola: be + V3, objek menjadi subjek. Contoh: The teacher explains the lesson menjadi The lesson is explained by the teacher. Be mengikuti tense kalimat."},
+  {"t": "Relative clauses", "arti": "Who untuk orang, which untuk benda, whose untuk kepemilikan, where untuk tempat. Contoh: The girl who sits there is my sister."},
+  {"t": "Report text", "arti": "Report text menjelaskan sesuatu secara umum dan faktual, misalnya jenis hewan. Strukturnya general classification dan description, memakai simple present."},
+  {"t": "Vocabulary in context", "arti": "Tebak makna kata dari kalimat di sekitarnya: sinonim, antonim, atau penjelasan. Perhatikan juga imbuhan seperti un- (tidak) dan -less (tanpa)."}
+ ],
  "questions": [
   {"q": "A narrative text aims to...", "o": ["Report current events", "Entertain the reader with a story", "Give instructions", "Describe a thing"], "a": 1, "e": "Narrative bertujuan menghibur."},
   {"q": "The generic structure of a narrative text is...", "o": ["Newsworthy event, background", "Thesis, arguments, recommendation", "Orientation, complication, resolution", "Goal, materials, steps"], "a": 2, "e": "Struktur narrative."},

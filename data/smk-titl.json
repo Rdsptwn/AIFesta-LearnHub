@@ -40,6 +40,16 @@
    35
   ]
  ],
+ "materi": [
+  {"t": "Hukum Ohm dan daya", "arti": "V = I x R, P = V x I, sehingga P = I^2 x R. Contoh: 12 V pada 4 ohm menghasilkan arus 3 A. Satuan: V (volt), A (ampere), ohm, W (watt)."},
+  {"t": "Rangkaian seri dan paralel", "arti": "Seri: R total = R1 + R2 + ..., arus sama. Paralel: tegangan sama, 1/R total = 1/R1 + 1/R2 + .... Resistor paralel dua buah: R = (R1 x R2) / (R1 + R2)."},
+  {"t": "K3 listrik", "arti": "Pastikan listrik padam sebelum bekerja, gunakan alat pelindung dan perkakas berisolasi, dan pasang tanda peringatan. Jangan bekerja dengan tangan basah."},
+  {"t": "Instalasi penerangan", "arti": "Saklar dipasang seri pada kawat fasa. Lampu-lampu disusun paralel. Warna kabel umum: fasa dan netral berbeda, pembumian berwarna kuning-hijau."},
+  {"t": "Pengaman dan pembumian", "arti": "MCB memutus arus saat beban lebih atau hubung singkat. Pembumian mengalirkan arus bocor ke tanah demi keselamatan. Sekering melebur bila arus melebihi batas."},
+  {"t": "Motor listrik dan kendali", "arti": "Motor induksi tiga fasa banyak dipakai di industri. Kendali dasar memakai kontaktor, tombol start/stop, dan relay termal. Pembalikan putaran dengan menukar dua fasa."},
+  {"t": "Pengukuran", "arti": "Voltmeter dipasang paralel, amperemeter dipasang seri. Multimeter mengukur tegangan, arus, dan hambatan. Pilih batas ukur sesuai perkiraan nilainya."},
+  {"t": "Transformator", "arti": "Transformator mengubah tegangan AC. Perbandingan: Vp / Vs = Np / Ns. Trafo step-up menaikkan tegangan (Ns lebih banyak), step-down menurunkan."}
+ ],
  "questions": [
   {"q": "Sebuah resistor 20 ohm dialiri arus 3 A. Tegangan pada resistor tersebut adalah...", "o": ["23 V", "6,7 V", "17 V", "60 V"], "a": 3, "e": "V = I x R = 3 x 20 = 60 V."},
   {"q": "Tiga resistor 10 ohm, 20 ohm, dan 30 ohm dirangkai seri. Hambatan totalnya...", "o": ["60 ohm", "20 ohm", "600 ohm", "5,45 ohm"], "a": 0, "e": "Rangkaian seri dijumlahkan: 10 + 20 + 30 = 60 ohm."},

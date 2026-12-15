@@ -36,6 +36,17 @@
    26
   ]
  ],
+ "materi": [
+  {"t": "Lima sila Pancasila", "arti": "1 Ketuhanan Yang Maha Esa, 2 Kemanusiaan yang adil dan beradab, 3 Persatuan Indonesia, 4 Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, 5 Keadilan sosial bagi seluruh rakyat Indonesia."},
+  {"t": "Pancasila sebagai dasar negara", "arti": "Pancasila adalah sumber dari segala sumber hukum negara. Nilai-nilainya dijabarkan dalam Pembukaan dan pasal-pasal UUD 1945."},
+  {"t": "Pembukaan UUD 1945", "arti": "Pembukaan UUD 1945 terdiri atas empat alinea. Alinea keempat memuat tujuan negara dan dasar negara Pancasila."},
+  {"t": "Amandemen UUD 1945", "arti": "UUD 1945 telah diamandemen empat kali pada tahun 1999 sampai 2002. Perubahan ini membatasi kekuasaan presiden dan memperkuat lembaga negara lain."},
+  {"t": "Hak asasi manusia", "arti": "HAM adalah hak dasar yang melekat pada manusia sejak lahir sebagai anugerah Tuhan. Contoh: hak hidup, hak mendapat pendidikan, hak kebebasan beragama."},
+  {"t": "Hak dan kewajiban", "arti": "Hak dan kewajiban harus seimbang. Menikmati hak sendiri juga berarti menghormati hak orang lain."},
+  {"t": "Bhinneka Tunggal Ika", "arti": "Semboyan negara ini berarti berbeda-beda tetapi tetap satu. Keberagaman suku, agama, ras, dan budaya adalah kekayaan bangsa yang perlu dijaga."},
+  {"t": "Sikap menghargai keberagaman", "arti": "Contohnya bekerja sama lintas suku dan agama, tidak diskriminatif, serta mengutamakan musyawarah. Hindari prasangka dan perundungan."},
+  {"t": "Bela negara", "arti": "Bela negara adalah sikap dan perilaku warga negara untuk menjaga keutuhan negara. Bentuknya tidak hanya militer, tetapi juga belajar rajin, menjaga lingkungan, dan mencintai produk dalam negeri."}
+ ],
  "questions": [
   {"q": "Pidato Ir. Soekarno tentang rumusan dasar negara yang kemudian diperingati sebagai Hari Lahir Pancasila disampaikan pada sidang BPUPKI tanggal...", "o": ["1 Juni 1945", "22 Juni 1945", "18 Agustus 1945", "17 Agustus 1945"], "a": 0, "e": "Pada 1 Juni 1945 Soekarno mengemukakan lima dasar negara dan menamainya Pancasila."},
   {"q": "Panitia Sembilan menghasilkan rancangan pembukaan konstitusi yang dikenal sebagai...", "o": ["Supersemar", "Piagam Jakarta", "Proklamasi Kemerdekaan", "Dekret Presiden"], "a": 1, "e": "Piagam Jakarta disusun 22 Juni 1945 oleh Panitia Sembilan."},

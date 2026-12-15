@@ -30,6 +30,17 @@
    21
   ]
  ],
+ "materi": [
+  {"t": "Teks argumentasi", "arti": "Teks argumentasi berisi pendapat yang didukung alasan dan bukti agar pembaca yakin. Strukturnya pengenalan isu, argumentasi, dan penegasan ulang."},
+  {"t": "Fakta dan opini", "arti": "Fakta dapat dibuktikan kebenarannya dengan data, sedangkan opini adalah pandangan pribadi yang bisa berbeda antarorang. Kata seperti 'menurut saya' atau 'seharusnya' sering menandai opini."},
+  {"t": "Teks persuasi", "arti": "Persuasi bertujuan mengajak atau membujuk pembaca bertindak. Biasanya memuat ajakan, alasan yang meyakinkan, dan bahasa yang menyentuh."},
+  {"t": "Berita", "arti": "Berita memuat unsur 5W+1H: apa, siapa, kapan, di mana, mengapa, dan bagaimana. Susunannya piramida terbalik, yaitu informasi terpenting diletakkan di awal."},
+  {"t": "Editorial atau tajuk rencana", "arti": "Editorial adalah opini redaksi media terhadap isu aktual. Isinya pengenalan isu, argumentasi, dan penegasan atau saran."},
+  {"t": "Unsur puisi", "arti": "Puisi dibangun oleh diksi, imaji, majas, rima, dan tipografi. Tema adalah gagasan pokok, sedangkan amanat adalah pesan yang ingin disampaikan penyair."},
+  {"t": "Menafsirkan puisi", "arti": "Baca bait demi bait, tentukan makna kata kiasan, lalu simpulkan tema. Imaji adalah gambaran yang dirasakan pancaindra, misalnya imaji penglihatan atau pendengaran."},
+  {"t": "Drama", "arti": "Unsur drama meliputi tokoh, dialog, alur, latar, dan konflik. Teks drama dilengkapi petunjuk lakuan (kramagung) yang ditulis dalam tanda kurung atau huruf miring."},
+  {"t": "Sastra lama", "arti": "Sastra lama bersifat anonim, istana-sentris, dan disebarkan lisan. Contohnya pantun (bersampiran dan berisi), syair, gurindam, hikayat, dan dongeng."}
+ ],
  "questions": [
   {"q": "Struktur teks argumentasi adalah...", "o": ["Tujuan, langkah, penutup", "Judul, isi, tanda tangan", "Pendahuluan, argumen, simpulan", "Orientasi, komplikasi, resolusi"], "a": 2, "e": "Argumentasi berisi pendapat yang didukung bukti."},
   {"q": "Pernyataan yang merupakan opini adalah...", "o": ["Sekolah di kota ini paling baik di Indonesia.", "Sekolah itu memiliki lima laboratorium.", "Sekolah itu terletak di dekat terminal.", "Sekolah itu berdiri tahun 1990."], "a": 0, "e": "Kata paling bersifat penilaian subjektif."},

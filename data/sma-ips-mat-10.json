@@ -34,6 +34,17 @@
    24
   ]
  ],
+ "materi": [
+  {"t": "Sifat pangkat (eksponen)", "arti": "a^m x a^n = a^(m+n); a^m / a^n = a^(m-n); (a^m)^n = a^(mn). Juga a^0 = 1, a^(-n) = 1 / a^n, dan a^(1/2) = akar kuadrat a."},
+  {"t": "Persamaan eksponen sederhana", "arti": "Samakan bilangan pokok kedua ruas, lalu samakan pangkatnya. Contoh: 3^x = 81 = 3^4 maka x = 4."},
+  {"t": "Definisi dan sifat logaritma", "arti": "a^x = b setara dengan alog b = x. alog(bc) = alog b + alog c; alog(b/c) = alog b - alog c; alog(b^n) = n alog b; alog a = 1."},
+  {"t": "Perubahan basis logaritma", "arti": "alog b = plog b / plog a, dan alog b = 1 / blog a. Contoh: 4log 8 = 2log 8 / 2log 4 = 3/2."},
+  {"t": "Persamaan kuadrat", "arti": "a x^2 + b x + c = 0 diselesaikan dengan pemfaktoran atau rumus x = (-b +/- akar(b^2 - 4ac)) / (2a). Jumlah akar = -b/a, hasil kali akar = c/a."},
+  {"t": "Fungsi kuadrat", "arti": "y = a x^2 + b x + c, sumbu simetri x = -b / (2a), nilai ekstrem y = -D / (4a) dengan D = b^2 - 4ac. Terbuka ke atas jika a > 0. Titik potong sumbu y di (0, c)."},
+  {"t": "Sistem persamaan linear tiga variabel", "arti": "Cari nilai x, y, z. Langkah: eliminasi satu variabel dari dua pasang persamaan sehingga terbentuk SPLDV, selesaikan, lalu substitusikan balik ke persamaan awal."},
+  {"t": "Perbandingan trigonometri", "arti": "sin = depan/miring, cos = samping/miring, tan = depan/samping. Nilai istimewa: sin 30 = 1/2, cos 60 = 1/2, sin 45 = cos 45 = akar2 / 2, tan 45 = 1."},
+  {"t": "Identitas dasar dan sudut", "arti": "sin^2 a + cos^2 a = 1 dan tan a = sin a / cos a. Kuadran I semua positif; II hanya sin; III hanya tan; IV hanya cos. 180 derajat = pi radian."}
+ ],
  "questions": [
   {"q": "Bentuk sederhana dari (2⁴ × 2³) : 2⁵ adalah...", "o": ["8", "2", "4", "16"], "a": 2, "e": "Pangkat dijumlah lalu dikurangi: 4 + 3 - 5 = 2 sehingga 2² = 4."},
   {"q": "Bentuk sederhana dari (3x²y)³ adalah...", "o": ["27x⁵y³", "3x⁶y³", "9x⁵y³", "27x⁶y³"], "a": 3, "e": "Setiap faktor dipangkatkan 3: 3³ = 27, (x²)³ = x⁶, y³."},

@@ -44,6 +44,15 @@
    38
   ]
  ],
+ "materi": [
+  {"t": "K3 bengkel dan perkakas", "arti": "Gunakan alat pelindung diri: sepatu, sarung tangan, kacamata. Kenali alat: kunci pas, kunci ring, kunci sok, tang, obeng, dan dongkrak. Gunakan dudukan penyangga (jack stand) saat bekerja di bawah mobil."},
+  {"t": "Motor bakar 4 langkah", "arti": "Empat langkah: isap, kompresi, usaha, buang. Satu siklus butuh dua putaran poros engkol. Motor bensin memakai busi, motor diesel menyalakan bahan bakar dengan tekanan kompresi tinggi."},
+  {"t": "Pelumasan dan pendinginan", "arti": "Oli mengurangi gesekan, mendinginkan, dan membersihkan. Pendingin terdiri dari radiator, pompa air, termostat, dan kipas. Termostat membuka saat suhu kerja tercapai."},
+  {"t": "Bahan bakar dan pengapian", "arti": "Bensin: tangki, pompa, filter, injektor atau karburator. Pengapian: baterai, koil, distributor atau modul, dan busi. Busi memercikkan api pada akhir langkah kompresi."},
+  {"t": "Pemindah tenaga", "arti": "Tenaga mesin disalurkan lewat kopling, transmisi, poros propeler, diferensial, dan as roda. Kopling memutus dan menghubungkan tenaga, diferensial memungkinkan roda berputar berbeda saat menikung."},
+  {"t": "Chasis", "arti": "Rem menghentikan kendaraan: sistem hidrolik memakai minyak rem. Suspensi menyerap guncangan (pegas dan peredam). Kemudi mengarahkan roda. Tekanan ban perlu sesuai anjuran."},
+  {"t": "Kelistrikan dan baterai", "arti": "Baterai mobil umumnya 12 volt, menyimpan listrik dan menyuplai starter. Alternator mengisi baterai saat mesin hidup. Hukum Ohm: V = I x R. Lepas terminal negatif dulu saat melepas baterai."}
+ ],
  "questions": [
   {"q": "Saat mengangkat mobil dengan dongkrak buaya (floor jack), langkah wajib sebelum mulai bekerja di bawah mobil adalah...", "o": ["membiarkan mobil hanya ditopang dongkrak", "menyalakan mesin agar mobil stabil", "mengganjal bodi dengan batu bata", "menopang bodi mobil dengan jack stand"], "a": 3, "e": "Dongkrak hanya untuk mengangkat; beban harus ditopang jack stand agar mobil tidak jatuh."},
   {"q": "Alat pemadam api ringan yang paling tepat untuk kebakaran akibat hubungan singkat kelistrikan mobil adalah...", "o": ["air bertekanan", "kain basah dan air sabun", "APAR jenis CO2 atau serbuk kimia kering", "busa dari ember air"], "a": 2, "e": "Air menghantarkan listrik, sedangkan CO2 atau serbuk kering tidak menghantarkan."},
