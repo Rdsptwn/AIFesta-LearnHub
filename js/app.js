@@ -4,6 +4,7 @@ import { analisis } from './analisis.js';
 import { TUTORIALS } from './tutorial.js';
 import { cvPage } from './cv.js';
 import { kraepelinPage } from './kraepelin.js';
+import { excelPage } from './excel.js';
 import { anakPage, gameTiles } from './anak.js';
 import { mascot } from './mascot.js';
 import { rekamPage } from './rekam.js';
@@ -15,7 +16,7 @@ import { arab } from './arab.js';
 import { lembarPage, lembarTiles } from './lembar.js';
 
 const CATS = {
-  sekolah: 'Sekolah & kuliah', psikotes: 'Psikotes', bumn: 'BUMN', cpns: 'CPNS', pppk: 'PPPK', utbk: 'UTBK SNBT', toefl: 'TOEFL', luar: 'Luar negeri', k3: 'K3'
+  sekolah: 'Sekolah & kuliah', psikotes: 'Psikotes', bumn: 'BUMN', cpns: 'CPNS', pppk: 'PPPK', utbk: 'UTBK SNBT', toefl: 'TOEFL', luar: 'Luar negeri', k3: 'K3', dinas: 'Kedinasan, TNI, Polri', skill: 'Skill kerja'
 };
 const KELAS = { SD: [1, 2, 3, 4, 5, 6], SMP: [7, 8, 9], SMA: [10, 11, 12], SMK: [10, 11, 12] };
 const GRUP = { SMA: ['SMA', 'SMA/SMK'], SMK: ['SMK', 'SMA/SMK'] }; // paket "SMA/SMK" (umum) tampil di keduanya
@@ -94,7 +95,7 @@ async function lokerDepan() {
 
 function ujianHub() {
   view(`<section class="wrap hub" data-zone="ujian"><h1>Ujian dan seleksi</h1><p class="lead">Pilih tes yang mau kamu tuju. Paket lengkap berwaktu dan berbobot seperti aslinya, ada juga latihan per bagian.</p>
-  <ul class="tracks">${['cpns', 'pppk', 'bumn', 'utbk', 'toefl', 'luar', 'psikotes', 'k3'].map(k => {
+  <ul class="tracks">${['cpns', 'pppk', 'bumn', 'utbk', 'toefl', 'luar', 'psikotes', 'dinas', 'k3', 'skill'].map(k => {
     const bs = list().filter(b => b.category === k);
     return `<li><a href="#/latihan/${k}" data-cat="${k}"><b>${CATS[k]}</b><span>${bs.map(b => esc(b.title.replace(/^[^:]+: /, ''))).slice(0, 4).join(' · ')}</span><i>${jml(k)} soal</i></a></li>`;
   }).join('')}</ul></section>`, 'Ujian dan seleksi');
@@ -105,6 +106,7 @@ function karierHub() {
   <div class="duo">
     <a class="card promo" href="#/cv"><b>Pembuat CV ATS</b><span>Ketik datamu, lihat hasilnya langsung, unduh sebagai PDF atau Word. Ada desain kreatif juga.</span></a>
     <a class="card promo" href="#/latihan/psikotes"><b>Latihan psikotes</b><span>${jml('psikotes')} soal: analogi, logika, deret, dan tes gambar.</span></a>
+    <a class="card promo" href="#/excel"><b>Latihan rumus Excel</b><span>Ketik rumus SUM, IF, VLOOKUP, COUNTIF, dan kawan-kawan, lalu langsung diperiksa.</span></a>
     <a class="card promo" href="#/kraepelin"><b>Simulator Kraepelin</b><span>Menjumlah angka berkolom dengan waktu, lengkap dengan grafik kecepatan.</span></a>
     <a class="card promo" href="#/info"><b>Info karier</b><span>Kerja dan kuliah di luar negeri, kursus gratis, portal lowongan, lowongan terbaru.</span></a>
     <a class="card promo" href="#/tutorial"><b>Tutorial</b><span>Wawancara kerja, tes gambar, alur CPNS 2026, strategi TOEFL.</span></a>
@@ -504,10 +506,10 @@ function route() {
   if (page === 'main') return; // tautan "lewati ke isi"
   const bank = page === 'paket' ? banks.get(a) : page === 'kerjakan' ? banks.get(store.get('ah-session', null)?.id) : page === 'hasil' ? banks.get(store.get('ah-result', null)?.id) : null;
   const sekolah = page === 'latihan' ? (a === 'sekolah' || !a) : bank?.category === 'sekolah';
-  const zone = { '': '', bermain: 'anak', rekam: 'anak', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier', toefl: 'ujian', jalur: 'ujian', cetak: 'ujian', info: 'karier' }[page] ?? (page === 'latihan' || bank
+  const zone = { '': '', bermain: 'anak', rekam: 'anak', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', excel: 'karier', tutorial: 'karier', toefl: 'ujian', jalur: 'ujian', cetak: 'ujian', info: 'karier' }[page] ?? (page === 'latihan' || bank
     ? (['TK', 'SD'].includes(b) || ['TK', 'SD'].includes(bank?.level) ? 'anak' : sekolah ? 'pelajar' : 'ujian') : '');
   document.body.dataset.zone = zone;
-  const navKey = { bermain: 'bermain', rekam: 'bermain', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', tutorial: 'karier', toefl: 'ujian', jalur: 'ujian', cetak: 'ujian', info: 'karier', riwayat: 'riwayat' }[page] ?? (zone === 'anak' ? 'bermain' : { pelajar: 'belajar', ujian: 'ujian' }[zone] || '');
+  const navKey = { bermain: 'bermain', rekam: 'bermain', ujian: 'ujian', karier: 'karier', cv: 'karier', kraepelin: 'karier', excel: 'karier', tutorial: 'karier', toefl: 'ujian', jalur: 'ujian', cetak: 'ujian', info: 'karier', riwayat: 'riwayat' }[page] ?? (zone === 'anak' ? 'bermain' : { pelajar: 'belajar', ujian: 'ujian' }[zone] || '');
   document.querySelectorAll('[data-nav]').forEach(n => n.toggleAttribute('data-on', n.dataset.nav === navKey));
   const pages = {
     '': home, latihan: () => catalog(CATS[a] ? a : '', b, +c || 0, decodeURIComponent(d || '')), paket: () => pack(a), kerjakan: runner, hasil: resultPage,
@@ -532,6 +534,7 @@ function route() {
       document.title = 'Studio suara · AIFesta LearnHub';
       cleanup = rekamPage(main, list(), aktivitas?.topik);
     },
+    excel: () => { excelPage(main); },
     kraepelin: () => { document.title = 'Simulator Kraepelin · AIFesta LearnHub'; cleanup = kraepelinPage(main) || cleanup; }
   };
   (pages[page] || notFound)();

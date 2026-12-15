@@ -774,3 +774,14 @@ details.umum .dua { display: grid; gap: 12px; grid-template-columns: repeat(auto
 
 .lamar { align-self: center; min-height: 44px; display: inline-flex; align-items: center; padding: 0 12px; border-radius: var(--r, 10px); background: var(--zone, #0b7a7c); color: #fff; font-weight: 700; text-decoration: none; }
 .job-row { flex-wrap: wrap; }
+
+/* Latihan Excel */
+.xl { border-collapse: collapse; font-size: .85rem; min-width: 640px; }
+.xl th, .xl td { border: 1px solid var(--line, #d9deea); padding: .25rem .5rem; white-space: nowrap; }
+.xl thead th, .xl tbody th { background: rgba(120,130,160,.12); font-weight: 600; text-align: center; }
+.xl-tugas { padding-left: 1.2rem; }
+.xl-tugas li { margin: 0 0 1.1rem; }
+.xl-tugas form { display: flex; flex-wrap: wrap; gap: .5rem; margin: .4rem 0; }
+.xl-tugas input { flex: 1 1 14rem; min-height: 44px; font: inherit; font-family: ui-monospace, Consolas, monospace; padding: 0 .6rem; }
+.xl-tugas button { min-height: 44px; padding: 0 .9rem; }
+.xl-tugas .hasil[data-ok="1"] { color: #0a7a3d; font-weight: 600; }
