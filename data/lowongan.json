@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-15T20:00:16.751Z",
+ "diperbarui": "2026-12-16T05:58:55.652Z",
  "sumber": [
   {
    "nama": "AIFesta",
@@ -39,6 +39,42 @@
   }
  ],
  "jobs": [
+  {
+   "judul": "PT Panasonic Manufacturing Indonesia",
+   "perusahaan": "",
+   "lokasi": "Jawa Barat, Machine Maintenance",
+   "tipe": "D3",
+   "tanggal": "2026-12-16T05:05:30.000Z",
+   "url": "https://bukajobs.com/pt-panasonic-manufacturing-indonesia/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "Permata Group",
+   "perusahaan": "",
+   "lokasi": "Helper, Indonesia, Operator, Sumatera Utara",
+   "tipe": "D3/SMA/SMK",
+   "tanggal": "2026-12-16T04:56:00.000Z",
+   "url": "https://bukajobs.com/permata-group/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Patco Electronik Technologi",
+   "perusahaan": "",
+   "lokasi": "Cikarang, Jawa Barat, Operator Produksi",
+   "tipe": "SMK",
+   "tanggal": "2026-12-16T04:35:54.000Z",
+   "url": "https://bukajobs.com/pt-patco-electronik-technologi/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Mondom Indonesia Tbk",
+   "perusahaan": "",
+   "lokasi": "Bekasi, Cibitung, Cikarang, Operator Produksi",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-16T04:28:17.000Z",
+   "url": "https://bukajobs.com/pt-mondom-indonesia-tbk/",
+   "sumber": "Bukajobs"
+  },
   {
    "judul": "Steward",
    "perusahaan": "",
@@ -908,6 +944,33 @@
    "sumber": "Situs perusahaan"
   },
   {
+   "judul": "PT Asthanesia Global Investama",
+   "perusahaan": "",
+   "lokasi": "Operator Produksi, Yogyakarta",
+   "tipe": "",
+   "tanggal": "2026-12-15T14:13:27.000Z",
+   "url": "https://bukajobs.com/pt-asthanesia-global-investama/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Global Jet Express",
+   "perusahaan": "",
+   "lokasi": "Jakarta, Karawang, Processing Staff",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-15T14:07:00.000Z",
+   "url": "https://bukajobs.com/pt-global-jet-express/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Hi-Cook Indonesia",
+   "perusahaan": "",
+   "lokasi": "Banten, Operator Produksi",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-15T14:00:36.000Z",
+   "url": "https://bukajobs.com/pt-hi-cook-indonesia/",
+   "sumber": "Bukajobs"
+  },
+  {
    "judul": "Senior Marketing Manager, Japan",
    "perusahaan": "Instructure",
    "lokasi": "Japan",
@@ -1560,69 +1623,6 @@
    "tanggal": "2026-12-14T15:21:50.000Z",
    "url": "https://lokerbumn.com/rekrutmen-bintara-d3-kesehatan-dan-parmugari-tni-angkatan-udara-ta-2027/21/2026/",
    "sumber": "Telegram Lokerbumn"
-  },
-  {
-   "judul": "PT Mega FormWorks Indonesia",
-   "perusahaan": "",
-   "lokasi": "Cikarang, Driver, Jawa Barat, Operator Produksi",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-14T13:43:14.000Z",
-   "url": "https://bukajobs.com/pt-mega-formworks-indonesia/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Ferron Par Pharmaceuticals",
-   "perusahaan": "",
-   "lokasi": "Cikarang, Jawa Barat, Operator Produksi, Visual Inspector QC",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-14T13:34:12.000Z",
-   "url": "https://bukajobs.com/pt-ferron-par-pharmaceuticals/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Kalimantan Aluminium Industry (AlamTri Minerals)",
-   "perusahaan": "",
-   "lokasi": "Kalimantan",
-   "tipe": "D3/S1/SMA/SMK",
-   "tanggal": "2026-12-14T13:09:39.000Z",
-   "url": "https://bukajobs.com/pt-kalimantan-aluminium-industry-alamtri-minerals/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Darma Henwa Tbk",
-   "perusahaan": "",
-   "lokasi": "Jakarta, Kalimantan",
-   "tipe": "S1",
-   "tanggal": "2026-12-14T13:02:24.000Z",
-   "url": "https://bukajobs.com/pt-darma-henwa-tbk/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Indah Logistik Cargo (Indah Logistik)",
-   "perusahaan": "",
-   "lokasi": "Customer Service, Jakarta",
-   "tipe": "D3/S1/SMA/SMK",
-   "tanggal": "2026-12-14T12:56:00.000Z",
-   "url": "https://bukajobs.com/pt-indah-logistik-cargo-indah-logistik/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Reska Multi Usaha (KAI Services)",
-   "perusahaan": "",
-   "lokasi": "Jakarta, Operator Command Center",
-   "tipe": "D3",
-   "tanggal": "2026-12-14T12:48:12.000Z",
-   "url": "https://bukajobs.com/pt-reska-multi-usaha-kai-services/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Propan Raya ICC",
-   "perusahaan": "",
-   "lokasi": "Banten, Operator Produksi, Tangerang",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-14T12:16:19.000Z",
-   "url": "https://bukajobs.com/pt-propan-raya-icc/",
-   "sumber": "Bukajobs"
   },
   {
    "judul": "Techical Support Engineer",
