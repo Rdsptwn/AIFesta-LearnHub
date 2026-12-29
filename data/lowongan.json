@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-29T07:54:32.940Z",
+ "diperbarui": "2026-12-29T20:48:36.803Z",
  "sumber": [
   {
    "nama": "AIFesta",
@@ -39,6 +39,24 @@
   }
  ],
  "jobs": [
+  {
+   "judul": "PT Ultra Sakti",
+   "perusahaan": "",
+   "lokasi": "Bekasi, Jakarta, Jawa Barat, Operator Produksi",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-29T11:41:57.000Z",
+   "url": "https://bukajobs.com/pt-ultra-sakti/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Toms Indo Putra",
+   "perusahaan": "",
+   "lokasi": "Bekasi, Leader Produksi",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-29T11:06:24.000Z",
+   "url": "https://bukajobs.com/pt-toms-indo-putra/",
+   "sumber": "Bukajobs"
+  },
   {
    "judul": "Safety Patrol/Pengawas K3",
    "perusahaan": "",
@@ -1611,24 +1629,6 @@
    "tipe": "SMA/SMK",
    "tanggal": "2026-12-28T13:48:50.000Z",
    "url": "https://bukajobs.com/jco-donuts-coffee/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Lion Superindo",
-   "perusahaan": "",
-   "lokasi": "Jawa Timur, Kasir, Pramugari",
-   "tipe": "D3/SMA/SMK",
-   "tanggal": "2026-12-28T13:36:18.000Z",
-   "url": "https://bukajobs.com/pt-lion-superindo/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Insera Sena (Polygon Bikes)",
-   "perusahaan": "",
-   "lokasi": "Jawa Timur, Operator QC",
-   "tipe": "SMK",
-   "tanggal": "2026-12-28T13:24:19.000Z",
-   "url": "https://bukajobs.com/pt-insera-sena-polygon-bikes/",
    "sumber": "Bukajobs"
   },
   {
