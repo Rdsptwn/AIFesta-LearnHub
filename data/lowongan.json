@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-30T09:24:27.824Z",
+ "diperbarui": "2026-12-30T17:42:05.948Z",
  "sumber": [
   {
    "nama": "AIFesta",
@@ -39,6 +39,15 @@
   }
  ],
  "jobs": [
+  {
+   "judul": "PT Bungasari Flour Mils Indonesia",
+   "perusahaan": "",
+   "lokasi": "",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-30T09:24:51.000Z",
+   "url": "https://bukajobs.com/pt-bungasari-flour-mils-indonesia/",
+   "sumber": "Bukajobs"
+  },
   {
    "judul": "PT Century Batteries Indonesia",
    "perusahaan": "",
@@ -1210,15 +1219,6 @@
    "url": "https://www.bkkbisa.com/jobs/operator-sqc-pt-indo-liberty-textiles-karawang-jawa-barat-10EJ7y",
    "label": "",
    "sumber": "BKKBISA"
-  },
-  {
-   "judul": "PT Gotion Green Energy Solutions Indonesia",
-   "perusahaan": "",
-   "lokasi": "Cikarang, Jawa Barat, Operator Produksi",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-30T06:27:54.000Z",
-   "url": "https://bukajobs.com/pt-gotion-green-energy-solutions-indonesia/",
-   "sumber": "Bukajobs"
   },
   {
    "judul": "QC Line",
