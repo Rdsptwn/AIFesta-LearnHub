@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-31T07:39:07.923Z",
+ "diperbarui": "2026-12-31T15:20:57.913Z",
  "sumber": [
   {
    "nama": "AIFesta",
@@ -39,6 +39,15 @@
   }
  ],
  "jobs": [
+  {
+   "judul": "KANKY",
+   "perusahaan": "",
+   "lokasi": "pintarnya",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-31T15:14:26.000Z",
+   "url": "https://bukajobs.com/kanky/",
+   "sumber": "Bukajobs"
+  },
   {
    "judul": "Trainee Operator Dump Truck & Traktor",
    "perusahaan": "",
@@ -1924,15 +1933,6 @@
    "tipe": "SMK",
    "tanggal": "2026-12-30T06:52:29.000Z",
    "url": "https://bukajobs.com/pt-jayamas-dwi-perkasa/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Guna Budi Lancar",
-   "perusahaan": "",
-   "lokasi": "Cikarang, Jawa Barat, Operator Produksi",
-   "tipe": "SMA",
-   "tanggal": "2026-12-30T06:51:22.000Z",
-   "url": "https://bukajobs.com/pt-guna-budi-lancar/",
    "sumber": "Bukajobs"
   },
   {
