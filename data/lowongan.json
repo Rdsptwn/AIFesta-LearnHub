@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-30T17:42:05.948Z",
+ "diperbarui": "2026-12-31T06:32:50.527Z",
  "sumber": [
   {
    "nama": "AIFesta",
@@ -39,6 +39,15 @@
   }
  ],
  "jobs": [
+  {
+   "judul": "PT Yamazaki Indonesia",
+   "perusahaan": "",
+   "lokasi": "Bekasi, Cikarang, Jawa Barat, Operator Produksi",
+   "tipe": "SMA/SMK",
+   "tanggal": "2026-12-31T00:42:34.000Z",
+   "url": "https://bukajobs.com/pt-yamazaki-indonesia/",
+   "sumber": "Bukajobs"
+  },
   {
    "judul": "PT Bungasari Flour Mils Indonesia",
    "perusahaan": "",
@@ -1165,15 +1174,6 @@
    "tipe": "SMA",
    "tanggal": "2026-12-30T06:51:22.000Z",
    "url": "https://bukajobs.com/pt-guna-budi-lancar/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Imecon Teknindo",
-   "perusahaan": "",
-   "lokasi": "Cikarang, Jawa Barat, Operator Packer",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-30T06:48:07.000Z",
-   "url": "https://bukajobs.com/pt-imecon-teknindo/",
    "sumber": "Bukajobs"
   },
   {
