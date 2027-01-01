@@ -1,5 +1,5 @@
 {
- "diperbarui": "2027-01-01T07:52:31.332Z",
+ "diperbarui": "2027-01-01T18:54:45.963Z",
  "sumber": [
   {
    "nama": "AIFesta",
@@ -39,6 +39,69 @@
   }
  ],
  "jobs": [
+  {
+   "judul": "PT Maruhide Indonesia",
+   "perusahaan": "",
+   "lokasi": "Cikarang, Jawa Barat, Operator Produksi",
+   "tipe": "SMA/SMK",
+   "tanggal": "2027-01-01T11:30:58.000Z",
+   "url": "https://bukajobs.com/pt-maruhide-indonesia/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Jayamas Dwi Perkasa",
+   "perusahaan": "",
+   "lokasi": "Bandung, Operator Mesin, Operator Produksi",
+   "tipe": "SMK",
+   "tanggal": "2027-01-01T11:21:29.000Z",
+   "url": "https://bukajobs.com/pt-jayamas-dwi-perkasa/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Rudy Soetady",
+   "perusahaan": "",
+   "lokasi": "Bekasi, Jawa Barat, Operator Produksi",
+   "tipe": "SMA/SMK",
+   "tanggal": "2027-01-01T11:19:06.000Z",
+   "url": "https://bukajobs.com/pt-rudy-soetady/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Taewon Indonesia",
+   "perusahaan": "",
+   "lokasi": "Cikarang, Driver",
+   "tipe": "SMA/SMK",
+   "tanggal": "2027-01-01T11:12:58.000Z",
+   "url": "https://bukajobs.com/pt-taewon-indonesia/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Equilindo Asri",
+   "perusahaan": "",
+   "lokasi": "Admin Marketing, Jakarta",
+   "tipe": "",
+   "tanggal": "2027-01-01T11:07:58.000Z",
+   "url": "https://bukajobs.com/pt-equilindo-asri/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT Patra Drilling Contractor",
+   "perusahaan": "",
+   "lokasi": "Third Party Management",
+   "tipe": "S1",
+   "tanggal": "2027-01-01T10:55:33.000Z",
+   "url": "https://bukajobs.com/pt-patra-drilling-contractor/",
+   "sumber": "Bukajobs"
+  },
+  {
+   "judul": "PT TransNusa Aviation Mandiri",
+   "perusahaan": "",
+   "lokasi": "Bali, Flight Attendant, Jakarta",
+   "tipe": "SMA/SMK",
+   "tanggal": "2027-01-01T09:41:47.000Z",
+   "url": "https://bukajobs.com/pt-transnusa-aviation-mandiri/",
+   "sumber": "Bukajobs"
+  },
   {
    "judul": "Barista (Wanita)",
    "perusahaan": "",
@@ -935,24 +998,6 @@
    "sumber": "Situs perusahaan"
   },
   {
-   "judul": "PT Yamaha Indonesia Motor Manufacturing",
-   "perusahaan": "",
-   "lokasi": "Bali, Denpasar, Jakarta, Operator Produksi",
-   "tipe": "S1/SMA/SMK",
-   "tanggal": "2027-01-01T07:34:00.000Z",
-   "url": "https://bukajobs.com/pt-yamaha-indonesia-motor-manufacturing/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT KDS Indonesia",
-   "perusahaan": "",
-   "lokasi": "Bekasi, Jawa Barat, Operator Produksi",
-   "tipe": "SMA/SMK",
-   "tanggal": "2027-01-01T07:22:08.000Z",
-   "url": "https://bukajobs.com/pt-kds-indonesia/",
-   "sumber": "Bukajobs"
-  },
-  {
    "lamar": "",
    "judul": "Rekrutmen PT Reska Multi Usaha (KAI Services)",
    "perusahaan": "",
@@ -1053,15 +1098,6 @@
    "sumber": "Jobicy"
   },
   {
-   "judul": "PT Mattel Indonesia",
-   "perusahaan": "",
-   "lokasi": "Cikarang, Jawa Barat, Operator Produksi",
-   "tipe": "SMA/SMK",
-   "tanggal": "2027-01-01T01:58:42.000Z",
-   "url": "https://bukajobs.com/pt-mattel-indonesia/",
-   "sumber": "Bukajobs"
-  },
-  {
    "judul": "Forward Deployed Engineer, APJ",
    "perusahaan": "Arize AI",
    "lokasi": "Singapore",
@@ -1123,15 +1159,6 @@
    "tanggal": "2026-12-31T15:20:55+00:00",
    "url": "https://jobicy.com/jobs/173882-project-sceptrum-multilingual-ai-coding-evaluation-specialist-japanese-2",
    "sumber": "Jobicy"
-  },
-  {
-   "judul": "KANKY",
-   "perusahaan": "",
-   "lokasi": "pintarnya",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-31T15:14:26.000Z",
-   "url": "https://bukajobs.com/kanky/",
-   "sumber": "Bukajobs"
   },
   {
    "lamar": "",
@@ -1550,15 +1577,6 @@
    "sumber": "Jobicy"
   },
   {
-   "judul": "PT Yamazaki Indonesia",
-   "perusahaan": "",
-   "lokasi": "Bekasi, Cikarang, Jawa Barat, Operator Produksi",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-31T00:42:34.000Z",
-   "url": "https://bukajobs.com/pt-yamazaki-indonesia/",
-   "sumber": "Bukajobs"
-  },
-  {
    "judul": "Cloud Field Engineer",
    "perusahaan": "Canonical",
    "lokasi": "Anywhere",
@@ -1620,24 +1638,6 @@
    "tanggal": "2026-12-30T10:26:54+00:00",
    "url": "https://jobicy.com/jobs/173446-senior-manager-customer-success",
    "sumber": "Jobicy"
-  },
-  {
-   "judul": "PT Bungasari Flour Mils Indonesia",
-   "perusahaan": "",
-   "lokasi": "",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-30T09:24:51.000Z",
-   "url": "https://bukajobs.com/pt-bungasari-flour-mils-indonesia/",
-   "sumber": "Bukajobs"
-  },
-  {
-   "judul": "PT Century Batteries Indonesia",
-   "perusahaan": "",
-   "lokasi": "Jawa Barat, Karawang",
-   "tipe": "SMA/SMK",
-   "tanggal": "2026-12-30T09:13:08.000Z",
-   "url": "https://bukajobs.com/pt-century-batteries-indonesia/",
-   "sumber": "Bukajobs"
   },
   {
    "judul": "MSR Project - Chinese Culture Expert (V2)",
